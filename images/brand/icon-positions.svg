@@ -1,0 +1,42 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink"
+     width="256" height="256" viewBox="0 0 256 256"
+     role="img" aria-labelledby="rt-title rt-description">
+  <title id="rt-title">RimTease Positions emblem</title>
+  <desc id="rt-description">Two interwoven figures in coral and cream</desc>
+  <defs>
+<linearGradient id="rt-positions-coral" gradientUnits="userSpaceOnUse" x1="0" x2="0" y1="22" y2="234"><stop offset="0" stop-color="#f18f8a"/><stop offset="0.51" stop-color="#e26c68"/><stop offset="1" stop-color="#b04442"/></linearGradient>
+<linearGradient id="rt-positions-cream" gradientUnits="userSpaceOnUse" x1="0" x2="0" y1="234" y2="22"><stop offset="0" stop-color="#f4eee4"/><stop offset="1" stop-color="#c9c2b8"/></linearGradient>
+<linearGradient id="rt-positions-head-cream" gradientUnits="userSpaceOnUse" x1="0" x2="0" y1="90" y2="52"><stop offset="0" stop-color="#f4eee4"/><stop offset="1" stop-color="#c9c2b8"/></linearGradient>
+  <path id="rt-positions-figure"
+        d="M128 22 A106 106 0 0 0 128 234 C92 223 73 202 78 172 C80 144 99 135 128 128 C157 121 176 112 178 84 C160 104 138 110 111 104 C104 86 88 78 66 83 C74 54 99 28 128 22 Z"/>
+  <clipPath id="rt-positions-clip"><use xlink:href="#rt-positions-figure"/></clipPath>
+  <g id="rt-emblem-positions" stroke="#0d0f14" stroke-width="8.5" stroke-linejoin="round">
+    <g transform="rotate(180 128 128)">
+      <use xlink:href="#rt-positions-figure" fill="url(#rt-positions-cream)" stroke="none"/>
+      <g clip-path="url(#rt-positions-clip)" stroke="none">
+        <path d="M56 207 C20 172 9 125 25 89 C40 53 70 34 107 25 C66 45 44 80 37 109 C28 147 39 179 56 207 Z" fill="#8a8582" opacity=".34"/>
+        <path d="M178 83 C168 110 153 116 129 121 C104 126 86 142 80 163 C94 145 109 139 133 134 C159 128 174 111 182 86 Z" fill="#fffaf0" opacity=".78"/>
+      </g>
+      <use xlink:href="#rt-positions-figure" fill="none"/>
+      <g transform="translate(1 -3)">
+        <circle cx="119" cy="72" r="19.5" fill="url(#rt-positions-head-cream)"/>
+        <path d="M112 85 C125 83 131 73 130 62 C137 74 127 89 112 85 Z" fill="#fffaf3" opacity=".69" stroke="none"/>
+      </g>
+    </g>
+    <g>
+      <use xlink:href="#rt-positions-figure" fill="url(#rt-positions-coral)" stroke="none"/>
+      <g clip-path="url(#rt-positions-clip)" stroke="none">
+        <path d="M114 30 C69 44 34 85 29 131 C27 110 34 83 57 58 C77 37 102 27 114 30 Z" fill="#ffd0c0" opacity=".67"/>
+        <path d="M30 153 C45 188 70 210 103 225 L113 233 C69 226 36 201 26 166 Z" fill="#7e3036" opacity=".39"/>
+      </g>
+      <use xlink:href="#rt-positions-figure" fill="none"/>
+      <g transform="translate(1 -3)">
+        <circle cx="119" cy="72" r="19.5" fill="url(#rt-positions-coral)"/>
+        <path d="M105 75 C103 65 112 56 122 57 C113 60 108 66 105 75 Z" fill="#ffd0c0" opacity=".70" stroke="none"/>
+      </g>
+    </g>
+    <circle cx="128" cy="128" r="106" fill="none"/>
+  </g>
+  </defs>
+<use xlink:href="#rt-emblem-positions"/>
+</svg>

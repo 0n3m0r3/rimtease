@@ -1,0 +1,40 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink"
+     width="256" height="256" viewBox="0 0 256 256"
+     role="img" aria-labelledby="rt-title rt-description">
+  <title id="rt-title">RimTease emblem</title>
+  <desc id="rt-description">Succubus heart with horns, bat wings and a pointed tail</desc>
+  <defs>
+<linearGradient id="rt-core-rose" gradientUnits="userSpaceOnUse" x1="0" x2="0" y1="51" y2="179"><stop offset="0" stop-color="#e47b91"/><stop offset="0.51" stop-color="#c95870"/><stop offset="1" stop-color="#96384d"/></linearGradient>
+<linearGradient id="rt-core-tail" gradientUnits="userSpaceOnUse" x1="0" x2="0" y1="147" y2="213"><stop offset="0" stop-color="#a94b60"/><stop offset="0.51" stop-color="#c05a71"/><stop offset="1" stop-color="#a04459"/></linearGradient>
+  <path id="rt-core-wing" d="M92 101 C71 100 59 86 65 64 C42 72 23 95 17 128 C30 114 42 113 49 128 C57 115 68 114 81 123 L94 119 Z"/>
+  <path id="rt-core-heart" d="M128 92 C119 81 109 77 99 79 C91 72 88 62 91 51 C79 57 74 68 77 80 C78 84 80 88 81 90 C73 103 75 116 83 129 C93 146 110 162 128 178 C146 162 163 146 173 129 C181 116 183 103 175 90 C176 88 178 84 179 80 C182 68 177 57 165 51 C168 62 165 72 157 79 C147 77 137 81 128 92 Z"/>
+  <path id="rt-core-tail-path" d="M112 144 C91 157 77 181 86 198 C96 218 119 216 143 202 C156 195 165 190 175 191 L168 200 L202 198 Q193 180 171 168 L174 178 C156 176 142 184 131 190 C116 198 103 201 99 190 C95 181 105 170 120 158 Z"/>
+  <clipPath id="rt-core-tail-clip"><use xlink:href="#rt-core-tail-path"/></clipPath>
+  <clipPath id="rt-core-heart-clip"><use xlink:href="#rt-core-heart"/></clipPath>
+  <g id="rt-core-wing-art">
+    <use xlink:href="#rt-core-wing" fill="url(#rt-core-rose)"/>
+    <path d="M24 118 C32 97 46 81 59 73 L58 82 C44 90 32 102 24 118 Z" fill="#ffd1d8" opacity=".58"/>
+    <path d="M21 123 C32 106 43 108 49 119 C58 109 69 108 78 115 L88 119 L81 123 C68 114 57 115 49 128 C42 113 30 114 17 128 Z" fill="#6c293a" opacity=".34"/>
+    <use xlink:href="#rt-core-wing" fill="none" stroke="#0d0f14" stroke-width="8.5" stroke-linejoin="round"/>
+  </g>
+  <g id="rt-emblem-rimtease">
+    <!-- Ink first lets the tail and the heart share one continuous border. -->
+    <use xlink:href="#rt-core-tail-path" fill="#0d0f14" stroke="#0d0f14" stroke-width="8.5" stroke-linejoin="round"/>
+    <use xlink:href="#rt-core-wing-art"/>
+    <use xlink:href="#rt-core-wing-art" transform="translate(256 0) scale(-1 1)"/>
+    <use xlink:href="#rt-core-heart" fill="#0d0f14" stroke="#0d0f14" stroke-width="8.5" stroke-linejoin="round"/>
+    <use xlink:href="#rt-core-tail-path" fill="url(#rt-core-tail)"/>
+    <g clip-path="url(#rt-core-tail-clip)">
+      <path d="M89 184 C84 199 95 213 115 207 C100 210 92 200 89 184 Z" fill="#ffb5c5" opacity=".52"/>
+      <path d="M119 208 C143 198 160 185 178 187 L176 194 L198 196 L200 205 Z" fill="#712b3f" opacity=".32"/>
+    </g>
+    <use xlink:href="#rt-core-heart" fill="url(#rt-core-rose)"/>
+    <g clip-path="url(#rt-core-heart-clip)">
+      <path d="M163 77 C174 98 165 122 150 138 C141 148 130 158 120 170 L128 180 L187 143 L186 75 Z" fill="#6c293a" opacity=".30"/>
+      <path d="M85 62 C81 75 86 83 91 87 C99 82 108 84 116 89 C106 88 97 91 91 99 C85 107 84 117 88 125 C79 114 80 101 86 93 C78 83 78 72 85 62 Z" fill="#ffd1d8" opacity=".60"/>
+      <path d="M164 82 C169 77 171 70 170 64 C175 72 173 83 170 88 Z" fill="#ffd1d8" opacity=".38"/>
+    </g>
+  </g>
+  </defs>
+<use xlink:href="#rt-emblem-rimtease"/>
+</svg>

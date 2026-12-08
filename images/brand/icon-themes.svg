@@ -1,0 +1,43 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink"
+     width="256" height="256" viewBox="0 0 256 256"
+     role="img" aria-labelledby="rt-title rt-description">
+  <title id="rt-title">RimTease Themes emblem</title>
+  <desc id="rt-description">Gold paint palette and a diagonal brush</desc>
+  <defs>
+<linearGradient id="rt-themes-gold" gradientUnits="userSpaceOnUse" x1="0" x2="0" y1="27" y2="233"><stop offset="0" stop-color="#f4d998"/><stop offset="0.51" stop-color="#e5be76"/><stop offset="1" stop-color="#b7863a"/></linearGradient>
+<linearGradient id="rt-themes-ferrule" gradientUnits="userSpaceOnUse" x1="0" x2="0" y1="148" y2="193"><stop offset="0" stop-color="#f9f4e8"/><stop offset="1" stop-color="#a49b92"/></linearGradient>
+<linearGradient id="rt-themes-bristles" gradientUnits="userSpaceOnUse" x1="0" x2="0" y1="181" y2="231"><stop offset="0" stop-color="#ecc879"/><stop offset="1" stop-color="#ad7935"/></linearGradient>
+  <path id="rt-themes-palette" fill-rule="evenodd" clip-rule="evenodd"
+        d="M137 27 C87 22 38 53 23 100 C8 146 27 196 70 219 C104 237 155 237 183 222 C200 213 201 201 190 190 C181 181 174 175 176 165 C177 154 188 149 199 153 C214 159 224 150 224 137 C224 85 187 35 137 27 Z M163 199 C163 207 156 213 146 213 C136 213 129 207 129 199 C129 191 136 185 146 185 C156 185 163 191 163 199 Z"/>
+  <clipPath id="rt-themes-palette-clip">
+    <use xlink:href="#rt-themes-palette" clip-rule="evenodd"/>
+  </clipPath>
+  <path id="rt-themes-handle"
+        d="M93 151 C131 111 186 53 223 26 Q233 19 235 24 Q238 29 231 39 C202 83 153 132 116 171 Z"/>
+  <path id="rt-themes-brush-tip"
+        d="M78 179 C66 176 54 184 50 197 C46 211 44 221 29 230 C51 234 75 227 85 208 C92 195 88 184 78 179 Z"/>
+  <g id="rt-emblem-themes" stroke="#0d0f14" stroke-width="8.5" stroke-linejoin="round">
+    <use xlink:href="#rt-themes-palette" fill="url(#rt-themes-gold)" stroke="none"/>
+    <g clip-path="url(#rt-themes-palette-clip)" stroke="none">
+      <path d="M24 150 C38 190 80 218 126 222 C154 224 176 215 198 200 L207 232 L145 245 L43 233 Z" fill="#845623" opacity=".29"/>
+      <path d="M22 131 C23 85 63 42 113 31 C81 43 48 67 34 100 Z" fill="#fff3c8" opacity=".76"/>
+      <path d="M104 174 C139 143 185 91 205 72 L210 91 C179 128 142 167 109 194 L81 217 Z" fill="#875c2a" opacity=".21"/>
+    </g>
+    <use xlink:href="#rt-themes-palette" fill="none"/>
+    <g stroke-width="7">
+      <circle cx="109" cy="63" r="13.5" fill="#f3ede3"/>
+      <circle cx="67" cy="87" r="13.5" fill="#e1ae61"/>
+      <circle cx="49" cy="133" r="13.5" fill="#b7813f"/>
+    </g>
+    <path d="M94 150 L117 171 L83 196 L69 183 Z" fill="url(#rt-themes-ferrule)"/>
+    <path d="M94 155 L102 162 L79 182 L75 182 Z" fill="#fff9ee" opacity=".67" stroke="none"/>
+    <use xlink:href="#rt-themes-handle" fill="url(#rt-themes-gold)"/>
+    <path d="M99 151 C140 109 185 63 225 31 C196 62 147 115 108 159 Z" fill="#fff0b7" opacity=".67" stroke="none"/>
+    <path d="M111 163 C150 128 195 84 228 39 C200 82 152 131 116 166 Z" fill="#93612b" opacity=".37" stroke="none"/>
+    <use xlink:href="#rt-themes-brush-tip" fill="url(#rt-themes-bristles)"/>
+    <path d="M43 226 C54 213 53 194 65 186 C69 184 73 183 76 184 C59 188 61 214 43 226 Z" fill="#ffebae" opacity=".73" stroke="none"/>
+    <path d="M45 228 C65 223 79 206 81 192 C86 207 72 226 45 228 Z" fill="#845623" opacity=".35" stroke="none"/>
+  </g>
+  </defs>
+<use xlink:href="#rt-emblem-themes"/>
+</svg>

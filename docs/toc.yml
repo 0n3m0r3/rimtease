@@ -1,5 +1,16 @@
 - name: For creators
   href: index.md
+- name: Design system
+  href: design-system/index.md
+  items:
+    - name: Brand, tokens & logos
+      href: design-system/identity.md
+    - name: Illustration direction
+      href: design-system/illustrations.md
+    - name: Recurring cast
+      href: design-system/cast.md
+    - name: In-game guidelines
+      href: design-system/in-game.md
 - name: Visual briefs
   href: visuals/index.md
   items:

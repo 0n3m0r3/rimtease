@@ -275,3 +275,44 @@ select:focus-visible { outline:3px solid var(--rt-accent); outline-offset:4px; }
  .rt-mod-breadcrumb { font-size:.75rem; margin:.8rem 0; }
 }
 @media(prefers-reduced-motion:reduce) { .rt-cover-artwork { transition:none!important; } }
+
+/* Design system swatches, DLC logo showcases, cast gallery and rule cards. */
+.rt-swatch-grid { display:grid; grid-template-columns:repeat(3,minmax(0,1fr)); gap:.9rem; margin:1.1rem 0 1.8rem; }
+.rt-swatch { border:1px solid var(--rt-line); background:var(--rt-panel); padding:.75rem; display:flex; flex-direction:column; gap:.25rem; }
+.rt-swatch-chip { display:block; height:48px; border:1px solid #0d0f1466; margin-bottom:.35rem; }
+.rt-swatch strong { font-size:.9rem; color:var(--rt-ink); }
+.rt-swatch code { font-size:.76rem; color:var(--rt-accent); background:transparent; padding:0; }
+.rt-swatch span:last-child { font-size:.78rem; color:var(--rt-muted); line-height:1.4; }
+.rt-logo-hero figure,.rt-logo-card,.rt-icon-strip figure { margin:0; border:1px solid var(--rt-line); background:#1c1d24; color:#e6dfd5; overflow:hidden; }
+.rt-logo-hero { margin:1.1rem 0 1.8rem; }
+.rt-logo-hero img { display:block; max-width:560px; width:100%; height:auto; margin:1.8rem auto; padding:0 1.5rem; }
+.rt-logo-grid { display:grid; grid-template-columns:repeat(2,minmax(0,1fr)); gap:1rem; margin:1.1rem 0 1.8rem; }
+.rt-logo-card img { display:block; max-width:380px; width:100%; height:auto; margin:1.4rem auto; padding:0 1.2rem; }
+.rt-logo-hero figcaption,.rt-logo-card figcaption { padding:.55rem .85rem; background:#252730; border-top:1px solid #353742; color:#c8c2ba; font-size:.8rem; }
+.rt-logo-card figcaption strong { color:#f2e8d9; }
+.rt-logo-hero figcaption code,.rt-logo-card figcaption code { color:#e3b782; }
+.rt-icon-strip { display:grid; grid-template-columns:repeat(5,minmax(0,1fr)); gap:.8rem; margin:1.1rem 0 1.8rem; }
+.rt-icon-strip figure { display:flex; flex-direction:column; align-items:center; justify-content:space-between; padding:1rem .5rem .6rem; text-align:center; }
+.rt-icon-strip img { display:block; width:72px; height:72px; object-fit:contain; }
+.rt-icon-strip figcaption { margin-top:.65rem; font-size:.78rem; font-weight:600; color:#e6dfd5; }
+.rt-rule-grid { display:grid; grid-template-columns:repeat(2,minmax(0,1fr)); gap:1.2rem; margin:1.2rem 0 1.8rem; }
+.rt-rule-card { border:1px solid var(--rt-line); border-top:3px solid var(--rt-accent); background:var(--rt-panel); padding:1.1rem 1.2rem; }
+.rt-rule-card h3 { margin:.3rem 0 .6rem; }
+.rt-rule-card ul { margin:0; padding-left:1.15rem; font-size:.9rem; }
+.rt-rule-card li { margin-bottom:.4rem; }
+.rt-cast-grid { display:grid; grid-template-columns:repeat(2,minmax(0,1fr)); gap:1.2rem; margin:1.2rem 0 2rem; }
+.rt-cast-card { border:1px solid var(--rt-line); background:var(--rt-panel); display:flex; flex-direction:column; overflow:hidden; }
+.rt-cast-card figure { margin:0; background:#202128; border-bottom:1px solid var(--rt-line); aspect-ratio:1/1; overflow:hidden; }
+.rt-cast-card figure img { display:block; width:100%; height:100%; object-fit:cover; }
+.rt-cast-body { padding:1rem 1.1rem; display:flex; flex-direction:column; flex:1; }
+.rt-cast-body h3 { margin:.25rem 0 .45rem; font-size:1.35rem; }
+.rt-cast-body>p { font-size:.9rem; margin:0 0 .65rem; }
+.rt-cast-body ul { font-size:.84rem; color:var(--rt-muted); padding-left:1.1rem; margin:0; }
+@media(max-width:900px) {
+ .rt-swatch-grid { grid-template-columns:repeat(2,minmax(0,1fr)); }
+ .rt-icon-strip { grid-template-columns:repeat(3,minmax(0,1fr)); }
+}
+@media(max-width:767px) {
+ .rt-swatch-grid,.rt-logo-grid,.rt-rule-grid,.rt-cast-grid { grid-template-columns:1fr; }
+ .rt-icon-strip { grid-template-columns:repeat(2,minmax(0,1fr)); }
+}
