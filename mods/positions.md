@@ -11,7 +11,7 @@ _disableBreadcrumb: true
 <nav class="rt-mod-breadcrumb" aria-label="Breadcrumb"><a href="../index.md#the-mods" data-catalog-back>← All mods</a><span aria-hidden="true">/</span><span>Extended Positions</span></nav>
 <header class="rt-mod-masthead">
 <div class="rt-page-cover rt-illustrated-cover rt-cover-positions">
-<img class="rt-cover-artwork" src="../images/cover-positions.png" width="1585" height="992" alt="Two adult colonists consulting a Kamasutra beside a double bed, in the banner's inked style." fetchpriority="high">
+<img class="rt-cover-artwork" src="../images/cover-positions.png" width="1248" height="832" alt="Roxy and Jack sharing an intimate moment in a warmly lit frontier bedroom, in inked cel-shaded style." fetchpriority="high">
 <span class="rt-cover-dlc" aria-hidden="true"><img class="rt-cover-dlc-logo" src="../images/brand/logo-positions.svg" width="1057" height="256" alt=""></span>
 </div>
 <div class="rt-mod-heading"><span class="rt-kicker">RimTease collection · Activities</span><h1>Extended Positions</h1><p class="rt-mod-tagline">More ways to be together.</p><p>Bring more variety to the moments your colonists share.</p><div class="rt-page-badges"><span>18+</span><span>Concept mod</span><span>No release yet</span></div><a class="rt-download-button" href="#installation">Installation preview <span aria-hidden="true">↓</span></a></div>

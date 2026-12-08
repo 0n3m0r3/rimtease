@@ -47,9 +47,9 @@ Each mod in the RimTease collection owns a distinct signature hue—mirroring ho
 
 RimTease treats the core mod as a flagship RimWorld DLC, and every expansion as a modular two-line lockup beneath the shared weathered silver `RIMTEASE` parent header:
 
-1. **Flagship mark (`RimTease` Core)**: velvet rose-burgundy `RIMTEASE` paired with the **Succubus Heart** emblem (winged heart with tiny horns and pointed tail) on the right, mirroring *Royalty*’s single-line balance.
+1. **Flagship mark (`RimTease` Core)**: the **Succubus Heart** emblem (winged heart with tiny horns and pointed tail) on the left paired with velvet rose-burgundy `RIMTEASE`, aligning cleanly with the navbar and every expansion lockup.
 2. **Modular expansion lockups (`Body`, `Themes`, `Positions`, `BDSM`)**: a **compact two-line layout** with the expansion’s flat black-outlined emblem on the left spanning the full height of both stacked lines—weathered silver `RIMTEASE` on top and the colour-coded expansion name at equal visual weight below.
-3. **Standalone emblems (`icon-*.svg`)**: every mod icon uses identical `#0d0f14` ink weight, upper-left cel highlight planes and clean silhouettes legible down to `24px–32px` (favicons, navbar, Steam badges and in-game tabs).
+3. **Standalone emblems (`icon-*.svg`) & compact favicon (`favicon.svg`)**: every mod icon uses identical `#0d0f14` ink weight, upper-left cel highlight planes and clean silhouettes legible down to `24px–32px` (navbar, Steam badges and in-game tabs). Browser tabs at `16px` use a dedicated compact `images/favicon.svg` (horned heart + tail filling the square without wide wings) for crisp recognition.
 
 ### Flagship wordmark
 
@@ -85,6 +85,7 @@ RimTease treats the core mod as a flagship RimWorld DLC, and every expansion as 
 
 <div class="rt-icon-strip">
 <figure><img src="../../images/brand/icon-rimtease.svg" width="72" height="72" alt="RimTease Succubus Heart emblem."><figcaption>RimTease</figcaption></figure>
+<figure><img src="../../images/favicon.svg" width="72" height="72" alt="Compact RimTease horned-heart favicon."><figcaption>Favicon (16px)</figcaption></figure>
 <figure><img src="../../images/brand/icon-body.svg" width="72" height="72" alt="Body anatomical X-chromosome emblem."><figcaption>Body</figcaption></figure>
 <figure><img src="../../images/brand/icon-themes.svg" width="72" height="72" alt="Themes palette emblem."><figcaption>Themes</figcaption></figure>
 <figure><img src="../../images/brand/icon-positions.svg" width="72" height="72" alt="Positions yin-yang emblem."><figcaption>Positions</figcaption></figure>

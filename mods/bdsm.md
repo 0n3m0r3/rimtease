@@ -11,7 +11,7 @@ _disableBreadcrumb: true
 <nav class="rt-mod-breadcrumb" aria-label="Breadcrumb"><a href="../index.md#the-mods" data-catalog-back>← All mods</a><span aria-hidden="true">/</span><span>BDSM</span></nav>
 <header class="rt-mod-masthead">
 <div class="rt-page-cover rt-illustrated-cover rt-cover-bdsm">
-<img class="rt-cover-artwork" src="../images/cover-bdsm.png" width="1586" height="992" alt="Black leather wrist cuffs, burgundy rope and a riding crop, drawn with bold outlines and flat shading." fetchpriority="high">
+<img class="rt-cover-artwork" src="../images/cover-bdsm.png" width="1248" height="832" alt="Kira in a dim frontier lounge wearing a leather choker, cuffs and harness with a riding crop, in inked cel-shaded style." fetchpriority="high">
 <span class="rt-cover-dlc" aria-hidden="true"><img class="rt-cover-dlc-logo" src="../images/brand/logo-bdsm.svg" width="1028" height="256" alt=""></span>
 </div>
 <div class="rt-mod-heading"><span class="rt-kicker">RimTease collection · Activities &amp; equipment</span><h1>BDSM</h1><p class="rt-mod-tagline">A different kind of play.</p><p>Explore a themed addition to your colony’s intimate life.</p><div class="rt-page-badges"><span>18+</span><span>Concept mod</span><span>No release yet</span></div><a class="rt-download-button" href="#installation">Installation preview <span aria-hidden="true">↓</span></a></div>

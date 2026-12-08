@@ -23,14 +23,14 @@ _disableBreadcrumb: true
 <section class="rt-mod-group" data-mod-group aria-labelledby="gameplay-title"><div class="rt-group-heading"><h3 id="gameplay-title">More ways to play</h3><p>Pick the experiences you want in your colony.</p></div><div class="rt-catalog-grid rt-featured-mods">
 <article class="rt-mod-card" data-mod-card="bdsm" data-category="gameplay" data-dependencies="positions core body rimweave" data-search="BDSM Activities &amp; equipment Themed activities and equipment for your colony. Extended Positions RimTease Body RimWeave">
 <a class="rt-card-cover rt-illustrated-cover rt-cover-bdsm" href="mods/bdsm.md" data-mod-link aria-label="Explore BDSM">
-<img class="rt-cover-artwork" src="images/cover-bdsm.png" width="1586" height="992" alt="Black leather wrist cuffs, burgundy rope and a riding crop, drawn with bold outlines and flat shading." loading="lazy">
+<img class="rt-cover-artwork" src="images/cover-bdsm.png" width="1248" height="832" alt="Kira in a dim frontier lounge wearing a leather choker, cuffs and harness with a riding crop, in inked cel-shaded style." loading="lazy">
 <span class="rt-cover-dlc" aria-hidden="true"><img class="rt-cover-dlc-logo" src="images/brand/logo-bdsm.svg" width="1028" height="256" alt=""></span>
 </a>
 <div class="rt-card-copy"><div class="rt-card-labels"><span class="rt-card-kind">Activities &amp; equipment</span><span class="rt-concept-label">Concept</span></div><h3><a href="mods/bdsm.md" data-mod-link>BDSM</a></h3><p>Themed activities and equipment for your colony.</p><a class="rt-card-more" href="mods/bdsm.md" data-mod-link>Explore mod <span aria-hidden="true">↗</span></a></div>
 </article>
 <article class="rt-mod-card" data-mod-card="positions" data-category="gameplay" data-dependencies="core body rimweave" data-search="Extended Positions Activities A wider repertoire of intimate activities. RimTease Body RimWeave">
 <a class="rt-card-cover rt-illustrated-cover rt-cover-positions" href="mods/positions.md" data-mod-link aria-label="Explore Extended Positions">
-<img class="rt-cover-artwork" src="images/cover-positions.png" width="1585" height="992" alt="Two adult colonists consulting a Kamasutra beside a double bed, in the banner's inked style." loading="lazy">
+<img class="rt-cover-artwork" src="images/cover-positions.png" width="1248" height="832" alt="Roxy and Jack sharing an intimate moment in a warmly lit frontier bedroom, in inked cel-shaded style." loading="lazy">
 <span class="rt-cover-dlc" aria-hidden="true"><img class="rt-cover-dlc-logo" src="images/brand/logo-positions.svg" width="1057" height="256" alt=""></span>
 </a>
 <div class="rt-card-copy"><div class="rt-card-labels"><span class="rt-card-kind">Activities</span><span class="rt-concept-label">Concept</span></div><h3><a href="mods/positions.md" data-mod-link>Extended Positions</a></h3><p>A wider repertoire of intimate activities.</p><a class="rt-card-more" href="mods/positions.md" data-mod-link>Explore mod <span aria-hidden="true">↗</span></a></div>
@@ -46,14 +46,14 @@ _disableBreadcrumb: true
 </article>
 <article class="rt-mod-card" data-mod-card="body" data-category="anatomy" data-dependencies="rimweave" data-search="Body Anatomy &amp; medicine Individual anatomy and medical changes. RimWeave">
 <a class="rt-card-cover rt-illustrated-cover rt-cover-body" href="mods/body.md" data-mod-link aria-label="Explore Body">
-<img class="rt-cover-artwork" src="images/cover-body.png" width="1586" height="992" alt="A frontier physician presenting a medical atlas of mammary and reproductive anatomy in a colony infirmary." loading="lazy">
+<img class="rt-cover-artwork" src="images/cover-body.png" width="1248" height="832" alt="Dr. Mei seated on an exam bench in a dim colony infirmary beside a glowing diagnostic screen, in inked cel-shaded style." loading="lazy">
 <span class="rt-cover-dlc" aria-hidden="true"><img class="rt-cover-dlc-logo" src="images/brand/logo-body.svg" width="916" height="256" alt=""></span>
 </a>
 <div class="rt-card-copy"><div class="rt-card-labels"><span class="rt-card-kind">Anatomy &amp; medicine</span></div><h3><a href="mods/body.md" data-mod-link>Body</a></h3><p>Individual anatomy and medical changes.</p><a class="rt-card-more" href="mods/body.md" data-mod-link>Explore mod <span aria-hidden="true">↗</span></a></div>
 </article>
 <article class="rt-mod-card" data-mod-card="themes" data-category="appearance" data-dependencies="rimweave body" data-search="Themes Appearance &amp; settings Body, clothing and appearance settings. RimWeave Body">
 <a class="rt-card-cover rt-illustrated-cover rt-cover-themes" href="mods/themes.md" data-mod-link aria-label="Explore Themes">
-<img class="rt-cover-artwork" src="images/cover-themes.png" width="1586" height="992" alt="An adult colonist choosing underwear fabrics, with a wardrobe and two furniture finishes in the same inked style." loading="lazy">
+<img class="rt-cover-artwork" src="images/cover-themes.png" width="1248" height="832" alt="Roxy trying on burgundy fabric beside a wooden wardrobe and vanity mirror, in inked cel-shaded style." loading="lazy">
 <span class="rt-cover-dlc" aria-hidden="true"><img class="rt-cover-dlc-logo" src="images/brand/logo-themes.svg" width="988" height="256" alt=""></span>
 </a>
 <div class="rt-card-copy"><div class="rt-card-labels"><span class="rt-card-kind">Appearance &amp; settings</span></div><h3><a href="mods/themes.md" data-mod-link>Themes</a></h3><p>Body, clothing and appearance settings.</p><a class="rt-card-more" href="mods/themes.md" data-mod-link>Explore mod <span aria-hidden="true">↗</span></a></div>

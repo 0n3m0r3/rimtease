@@ -11,7 +11,7 @@ _disableBreadcrumb: true
 <nav class="rt-mod-breadcrumb" aria-label="Breadcrumb"><a href="../index.md#the-mods" data-catalog-back>← All mods</a><span aria-hidden="true">/</span><span>Body</span></nav>
 <header class="rt-mod-masthead">
 <div class="rt-page-cover rt-illustrated-cover rt-cover-body">
-<img class="rt-cover-artwork" src="../images/cover-body.png" width="1586" height="992" alt="A frontier physician presenting a medical atlas of mammary and reproductive anatomy in a colony infirmary." fetchpriority="high">
+<img class="rt-cover-artwork" src="../images/cover-body.png" width="1248" height="832" alt="Dr. Mei seated on an exam bench in a dim colony infirmary beside a glowing diagnostic screen, in inked cel-shaded style." fetchpriority="high">
 <span class="rt-cover-dlc" aria-hidden="true"><img class="rt-cover-dlc-logo" src="../images/brand/logo-body.svg" width="916" height="256" alt=""></span>
 </div>
 <div class="rt-mod-heading"><span class="rt-kicker">RimTease collection · Anatomy &amp; medicine</span><h1>Body</h1><p class="rt-mod-tagline">Every body tells a story.</p><p>Give each body its own anatomy. Make changes through the familiar health and surgery systems.</p><div class="rt-page-badges"><span>18+</span><span>In development</span><span>No release yet</span></div><a class="rt-download-button" href="#installation">Installation preview <span aria-hidden="true">↓</span></a></div>
