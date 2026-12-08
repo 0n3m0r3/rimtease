@@ -138,8 +138,8 @@ body:has(.rt-catalog) #search { display:none; }
 .rt-catalog-brand .rt-kicker { color:#dfc7aa; font-size:.68rem; }
 .rt-catalog-brand h1 { font-family:Impact,"Arial Black",sans-serif; font-size:clamp(3.5rem,5vw,6rem); text-transform:uppercase; color:#f5ead7; line-height:1; margin:.4rem 0 .7rem; text-shadow:2px 3px #201821; }
 .rt-catalog-brand h1 span { color:#d78b97; }
-.rt-catalog-brand h1:has(.rt-hero-wordmark) { margin:0 0 .75rem; line-height:0; }
-.rt-hero-wordmark { width:clamp(220px,29vw,390px); max-width:100%; height:auto; }
+.rt-catalog-brand h1:has(.rt-hero-wordmark) { margin:.35rem 0 .75rem; line-height:0; }
+.rt-hero-wordmark { width:clamp(240px,34vw,440px); max-width:100%; height:auto; filter:drop-shadow(0 3px 10px #100c18e0); }
 .rt-catalog-brand p { font-size:1.1rem; margin:0; color:#f1dfc9; }
 .rt-demo-banner { padding:.6rem .85rem; font-size:.76rem; display:flex; flex-wrap:wrap; gap:.25rem .65rem; border:1px solid var(--rt-line); background:var(--rt-panel); color:var(--rt-muted); }
 .rt-demo-banner strong { color:var(--rt-ink); }
@@ -162,14 +162,13 @@ select:focus-visible { outline:3px solid var(--rt-accent); outline-offset:4px; }
 .rt-mod-card { border:1px solid var(--rt-line); background:var(--rt-panel); min-width:0; display:flex; flex-direction:column; }
 .rt-card-cover { display:block; }
 .rt-illustrated-cover { position:relative; overflow:hidden; isolation:isolate; container-type:inline-size; aspect-ratio:8/5; background:#1b1d27; }
-.rt-illustrated-cover::after { content:""; position:absolute; inset:0; z-index:1; pointer-events:none; background:linear-gradient(0deg,#100e1ad9,transparent 40%),linear-gradient(90deg,#100e1a4d,transparent 55%); box-shadow:inset 0 0 0 1px #f1cf9d24; }
+.rt-illustrated-cover::after { content:""; position:absolute; inset:0; z-index:1; pointer-events:none; background:linear-gradient(0deg,#100e1ae6,transparent 48%),linear-gradient(90deg,#100e1a59,transparent 55%); box-shadow:inset 0 0 0 1px #f1cf9d24; }
 .rt-illustrated-cover .rt-cover-artwork { width:100%; height:100%; display:block; object-fit:cover; transition:transform .2s ease; }
 .rt-cover-core .rt-cover-artwork { object-position:65% center; }
 .rt-card-cover:hover .rt-cover-artwork { transform:scale(1.025); }
-.rt-cover-brand { position:absolute; left:4%; top:5%; z-index:2; width:46%; display:flex; flex-direction:column; align-items:center; pointer-events:none; }
-.rt-cover-wordmark { display:block; width:100%; height:auto; filter:drop-shadow(0 2px 3px #120d18); }
-.rt-cover-brand>span { color:#e6ceb5; font-size:clamp(.45rem,1.6cqw,.65rem); font-weight:700; text-transform:uppercase; letter-spacing:.26em; margin-top:.25rem; }
-.rt-cover-name { position:absolute; bottom:7%; left:5%; z-index:2; max-width:90%; color:#fff0da; font-family:Impact,"Arial Black",sans-serif; font-size:clamp(1.6rem,7.4cqw,3.2rem); line-height:1.02; text-transform:uppercase; letter-spacing:.015em; text-shadow:0 2px 2px #100e1a,0 0 12px #100e1a; pointer-events:none; }
+.rt-cover-dlc { position:absolute; left:4.5%; right:12%; bottom:6.5%; z-index:2; pointer-events:none; }
+.rt-cover-dlc-logo { display:block; max-width:100%; max-height:24cqw; width:auto; height:auto; filter:drop-shadow(0 3px 8px #0d0a16eb); }
+.rt-cover-dlc-flagship .rt-cover-dlc-logo { max-height:17cqw; }
 .rt-card-copy { padding:1.2rem; display:flex; flex:1; flex-direction:column; align-items:flex-start; }
 .rt-card-labels { display:flex; flex-wrap:wrap; align-items:center; justify-content:space-between; gap:.5rem; width:100%; }
 .rt-card-kind { font-size:.62rem; font-weight:700; letter-spacing:.1em; text-transform:uppercase; color:var(--rt-muted); }
@@ -253,7 +252,7 @@ select:focus-visible { outline:3px solid var(--rt-accent); outline-offset:4px; }
  .rt-catalog-brand { max-width:none; top:auto; bottom:1rem; left:1rem; z-index:1; }
  .rt-catalog-brand h1 { font-size:3.5rem; margin:.25rem 0; }
  .rt-catalog-brand h1:has(.rt-hero-wordmark) { margin:.2rem 0 .4rem; }
- .rt-hero-wordmark { width:250px; }
+ .rt-hero-wordmark { width:260px; }
  .rt-catalog-brand p { font-size:.9rem; }
  .rt-catalog-brand .rt-kicker { font-size:.58rem; }
  .rt-demo-banner { font-size:.7rem; }

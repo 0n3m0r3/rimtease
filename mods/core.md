@@ -12,8 +12,7 @@ _disableBreadcrumb: true
 <header class="rt-mod-masthead">
 <div class="rt-page-cover rt-illustrated-cover rt-cover-core">
 <img class="rt-cover-artwork" src="../images/colony-evening.png" width="1774" height="887" alt="Two adult frontier colonists against a planet and a starfield." fetchpriority="high">
-<span class="rt-cover-brand" aria-hidden="true"><img class="rt-cover-wordmark" src="../images/rimtease-wordmark.png" width="2172" height="724" alt=""><span>Collection</span></span>
-<span class="rt-cover-name" aria-hidden="true">RimTease</span>
+<span class="rt-cover-dlc rt-cover-dlc-flagship" aria-hidden="true"><img class="rt-cover-dlc-logo" src="../images/brand/logo-rimtease.svg" width="930" height="160" alt=""></span>
 </div>
 <div class="rt-mod-heading"><span class="rt-kicker">RimTease collection · Relationships &amp; rules</span><h1>RimTease</h1><p class="rt-mod-tagline">Intimacy comes to the rim.</p><p>Give your colonists an intimate life, with their own preferences and your colony’s rules.</p><div class="rt-page-badges"><span>18+</span><span>In development</span><span>No release yet</span></div><a class="rt-download-button" href="#installation">Installation preview <span aria-hidden="true">↓</span></a></div>
 </header>

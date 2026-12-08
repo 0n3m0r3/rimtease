@@ -12,8 +12,7 @@ _disableBreadcrumb: true
 <header class="rt-mod-masthead">
 <div class="rt-page-cover rt-illustrated-cover rt-cover-themes">
 <img class="rt-cover-artwork" src="../images/cover-themes.png" width="1586" height="992" alt="An adult colonist choosing underwear fabrics, with a wardrobe and two furniture finishes in the same inked style." fetchpriority="high">
-<span class="rt-cover-brand" aria-hidden="true"><img class="rt-cover-wordmark" src="../images/rimtease-wordmark.png" width="2172" height="724" alt=""><span>Collection</span></span>
-<span class="rt-cover-name" aria-hidden="true">Themes</span>
+<span class="rt-cover-dlc" aria-hidden="true"><img class="rt-cover-dlc-logo" src="../images/brand/logo-themes.svg" width="988" height="256" alt=""></span>
 </div>
 <div class="rt-mod-heading"><span class="rt-kicker">RimTease collection · Appearance &amp; settings</span><h1>Themes</h1><p class="rt-mod-tagline">Your colony, your look.</p><p>Choose how bodies and clothing look, with visual settings for your colony.</p><div class="rt-page-badges"><span>18+</span><span>In development</span><span>No release yet</span></div><a class="rt-download-button" href="#installation">Installation preview <span aria-hidden="true">↓</span></a></div>
 </header>
