@@ -37,12 +37,12 @@ _disableBreadcrumb: true
 </article>
 </div></section>
 <section class="rt-mod-group" data-mod-group aria-labelledby="foundations-title"><div class="rt-group-heading"><h3 id="foundations-title">The foundations</h3><p>Shared systems behind the mods you choose. Each mod lists what it needs.</p></div><div class="rt-catalog-grid">
-<article class="rt-mod-card" data-mod-card="core" data-category="gameplay" data-dependencies="rimweave" data-search="RimTease Relationships &amp; rules Per-save settings and groundwork for colony rules. RimWeave">
+<article class="rt-mod-card" data-mod-card="core" data-category="gameplay" data-dependencies="rimweave" data-search="RimTease Relationships &amp; rules Per-save settings and rule checks for future intimacy requests. RimWeave">
 <a class="rt-card-cover rt-illustrated-cover rt-cover-core" href="mods/core.md" data-mod-link aria-label="Explore RimTease">
 <img class="rt-cover-artwork" src="images/colony-evening.png" width="1774" height="887" alt="Two adult frontier colonists against a planet and a starfield." loading="lazy">
 <span class="rt-cover-dlc rt-cover-dlc-flagship" aria-hidden="true"><img class="rt-cover-dlc-logo" src="images/brand/logo-rimtease.svg" width="930" height="160" alt=""></span>
 </a>
-<div class="rt-card-copy"><div class="rt-card-labels"><span class="rt-card-kind">Relationships &amp; rules</span></div><h3><a href="mods/core.md" data-mod-link>RimTease</a></h3><p>Per-save settings and groundwork for colony rules.</p><a class="rt-card-more" href="mods/core.md" data-mod-link>Explore mod <span aria-hidden="true">↗</span></a></div>
+<div class="rt-card-copy"><div class="rt-card-labels"><span class="rt-card-kind">Relationships &amp; rules</span></div><h3><a href="mods/core.md" data-mod-link>RimTease</a></h3><p>Per-save settings and rule checks for future intimacy requests.</p><a class="rt-card-more" href="mods/core.md" data-mod-link>Explore mod <span aria-hidden="true">↗</span></a></div>
 </article>
 <article class="rt-mod-card" data-mod-card="body" data-category="anatomy" data-dependencies="rimweave" data-search="Body Anatomy &amp; medicine Individual anatomy and medical changes. RimWeave">
 <a class="rt-card-cover rt-illustrated-cover rt-cover-body" href="mods/body.md" data-mod-link aria-label="Explore Body">
