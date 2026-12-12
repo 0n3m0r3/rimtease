@@ -1,6 +1,6 @@
 ---
 title: RimTease
-description: Per-save settings and rule checks for future intimacy requests.
+description: Per-save settings, rule checks and location checks for future intimacy requests.
 _layout: landing
 _disableToc: true
 _disableAffix: true
@@ -28,6 +28,7 @@ _disableBreadcrumb: true
 <li><strong>Privacy.</strong> An enclosed room qualifies when every pawn inside is a participant. An outdoor spot qualifies when no bystander within 19 cells has a clear line of sight. Open indoor spaces and doorways fail the check.</li>
 </ul>
 <p><strong>Allow manual policy override</strong> defaults to enabled. It lets a request pass when timetable or privacy rules are the only obstacles. Eligibility and safety rules still apply, and the recipient can still decline because of critical hunger, exhaustion or an applicable precept when Ideology is active.</p>
+<p>Core also checks activity locations internally. It can consider an empty double bed, an empty single bed with a free tile beside it, or two adjacent clear ground tiles. Both pawns must be able to reach their assigned spots. The check skips reserved locations and creates no reservations. If privacy is required and no usable private spot is available, the override can suggest a usable alternative and report why it fails the privacy rule.</p>
 </section>
 <aside class="rt-requirements" aria-labelledby="requirements-title"><span class="rt-kicker">Before you play</span><h2 id="requirements-title">Required mods</h2><ul class="rt-requirement-list"><li><a href="https://0n3m0r3.github.io/rimweave-docs/">RimWeave <span aria-hidden="true">↗</span></a><span>The shared framework.</span></li></ul><div class="rt-optional"><h3>Optional</h3><p><a href="body.md" data-mod-link>Body</a> adds anatomy and medical changes. <a href="themes.md" data-mod-link>Themes</a> adds visual choices. RimTease Core requires no DLC.</p></div><details class="rt-install-panel"><summary>View installation preview</summary><p class="rt-install-note" id="installation">RimWorld 1.7 development build. Public downloads are unavailable.</p><ol><li>RimWorld 1.7</li><li><a href="https://0n3m0r3.github.io/rimweave-docs/">RimWeave <span aria-hidden="true">↗</span></a></li><li><a href="core.md" data-mod-link>RimTease</a></li></ol><div class="rt-install-actions"><button type="button" disabled>Steam Workshop</button><button type="button" disabled>Download ZIP</button></div></details></aside></div>
 <nav class="rt-page-footer" aria-label="Mod navigation"><a href="../index.md#the-mods" data-catalog-back>← Back to the collection</a></nav>
