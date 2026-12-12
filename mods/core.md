@@ -1,6 +1,6 @@
 ---
 title: RimTease
-description: Per-save settings and groundwork for colony rules.
+description: Per-save settings and rule checks for future intimacy requests.
 _layout: landing
 _disableToc: true
 _disableAffix: true
@@ -21,12 +21,13 @@ _disableBreadcrumb: true
 <div class="rt-feature-tabs" role="group" aria-label="Explore features"><button type="button" data-feature="0" aria-pressed="true" aria-controls="feature-caption"><span>1</span>Preferences & traits</button><button type="button" data-feature="1" aria-pressed="false" aria-controls="feature-caption"><span>2</span>Your colony, your rules</button><button type="button" data-feature="2" aria-pressed="false" aria-controls="feature-caption"><span>3</span>Time together</button></div>
 <div class="rt-feature-caption" id="feature-caption" aria-live="polite"><p data-feature-copy="0">Colonists have their own tastes. A player order and a willing participant are different things.</p><p data-feature-copy="1" hidden>Set where activities happen and who can take part.</p><p data-feature-copy="2" hidden>Make room for social moments and private activities in everyday colony life.</p></div>
 <h3>Rules in the development build</h3>
-<p>Core includes rule checks for future activities. The manual policy override preference defaults to enabled.</p>
+<p>Core evaluates future manual intimacy requests internally. Both participants must be distinct, eligible adults. A request can pass even if the pair has no existing romantic relationship.</p>
 <ul>
 <li><strong>Adult eligibility.</strong> The pawn must belong to a humanlike race and be at a life stage RimWorld marks as reproductive. Individual fertility has no effect on eligibility.</li>
 <li><strong>Timetable.</strong> The default policy allows Recreation, Anything and Sleep, and blocks Work.</li>
 <li><strong>Privacy.</strong> An enclosed room qualifies when every pawn inside is a participant. An outdoor spot qualifies when no bystander within 19 cells has a clear line of sight. Open indoor spaces and doorways fail the check.</li>
 </ul>
+<p><strong>Allow manual policy override</strong> defaults to enabled. It lets a request pass when timetable or privacy rules are the only obstacles. Eligibility and safety rules still apply, and the recipient can still decline because of critical hunger, exhaustion or an applicable precept when Ideology is active.</p>
 </section>
 <aside class="rt-requirements" aria-labelledby="requirements-title"><span class="rt-kicker">Before you play</span><h2 id="requirements-title">Required mods</h2><ul class="rt-requirement-list"><li><a href="https://0n3m0r3.github.io/rimweave-docs/">RimWeave <span aria-hidden="true">↗</span></a><span>The shared framework.</span></li></ul><div class="rt-optional"><h3>Optional</h3><p><a href="body.md" data-mod-link>Body</a> adds anatomy and medical changes. <a href="themes.md" data-mod-link>Themes</a> adds visual choices. RimTease Core requires no DLC.</p></div><details class="rt-install-panel"><summary>View installation preview</summary><p class="rt-install-note" id="installation">RimWorld 1.7 development build. Public downloads are unavailable.</p><ol><li>RimWorld 1.7</li><li><a href="https://0n3m0r3.github.io/rimweave-docs/">RimWeave <span aria-hidden="true">↗</span></a></li><li><a href="core.md" data-mod-link>RimTease</a></li></ol><div class="rt-install-actions"><button type="button" disabled>Steam Workshop</button><button type="button" disabled>Download ZIP</button></div></details></aside></div>
 <nav class="rt-page-footer" aria-label="Mod navigation"><a href="../index.md#the-mods" data-catalog-back>← Back to the collection</a></nav>
