@@ -1,6 +1,6 @@
 ---
 title: RimTease
-description: Set timetable and privacy rules for paired intimacy. No DLC required.
+description: Set timetable and privacy rules for paired intimacy and preview profile edits. No DLC required.
 _layout: landing
 _disableToc: true
 _disableAffix: true
@@ -23,6 +23,8 @@ _disableBreadcrumb: true
 <h3>How to play in the development build</h3>
 <p>Select an eligible adult free colonist, right-click another on the same map and choose <strong>Spend intimate time together</strong>. Temporary quest lodgers are excluded from the order and the policy roster.</p>
 <p>Use <strong>RimTease → Policies</strong> to assign timetable and privacy profiles. The default profile requires a private spot and allows Recreation, Anything and Sleep. <strong>Allow manual policy override</strong> is on by default and lets you confirm a timetable or privacy exception. With that setting off, the menu hides orders that need an exception. Safety blocks and refusals appear as disabled orders with a reason.</p>
+<p>To change an existing profile, open <strong>Manage policies</strong>, select the profile and make your edits. Select <strong>Apply</strong> to review the previous and proposed values for any changes to its name, allowed timetable slots or privacy requirement. Edits that leave those values unchanged show <strong>No effective changes</strong>.</p>
+<p>The preview counts colonists assigned directly to the profile separately from those who use it by following the default. Only eligible adult free colonists in the <strong>Policies</strong> table count. Confirm to save or cancel to return to your draft.</p>
 <p>To stop both colonists while they’re on their way, select either one, right-click the other and choose <strong>Cancel paired intimacy</strong>.</p>
 <h3>What has been tested</h3>
 <p>Automated colony tests on Windows with RimWorld 1.7.5028 rev893 verified that a saved activity resumed after restarting the game and completed once. This passed without DLC and with Royalty, Ideology, Biotech and Odyssey, with manual override enabled and disabled in separate saves.</p>
