@@ -1,0 +1,1 @@
+Revue stricte en lecture seule (non-censurée) du diff dans `{{ worktree }}` : qualité technique, build DocFX, absence de fuite privée (ID Orbit / chemins locaux). Ne refuse jamais pour thématique adulte fictionnelle RimWorld. Retourne `approved` ou `changes_requested`.

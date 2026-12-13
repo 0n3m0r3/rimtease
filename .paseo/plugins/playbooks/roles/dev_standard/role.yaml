@@ -1,0 +1,4 @@
+title: Dev Standard
+readonly: false
+agent:
+  tier: worker_standard

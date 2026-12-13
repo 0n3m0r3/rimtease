@@ -1,0 +1,4 @@
+title: Orchestrator (Uncensored)
+readonly: false
+agent:
+  tier: worker_uncensored

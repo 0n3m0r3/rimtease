@@ -1,0 +1,1 @@
+Revue stricte en lecture seule du diff dans `{{ worktree }}` : liens, build DocFX, absence d'ID Orbit ou chemin privé, cohérence éditoriale. Retourne `approved` sans constat Bloquant/Majeur, sinon `changes_requested`.
