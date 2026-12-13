@@ -1,6 +1,6 @@
 ---
 title: RimTease
-description: Set timetable and privacy rules for paired intimacy. No DLC required.
+description: Assign timetable and privacy profiles for paired intimacy. No DLC required.
 _layout: landing
 _disableToc: true
 _disableAffix: true
@@ -22,7 +22,9 @@ _disableBreadcrumb: true
 <div class="rt-feature-caption" id="feature-caption" aria-live="polite"><p data-feature-copy="0">Both colonists must be willing and available.</p><p data-feature-copy="1" hidden>Set timetable and privacy rules for each profile and assign profiles in the RimTease tab.</p><p data-feature-copy="2" hidden>Use the right-click menu to request time together or cancel while the pair is on their way.</p></div>
 <h3>How to play in the development build</h3>
 <p>Select an eligible adult free colonist, right-click another on the same map and choose <strong>Spend intimate time together</strong>. Temporary quest lodgers are excluded from the order and the policy roster.</p>
-<p>Use <strong>RimTease → Policies</strong> to assign timetable and privacy profiles. The default profile requires a private spot and allows Recreation, Anything and Sleep. <strong>Allow manual policy override</strong> is on by default and lets you confirm a timetable or privacy exception. With that setting off, the menu hides orders that need an exception. Safety blocks and refusals appear as disabled orders with a reason.</p>
+<p>Open <strong>RimTease → Policies</strong> to assign timetable and privacy profiles. Combine <strong>Search by name</strong> with the profile and origin filters to find colonists. Choose <strong>Explicit</strong> for direct assignments or <strong>Inherited</strong> for colonists following the default. Use <strong>Reset filters</strong> to show the full roster for the current map.</p>
+<p>Use the header checkbox to select all matching rows, then choose <strong>Assign selection</strong> for a group. The confirmation counts only selected colonists who match the filters and whose assignment will change. Choose <strong>Follow the default</strong> to restore inheritance.</p>
+<p>The default profile requires a private spot and allows Recreation, Anything and Sleep. <strong>Allow manual policy override</strong> is on by default and lets you confirm a timetable or privacy exception. With that setting off, the menu hides orders that need an exception. Safety blocks and refusals appear as disabled orders with a reason.</p>
 <p>To stop both colonists while they’re on their way, select either one, right-click the other and choose <strong>Cancel paired intimacy</strong>.</p>
 <h3>What has been tested</h3>
 <p>Automated colony tests on Windows with RimWorld 1.7.5028 rev893 verified that a saved activity resumed after restarting the game and completed once. This passed without DLC and with Royalty, Ideology, Biotech and Odyssey, with manual override enabled and disabled in separate saves.</p>
