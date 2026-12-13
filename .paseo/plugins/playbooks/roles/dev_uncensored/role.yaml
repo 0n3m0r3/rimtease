@@ -1,0 +1,4 @@
+title: Dev Uncensored (Grok / Venice)
+readonly: false
+agent:
+  tier: worker_uncensored

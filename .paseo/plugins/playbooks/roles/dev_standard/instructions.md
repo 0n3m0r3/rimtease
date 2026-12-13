@@ -1,0 +1,1 @@
+Implémente le périmètre validé dans `{{ worktree }}` (anglais pour tout contenu public, zéro ID Orbit ni chemin local). Valide avec `dotnet tool restore`, `python3 tools/build.py` et `python3 tools/check.py`. Pour les illustrations non-censurées, utilise `paseo-image generate --model illustration ...`. Aucun commit ni push.

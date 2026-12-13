@@ -1,0 +1,61 @@
+title: RimTease Standard (Codex + Gemini) -> PR -> Merge -> Pages -> Orbit Done
+isolation: worktree
+inputs:
+  ticket: { type: string, required: true, description: "ID du ticket Orbit (ex: DOC-4)" }
+  notify_agent_id: { type: string, default: "", description: "Agent Paseo à notifier en fin de run" }
+
+steps:
+  - id: triage
+    inputs: [ticket]
+    role:
+      name: orchestrateur
+      prompt: "Lis le ticket Orbit {{ inputs.ticket }}, passe son statut à In Progress, inspecte {{ worktree }} en lecture seule et produis un plan concis."
+  - id: implement
+    needs: [triage]
+    inputs: [ticket]
+    role:
+      name: dev_standard
+      prompt: "Implémente le plan pour {{ inputs.ticket }} dans {{ worktree }} et valide avec dotnet tool restore, python3 tools/build.py et python3 tools/check.py. Aucun commit ni push."
+  - id: review
+    needs: [implement]
+    inputs: [ticket]
+    role:
+      name: revue_standard
+      prompt: "Revue lecture seule du diff de {{ inputs.ticket }} dans {{ worktree }}. Retourne approved ou changes_requested."
+    outcomes: [approved, changes_requested]
+    on:
+      changes_requested: { goto: implement, max_loops: 3 }
+
+  - id: prepare_pr
+    needs: [review]
+    inputs: [ticket]
+    outputs: { pr_number: {} }
+    role:
+      name: orchestrateur
+      prompt: >-
+        Après revue approuvée et validation DocFX de {{ worktree }}, commit par chemin et pousse la branche du run, ouvre ou mets à jour la PR vers main et retourne son numéro dans pr_number.
+        Ajoute les liens GitHub vérifiés à Orbit {{ inputs.ticket }} et garde In Progress. Ne fusionne pas dans cette étape.
+  - id: merge
+    title: Fusionner les PR validées
+    needs: [prepare_pr]
+    inputs: [pr_number]
+    script: { run: delivery.py, poll: 30s }
+    timeout: 30m
+    outputs: { merged_sha: {}, site_sha: {} }
+  - id: publish
+    title: Vérifier main et publier la documentation modifiée sur GitHub Pages
+    needs: [merge]
+    inputs: [merged_sha, site_sha]
+    script: { run: delivery.py, poll: 30s }
+    timeout: 45m
+    outputs: { publication: {} }
+  - id: finalize
+    needs: [publish]
+    inputs: [ticket, pr_number, merged_sha, site_sha, publication, notify_agent_id]
+    role:
+      name: orchestrateur
+      prompt: >-
+        Vérifie la fusion GitHub de rimtease #{{ inputs.pr_number }} ({{ inputs.merged_sha }}).
+        Consigne les liens des PR, les SHA et le résultat Pages {{ inputs.publication }} pour {{ inputs.site_sha }} dans Orbit {{ inputs.ticket }}.
+        Passe le ticket en Done uniquement si toutes les étapes sont validées.
+        Si {{ inputs.notify_agent_id }} est renseigné, exécute paseo send "{{ inputs.notify_agent_id }}" --no-wait avec un bilan concis en français.

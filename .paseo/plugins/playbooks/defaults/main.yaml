@@ -1,0 +1,26 @@
+tiers:
+  manager_standard:
+    - { provider: codex, model: gpt-6.2-sol, mode: full-access }
+  worker_standard:
+    - { provider: codex, model: gpt-6.2-sol, mode: full-access, thinking: xhigh }
+    - { provider: antigravity, model: gemini-4-neon, mode: full-access, thinking: high }
+  reviewer_standard:
+    - { provider: antigravity, model: gemini-4-carbon, mode: plan, thinking: medium }
+    - { provider: codex, model: gpt-6.2-sol, mode: plan }
+  worker_uncensored:
+    - { provider: grok, mode: full-access }
+    - { provider: opencode-venice, model: venice/deepseek-v4-1-flash-1017-uncensored, mode: full-access }
+  reviewer_uncensored:
+    - { provider: opencode-venice, model: venice/deepseek-v4-1-flash-1017-uncensored, mode: plan }
+    - { provider: grok, mode: plan }
+
+providers:
+  exhausted_for: 1h
+  usage: { check: false }
+
+agent:
+  tier: worker_standard
+
+manager:
+  tier: manager_standard
+  compact: { above_tokens: 150000 }
