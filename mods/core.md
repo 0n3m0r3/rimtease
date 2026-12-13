@@ -1,6 +1,6 @@
 ---
 title: RimTease
-description: Per-save rules and a paired intimacy activity in development.
+description: Set timetable and privacy rules for paired intimacy. No DLC required.
 _layout: landing
 _disableToc: true
 _disableAffix: true
@@ -24,6 +24,9 @@ _disableBreadcrumb: true
 <p>Select an eligible adult free colonist, right-click another on the same map and choose <strong>Spend intimate time together</strong>. Temporary quest lodgers are excluded from the order and the policy roster.</p>
 <p>Use <strong>RimTease → Policies</strong> to assign timetable and privacy profiles. The default profile requires a private spot and allows Recreation, Anything and Sleep. <strong>Allow manual policy override</strong> is on by default and lets you confirm a timetable or privacy exception. With that setting off, the menu hides orders that need an exception. Safety blocks and refusals appear as disabled orders with a reason.</p>
 <p>To stop both colonists while they’re on their way, select either one, right-click the other and choose <strong>Cancel paired intimacy</strong>.</p>
+<h3>What has been tested</h3>
+<p>Automated colony tests on Windows with RimWorld 1.7.5028 rev893 verified that a saved activity resumed after restarting the game and completed once. This passed without DLC and with Royalty, Ideology, Biotech and Odyssey, with manual override enabled and disabled in separate saves.</p>
+<p>In the no-DLC case, the game rendered the policy table, the editor and the table again after closing the editor. In a controlled Biotech test, pregnancy began on completion and was still present 90 game ticks later. Mouse input, screenshots and restarting with an already confirmed pregnancy remain to be checked.</p>
 </section>
 <aside class="rt-requirements" aria-labelledby="requirements-title"><span class="rt-kicker">Before you play</span><h2 id="requirements-title">Required mods</h2><ul class="rt-requirement-list"><li><a href="https://0n3m0r3.github.io/rimweave-docs/">RimWeave <span aria-hidden="true">↗</span></a><span>The shared framework.</span></li></ul><div class="rt-optional"><h3>Optional</h3><p><a href="body.md" data-mod-link>Body</a> adds anatomy and medical changes. <a href="themes.md" data-mod-link>Themes</a> adds visual choices. RimTease Core requires no DLC.</p></div><details class="rt-install-panel"><summary>View installation preview</summary><p class="rt-install-note" id="installation">RimWorld 1.7 development build. Public downloads are unavailable.</p><ol><li>RimWorld 1.7</li><li><a href="https://0n3m0r3.github.io/rimweave-docs/">RimWeave <span aria-hidden="true">↗</span></a></li><li><a href="core.md" data-mod-link>RimTease</a></li></ol><div class="rt-install-actions"><button type="button" disabled>Steam Workshop</button><button type="button" disabled>Download ZIP</button></div></details></aside></div>
 <nav class="rt-page-footer" aria-label="Mod navigation"><a href="../index.md#the-mods" data-catalog-back>← Back to the collection</a></nav>
