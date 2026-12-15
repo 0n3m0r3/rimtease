@@ -1,25 +1,24 @@
+# Les rôles définissent leur propre tier pour ne pas transmettre les réglages Codex à Grok et Venice.
 tiers:
   manager_standard:
-    - { provider: codex, model: gpt-6.2-sol, mode: full-access }
+    - { provider: codex, model: gpt-6.3-astra, mode: full-access, thinking: xhigh }
+    - { provider: antigravity, model: gemini-pro-orchestrator-neon, mode: full-access }
   worker_standard:
-    - { provider: codex, model: gpt-6.2-sol, mode: full-access, thinking: xhigh }
+    - { provider: codex, model: gpt-6.3-astra, mode: full-access, thinking: xhigh }
     - { provider: antigravity, model: gemini-4-neon, mode: full-access, thinking: high }
   reviewer_standard:
     - { provider: antigravity, model: gemini-4-carbon, mode: plan, thinking: medium }
-    - { provider: codex, model: gpt-6.2-sol, mode: plan }
+    - { provider: codex, model: gpt-6.3-astra, mode: read-only, thinking: xhigh }
   worker_uncensored:
-    - { provider: grok, mode: full-access }
-    - { provider: opencode-venice, model: venice/deepseek-v4-1-flash-1017-uncensored, mode: full-access }
+    - { provider: grok, model: grok-4.7 }
+    - { provider: opencode-venice, model: venice/deepseek-v4-1-flash-1017-uncensored, mode: build }
   reviewer_uncensored:
     - { provider: opencode-venice, model: venice/deepseek-v4-1-flash-1017-uncensored, mode: plan }
-    - { provider: grok, mode: plan }
+    - { provider: grok, model: grok-4.7 }
 
 providers:
   exhausted_for: 1h
-  usage: { check: false }
-
-agent:
-  tier: worker_standard
+  usage: { check: true, threshold: 100 }
 
 manager:
   tier: manager_standard
