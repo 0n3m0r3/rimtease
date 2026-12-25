@@ -1,25 +1,69 @@
-# Les rôles définissent leur propre tier pour ne pas transmettre les réglages Codex à Grok et Venice.
+# Hiérarchie des abonnements :
+# 1. antigravity (Gemini Ultra) -> 2. antigravity-pro (Gemini Pro) -> 3. codex (ChatGPT Plus)
+# Uncensored : 1. opencode-venice (modèles décensurés) -> 2. grok (Grok Plus en dernier repli)
 tiers:
   manager_standard:
-    - { provider: codex, model: gpt-6.3-astra, mode: full-access, thinking: xhigh }
+    - { provider: antigravity, model: gemini-pro-orchestrator, mode: full-access }
     - { provider: antigravity, model: gemini-pro-orchestrator-neon, mode: full-access }
+    - { provider: antigravity-pro, model: gemini-pro-orchestrator, mode: accept-edits }
+    - { provider: codex, model: gpt-6.3-astra, mode: full-access, thinking: medium }
+  designer_standard:
+    - { provider: antigravity, model: gemini-4-neon, mode: plan, thinking: xhigh }
+    - { provider: antigravity, model: gemini-4-hydrogen, mode: plan, thinking: xhigh }
+    - { provider: antigravity-pro, model: gemini-4-neon-xhigh, mode: plan, thinking: xhigh }
+    - { provider: codex, model: gpt-6.3-astra, mode: auto, thinking: xhigh }
   worker_standard:
+    - { provider: antigravity, model: gemini-4-neon, mode: full-access, thinking: xhigh }
+    - { provider: antigravity, model: gemini-4-hydrogen, mode: full-access, thinking: xhigh }
+    - { provider: antigravity-pro, model: gemini-4-neon-xhigh, mode: accept-edits, thinking: xhigh }
     - { provider: codex, model: gpt-6.3-astra, mode: full-access, thinking: xhigh }
-    - { provider: antigravity, model: gemini-4-neon, mode: full-access, thinking: high }
   reviewer_standard:
-    - { provider: antigravity, model: gemini-4-carbon, mode: plan, thinking: medium }
-    - { provider: codex, model: gpt-6.3-astra, mode: read-only, thinking: xhigh }
+    - { provider: antigravity, model: gemini-4-hydrogen, mode: plan, thinking: xhigh }
+    - { provider: antigravity, model: gemini-4-carbon, mode: plan, thinking: high }
+    - { provider: antigravity-pro, model: gemini-4-hydrogen-xhigh, mode: plan, thinking: xhigh }
+    - { provider: codex, model: gpt-6.3-astra, mode: auto, thinking: high }
+  reviewer_docs:
+    - { provider: antigravity, model: gemini-4-carbon, mode: plan, thinking: high }
+    - { provider: antigravity, model: gemini-4-hydrogen, mode: plan, thinking: high }
+    - { provider: antigravity-pro, model: gemini-4-carbon-high, mode: plan, thinking: high }
+    - { provider: codex, model: gpt-6.3-astra, mode: auto, thinking: medium }
+  ops_high:
+    - { provider: antigravity, model: gemini-4-neon, mode: full-access, thinking: high }
+    - { provider: antigravity, model: gemini-4-carbon, mode: full-access, thinking: high }
+    - { provider: antigravity-pro, model: gemini-4-neon-high, mode: accept-edits, thinking: high }
+    - { provider: codex, model: gpt-6.3-astra, mode: full-access, thinking: high }
+  ops_medium:
+    - { provider: antigravity, model: gemini-4-neon, mode: full-access, thinking: medium }
+    - { provider: antigravity, model: gemini-4-carbon, mode: full-access, thinking: medium }
+    - { provider: antigravity-pro, model: gemini-4-neon-medium, mode: accept-edits, thinking: medium }
+    - { provider: codex, model: gpt-6.2-sol, mode: full-access, thinking: medium }
+  tester_pc:
+    - { provider: antigravity, model: gemini-4-neon, mode: full-access, thinking: medium }
+    - { provider: antigravity, model: gemini-4-carbon, mode: full-access, thinking: medium }
+    - { provider: antigravity-pro, model: gemini-4-neon-medium, mode: accept-edits, thinking: medium }
+    - { provider: codex, model: gpt-6.2-sol, mode: full-access, thinking: medium }
   worker_uncensored:
-    - { provider: grok, model: grok-4.7 }
-    - { provider: opencode-venice, model: venice/deepseek-v4-1-flash-1017-uncensored, mode: build }
+    - { provider: opencode-venice, model: venice/deepseek-v4-1-flash-1017-uncensored, mode: build, thinking: high }
+    - { provider: opencode-venice, model: venice/qwen3-coder-480b-a35b-instruct-turbo, mode: build, thinking: high }
+    - { provider: grok, model: grok-4.7, thinking: high }
+  ops_uncensored:
+    - { provider: opencode-venice, model: venice/deepseek-v4-1-flash-1017-uncensored, mode: build, thinking: low }
+    - { provider: opencode-venice, model: venice/glm-5-3-flash-uncensored, mode: build, thinking: low }
+    - { provider: grok, model: grok-4.7, thinking: medium }
   reviewer_uncensored:
-    - { provider: opencode-venice, model: venice/deepseek-v4-1-flash-1017-uncensored, mode: plan }
-    - { provider: grok, model: grok-4.7 }
+    - { provider: opencode-venice, model: venice/deepseek-v4-1-flash-1017-uncensored, mode: plan, thinking: high }
+    - { provider: opencode-venice, model: venice/qwen3-coder-480b-a35b-instruct-turbo, mode: plan, thinking: high }
+    - { provider: grok, model: grok-4.7, thinking: high }
 
 providers:
   exhausted_for: 1h
+  on_exhausted: wait
   usage: { check: true, threshold: 100 }
 
 manager:
   tier: manager_standard
   compact: { above_tokens: 150000 }
+
+manager_recovery:
+  retry: true
+  fallback: { provider: codex, model: gpt-6.3-astra }

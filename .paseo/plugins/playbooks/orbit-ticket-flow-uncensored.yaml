@@ -1,5 +1,6 @@
-title: RimTease Uncensored (Grok + DeepSeek Venice) -> PR -> Merge -> Pages -> Orbit Done
+title: RimTease Uncensored (Venice/Grok) -> PR -> Merge -> Pages -> Orbit Done
 isolation: worktree
+pacing: { on_hold: fallback }
 inputs:
   ticket: { type: string, required: true, description: "ID du ticket Orbit (thème adulte/suggestif)" }
   notify_agent_id: { type: string, default: "", description: "Agent Paseo à notifier en fin de run" }
@@ -7,21 +8,31 @@ inputs:
 steps:
   - id: triage
     inputs: [ticket]
+    outputs:
+      plan: { type: string }
     role:
       name: orchestrateur_uncensored
-      prompt: "Lis le ticket Orbit {{ inputs.ticket }}, passe son statut à In Progress, inspecte {{ worktree }} en lecture seule et produis un plan concis."
+      completion: { auto: [success] }
+      prompt: >-
+        Lis le ticket Orbit {{ inputs.ticket }}, passe son statut à In Progress, inspecte {{ worktree }} en lecture seule.
+        Retourne dans l'output plan un plan concis (fichiers ciblés, structure éditoriale et vérifications DocFX attendues).
   - id: implement
     needs: [triage]
-    inputs: [ticket]
+    inputs: [ticket, plan]
     role:
       name: dev_uncensored
-      prompt: "Implémente le plan pour {{ inputs.ticket }} dans {{ worktree }} (utilise paseo-image --model illustration si des visuels suggestifs sont demandés) et valide avec dotnet tool restore, python3 tools/build.py et python3 tools/check.py. Aucun commit ni push."
+      completion: { auto: [success] }
+      prompt: >-
+        Implémente le plan pour {{ inputs.ticket }} dans {{ worktree }} :
+        {{ inputs.plan }}
+        Utilise paseo-image --model illustration si des visuels suggestifs sont demandés et valide avec dotnet tool restore, python3 tools/build.py et python3 tools/check.py. Aucun commit ni push.
   - id: review
     needs: [implement]
-    inputs: [ticket]
+    inputs: [ticket, plan]
     role:
       name: revue_uncensored
-      prompt: "Revue lecture seule du diff de {{ inputs.ticket }} dans {{ worktree }}. Retourne approved ou changes_requested."
+      completion: { auto: [approved, changes_requested] }
+      prompt: "Revue lecture seule du diff de {{ inputs.ticket }} dans {{ worktree }} par rapport au plan ({{ inputs.plan }}). Retourne approved ou changes_requested."
     outcomes: [approved, changes_requested]
     on:
       changes_requested: { goto: implement, max_loops: 3 }
@@ -32,6 +43,8 @@ steps:
     outputs: { pr_number: {} }
     role:
       name: orchestrateur_uncensored
+      agent: { tier: ops_uncensored }
+      completion: { auto: [success] }
       prompt: >-
         Après revue approuvée et validation DocFX de {{ worktree }}, commit par chemin et pousse la branche du run, ouvre ou mets à jour la PR vers main et retourne son numéro dans pr_number.
         Ajoute les liens GitHub vérifiés à Orbit {{ inputs.ticket }} et garde In Progress. Ne fusionne pas dans cette étape.
@@ -54,6 +67,8 @@ steps:
     inputs: [ticket, pr_number, merged_sha, site_sha, publication, notify_agent_id]
     role:
       name: orchestrateur_uncensored
+      agent: { tier: ops_uncensored }
+      completion: { auto: [success] }
       prompt: >-
         Vérifie la fusion GitHub de rimtease #{{ inputs.pr_number }} ({{ inputs.merged_sha }}).
         Consigne les liens des PR, les SHA et le résultat Pages {{ inputs.publication }} pour {{ inputs.site_sha }} dans Orbit {{ inputs.ticket }}.

@@ -1,4 +1,3 @@
 title: Orchestrator (Standard)
 readonly: false
-agent:
-  tier: manager_standard
+agent: { tier: ops_high }
