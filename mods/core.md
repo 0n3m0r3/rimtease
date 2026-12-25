@@ -1,6 +1,6 @@
 ---
 title: RimTease
-description: Set timetable and privacy rules for paired intimacy and preview profile edits. No DLC required.
+description: Set timetable and privacy rules for paired intimacy and preview profile and default changes. No DLC required.
 _layout: landing
 _disableToc: true
 _disableAffix: true
@@ -28,6 +28,8 @@ _disableBreadcrumb: true
 <p>New games start with <strong>Private Life</strong>, which requires a private spot and allows Recreation, Anything and Sleep. <strong>Allow manual policy override</strong> is on by default and lets you confirm a timetable or privacy exception. With that setting off, the menu hides orders that need an exception. Safety blocks and refusals appear as disabled orders with a reason.</p>
 <p>To change an existing profile, open <strong>Manage policies</strong>, select the profile and make your edits. Select <strong>Apply</strong> to review the previous and proposed values for any changes to its name, allowed timetable slots or privacy requirement. Edits that leave those values unchanged show <strong>No effective changes</strong>.</p>
 <p>The preview counts colonists assigned directly to the profile separately from those who use it by following the default. Only eligible adult free colonists in the <strong>Policies</strong> table count. Confirm to save or cancel to return to your draft.</p>
+<p>To change the default profile in <strong>Manage policies</strong>, select another profile with no unsaved edits and choose <strong>Set as default</strong>. The confirmation names the current and proposed defaults and compares any changes to allowed timetable slots or the privacy requirement, or notes that only the reference profile changes when their rules match.</p>
+<p>The confirmation counts only eligible adult free colonists in the <strong>Policies</strong> table who follow the default, before table filters and regardless of selection. Explicit assignments stay unchanged, including those pointing to the previous default. Confirm to apply or cancel to leave the save unchanged; if the save, either profile or the affected colonists change while the confirmation is open, the stale change is not applied.</p>
 <p>If a save's default profile is missing or unavailable, the first usable saved profile becomes the default. If no saved profile can be loaded, the game restores <strong>Private Life</strong>. Colonists keep their assignments to usable profiles. If an assigned profile is unavailable, the colonist follows the recovered default.</p>
 <p>If the menu shows <strong>Paired intimacy unavailable</strong>, hover over the disabled order for details. The tooltip groups any reasons the game found by initiator, recipient and activity spot.</p>
 <p>To stop both colonists while they’re on their way, select either one, right-click the other and choose <strong>Cancel paired intimacy</strong>.</p>
