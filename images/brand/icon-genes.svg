@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink"
+     width="256" height="256" viewBox="0 0 256 256"
+     role="img" aria-labelledby="rt-title rt-description">
+  <title id="rt-title">RimTease Genes emblem</title>
+  <desc id="rt-description">A stylized Biotech emerald DNA double helix inside a rounded diamond frame.</desc>
+  <defs>
+<linearGradient id="rt-genes-grad" gradientUnits="userSpaceOnUse" x1="0" x2="0" y1="22" y2="234"><stop offset="0" stop-color="#7ee0a2"/><stop offset="0.51" stop-color="#4eb877"/><stop offset="1" stop-color="#2d8252"/></linearGradient>
+<linearGradient id="rt-genes-alt" gradientUnits="userSpaceOnUse" x1="0" x2="0" y1="22" y2="234"><stop offset="0" stop-color="#c3f7d6"/><stop offset="0.55" stop-color="#7ee0a2"/><stop offset="1" stop-color="#3c9c64"/></linearGradient>
+<g id="rt-emblem-genes" stroke="#0d0f14" stroke-width="8.5" stroke-linejoin="round" stroke-linecap="round">
+  <path d="M128 22 L214 72 V184 L128 234 L42 184 V72 Z" fill="#183329"/>
+  <path d="M128 34 L202 77 V179 L128 222 L54 179 V77 Z" fill="none" stroke="url(#rt-genes-grad)" stroke-width="7"/>
+  <line x1="94" y1="74" x2="162" y2="74" stroke="#9bf0bb" stroke-width="11"/>
+  <line x1="96" y1="104" x2="160" y2="104" stroke="#4eb877" stroke-width="10"/>
+  <line x1="96" y1="152" x2="160" y2="152" stroke="#9bf0bb" stroke-width="10"/>
+  <line x1="94" y1="182" x2="162" y2="182" stroke="#4eb877" stroke-width="11"/>
+  <path d="M88 52 C88 94 168 112 168 128 C168 144 88 162 88 204" fill="none" stroke="#0d0f14" stroke-width="25"/>
+  <path d="M88 52 C88 94 168 112 168 128 C168 144 88 162 88 204" fill="none" stroke="url(#rt-genes-alt)" stroke-width="12"/>
+  <path d="M168 52 C168 94 88 112 88 128 C88 144 168 162 168 204" fill="none" stroke="#0d0f14" stroke-width="25"/>
+  <path d="M168 52 C168 94 88 112 88 128 C88 144 168 162 168 204" fill="none" stroke="url(#rt-genes-grad)" stroke-width="12"/>
+  <circle cx="88" cy="52" r="10" fill="#c3f7d6" stroke-width="6"/>
+  <circle cx="168" cy="52" r="10" fill="#7ee0a2" stroke-width="6"/>
+  <circle cx="88" cy="204" r="10" fill="#c3f7d6" stroke-width="6"/>
+  <circle cx="168" cy="204" r="10" fill="#7ee0a2" stroke-width="6"/>
+  <path d="M52 78 L128 34 L164 55" fill="none" stroke="#e4fff0" stroke-width="4" opacity=".48"/>
+</g>
+  </defs>
+<use xlink:href="#rt-emblem-genes"/>
+</svg>

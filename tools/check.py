@@ -29,7 +29,9 @@ class Page(HTMLParser):
 def check():
     pages = {p.resolve(): Page(p.read_text()) for p in SITE.rglob("*.html")}
     required = ("index.html", "mods/core.html", "mods/body.html", "mods/themes.html",
-                "mods/bdsm.html", "mods/positions.html", "docs/index.html",
+                "mods/bdsm.html", "mods/positions.html", "mods/lingerie.html",
+                "mods/sins-precepts.html", "mods/genes.html", "mods/red-light.html",
+                "mods/forbidden-altars.html", "mods/lust-chemistry.html", "docs/index.html",
                 "docs/design-system/index.html", "docs/design-system/identity.html",
                 "docs/design-system/illustrations.html", "docs/design-system/cast.html",
                 "docs/design-system/in-game.html",

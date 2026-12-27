@@ -42,7 +42,7 @@ RimTease builds adult mods for RimWorld 1.7 on top of the neutral [RimWeave](htt
 
 | Guide | Covers | Start here |
 | --- | --- | --- |
-| **Brand, tokens & DLC logos** | Colour palette, typography, flagship `RIMTEASE` mark and the modular two-line expansion logo system (`Body`, `Themes`, `Positions`, `BDSM`) | [Identity & logos](identity.md) |
+| **Brand, tokens & DLC logos** | Colour palette, typography, flagship `RIMTEASE` mark and the 10-expansion modular two-line lockup system (`Body`, `Themes`, `Positions`, `BDSM`, `Lingerie`, `Sins & Precepts`, `Genes`, `Red Light`, `Forbidden Altars`, `Lust & Chemistry`) | [Identity & logos](identity.md) |
 | **Illustrations & framing** | RimWorld storyteller art style, Tier A vs Tier B framing rules and cover composition guidelines | [Illustration direction](illustrations.md) |
 | **Recurring colony cast** | Official reference portraits, locked visual traits and role assignments for Roxy, Jack, Dr. Mei, Kira and Soren | [Recurring cast](cast.md) |
 | **In-game vanilla-like standard** | Shared UI, iconography, pawn contour and medical readability rules, linked to mod-specific briefs | [In-game guidelines](in-game.md) |

@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink"
+     width="256" height="256" viewBox="0 0 256 256"
+     role="img" aria-labelledby="rt-title rt-description">
+  <title id="rt-title">RimTease Forbidden Altars emblem</title>
+  <desc id="rt-description">A veiled eldritch monolith crest with an abyssal indigo eye sigil.</desc>
+  <defs>
+<linearGradient id="rt-forbidden-altars-grad" gradientUnits="userSpaceOnUse" x1="0" x2="0" y1="22" y2="234"><stop offset="0" stop-color="#999ff2"/><stop offset="0.51" stop-color="#6d71cf"/><stop offset="1" stop-color="#444594"/></linearGradient>
+<linearGradient id="rt-forbidden-altars-core" gradientUnits="userSpaceOnUse" x1="0" x2="0" y1="90" y2="174"><stop offset="0" stop-color="#e3e4ff"/><stop offset="0.55" stop-color="#999ff2"/><stop offset="1" stop-color="#444594"/></linearGradient>
+<path id="rt-forbidden-altars-monolith" d="M128 22 L190 66 L204 198 L166 230 H90 L52 198 L66 66 Z"/>
+<clipPath id="rt-forbidden-altars-clip"><use xlink:href="#rt-forbidden-altars-monolith"/></clipPath>
+<g id="rt-emblem-forbidden-altars" stroke="#0d0f14" stroke-width="8.5" stroke-linejoin="round" stroke-linecap="round">
+  <use xlink:href="#rt-forbidden-altars-monolith" fill="url(#rt-forbidden-altars-grad)"/>
+  <g clip-path="url(#rt-forbidden-altars-clip)" stroke="none">
+    <path d="M128 22 L66 66 L52 198 L98 230 L108 68 Z" fill="#cdd1ff" opacity=".32"/>
+    <path d="M128 22 L190 66 L204 198 L166 230 L146 72 Z" fill="#1e1c4a" opacity=".46"/>
+  </g>
+  <use xlink:href="#rt-forbidden-altars-monolith" fill="none"/>
+  <path d="M128 42 V72" stroke="#0d0f14" stroke-width="6.5"/>
+  <path d="M128 192 V216" stroke="#0d0f14" stroke-width="6.5"/>
+  <path d="M74 132 C92 98 164 98 182 132 C164 166 92 166 74 132 Z" fill="#1a1738"/>
+  <circle cx="128" cy="132" r="24" fill="url(#rt-forbidden-altars-core)" stroke-width="6"/>
+  <path d="M128 114 C135 124 135 140 128 150 C121 140 121 124 128 114 Z" fill="#0d0f14" stroke="none"/>
+  <circle cx="121" cy="123" r="4.5" fill="#ffffff" opacity=".9" stroke="none"/>
+  <path d="M84 180 L102 194 H154 L172 180" fill="none" stroke="#cfd2ff" stroke-width="4.5" opacity=".6"/>
+</g>
+  </defs>
+<use xlink:href="#rt-emblem-forbidden-altars"/>
+</svg>
