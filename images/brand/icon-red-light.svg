@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink"
+     width="256" height="256" viewBox="0 0 256 256"
+     role="img" aria-labelledby="rt-title rt-description">
+  <title id="rt-title">RimTease Red Light emblem</title>
+  <desc id="rt-description">A sleek high-heel stiletto silhouette in velvet sapphire.</desc>
+  <defs>
+<linearGradient id="rt-red-light-grad" gradientUnits="userSpaceOnUse" x1="0" x2="0" y1="36" y2="218"><stop offset="0" stop-color="#88b8f5"/><stop offset="0.51" stop-color="#5b89d4"/><stop offset="1" stop-color="#395fa3"/></linearGradient>
+<path id="rt-red-light-shoe" d="M62 50 C88 46 106 60 116 96 C128 136 150 156 190 164 C216 168 232 180 230 198 C228 210 212 214 190 214 H160 C134 214 114 192 98 158 C84 128 70 116 62 126 V206 Q62 214 54 214 H44 Q38 214 40 204 L46 102 C48 72 48 54 62 50 Z"/>
+<clipPath id="rt-red-light-shoe-clip"><use xlink:href="#rt-red-light-shoe"/></clipPath>
+<g id="rt-emblem-red-light" stroke="#0d0f14" stroke-width="8.5" stroke-linejoin="round" stroke-linecap="round">
+  <use xlink:href="#rt-red-light-shoe" fill="url(#rt-red-light-grad)"/>
+  <g clip-path="url(#rt-red-light-shoe-clip)" stroke="none">
+    <path d="M54 54 C74 48 94 58 106 94 L118 138 C100 118 82 104 62 106 C58 84 56 68 54 54 Z" fill="#cbe3ff" opacity=".72"/>
+    <path d="M126 154 C146 170 176 174 226 178 L230 198 L210 216 H148 C134 202 126 178 126 154 Z" fill="#233b6e" opacity=".42"/>
+    <path d="M150 168 C176 174 206 176 222 184" fill="none" stroke="#dbeeff" stroke-width="6" opacity=".7"/>
+  </g>
+  <use xlink:href="#rt-red-light-shoe" fill="none"/>
+  <path d="M104 68 C94 98 106 142 150 158 C174 166 196 168 210 172" fill="none" stroke="#0d0f14" stroke-width="6.5"/>
+  <path d="M180 166 C188 156 198 156 206 166" fill="#e5b97d" stroke="#0d0f14" stroke-width="5"/>
+  <path d="M40 202 H60" stroke="#e5b97d" stroke-width="6"/>
+</g>
+  </defs>
+<use xlink:href="#rt-emblem-red-light"/>
+</svg>

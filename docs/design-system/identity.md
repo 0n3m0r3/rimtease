@@ -34,6 +34,12 @@ Each mod in the RimTease collection owns a distinct signature hue—mirroring ho
 <div class="rt-swatch"><span class="rt-swatch-chip" style="background:linear-gradient(180deg,#f4d998,#b7863a)"></span><strong>Themes</strong><code>#f4d998 → #b7863a</code><span>Champagne gold · appearance &amp; styles</span></div>
 <div class="rt-swatch"><span class="rt-swatch-chip" style="background:linear-gradient(180deg,#f18f8a,#b04442)"></span><strong>Positions</strong><code>#f18f8a → #b04442</code><span>Warm coral · intimate repertoire</span></div>
 <div class="rt-swatch"><span class="rt-swatch-chip" style="background:linear-gradient(180deg,#c892eb,#733c94)"></span><strong>BDSM</strong><code>#c892eb → #733c94</code><span>Orchid violet · equipment &amp; play</span></div>
+<div class="rt-swatch"><span class="rt-swatch-chip" style="background:linear-gradient(180deg,#f39ec4,#a64675)"></span><strong>Lingerie</strong><code>#f39ec4 → #a64675</code><span>Satin rose-pink · underwear &amp; wardrobe</span></div>
+<div class="rt-swatch"><span class="rt-swatch-chip" style="background:linear-gradient(180deg,#f2b974,#a65b28)"></span><strong>Sins &amp; Precepts</strong><code>#f2b974 → #a65b28</code><span>Ceremonial amber · precepts &amp; court</span></div>
+<div class="rt-swatch"><span class="rt-swatch-chip" style="background:linear-gradient(180deg,#7ee0a2,#2d8252)"></span><strong>Genes</strong><code>#7ee0a2 → #2d8252</code><span>Biotech emerald · genetics &amp; xenotypes</span></div>
+<div class="rt-swatch"><span class="rt-swatch-chip" style="background:linear-gradient(180deg,#88b8f5,#395fa3)"></span><strong>Red Light</strong><code>#88b8f5 → #395fa3</code><span>Velvet sapphire · lounges &amp; courtesans</span></div>
+<div class="rt-swatch"><span class="rt-swatch-chip" style="background:linear-gradient(180deg,#999ff2,#444594)"></span><strong>Forbidden Altars</strong><code>#999ff2 → #444594</code><span>Abyssal void-indigo · relics &amp; altars</span></div>
+<div class="rt-swatch"><span class="rt-swatch-chip" style="background:linear-gradient(180deg,#d6eb7c,#788f28)"></span><strong>Lust &amp; Chemistry</strong><code>#d6eb7c → #788f28</code><span>Alchemical lime-citrine · serums &amp; tonics</span></div>
 <div class="rt-swatch"><span class="rt-swatch-chip" style="background:linear-gradient(180deg,#f2f4f7,#9fa6b0)"></span><strong>Parent silver</strong><code>#f2f4f7 → #9fa6b0</code><span>Weathered metallic parent wordmark</span></div>
 </div>
 
@@ -48,7 +54,7 @@ Each mod in the RimTease collection owns a distinct signature hue—mirroring ho
 RimTease treats the core mod as a flagship RimWorld DLC, and every expansion as a modular two-line lockup beneath the shared weathered silver `RIMTEASE` parent header:
 
 1. **Flagship mark (`RimTease` Core)**: the **Succubus Heart** emblem (winged heart with tiny horns and pointed tail) on the left paired with velvet rose-burgundy `RIMTEASE`, aligning cleanly with the navbar and every expansion lockup.
-2. **Modular expansion lockups (`Body`, `Themes`, `Positions`, `BDSM`)**: a **compact two-line layout** with the expansion’s flat black-outlined emblem on the left spanning the full height of both stacked lines—weathered silver `RIMTEASE` on top and the colour-coded expansion name at equal visual weight below.
+2. **Modular expansion lockups (`Body`, `Themes`, `Positions`, `BDSM`, `Lingerie`, `Sins & Precepts`, `Genes`, `Red Light`, `Forbidden Altars`, `Lust & Chemistry`)**: a **compact two-line layout** with the expansion’s flat black-outlined emblem on the left spanning the full height of both stacked lines—weathered silver `RIMTEASE` on top and the colour-coded expansion name at equal visual weight below.
 3. **Standalone emblems (`icon-*.svg`) & compact favicon (`favicon.svg`)**: every mod icon uses identical `#0d0f14` ink weight, upper-left cel highlight planes and clean silhouettes legible down to `24px–32px` (navbar, Steam badges and in-game tabs). Browser tabs at `16px` use a dedicated compact `images/favicon.svg` (horned heart + tail filling the square without wide wings) for crisp recognition.
 
 ### Flagship wordmark
@@ -79,6 +85,30 @@ RimTease treats the core mod as a flagship RimWorld DLC, and every expansion as 
 <img src="../../images/brand/logo-bdsm.svg" alt="RimTease BDSM expansion logo with the orchid-violet linked handcuffs emblem.">
 <figcaption><strong>BDSM</strong> — Linked handcuffs (<code>logo-bdsm.svg</code>)</figcaption>
 </figure>
+<figure class="rt-logo-card">
+<img src="../../images/brand/logo-lingerie.svg" alt="RimTease Lingerie expansion logo with the satin rose-pink half-untied ribbon bow emblem.">
+<figcaption><strong>Lingerie</strong> — Half-untied satin ribbon bow (<code>logo-lingerie.svg</code>)</figcaption>
+</figure>
+<figure class="rt-logo-card">
+<img src="../../images/brand/logo-sins-precepts.svg" alt="RimTease Sins &amp; Precepts expansion logo with the ceremonial amber chalice and dual-ring emblem.">
+<figcaption><strong>Sins &amp; Precepts</strong> — Ceremonial chalice &amp; dual rings (<code>logo-sins-precepts.svg</code>)</figcaption>
+</figure>
+<figure class="rt-logo-card">
+<img src="../../images/brand/logo-genes.svg" alt="RimTease Genes expansion logo with the Biotech emerald DNA double-helix emblem.">
+<figcaption><strong>Genes</strong> — DNA double helix (<code>logo-genes.svg</code>)</figcaption>
+</figure>
+<figure class="rt-logo-card">
+<img src="../../images/brand/logo-red-light.svg" alt="RimTease Red Light expansion logo with the velvet sapphire high-heel stiletto emblem.">
+<figcaption><strong>Red Light</strong> — High-heel stiletto (<code>logo-red-light.svg</code>)</figcaption>
+</figure>
+<figure class="rt-logo-card">
+<img src="../../images/brand/logo-forbidden-altars.svg" alt="RimTease Forbidden Altars expansion logo with the void-indigo veiled monolith eye sigil emblem.">
+<figcaption><strong>Forbidden Altars</strong> — Veiled monolith eye sigil (<code>logo-forbidden-altars.svg</code>)</figcaption>
+</figure>
+<figure class="rt-logo-card">
+<img src="../../images/brand/logo-lust-chemistry.svg" alt="RimTease Lust &amp; Chemistry expansion logo with the lime-citrine alchemical serum flask emblem.">
+<figcaption><strong>Lust &amp; Chemistry</strong> — Alchemical serum flask (<code>logo-lust-chemistry.svg</code>)</figcaption>
+</figure>
 </div>
 
 ### Standalone emblems (navbar, favicon & in-game tabs)
@@ -90,12 +120,18 @@ RimTease treats the core mod as a flagship RimWorld DLC, and every expansion as 
 <figure><img src="../../images/brand/icon-themes.svg" width="72" height="72" alt="Themes palette emblem."><figcaption>Themes</figcaption></figure>
 <figure><img src="../../images/brand/icon-positions.svg" width="72" height="72" alt="Positions yin-yang emblem."><figcaption>Positions</figcaption></figure>
 <figure><img src="../../images/brand/icon-bdsm.svg" width="72" height="72" alt="BDSM handcuffs emblem."><figcaption>BDSM</figcaption></figure>
+<figure><img src="../../images/brand/icon-lingerie.svg" width="72" height="72" alt="Lingerie satin ribbon emblem."><figcaption>Lingerie</figcaption></figure>
+<figure><img src="../../images/brand/icon-sins-precepts.svg" width="72" height="72" alt="Sins &amp; Precepts chalice emblem."><figcaption>Sins &amp; Precepts</figcaption></figure>
+<figure><img src="../../images/brand/icon-genes.svg" width="72" height="72" alt="Genes DNA double-helix emblem."><figcaption>Genes</figcaption></figure>
+<figure><img src="../../images/brand/icon-red-light.svg" width="72" height="72" alt="Red Light high-heel stiletto emblem."><figcaption>Red Light</figcaption></figure>
+<figure><img src="../../images/brand/icon-forbidden-altars.svg" width="72" height="72" alt="Forbidden Altars monolith eye emblem."><figcaption>Forbidden Altars</figcaption></figure>
+<figure><img src="../../images/brand/icon-lust-chemistry.svg" width="72" height="72" alt="Lust &amp; Chemistry serum flask emblem."><figcaption>Lust &amp; Chemistry</figcaption></figure>
 </div>
 
 ### Usage rules & future expansion symbols
 
 - **Never substitute unreadable letters**: replacing a glyph with a symbol is only allowed when the word still reads effortlessly at first glance (as in *Biotech* or *Ideology*). Never turn an `A` or `E` into an `O`-like badge inside `RIMTEASE`.
 - **Separate artwork and logos**: covers and hero banners keep artwork and logo overlays as independent layers so titles stay crisp at every screen size.
-- **Reserved motif bank for future extensions**: concepts explored during brand development—such as the **high-heel stiletto**, **half-untied satin ribbon**, **bitten apple** and **heart padlock**—remain in reserve for future themed extensions rather than diluting the core mark.
+- **Reserved motif bank for future extensions**: from the original reserve set, the **half-untied satin ribbon** now anchors **Lingerie** and the **high-heel stiletto** now anchors **Red Light**. The **bitten apple** and **heart padlock** remain in reserve for future themed extensions rather than diluting the core mark.
 
 [Design system overview](index.md) · [Next: Illustration direction →](illustrations.md)

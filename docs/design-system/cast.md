@@ -33,7 +33,7 @@ Using a small recurring cast gives RimTease an unmistakable colony identity—ju
 <div class="rt-cast-body">
 <span class="rt-card-kind">Co-lead mascot · Frontier colonist</span>
 <h3>Jack</h3>
-<p>Warm, rugged and grounded. Pairs naturally with Roxy in <strong>RimTease Core</strong>, <strong>Extended Positions</strong>, <strong>BDSM</strong> and masculine <strong>Themes</strong> variants.</p>
+<p>Warm, rugged and grounded. Pairs naturally with Roxy in <strong>RimTease Core</strong>, <strong>Positions</strong>, <strong>BDSM</strong> and masculine <strong>Themes</strong> variants.</p>
 <ul>
 <li><strong>Look:</strong> Early 30s, messy dark-brown angular hair, neat light stubble, faint small cheek scar, warm blue-gray eyes, easy half-smile.</li>
 <li><strong>Signature palette:</strong> Weathered dusty steel-blue jacket with ochre-gold shoulder patch over a gray crew-neck shirt.</li>
@@ -72,7 +72,7 @@ Using a small recurring cast gives RimTease an unmistakable colony identity—ju
 <div class="rt-cast-body">
 <span class="rt-card-kind">Biotech aristocrat · Sanguophage archetype</span>
 <h3>Soren</h3>
-<p>Cool, aristocratic and intense. Broadens male variety across <strong>Extended Positions</strong> and <strong>BDSM</strong> while nodding directly to RimWorld’s <em>Biotech</em> and <em>Royalty</em> expansions.</p>
+<p>Cool, aristocratic and intense. Broadens male variety across <strong>Positions</strong> and <strong>BDSM</strong> while nodding directly to RimWorld’s <em>Biotech</em> and <em>Royalty</em> expansions.</p>
 <ul>
 <li><strong>Look:</strong> Early 30s pale-skinned man, sharp jawline, swept-back silver-white ash-blonde angular hair, piercing pale-gold eyes, faint aristocratic smirk.</li>
 <li><strong>Signature palette:</strong> High-collared charcoal and deep-burgundy frontier coat with muted ochre-gold trim.</li>

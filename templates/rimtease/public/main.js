@@ -1,4 +1,5 @@
 import { initCatalog } from "./catalog.js";
+import { initPackBuilder } from "./pack-builder.js";
 
 export default {
   defaultTheme: "dark",
@@ -7,6 +8,7 @@ export default {
   },
   start() {
     initCatalog();
+    initPackBuilder();
     document.querySelector(".navbar-brand")?.insertAdjacentHTML(
       "beforeend", '<span class="rt-nav-status">In development</span>');
     document.querySelector("#logo")?.setAttribute("alt", "");

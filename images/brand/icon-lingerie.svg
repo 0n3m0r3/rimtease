@@ -1,0 +1,39 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink"
+     width="256" height="256" viewBox="0 0 256 256"
+     role="img" aria-labelledby="rt-title rt-description">
+  <title id="rt-title">RimTease Lingerie emblem</title>
+  <desc id="rt-description">A half-untied satin ribbon bow in satin rose-pink.</desc>
+  <defs>
+<linearGradient id="rt-lingerie-grad" gradientUnits="userSpaceOnUse" x1="0" x2="0" y1="30" y2="232"><stop offset="0" stop-color="#f39ec4"/><stop offset="0.51" stop-color="#d96d9e"/><stop offset="1" stop-color="#a64675"/></linearGradient>
+<path id="rt-lingerie-loop-l" d="M126 105 C96 58 34 40 24 84 C16 119 58 142 122 124 Z"/>
+<path id="rt-lingerie-loop-r" d="M130 105 C160 58 222 40 232 84 C240 119 198 142 134 124 Z"/>
+<path id="rt-lingerie-tail-l" d="M118 122 C102 162 72 192 40 218 L72 224 L82 200 C102 178 120 152 130 128 Z"/>
+<path id="rt-lingerie-tail-r" d="M136 122 C156 154 180 184 216 210 C222 214 212 228 202 222 C172 204 146 172 128 130 Z"/>
+<clipPath id="rt-lingerie-ll-clip"><use xlink:href="#rt-lingerie-loop-l"/></clipPath>
+<clipPath id="rt-lingerie-lr-clip"><use xlink:href="#rt-lingerie-loop-r"/></clipPath>
+<g id="rt-emblem-lingerie" stroke="#0d0f14" stroke-width="8.5" stroke-linejoin="round" stroke-linecap="round">
+  <use xlink:href="#rt-lingerie-tail-l" fill="url(#rt-lingerie-grad)"/>
+  <use xlink:href="#rt-lingerie-tail-r" fill="url(#rt-lingerie-grad)"/>
+  <path d="M108 134 C94 166 74 190 52 210" fill="none" stroke="#ffd2e7" stroke-width="5" opacity=".55"/>
+  <path d="M144 134 C164 164 184 190 206 208" fill="none" stroke="#7d2c52" stroke-width="5" opacity=".38"/>
+  <use xlink:href="#rt-lingerie-loop-l" fill="url(#rt-lingerie-grad)"/>
+  <g clip-path="url(#rt-lingerie-ll-clip)" stroke="none">
+    <path d="M28 84 C38 56 84 62 114 96 C84 74 44 74 28 96 Z" fill="#ffd8ea" opacity=".72"/>
+    <path d="M26 112 C48 130 92 132 122 120 L118 132 C76 144 36 134 24 114 Z" fill="#6f2547" opacity=".36"/>
+    <path d="M72 106 Q92 100 112 112" fill="none" stroke="#0d0f14" stroke-width="5"/>
+  </g>
+  <use xlink:href="#rt-lingerie-loop-l" fill="none"/>
+  <use xlink:href="#rt-lingerie-loop-r" fill="url(#rt-lingerie-grad)"/>
+  <g clip-path="url(#rt-lingerie-lr-clip)" stroke="none">
+    <path d="M138 96 C168 62 210 56 226 84 C204 70 166 76 138 106 Z" fill="#ffd8ea" opacity=".62"/>
+    <path d="M134 120 C166 132 210 128 232 106 L232 122 C202 142 160 140 132 128 Z" fill="#6f2547" opacity=".40"/>
+    <path d="M144 112 Q164 100 184 106" fill="none" stroke="#0d0f14" stroke-width="5"/>
+  </g>
+  <use xlink:href="#rt-lingerie-loop-r" fill="none"/>
+  <rect x="108" y="96" width="40" height="40" rx="14" fill="url(#rt-lingerie-grad)"/>
+  <path d="M116 105 H138 Q140 105 138 112 H118 Q114 112 116 105 Z" fill="#ffe1ef" opacity=".68" stroke="none"/>
+  <rect x="108" y="96" width="40" height="40" rx="14" fill="none"/>
+</g>
+  </defs>
+<use xlink:href="#rt-emblem-lingerie"/>
+</svg>

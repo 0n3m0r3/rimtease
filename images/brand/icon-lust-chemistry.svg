@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink"
+     width="256" height="256" viewBox="0 0 256 256"
+     role="img" aria-labelledby="rt-title rt-description">
+  <title id="rt-title">RimTease Lust &amp; Chemistry emblem</title>
+  <desc id="rt-description">An alchemical round-bottom serum flask filled with lime-citrine liquid.</desc>
+  <defs>
+<linearGradient id="rt-lust-chemistry-grad" gradientUnits="userSpaceOnUse" x1="0" x2="0" y1="112" y2="226"><stop offset="0" stop-color="#d6eb7c"/><stop offset="0.51" stop-color="#abc447"/><stop offset="1" stop-color="#788f28"/></linearGradient>
+<linearGradient id="rt-lust-chemistry-glass" gradientUnits="userSpaceOnUse" x1="0" x2="0" y1="30" y2="226"><stop offset="0" stop-color="#eef5e1"/><stop offset="1" stop-color="#c3cfa7"/></linearGradient>
+<path id="rt-lust-chemistry-flask" d="M104 42 H152 V88 C190 100 210 132 210 164 C210 202 174 228 128 228 C82 228 46 202 46 164 C46 132 66 100 104 88 Z"/>
+<clipPath id="rt-lust-chemistry-clip"><use xlink:href="#rt-lust-chemistry-flask"/></clipPath>
+<g id="rt-emblem-lust-chemistry" stroke="#0d0f14" stroke-width="8.5" stroke-linejoin="round" stroke-linecap="round">
+  <use xlink:href="#rt-lust-chemistry-flask" fill="#253024"/>
+  <g clip-path="url(#rt-lust-chemistry-clip)" stroke="none">
+    <path d="M36 142 C68 128 96 154 128 140 C160 126 190 150 222 138 V238 H36 Z" fill="url(#rt-lust-chemistry-grad)"/>
+    <path d="M36 142 C68 128 96 154 128 140 C160 126 190 150 222 138" fill="none" stroke="#f0ffad" stroke-width="6" opacity=".75"/>
+    <path d="M168 142 C188 168 176 212 130 224 C172 226 214 202 214 160 Z" fill="#4f6114" opacity=".42"/>
+    <path d="M72 126 C64 146 62 174 78 196 C88 206 94 202 88 190 C78 170 80 144 88 124 Z" fill="#f7ffe0" opacity=".68"/>
+    <path d="M112 52 H122 V96 L112 100 Z" fill="#e8f5df" opacity=".48"/>
+    <circle cx="110" cy="178" r="10" fill="#eefca9" opacity=".88"/>
+    <circle cx="144" cy="192" r="7" fill="#eefca9" opacity=".78"/>
+    <circle cx="136" cy="162" r="5" fill="#eefca9" opacity=".8"/>
+  </g>
+  <use xlink:href="#rt-lust-chemistry-flask" fill="none"/>
+  <rect x="92" y="28" width="72" height="18" rx="8" fill="url(#rt-lust-chemistry-glass)"/>
+  <circle cx="122" cy="116" r="6" fill="#d6eb7c" stroke-width="4.5"/>
+  <circle cx="140" cy="100" r="4.5" fill="#d6eb7c" stroke-width="4"/>
+</g>
+  </defs>
+<use xlink:href="#rt-emblem-lust-chemistry"/>
+</svg>

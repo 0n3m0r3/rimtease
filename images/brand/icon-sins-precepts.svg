@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink"
+     width="256" height="256" viewBox="0 0 256 256"
+     role="img" aria-labelledby="rt-title rt-description">
+  <title id="rt-title">RimTease Sins &amp; Precepts emblem</title>
+  <desc id="rt-description">A ceremonial radiant chalice inside dual concentric amber rings.</desc>
+  <defs>
+<linearGradient id="rt-sins-precepts-grad" gradientUnits="userSpaceOnUse" x1="0" x2="0" y1="22" y2="234"><stop offset="0" stop-color="#f2b974"/><stop offset="0.51" stop-color="#d48948"/><stop offset="1" stop-color="#a65b28"/></linearGradient>
+<linearGradient id="rt-sins-precepts-dark" gradientUnits="userSpaceOnUse" x1="0" x2="0" y1="22" y2="234"><stop offset="0" stop-color="#3c2618"/><stop offset="1" stop-color="#221512"/></linearGradient>
+<path id="rt-sins-precepts-cup" d="M84 74 H172 C172 118 156 144 138 152 V176 H158 Q166 176 166 184 V194 H90 V184 Q90 176 98 176 H118 V152 C100 144 84 118 84 74 Z"/>
+<clipPath id="rt-sins-precepts-cup-clip"><use xlink:href="#rt-sins-precepts-cup"/></clipPath>
+<g id="rt-emblem-sins-precepts" stroke="#0d0f14" stroke-width="8.5" stroke-linejoin="round" stroke-linecap="round">
+  <circle cx="128" cy="128" r="102" fill="url(#rt-sins-precepts-grad)"/>
+  <circle cx="128" cy="128" r="82" fill="url(#rt-sins-precepts-dark)"/>
+  <path d="M52 80 A90 90 0 0 1 168 42" fill="none" stroke="#ffdfb0" stroke-width="5.5" opacity=".7"/>
+  <path d="M128 32 L134 54 L128 60 L122 54 Z" fill="url(#rt-sins-precepts-grad)" stroke-width="5"/>
+  <path d="M64 62 L78 72 L74 79 L60 69 Z" fill="url(#rt-sins-precepts-grad)" stroke-width="4.5"/>
+  <path d="M192 62 L178 72 L182 79 L196 69 Z" fill="url(#rt-sins-precepts-grad)" stroke-width="4.5"/>
+  <use xlink:href="#rt-sins-precepts-cup" fill="url(#rt-sins-precepts-grad)"/>
+  <g clip-path="url(#rt-sins-precepts-cup-clip)" stroke="none">
+    <path d="M88 78 H114 C112 112 116 134 124 148 C104 140 90 116 88 78 Z" fill="#ffe3b8" opacity=".68"/>
+    <path d="M142 78 H170 C168 118 154 144 132 152 C146 134 148 108 142 78 Z" fill="#6b3413" opacity=".38"/>
+  </g>
+  <use xlink:href="#rt-sins-precepts-cup" fill="none"/>
+  <path d="M92 92 H164" stroke="#0d0f14" stroke-width="6.5"/>
+  <circle cx="128" cy="118" r="9" fill="#ffe3b8" stroke="#0d0f14" stroke-width="5.5"/>
+</g>
+  </defs>
+<use xlink:href="#rt-emblem-sins-precepts"/>
+</svg>
