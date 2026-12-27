@@ -13,6 +13,7 @@ _disableBreadcrumb: true
 <div class="rt-catalog-brand"><span class="rt-kicker">Mods for RimWorld <span class="rt-age">18+</span></span><h1 id="catalog-title"><img class="rt-hero-wordmark" src="images/brand/logo-rimtease.svg" width="930" height="160" alt="RimTease"></h1><p>Intimacy comes to the rim.</p></div>
 </section>
 <div class="rt-demo-banner"><strong>Demo catalogue</strong><span>Concept mods, illustrative images and example dependencies. No downloads yet.</span></div>
+<div class="rt-catalog-shell">
 <section id="the-mods" class="rt-catalog-list" aria-labelledby="mods-title">
 <div class="rt-catalog-heading"><div><span class="rt-kicker">The RimTease collection</span><h2 id="mods-title">Find your next story.</h2></div><span id="mod-count" role="status" aria-live="polite">11 mods</span></div>
 <form class="rt-catalog-filters" role="search" aria-label="Find mods">
@@ -105,5 +106,7 @@ _disableBreadcrumb: true
 </div></section>
 <div class="rt-catalog-empty" hidden><h3>No matching mods</h3><button type="button" data-reset-filters>Clear search and filters</button></div>
 </section>
-<noscript><p>All mod pages are available below. Enable JavaScript to search and filter the catalogue.</p></noscript>
+<aside class="rt-pack-panel" id="pack-builder" aria-labelledby="pack-builder-title"><div class="rt-pack-body" id="pack-builder-body"><div class="rt-pack-header"><div><span class="rt-kicker">Pack builder</span><h2 id="pack-builder-title">Your pack</h2></div></div><p class="rt-pack-preview-note">Enable JavaScript to pick mods, auto-resolve dependencies and copy a shareable load order. No releases yet.</p></div></aside>
+</div>
+<noscript><p>All mod pages are available above. Enable JavaScript to search, filter and build a pack.</p></noscript>
 </div>

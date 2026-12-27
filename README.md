@@ -27,6 +27,8 @@ Open <http://localhost:8093/rimtease/>. Keep the terminal running and stop the s
 
 The searchable catalogue leads with gameplay additions, followed by the shared foundations. Each mod has a real page with its own URL, illustrated features, required mods and an installation preview. Search and filters survive navigation through mod and dependency pages. Previously shared `#mod-core`, `#mod-body` and `#mod-themes` links redirect to the corresponding pages.
 
+A Phase 1 preview pack builder sits beside the catalogue (collapsing into a bottom drawer on narrow screens) and adds `+ Add to pack` controls on every card and mod page. Selection, transitive dependencies, owned RimWorld DLC checks, presets (`Foundations`, `Priority 1`, `No DLC`) and load-order exports (`Copy share link`, `Copy load order`, `Export JSON`) are driven by `templates/rimtease/public/packs.json` and `pack-core.js`, synced through `?pack=…&dlcs=…` and `sessionStorage`. ZIP downloads remain disabled until verified releases exist. Run `node --test tools/test_pack_builder.mjs` to verify dependency resolution, DLC flags and URL round-trips.
+
 Illustrated covers follow the header's inked, cel-shaded frontier style, with subjects tied to each mod. Ten raster cover illustrations live in `images/cover-*.png`; the RimTease cover reuses `images/colony-evening.png`. The catalogue banner, covers and navbar use the pure vector SVG brand system in `images/brand/` (`logo-*.svg` and `icon-*.svg`), `images/mark.svg` in the navbar, and a compact horned-heart `images/favicon.svg` for browser tabs. Artwork and DLC logos remain separate reusable layers; gameplay mock-ups belong inside mod pages as `images/*-gameplay.png`, matching the top-down colony illustration style. Shared visual standards, colour tokens, Tier A/B framing rules and recurring colony cast references (`images/cast/`) are documented under `docs/design-system/`.
 
 A demo banner identifies illustrative images, example dependencies and unavailable downloads. The RimTease Core development manifest requires RimWeave Framework. Body and Themes are optional for Core. The demo graph shows Body requiring RimWeave, and Themes requiring RimWeave and Body. Eight concept extensions are grouped into Priority 1 (`Positions`, `BDSM`, `Lingerie`, `Sins & Precepts`, `Genes`) and Priority 2 (`Red Light`, `Forbidden Altars`, `Lust & Chemistry`), demonstrating direct, inherited, optional and RimWorld DLC dependencies (Ideology, Biotech and Anomaly). Nested dependency trees and deduplicated installation previews clarify load order for each concept page. Keep player copy short and put contribution briefs under For creators.
@@ -41,10 +43,11 @@ The build treats warnings as errors, checks internal links and anchors, requires
 
 `_site/` is generated and ignored. `.local/` contains temporary build or QA evidence and is ignored.
 
-Two GitHub Actions workflows have separate responsibilities:
+Three GitHub Actions workflows have separate responsibilities:
 
 - **Validate catalogue and documentation** runs the static build and checks on pushes, pull requests and manual requests.
 - **Publish reviewed catalogue and documentation** runs only on a manual request from `main`. It rebuilds and checks the selected revision, records its full commit SHA in `revision.txt`, uploads only `_site/`, and deploys that artifact to GitHub Pages.
+- **Publish container image** (`.github/workflows/container.yml`, `Dockerfile`, `deploy/nginx.conf`) runs on pushes to `main` and manual requests. It builds and checks `_site/`, writes `revision.txt`, and pushes a non-root read-only-rootfs `nginx-unprivileged` image (`linux/arm64,linux/amd64`, port `8080`) to `ghcr.io/0n3m0r3/rimtease:latest`.
 
 The publishing workflow uses GitHub's temporary token and OIDC identity. It needs no personal access token or repository secret. Only the deployment job receives `pages: write` and `id-token: write`. Concurrent publications are serialized.
 

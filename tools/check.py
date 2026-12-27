@@ -14,17 +14,112 @@ class Page(HTMLParser):
         super().__init__()
         self.ids = set()
         self.links = []
+        self.mod_cards = set()
         self.feed(content)
 
     def handle_starttag(self, tag, attrs):
         attrs = dict(attrs)
         if attrs.get("id"):
             self.ids.add(attrs["id"])
+        if attrs.get("data-mod-card"):
+            self.mod_cards.add(attrs["data-mod-card"])
         if tag == "a" and attrs.get("name"):
             self.ids.add(attrs["name"])
         for key in ("href", "src"):
             if attrs.get(key):
                 self.links.append(attrs[key])
+
+def check_pack_catalog(pages):
+    src_path = ROOT / "templates/rimtease/public/packs.json"
+    out_path = SITE / "public/packs.json"
+    errors = []
+    if not src_path.is_file():
+        return ["Missing pack catalog source: templates/rimtease/public/packs.json"]
+    if not out_path.is_file():
+        return ["Missing generated pack catalog: _site/public/packs.json"]
+    src_text = src_path.read_text()
+    if out_path.read_text() != src_text:
+        errors.append("Generated _site/public/packs.json does not match templates/rimtease/public/packs.json")
+    catalog = json.loads(src_text)
+    if catalog.get("schemaVersion") != 1:
+        errors.append(f"Unsupported pack catalog schemaVersion: {catalog.get('schemaVersion')}")
+    if not catalog.get("gameVersion"):
+        errors.append("Pack catalog missing gameVersion")
+
+    dlcs = catalog.get("dlcs", [])
+    dlc_ids = {d.get("id") for d in dlcs if d.get("id")}
+    if len(dlc_ids) != len(dlcs):
+        errors.append("Pack catalog has duplicate or missing DLC IDs")
+
+    mods = catalog.get("mods", [])
+    mod_by_id = {}
+    for mod in mods:
+        mod_id = mod.get("id")
+        if not mod_id or mod_id in mod_by_id:
+            errors.append(f"Pack catalog has duplicate or missing mod ID: {mod_id}")
+        else:
+            mod_by_id[mod_id] = mod
+
+    index_page = pages.get((SITE / "index.html").resolve())
+    index_cards = index_page.mod_cards if index_page else set()
+    page_mods = set()
+    sha_re = re.compile(r"^[0-9a-f]{64}$")
+
+    for mod_id, mod in mod_by_id.items():
+        page = mod.get("page")
+        if page:
+            page_mods.add(mod_id)
+            if (SITE / page).resolve() not in pages:
+                errors.append(f"Pack catalog mod '{mod_id}' page missing in _site: {page}")
+            if mod_id not in index_cards:
+                errors.append(f"Pack catalog mod '{mod_id}' missing data-mod-card in index.html")
+        for field in ("requires", "optional", "conflicts", "loadAfter"):
+            for ref in mod.get(field, []):
+                if ref not in mod_by_id:
+                    errors.append(f"Pack catalog mod '{mod_id}' references unknown {field} mod '{ref}'")
+        for dlc_ref in mod.get("requiresDlc", []):
+            if dlc_ref not in dlc_ids:
+                errors.append(f"Pack catalog mod '{mod_id}' references unknown DLC '{dlc_ref}'")
+        release = mod.get("release")
+        if release is not None:
+            for req_key in ("version", "gameVersion", "url", "sha256"):
+                if not release.get(req_key):
+                    errors.append(f"Pack catalog mod '{mod_id}' release missing '{req_key}'")
+            if release.get("url") and not str(release["url"]).startswith("https://"):
+                errors.append(f"Pack catalog mod '{mod_id}' release url must use https://")
+            if release.get("sha256") and not sha_re.match(str(release["sha256"])):
+                errors.append(f"Pack catalog mod '{mod_id}' release sha256 must be 64 lowercase hex chars")
+
+    for extra_card in sorted(index_cards - page_mods):
+        errors.append(f"index.html card '{extra_card}' has no matching page entry in packs.json")
+
+    for preset in catalog.get("presets", []):
+        for ref in preset.get("mods", []):
+            if ref not in mod_by_id:
+                errors.append(f"Preset '{preset.get('id')}' references unknown mod '{ref}'")
+
+    # Kahn topological check across requires U loadAfter to guarantee an acyclic DAG.
+    in_degree = {mod_id: 0 for mod_id in mod_by_id}
+    outgoing = {mod_id: set() for mod_id in mod_by_id}
+    for mod_id, mod in mod_by_id.items():
+        deps = set(mod.get("requires", [])) | set(mod.get("loadAfter", []))
+        for dep in deps:
+            if dep in mod_by_id and dep != mod_id and mod_id not in outgoing[dep]:
+                outgoing[dep].add(mod_id)
+                in_degree[mod_id] += 1
+    ready = [mod_id for mod_id, deg in in_degree.items() if deg == 0]
+    visited = 0
+    while ready:
+        cur = ready.pop()
+        visited += 1
+        for nxt in outgoing[cur]:
+            in_degree[nxt] -= 1
+            if in_degree[nxt] == 0:
+                ready.append(nxt)
+    if visited != len(mod_by_id):
+        errors.append("Pack catalog dependency graph (requires U loadAfter) contains a cycle")
+
+    return errors
 
 def check():
     pages = {p.resolve(): Page(p.read_text()) for p in SITE.rglob("*.html")}
@@ -38,6 +133,7 @@ def check():
                 "docs/visuals/index.html", "docs/visuals/body.html",
                 "docs/visuals/health-display.html", "docs/visuals/themes.html")
     errors = [f"Missing page: {name}" for name in required if (SITE / name) not in pages]
+    errors.extend(check_pack_catalog(pages))
     index = SITE / "index.json"
     if not index.is_file():
         errors.append("Search index missing")

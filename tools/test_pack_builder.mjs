@@ -1,0 +1,133 @@
+import assert from "node:assert/strict";
+import { readFile } from "node:fs/promises";
+import test from "node:test";
+import {
+  applyPreset,
+  buildPackRecipe,
+  decodePackQuery,
+  encodePackQuery,
+  formatLoadOrderText,
+  resolvePack,
+  toggleSelectedMod
+} from "../templates/rimtease/public/pack-core.js";
+
+const catalog = JSON.parse(
+  await readFile(new URL("../templates/rimtease/public/packs.json", import.meta.url), "utf8")
+);
+
+test("transitive dependency resolution orders BDSM cleanly", () => {
+  const res = resolvePack(catalog, ["bdsm"]);
+  assert.deepEqual(res.selected, ["bdsm"]);
+  assert.deepEqual(res.loadOrder, ["rimweave", "body", "core", "positions", "bdsm"]);
+  assert.deepEqual(res.autoRequired, ["rimweave", "body", "core", "positions"]);
+  assert.deepEqual(res.requiredBy.positions, ["BDSM"]);
+  assert.deepEqual(res.requiredBy.core, ["BDSM"]);
+  assert.deepEqual(res.requiredBy.body, ["BDSM"]);
+  assert.deepEqual(res.requiredBy.rimweave, ["BDSM"]);
+  assert.equal(res.downloadable, false);
+});
+
+test("toggleSelectedMod prevents removing a mod required by another picked mod", () => {
+  const initial = ["positions", "bdsm"];
+  const afterAttempt = toggleSelectedMod(catalog, initial, "positions");
+  assert.deepEqual(afterAttempt, ["positions", "bdsm"]);
+
+  const afterRemoveBdsm = toggleSelectedMod(catalog, initial, "bdsm");
+  assert.deepEqual(afterRemoveBdsm, ["positions"]);
+
+  const afterRemovePositions = toggleSelectedMod(catalog, afterRemoveBdsm, "positions");
+  assert.deepEqual(afterRemovePositions, []);
+});
+
+test("DLC requirements stay unflagged when ownedDlcs is unspecified and flag missing when explicit", () => {
+  const unspecified = resolvePack(catalog, ["sins-precepts", "genes"], null);
+  assert.deepEqual(unspecified.requiredDlcs, ["ideology", "biotech"]);
+  assert.deepEqual(unspecified.missingDlcs, []);
+  assert.equal(unspecified.ownedDlcs, null);
+
+  const partial = resolvePack(catalog, ["sins-precepts", "genes"], ["ideology"]);
+  assert.deepEqual(partial.requiredDlcs, ["ideology", "biotech"]);
+  assert.deepEqual(partial.missingDlcs, ["biotech"]);
+
+  const none = resolvePack(catalog, ["forbidden-altars"], []);
+  assert.deepEqual(none.requiredDlcs, ["anomaly"]);
+  assert.deepEqual(none.missingDlcs, ["anomaly"]);
+});
+
+test("no-dlc preset requires zero DLCs", () => {
+  const ids = applyPreset(catalog, "no-dlc");
+  const res = resolvePack(catalog, ids, []);
+  assert.deepEqual(res.requiredDlcs, []);
+  assert.deepEqual(res.missingDlcs, []);
+  assert.ok(res.loadOrder.includes("rimweave"));
+  assert.ok(res.loadOrder.includes("lust-chemistry"));
+  assert.ok(!res.loadOrder.includes("sins-precepts"));
+  assert.ok(!res.loadOrder.includes("genes"));
+  assert.ok(!res.loadOrder.includes("forbidden-altars"));
+});
+
+test("priority1 preset resolves Ideology and Biotech DLC requirements", () => {
+  const ids = applyPreset(catalog, "priority1");
+  const res = resolvePack(catalog, ids, ["ideology"]);
+  assert.deepEqual(res.requiredDlcs, ["ideology", "biotech"]);
+  assert.deepEqual(res.missingDlcs, ["biotech"]);
+});
+
+test("optional pairings suggest missing optional mods", () => {
+  const res = resolvePack(catalog, ["positions"]);
+  assert.deepEqual(res.recommendedOptional, ["themes"]);
+});
+
+test("URL query round-trip handles pack, explicit dlcs, dlcs=none, and invalid IDs", () => {
+  const params = encodePackQuery(["lingerie", "bdsm"], ["biotech", "ideology"], catalog);
+  assert.equal(params.get("pack"), "bdsm,lingerie");
+  assert.equal(params.get("dlcs"), "ideology,biotech");
+
+  const decoded = decodePackQuery(params, catalog);
+  assert.deepEqual(decoded.selected, ["bdsm", "lingerie"]);
+  assert.deepEqual(decoded.ownedDlcs, ["ideology", "biotech"]);
+
+  const noneParams = encodePackQuery(["core"], [], catalog);
+  assert.equal(noneParams.get("dlcs"), "none");
+  const decodedNone = decodePackQuery(noneParams, catalog);
+  assert.deepEqual(decodedNone.ownedDlcs, []);
+
+  const unspecified = encodePackQuery(["core"], null, catalog);
+  assert.equal(unspecified.has("dlcs"), false);
+  const decodedUnspecified = decodePackQuery("pack=core,unknown-mod&dlcs=bogus", catalog);
+  assert.deepEqual(decodedUnspecified.selected, ["core"]);
+  assert.equal(decodedUnspecified.ownedDlcs, null);
+});
+
+test("buildPackRecipe and formatLoadOrderText expose preview metadata cleanly", () => {
+  const resolved = resolvePack(catalog, ["sins-precepts"], []);
+  const recipe = buildPackRecipe(resolved, catalog, "https://example.test/?pack=sins-precepts&dlcs=none");
+  assert.equal(recipe.schemaVersion, 1);
+  assert.equal(recipe.mode, "preview");
+  assert.equal(recipe.gameVersion, "1.7");
+  assert.equal(recipe.downloadable, false);
+  assert.deepEqual(recipe.missingDlcs, ["ideology"]);
+  assert.deepEqual(recipe.loadOrder.map(item => item.id), ["rimweave", "core", "sins-precepts"]);
+  assert.equal(recipe.loadOrder[0].origin, "required");
+  assert.equal(recipe.loadOrder[2].origin, "picked");
+  assert.equal(recipe.loadOrder[2].release, null);
+
+  const text = formatLoadOrderText(resolved, catalog);
+  assert.match(text, /No releases yet/);
+  assert.match(text, /Ideology \(missing\)/);
+});
+
+test("resolvePack detects cycles in invalid catalogs", () => {
+  const cyclic = {
+    schemaVersion: 1,
+    gameVersion: "1.7",
+    mode: "preview",
+    dlcs: [],
+    mods: [
+      { order: 1, id: "a", name: "A", requires: ["b"], requiresDlc: [], optional: [], loadAfter: [], release: null },
+      { order: 2, id: "b", name: "B", requires: ["a"], requiresDlc: [], optional: [], loadAfter: [], release: null }
+    ],
+    presets: []
+  };
+  assert.throws(() => resolvePack(cyclic, ["a"]), /cycle/i);
+});

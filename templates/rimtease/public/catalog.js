@@ -36,9 +36,10 @@ export function initCatalog() {
         else url.searchParams.delete(key);
       }
       history.replaceState(null, "", url);
-      // Carry catalogue filters through dependency pages without local storage.
+      // Carry catalogue filters and pack selection through mod pages.
       for (const link of catalog.querySelectorAll("[data-mod-link]")) {
         const target = new URL(link.href);
+        if (target.origin !== location.origin) continue;
         target.search = url.search;
         link.href = target.href;
       }
@@ -62,11 +63,12 @@ export function initCatalog() {
   if (!page) return;
   const context = new URLSearchParams();
   const params = new URLSearchParams(location.search);
-  for (const key of ["q", "category", "dependency"]) {
-    if (params.get(key)) context.set(key, params.get(key));
+  for (const key of ["q", "category", "dependency", "pack", "dlcs"]) {
+    if (params.get(key) !== null && params.get(key) !== "") context.set(key, params.get(key));
   }
   for (const link of page.querySelectorAll("[data-catalog-back], [data-mod-link]")) {
     const url = new URL(link.href);
+    if (url.origin !== location.origin) continue;
     url.search = context.toString();
     link.href = url.href;
   }
