@@ -11,17 +11,17 @@ description: Shared colour tokens, typography, flagship RimTease mark and RimWor
 
 ## Shared colour tokens
 
-The site defaults to dark mode (`#202128`) so inked frontier artwork, warm amber rim lights and velvet rose-burgundy accents read without glare. Light mode keeps a warm paper ground (`#eae6df`) for long-form reading.
+The site defaults to a RimWorld-native dark interface: `#15191d` framed windows over a veiled `#070a0e` orbital planet backdrop, `#6b747e` steel borders, blue-slate chrome (`#2d3840 → #162026`), warm brown-tan primary actions (`#6d583d → #473825`) and sky-blue `#5fb6e5` links. Light mode offers a cool slate-paper ground (`#e6ebf0`) for high-contrast long-form reading.
 
 ### Surface & text tokens
 
 <div class="rt-swatch-grid">
-<div class="rt-swatch"><span class="rt-swatch-chip" style="background:#202128"></span><strong>Dark ground</strong><code>#202128</code><span>Default canvas &amp; portrait backdrop</span></div>
-<div class="rt-swatch"><span class="rt-swatch-chip" style="background:#2b2c34"></span><strong>Dark panel</strong><code>#2b2c34</code><span>Cards, sidebars &amp; UI panels</span></div>
-<div class="rt-swatch"><span class="rt-swatch-chip" style="background:#f2e8d9"></span><strong>Warm cream ink</strong><code>#f2e8d9</code><span>Primary light-on-dark typography</span></div>
-<div class="rt-swatch"><span class="rt-swatch-chip" style="background:#e3b782"></span><strong>Ochre gold</strong><code>#e3b782</code><span>Dark-mode links, rim light &amp; highlights</span></div>
-<div class="rt-swatch"><span class="rt-swatch-chip" style="background:#eae6df"></span><strong>Light ground</strong><code>#eae6df</code><span>Light-mode editorial background</span></div>
-<div class="rt-swatch"><span class="rt-swatch-chip" style="background:#9e4859"></span><strong>Frontier burgundy</strong><code>#9e4859</code><span>Light-mode accent &amp; primary actions</span></div>
+<div class="rt-swatch"><span class="rt-swatch-chip" style="background:#15191d"></span><strong>Window ground</strong><code>#15191d</code><span>Framed RimWorld windows over <code>#070a0e</code> orbital ground</span></div>
+<div class="rt-swatch"><span class="rt-swatch-chip" style="background:#6b747e"></span><strong>Steel border</strong><code>#6b747e</code><span>Outer window frames &amp; focus contrast</span></div>
+<div class="rt-swatch"><span class="rt-swatch-chip" style="background:linear-gradient(180deg,#2d3840,#162026)"></span><strong>Blue-slate chrome</strong><code>#2d3840 → #162026</code><span>Top navigation bar, gizmos &amp; secondary buttons</span></div>
+<div class="rt-swatch"><span class="rt-swatch-chip" style="background:linear-gradient(180deg,#6d583d,#473825)"></span><strong>Warm tan action</strong><code>#6d583d → #473825</code><span>Primary CTAs, active tabs &amp; selected nav items</span></div>
+<div class="rt-swatch"><span class="rt-swatch-chip" style="background:#5fb6e5"></span><strong>Sky-blue link</strong><code>#5fb6e5</code><span>Interactive links, counts &amp; active indicators</span></div>
+<div class="rt-swatch"><span class="rt-swatch-chip" style="background:#e6ebf0"></span><strong>Light ground</strong><code>#e6ebf0</code><span>Cool slate-paper light-mode background</span></div>
 </div>
 
 ### Mod & DLC accent colours
@@ -46,8 +46,8 @@ Each mod in the RimTease collection owns a distinct signature hue—mirroring ho
 ## Typography
 
 - **DLC & cover wordmarks**: wide geometric uppercase letterforms modelled on RimWorld’s official title typography—crisp diagonal terminals on `R`, `M`, `E`, `S` and `D`, heavy uniform `#0d0f14` black outlines, smooth top-to-bottom gradients and subtle weathered distress near the lower edge. Always ship wordmarks as self-contained vector SVGs (pure paths, no system font dependency).
-- **Web display headings**: bold condensed uppercase (`Impact`, `"Arial Black"`, `sans-serif`) for cover overlays and editorial anchors.
-- **Web & UI copy**: `"Segoe UI", Arial, sans-serif` at `16px` (`1.6` line-height), capped at `78ch` in documentation articles for comfortable reading.
+- **Web headings**: calm medium-weight (`500`) sans-serif titles matching RimWorld’s native window typography—never loud display uppercase inside reading windows.
+- **Web & UI copy**: `Arial, "Helvetica Neue", "Liberation Sans", system-ui, -apple-system, sans-serif` at `15.5px` (`1.66` line-height), capped at `66ch` in documentation articles for comfortable reading.
 
 ## DLC logo architecture
 
