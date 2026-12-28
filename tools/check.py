@@ -199,7 +199,13 @@ def check():
                 errors.append(f"{path.relative_to(SITE)}: missing {link}")
             elif url.fragment and target in pages and unquote(url.fragment) not in pages[target].ids:
                 errors.append(f"{path.relative_to(SITE)}: missing anchor {link}")
-    private = re.compile(r"https?://(?:orbit|internal)\.[^\s\"<>]+|\b(?:RIMWE|RIMTE|RTB|RTT|DOC)-\d+\b|/home/[^/\s]+/|/mnt/[a-z]/Users/|[A-Za-z]:\\+Users\\+")
+    private = re.compile(
+        r"https?://(?:orbit|internal)\.[^\s\"<>]+"
+        r"|\b(?:RIMWE|RIMTE|RTB|RTT|DOC|RTPOS|RTBD|RTLIN|RTSIN|RTGEN|RTRED|RTALT|RTCHM)-\d+\b"
+        r"|\b(?:RTPOS|RTBD|RTLIN|RTSIN|RTGEN|RTRED|RTALT|RTCHM|RTTOR|RTFTW|RTLTX)\b"
+        r"|\b01a[0-9a-f]{5}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{12}\b"
+        r"|/home/[^/\s]+/|/mnt/[a-z]/Users/|[A-Za-z]:\\+Users\\+"
+    )
     for path in SITE.rglob("*"):
         if not path.is_file():
             continue
