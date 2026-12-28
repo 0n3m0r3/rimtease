@@ -15,6 +15,8 @@ class Page(HTMLParser):
         self.ids = set()
         self.links = []
         self.mod_cards = set()
+        self.card_profiles = {}
+        self.page_metrics = {}
         self.feed(content)
 
     def handle_starttag(self, tag, attrs):
@@ -22,7 +24,14 @@ class Page(HTMLParser):
         if attrs.get("id"):
             self.ids.add(attrs["id"])
         if attrs.get("data-mod-card"):
-            self.mod_cards.add(attrs["data-mod-card"])
+            mod_id = attrs["data-mod-card"]
+            self.mod_cards.add(mod_id)
+            self.card_profiles[mod_id] = {
+                key: attrs.get(f"data-{key}")
+                for key in ("focus", "kink", "weight", "rp")
+            }
+        if attrs.get("data-metric") and attrs.get("data-score") is not None:
+            self.page_metrics[attrs["data-metric"]] = attrs["data-score"]
         if tag == "a" and attrs.get("name"):
             self.ids.add(attrs["name"])
         for key in ("href", "src"):
@@ -65,14 +74,42 @@ def check_pack_catalog(pages):
     page_mods = set()
     sha_re = re.compile(r"^[0-9a-f]{64}$")
 
+    profile_keys = ("focus", "gameplay", "spice", "kink", "weight", "rp")
+    split_keys = ("gameplay", "spice", "kink", "weight", "rp")
+    card_keys = ("focus", "kink", "weight", "rp")
+
     for mod_id, mod in mod_by_id.items():
         page = mod.get("page")
         if page:
             page_mods.add(mod_id)
-            if (SITE / page).resolve() not in pages:
+            page_path = (SITE / page).resolve()
+            if page_path not in pages:
                 errors.append(f"Pack catalog mod '{mod_id}' page missing in _site: {page}")
             if mod_id not in index_cards:
                 errors.append(f"Pack catalog mod '{mod_id}' missing data-mod-card in index.html")
+            profile = mod.get("profile")
+            if not isinstance(profile, dict):
+                errors.append(f"Pack catalog mod '{mod_id}' missing profile object")
+            else:
+                valid_profile = True
+                for pkey in profile_keys:
+                    val = profile.get(pkey)
+                    if type(val) is not int or not (1 <= val <= 5):
+                        errors.append(f"Pack catalog mod '{mod_id}' profile.{pkey} must be an int in 1..5 (got {val!r})")
+                        valid_profile = False
+                if valid_profile and index_page and mod_id in index_page.card_profiles:
+                    for ckey in card_keys:
+                        actual = index_page.card_profiles[mod_id].get(ckey)
+                        expected = str(profile[ckey])
+                        if actual != expected:
+                            errors.append(f"index.html card '{mod_id}' data-{ckey}={actual!r} != packs.json {expected!r}")
+                if valid_profile and page_path in pages:
+                    page_metrics = pages[page_path].page_metrics
+                    for skey in split_keys:
+                        actual = page_metrics.get(skey)
+                        expected = str(profile[skey])
+                        if actual != expected:
+                            errors.append(f"{page} metric '{skey}'={actual!r} != packs.json {expected!r}")
         for field in ("requires", "optional", "conflicts", "loadAfter"):
             for ref in mod.get(field, []):
                 if ref not in mod_by_id:

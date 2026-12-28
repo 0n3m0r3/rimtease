@@ -67,7 +67,15 @@
       "optional": [],
       "conflicts": [],
       "loadAfter": ["rimweave"],
-      "release": null
+      "release": null,
+      "profile": {
+        "focus": 4,
+        "gameplay": 4,
+        "spice": 3,
+        "kink": 2,
+        "weight": 3,
+        "rp": 3
+      }
     },
     {
       "order": 30,
@@ -84,7 +92,15 @@
       "optional": [],
       "conflicts": [],
       "loadAfter": ["rimweave", "body"],
-      "release": null
+      "release": null,
+      "profile": {
+        "focus": 1,
+        "gameplay": 1,
+        "spice": 4,
+        "kink": 1,
+        "weight": 1,
+        "rp": 2
+      }
     },
     {
       "order": 40,
@@ -101,7 +117,15 @@
       "optional": ["body", "themes"],
       "conflicts": [],
       "loadAfter": ["rimweave", "body", "themes"],
-      "release": null
+      "release": null,
+      "profile": {
+        "focus": 4,
+        "gameplay": 4,
+        "spice": 2,
+        "kink": 1,
+        "weight": 3,
+        "rp": 4
+      }
     },
     {
       "order": 50,
@@ -118,7 +142,15 @@
       "optional": ["themes"],
       "conflicts": [],
       "loadAfter": ["core", "body", "themes"],
-      "release": null
+      "release": null,
+      "profile": {
+        "focus": 2,
+        "gameplay": 2,
+        "spice": 5,
+        "kink": 3,
+        "weight": 2,
+        "rp": 3
+      }
     },
     {
       "order": 60,
@@ -135,7 +167,15 @@
       "optional": ["themes"],
       "conflicts": [],
       "loadAfter": ["positions", "core", "body", "themes"],
-      "release": null
+      "release": null,
+      "profile": {
+        "focus": 3,
+        "gameplay": 4,
+        "spice": 5,
+        "kink": 5,
+        "weight": 4,
+        "rp": 4
+      }
     },
     {
       "order": 70,
@@ -152,7 +192,15 @@
       "optional": ["core"],
       "conflicts": [],
       "loadAfter": ["body", "themes", "core"],
-      "release": null
+      "release": null,
+      "profile": {
+        "focus": 1,
+        "gameplay": 1,
+        "spice": 4,
+        "kink": 2,
+        "weight": 1,
+        "rp": 2
+      }
     },
     {
       "order": 80,
@@ -169,7 +217,15 @@
       "optional": ["body", "themes", "positions"],
       "conflicts": [],
       "loadAfter": ["core", "body", "themes", "positions"],
-      "release": null
+      "release": null,
+      "profile": {
+        "focus": 5,
+        "gameplay": 5,
+        "spice": 3,
+        "kink": 3,
+        "weight": 4,
+        "rp": 5
+      }
     },
     {
       "order": 90,
@@ -186,7 +242,15 @@
       "optional": ["themes"],
       "conflicts": [],
       "loadAfter": ["core", "body", "themes"],
-      "release": null
+      "release": null,
+      "profile": {
+        "focus": 4,
+        "gameplay": 4,
+        "spice": 3,
+        "kink": 3,
+        "weight": 4,
+        "rp": 4
+      }
     },
     {
       "order": 100,
@@ -203,7 +267,15 @@
       "optional": ["body", "themes"],
       "conflicts": [],
       "loadAfter": ["core", "body", "themes"],
-      "release": null
+      "release": null,
+      "profile": {
+        "focus": 5,
+        "gameplay": 5,
+        "spice": 4,
+        "kink": 3,
+        "weight": 4,
+        "rp": 5
+      }
     },
     {
       "order": 110,
@@ -220,7 +292,15 @@
       "optional": ["themes"],
       "conflicts": [],
       "loadAfter": ["core", "body", "themes"],
-      "release": null
+      "release": null,
+      "profile": {
+        "focus": 3,
+        "gameplay": 4,
+        "spice": 4,
+        "kink": 5,
+        "weight": 4,
+        "rp": 4
+      }
     },
     {
       "order": 120,
@@ -237,7 +317,15 @@
       "optional": ["themes"],
       "conflicts": [],
       "loadAfter": ["core", "body", "themes"],
-      "release": null
+      "release": null,
+      "profile": {
+        "focus": 4,
+        "gameplay": 4,
+        "spice": 3,
+        "kink": 3,
+        "weight": 3,
+        "rp": 3
+      }
     }
   ],
   "presets": [

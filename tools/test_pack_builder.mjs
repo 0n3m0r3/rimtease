@@ -1,6 +1,7 @@
 import assert from "node:assert/strict";
 import { readFile } from "node:fs/promises";
 import test from "node:test";
+import { matchesMod } from "../templates/rimtease/public/catalog.js";
 import {
   applyPreset,
   buildPackRecipe,
@@ -130,4 +131,37 @@ test("resolvePack detects cycles in invalid catalogs", () => {
     presets: []
   };
   assert.throws(() => resolvePack(cyclic, ["a"]), /cycle/i);
+});
+
+test("matchesMod filters by focus, tone, weight, rp pills and stays backwards-compatible", () => {
+  const themes = { search: "Themes visual masks", category: "appearance", dependencies: "rimweave body", focus: "1", kink: "1", weight: "1", rp: "2" };
+  const bdsm = { search: "BDSM restraints locks", category: "gameplay", dependencies: "positions core body rimweave", focus: "3", kink: "5", weight: "4", rp: "4" };
+  const redLight = { search: "Red Light lounges", category: "gameplay", dependencies: "core rimweave", focus: "5", kink: "3", weight: "4", rp: "5" };
+
+  // Backwards-compatible 4-arg signature
+  assert.equal(matchesMod(themes, "themes", "", ""), true);
+  assert.equal(matchesMod(themes, "", "gameplay", ""), false);
+
+  // Focus pills
+  assert.equal(matchesMod(themes, "", "", "", { focus: "gooner" }), true);
+  assert.equal(matchesMod(bdsm, "", "", "", { focus: "gooner" }), false);
+  assert.equal(matchesMod(bdsm, "", "", "", { focus: "balanced" }), true);
+  assert.equal(matchesMod(redLight, "", "", "", { focus: "gamer" }), true);
+
+  // Tone pills (driven by kink 1..5)
+  assert.equal(matchesMod(themes, "", "", "", { tone: "vanilla" }), true);
+  assert.equal(matchesMod(redLight, "", "", "", { tone: "spicy" }), true);
+  assert.equal(matchesMod(bdsm, "", "", "", { tone: "kink" }), true);
+  assert.equal(matchesMod(themes, "", "", "", { tone: "kink" }), false);
+
+  // Weight & RP pills
+  assert.equal(matchesMod(themes, "", "", "", { weight: "light" }), true);
+  assert.equal(matchesMod(bdsm, "", "", "", { weight: "light" }), false);
+  assert.equal(matchesMod(bdsm, "", "", "", { weight: "heavy" }), true);
+  assert.equal(matchesMod(redLight, "", "", "", { rp: "1" }), true);
+  assert.equal(matchesMod(themes, "", "", "", { rp: "1" }), false);
+
+  // Combined query + category + pills
+  assert.equal(matchesMod(bdsm, "restraints", "gameplay", "positions", { focus: "balanced", tone: "kink", weight: "heavy", rp: "1" }), true);
+  assert.equal(matchesMod(redLight, "", "gameplay", "", { tone: "kink" }), false);
 });
