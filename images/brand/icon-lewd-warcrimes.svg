@@ -13,5 +13,5 @@
   <path fill="#8e6c73" fill-rule="evenodd" d="M125.1 156.8C124.9 156.4 125.1 154.2 125.2 154.2C125.5 154.2 125.6 156.7 125.3 156.9C125.2 157 125.1 157 125.1 156.8Z"/>
 </g>
   </defs>
-<use xlink:href="#rt-emblem-lewd-warcrimes"/>
+<use xlink:href="#rt-emblem-lewd-warcrimes" transform="translate(128 128) scale(1.16) translate(-127.5 -127.5)"/>
 </svg>
