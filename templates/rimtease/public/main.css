@@ -6675,6 +6675,10 @@ html.rt-age-locked #search-results {
   vertical-align: middle;
 }
 
+.rt-mod-page .ve-mod-table th.left {
+  text-align: left;
+}
+
 .rt-mod-page .ve-mod-table td.left {
   text-align: left;
 }

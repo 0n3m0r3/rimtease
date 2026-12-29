@@ -157,16 +157,16 @@ _disableBreadcrumb: true
 <div class="ve-inner col">
 <div class="ve-table-wrap">
 <table class="ve-mod-table">
-<thead><tr><th>Existing trait</th><th>Affects</th><th>Key effect</th></tr></thead>
+<thead><tr><th class="left">Existing trait</th><th class="left">Effect in BDSM</th></tr></thead>
 <tbody>
-<tr><td class="left"><span class="ve-source-tag">Vanilla</span><span class="ve-source-tag is-core">Core</span><strong>Kind / Empathic</strong></td><td>Consent &amp; Care</td><td class="left">Lowers gentle-play reluctance · <span class="ve-mod-val is-pos">+50% Aftercare</span> quality</td></tr>
-<tr><td class="left"><span class="ve-source-tag">Vanilla</span><strong>Wimp</strong></td><td>Intensity</td><td class="left">Easier gentle consent · capped comfortably at <strong>Gentle</strong> intensity</td></tr>
-<tr><td class="left"><span class="ve-source-tag">Vanilla</span><strong>Neurotic / Very Neurotic</strong></td><td>Break threshold</td><td class="left"><em>Reassuring Frame</em> offsets <span class="ve-mod-val is-pos">+8% / +14%</span> break penalty; keeps <span class="ve-mod-val is-pos">+20% / +40%</span> work speed</td></tr>
-<tr><td class="left"><span class="ve-source-tag">Vanilla</span><strong>Masochist</strong></td><td>Impact play</td><td class="left">Thrives on hard scenes · <span class="ve-mod-val is-pos">zero penalty</span> from impact marks</td></tr>
-<tr><td class="left"><span class="ve-source-tag">Vanilla</span><strong>Iron-willed / Steadfast</strong></td><td>Denial &amp; Discipline</td><td class="left">Holds steady longer under <em>Denial</em> · resists forced discipline harder</td></tr>
-<tr><td class="left"><span class="ve-source-tag">Vanilla</span><strong>Ascetic</strong></td><td>Dungeon &amp; Chastity</td><td class="left">Ignores Dungeon luxury · handles deprivation and chastity calmly</td></tr>
-<tr><td class="left"><span class="ve-source-tag">Vanilla</span><strong>Jealous / Greedy</strong></td><td>Exclusivity</td><td class="left">Reacts if partner plays elsewhere or another couple owns a finer Dungeon</td></tr>
-<tr><td class="left"><span class="ve-source-tag">Vanilla</span><strong>Abrasive · Bloodlust · Psychopath</strong></td><td>Safety &amp; Friction</td><td class="left"><span class="ve-mod-val is-neg">Higher risk</span> of crossing limits, social friction and skipping Aftercare</td></tr>
+<tr><td class="left"><span class="ve-source-tag">Vanilla</span><span class="ve-source-tag is-core">Core</span><strong>Kind / Empathic</strong></td><td class="left">Lowers gentle-play reluctance · <span class="ve-mod-val is-pos">+50% Aftercare</span> quality</td></tr>
+<tr><td class="left"><span class="ve-source-tag">Vanilla</span><strong>Wimp</strong></td><td class="left">Easier gentle consent · capped comfortably at <strong>Gentle</strong> intensity</td></tr>
+<tr><td class="left"><span class="ve-source-tag">Vanilla</span><strong>Neurotic / Very Neurotic</strong></td><td class="left"><em>Reassuring Frame</em> offsets <span class="ve-mod-val is-pos">+8% / +14%</span> break penalty; keeps <span class="ve-mod-val is-pos">+20% / +40%</span> work speed</td></tr>
+<tr><td class="left"><span class="ve-source-tag">Vanilla</span><strong>Masochist</strong></td><td class="left">Thrives on hard scenes · <span class="ve-mod-val is-pos">zero penalty</span> from impact marks</td></tr>
+<tr><td class="left"><span class="ve-source-tag">Vanilla</span><strong>Iron-willed / Steadfast</strong></td><td class="left">Holds steady longer under <em>Denial</em> · resists forced discipline harder</td></tr>
+<tr><td class="left"><span class="ve-source-tag">Vanilla</span><strong>Ascetic</strong></td><td class="left">Ignores Dungeon luxury · handles deprivation and chastity calmly</td></tr>
+<tr><td class="left"><span class="ve-source-tag">Vanilla</span><strong>Jealous / Greedy</strong></td><td class="left">Reacts if partner plays elsewhere or another couple owns a finer Dungeon</td></tr>
+<tr><td class="left"><span class="ve-source-tag">Vanilla</span><strong>Abrasive · Bloodlust · Psychopath</strong></td><td class="left"><span class="ve-mod-val is-neg">Higher risk</span> of crossing limits, social friction and skipping Aftercare</td></tr>
 </tbody>
 </table>
 </div>
