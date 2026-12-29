@@ -40,6 +40,18 @@ Each mod in the RimTease collection owns a distinct signature hue—mirroring ho
 <div class="rt-swatch"><span class="rt-swatch-chip" style="background:linear-gradient(180deg,#88b8f5,#395fa3)"></span><strong>Red Light</strong><code>#88b8f5 → #395fa3</code><span>Velvet sapphire · lounges &amp; courtesans</span></div>
 <div class="rt-swatch"><span class="rt-swatch-chip" style="background:linear-gradient(180deg,#999ff2,#444594)"></span><strong>Forbidden Altars</strong><code>#999ff2 → #444594</code><span>Abyssal void-indigo · relics &amp; altars</span></div>
 <div class="rt-swatch"><span class="rt-swatch-chip" style="background:linear-gradient(180deg,#d6eb7c,#788f28)"></span><strong>Lust &amp; Chemistry</strong><code>#d6eb7c → #788f28</code><span>Alchemical lime-citrine · serums &amp; tonics</span></div>
+<div class="rt-swatch"><span class="rt-swatch-chip" style="background:linear-gradient(180deg,#e05a5a,#7a1419)"></span><strong>Lewd Warcrimes</strong><code>#e05a5a → #7a1419</code><span>Blood crimson · captives &amp; coercion</span></div>
+<div class="rt-swatch"><span class="rt-swatch-chip" style="background:linear-gradient(180deg,#ff6ec7,#8c1a60)"></span><strong>Remote Sextoys</strong><code>#ff6ec7 → #8c1a60</code><span>Electric magenta · wireless gadgets</span></div>
+<div class="rt-swatch"><span class="rt-swatch-chip" style="background:linear-gradient(180deg,#8ce6ff,#1f648a)"></span><strong>Chastity Tech</strong><code>#8ce6ff → #1f648a</code><span>Ice cyan · smart chastity locks</span></div>
+<div class="rt-swatch"><span class="rt-swatch-chip" style="background:linear-gradient(180deg,#f58a5b,#8c221b)"></span><strong>FuckTech</strong><code>#f58a5b → #8c221b</code><span>Industrial vermilion · autonomous rigs</span></div>
+<div class="rt-swatch"><span class="rt-swatch-chip" style="background:linear-gradient(180deg,#e8b36d,#754418)"></span><strong>Good Pets</strong><code>#e8b36d → #754418</code><span>Saddle tan · petplay &amp; collars</span></div>
+<div class="rt-swatch"><span class="rt-swatch-chip" style="background:linear-gradient(180deg,#fff2cf,#a8833e)"></span><strong>Human Dairy</strong><code>#fff2cf → #a8833e</code><span>Warm cream-brass · dairy economy</span></div>
+<div class="rt-swatch"><span class="rt-swatch-chip" style="background:linear-gradient(180deg,#d96bb8,#4a1a45)"></span><strong>Sealed in Latex</strong><code>#d96bb8 → #4a1a45</code><span>Gloss plum · rubber &amp; vacbeds</span></div>
+<div class="rt-swatch"><span class="rt-swatch-chip" style="background:linear-gradient(180deg,#f26378,#7a1228)"></span><strong>Boots &amp; Heels</strong><code>#f26378 → #7a1228</code><span>Lacquered ruby · footwear wardrobe</span></div>
+<div class="rt-swatch"><span class="rt-swatch-chip" style="background:linear-gradient(180deg,#f29b63,#8a3615)"></span><strong>Races: Kemonomimi</strong><code>#f29b63 → #8a3615</code><span>Terracotta fox · modular xenotypes</span></div>
+<div class="rt-swatch"><span class="rt-swatch-chip" style="background:linear-gradient(180deg,#f56789,#7d1532)"></span><strong>Races: Succubi</strong><code>#f56789 → #7d1532</code><span>Infernal rose · succubus xenotype</span></div>
+<div class="rt-swatch"><span class="rt-swatch-chip" style="background:linear-gradient(180deg,#ffb094,#a33a35)"></span><strong>Too Big for the Rim</strong><code>#ffb094 → #a33a35</code><span>Peach coral · anatomical extremes</span></div>
+<div class="rt-swatch"><span class="rt-swatch-chip" style="background:linear-gradient(180deg,#b7f55b,#357a14)"></span><strong>Void Brood</strong><code>#b7f55b → #357a14</code><span>Acid emerald · eldritch parasites</span></div>
 <div class="rt-swatch"><span class="rt-swatch-chip" style="background:linear-gradient(180deg,#f2f4f7,#9fa6b0)"></span><strong>Parent silver</strong><code>#f2f4f7 → #9fa6b0</code><span>Weathered metallic parent wordmark</span></div>
 </div>
 
@@ -54,7 +66,7 @@ Each mod in the RimTease collection owns a distinct signature hue—mirroring ho
 RimTease treats the core mod as a flagship RimWorld DLC, and every expansion as a modular two-line lockup beneath the shared weathered silver `RIMTEASE` parent header:
 
 1. **Flagship mark (`RimTease` Core)**: the **Succubus Heart** emblem (winged heart with tiny horns and pointed tail) on the left paired with velvet rose-burgundy `RIMTEASE`, aligning cleanly with the navbar and every expansion lockup.
-2. **Modular expansion lockups (`Body`, `Themes`, `Positions`, `BDSM`, `Lingerie`, `Sins & Precepts`, `Genes`, `Red Light`, `Forbidden Altars`, `Lust & Chemistry`)**: a **compact two-line layout** with the expansion’s flat black-outlined emblem on the left spanning the full height of both stacked lines—weathered silver `RIMTEASE` on top and the colour-coded expansion name at equal visual weight below.
+2. **Modular expansion lockups (`Body`, `Themes`, `Positions`, `BDSM`, `Lingerie`, `Sins & Precepts`, `Genes`, `Red Light`, `Forbidden Altars`, `Lust & Chemistry`, plus the twelve Priority 3 modules)**: a **compact two-line layout** with the expansion’s flat black-outlined emblem on the left spanning the full height of both stacked lines—weathered silver `RIMTEASE` on top and the colour-coded expansion name at equal visual weight below.
 3. **Standalone emblems (`icon-*.svg`) & compact favicon (`favicon.svg`)**: every mod icon uses identical `#0d0f14` ink weight, upper-left cel highlight planes and clean silhouettes legible down to `24px–32px` (navbar, Steam badges and in-game tabs). Browser tabs at `16px` use a dedicated compact `images/favicon.svg` (horned heart + tail filling the square without wide wings) for crisp recognition.
 
 ### Flagship wordmark
@@ -109,6 +121,54 @@ RimTease treats the core mod as a flagship RimWorld DLC, and every expansion as 
 <img src="../../images/brand/logo-lust-chemistry.svg" alt="RimTease Lust &amp; Chemistry expansion logo with the lime-citrine alchemical serum flask emblem.">
 <figcaption><strong>Lust &amp; Chemistry</strong> — Alchemical serum flask (<code>logo-lust-chemistry.svg</code>)</figcaption>
 </figure>
+<figure class="rt-logo-card">
+<img src="../../images/brand/logo-lewd-warcrimes.svg" alt="RimTease Lewd Warcrimes expansion logo with the crimson impaled silhouette emblem.">
+<figcaption><strong>Lewd Warcrimes</strong> — Impaled crimson silhouette (<code>logo-lewd-warcrimes.svg</code>)</figcaption>
+</figure>
+<figure class="rt-logo-card">
+<img src="../../images/brand/logo-remote-sextoys.svg" alt="RimTease Remote Sextoys expansion logo with the magenta rabbit vibrator and cyan signal arcs emblem.">
+<figcaption><strong>Remote Sextoys</strong> — Wireless vibrator &amp; signal arcs (<code>logo-remote-sextoys.svg</code>)</figcaption>
+</figure>
+<figure class="rt-logo-card">
+<img src="../../images/brand/logo-chastity-tech.svg" alt="RimTease Chastity Tech expansion logo with the ice-steel heart padlock emblem.">
+<figcaption><strong>Chastity Tech</strong> — Heart padlock &amp; cyan keyhole (<code>logo-chastity-tech.svg</code>)</figcaption>
+</figure>
+<figure class="rt-logo-card">
+<img src="../../images/brand/logo-fucktech.svg" alt="RimTease FuckTech expansion logo with the crossed wrench and curved coral vibrator emblem.">
+<figcaption><strong>FuckTech</strong> — Crossed wrench &amp; vibrator (<code>logo-fucktech.svg</code>)</figcaption>
+</figure>
+<figure class="rt-logo-card">
+<img src="../../images/brand/logo-good-pets.svg" alt="RimTease Good Pets expansion logo with puppy ears, collar and tail plug emblem.">
+<figcaption><strong>Good Pets</strong> — Puppy ears, collar &amp; tail plug (<code>logo-good-pets.svg</code>)</figcaption>
+</figure>
+<figure class="rt-logo-card">
+<img src="../../images/brand/logo-human-dairy.svg" alt="RimTease Human Dairy expansion logo with the milk bottle, pink bow and cow-bell emblem.">
+<figcaption><strong>Human Dairy</strong> — Milk bottle, bow &amp; cow-bell (<code>logo-human-dairy.svg</code>)</figcaption>
+</figure>
+<figure class="rt-logo-card">
+<img src="../../images/brand/logo-sealed-in-latex.svg" alt="RimTease Sealed in Latex expansion logo with the glossy black latex hood and collar bust emblem.">
+<figcaption><strong>Sealed in Latex</strong> — Glossy latex hood &amp; collar (<code>logo-sealed-in-latex.svg</code>)</figcaption>
+</figure>
+<figure class="rt-logo-card">
+<img src="../../images/brand/logo-boots-heels.svg" alt="RimTease Boots &amp; Heels expansion logo with the pair of crimson thigh-high stiletto boots emblem.">
+<figcaption><strong>Boots &amp; Heels</strong> — Pair of thigh-high boots (<code>logo-boots-heels.svg</code>)</figcaption>
+</figure>
+<figure class="rt-logo-card">
+<img src="../../images/brand/logo-races-kemonomimi.svg" alt="RimTease Races: Kemonomimi expansion logo with the terracotta fox ears and tail emblem.">
+<figcaption><strong>Races: Kemonomimi</strong> — Fox ears &amp; curling tail (<code>logo-races-kemonomimi.svg</code>)</figcaption>
+</figure>
+<figure class="rt-logo-card">
+<img src="../../images/brand/logo-races-succubi.svg" alt="RimTease Races: Succubi expansion logo with the winged horned crimson heart emblem.">
+<figcaption><strong>Races: Succubi</strong> — Winged horned heart &amp; eye (<code>logo-races-succubi.svg</code>)</figcaption>
+</figure>
+<figure class="rt-logo-card">
+<img src="../../images/brand/logo-too-big-for-the-rim.svg" alt="RimTease Too Big for the Rim expansion logo with the peach-coral overflowing corset emblem.">
+<figcaption><strong>Too Big for the Rim</strong> — Overflowing laced corset (<code>logo-too-big-for-the-rim.svg</code>)</figcaption>
+</figure>
+<figure class="rt-logo-card">
+<img src="../../images/brand/logo-void-brood.svg" alt="RimTease Void Brood expansion logo with the glowing acid-green egg and tentacles emblem.">
+<figcaption><strong>Void Brood</strong> — Glowing egg &amp; dark tentacles (<code>logo-void-brood.svg</code>)</figcaption>
+</figure>
 </div>
 
 ### Standalone emblems (navbar, favicon & in-game tabs)
@@ -126,12 +186,24 @@ RimTease treats the core mod as a flagship RimWorld DLC, and every expansion as 
 <figure><img src="../../images/brand/icon-red-light.svg" width="72" height="72" alt="Red Light high-heel stiletto emblem."><figcaption>Red Light</figcaption></figure>
 <figure><img src="../../images/brand/icon-forbidden-altars.svg" width="72" height="72" alt="Forbidden Altars monolith eye emblem."><figcaption>Forbidden Altars</figcaption></figure>
 <figure><img src="../../images/brand/icon-lust-chemistry.svg" width="72" height="72" alt="Lust &amp; Chemistry serum flask emblem."><figcaption>Lust &amp; Chemistry</figcaption></figure>
+<figure><img src="../../images/brand/icon-lewd-warcrimes.svg" width="72" height="72" alt="Lewd Warcrimes impaled silhouette emblem."><figcaption>Lewd Warcrimes</figcaption></figure>
+<figure><img src="../../images/brand/icon-remote-sextoys.svg" width="72" height="72" alt="Remote Sextoys vibrator emblem."><figcaption>Remote Sextoys</figcaption></figure>
+<figure><img src="../../images/brand/icon-chastity-tech.svg" width="72" height="72" alt="Chastity Tech heart padlock emblem."><figcaption>Chastity Tech</figcaption></figure>
+<figure><img src="../../images/brand/icon-fucktech.svg" width="72" height="72" alt="FuckTech wrench and vibrator emblem."><figcaption>FuckTech</figcaption></figure>
+<figure><img src="../../images/brand/icon-good-pets.svg" width="72" height="72" alt="Good Pets collar and plug emblem."><figcaption>Good Pets</figcaption></figure>
+<figure><img src="../../images/brand/icon-human-dairy.svg" width="72" height="72" alt="Human Dairy milk bottle and bell emblem."><figcaption>Human Dairy</figcaption></figure>
+<figure><img src="../../images/brand/icon-sealed-in-latex.svg" width="72" height="72" alt="Sealed in Latex hood emblem."><figcaption>Sealed in Latex</figcaption></figure>
+<figure><img src="../../images/brand/icon-boots-heels.svg" width="72" height="72" alt="Boots &amp; Heels boots emblem."><figcaption>Boots &amp; Heels</figcaption></figure>
+<figure><img src="../../images/brand/icon-races-kemonomimi.svg" width="72" height="72" alt="Races: Kemonomimi ears and tail emblem."><figcaption>Kemonomimi</figcaption></figure>
+<figure><img src="../../images/brand/icon-races-succubi.svg" width="72" height="72" alt="Races: Succubi winged heart emblem."><figcaption>Succubi</figcaption></figure>
+<figure><img src="../../images/brand/icon-too-big-for-the-rim.svg" width="72" height="72" alt="Too Big for the Rim corset emblem."><figcaption>Too Big</figcaption></figure>
+<figure><img src="../../images/brand/icon-void-brood.svg" width="72" height="72" alt="Void Brood egg and tentacles emblem."><figcaption>Void Brood</figcaption></figure>
 </div>
 
 ### Usage rules & future expansion symbols
 
 - **Never substitute unreadable letters**: replacing a glyph with a symbol is only allowed when the word still reads effortlessly at first glance (as in *Biotech* or *Ideology*). Never turn an `A` or `E` into an `O`-like badge inside `RIMTEASE`.
 - **Separate artwork and logos**: covers and hero banners keep artwork and logo overlays as independent layers so titles stay crisp at every screen size.
-- **Reserved motif bank for future extensions**: from the original reserve set, the **half-untied satin ribbon** now anchors **Lingerie** and the **high-heel stiletto** now anchors **Red Light**. The **bitten apple** and **heart padlock** remain in reserve for future themed extensions rather than diluting the core mark.
+- **Reserved motif bank for future extensions**: from the original reserve set, the **half-untied satin ribbon** now anchors **Lingerie**, the **high-heel stiletto** now anchors **Red Light**, and the **heart padlock** now anchors **Chastity Tech**. The **bitten apple** remains in reserve for future themed extensions rather than diluting the core mark.
 
 [Design system overview](index.md) · [Next: Illustration direction →](illustrations.md)
