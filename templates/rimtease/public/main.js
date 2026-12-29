@@ -123,6 +123,27 @@ function initAgeGate() {
   confirmBtn.focus();
 }
 
+function initVePrecepts() {
+  document.querySelectorAll("[data-ve-precept]").forEach(card => {
+    const buttons = [...card.querySelectorAll("[data-ve-lvl]")];
+    const panels = [...card.querySelectorAll("[data-ve-panel]")];
+    if (!buttons.length || !panels.length) return;
+    buttons.forEach(btn => {
+      btn.addEventListener("click", () => {
+        const target = btn.dataset.veLvl;
+        buttons.forEach(other => {
+          const active = other === btn;
+          other.classList.toggle("on", active);
+          other.setAttribute("aria-pressed", active ? "true" : "false");
+        });
+        panels.forEach(panel => {
+          panel.hidden = panel.dataset.vePanel !== target;
+        });
+      });
+    });
+  });
+}
+
 export default {
   defaultTheme: "dark",
   showLightbox(image) {
@@ -132,6 +153,7 @@ export default {
     initAgeGate();
     initCatalog();
     initPackBuilder();
+    initVePrecepts();
     document.querySelector(".navbar-brand")?.insertAdjacentHTML(
       "beforeend", '<span class="rt-nav-status">In development</span>');
     document.querySelector("#logo")?.setAttribute("alt", "");
