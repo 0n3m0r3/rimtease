@@ -3579,12 +3579,23 @@ a.rt-pack-item-name:hover {
   text-decoration: none;
 }
 
-/* Open-canvas vertical flow (no nested window boxes) */
+/* Framed matte RimWorld container (clear contrast over planet wallpaper) */
 .rt-ve-flow {
   min-width: 0;
+  background: rgba(15, 19, 24, 0.96);
+  border: 2px solid var(--rw-border);
+  border-radius: var(--rw-radius);
+  padding: 24px 26px;
+  box-shadow: inset 0 0 0 1px rgba(0, 0, 0, 0.5), 0 14px 36px rgba(0, 0, 0, 0.52);
   display: flex;
   flex-direction: column;
   gap: 32px;
+}
+
+[data-bs-theme="light"] .rt-ve-flow {
+  background: var(--rw-window-bg);
+  border-color: var(--rw-border);
+  box-shadow: 0 8px 24px rgba(16, 22, 28, 0.08);
 }
 
 .rt-ve-section {
@@ -3706,10 +3717,13 @@ a.rt-pack-item-name:hover {
 }
 
 .rt-ve-scene figcaption::before {
-  content: "▶";
-  font-size: 10px;
-  color: var(--rw-tan-rim);
-  flex: 0 0 auto;
+  content: "";
+  width: 13px;
+  height: 13px;
+  flex: 0 0 13px;
+  background-color: var(--rw-tan-rim);
+  -webkit-mask: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='black' stroke-width='2.6' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='M9 6l6 6-6 6'/%3E%3C/svg%3E") center / contain no-repeat;
+  mask: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='black' stroke-width='2.6' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='M9 6l6 6-6 6'/%3E%3C/svg%3E") center / contain no-repeat;
 }
 
 /* Single dark feature overview panel (VE icon+sentence list) */
@@ -5466,11 +5480,11 @@ html.rt-age-locked #search-results {
    Vanilla Expanded v5 reusable card library (scoped inside .rt-mod-page)
    ===================================================================== */
 .rt-mod-page {
-  --ve-bg-panel: #1b1d22;
-  --ve-bg-recess: #121418;
-  --ve-bg-flavor: #22252c;
-  --ve-border: #555a63;
-  --ve-line: #31363f;
+  --ve-bg-panel: #1b2028;
+  --ve-bg-recess: #13171d;
+  --ve-bg-flavor: #232a34;
+  --ve-border: #4e5a68;
+  --ve-line: #2d3642;
   --ve-text: #dce2e8;
   --ve-white: #ffffff;
   --ve-muted: #9aa3ae;
@@ -5493,14 +5507,16 @@ html.rt-age-locked #search-results {
   --ve-warn: #e6c65c;
   --ve-blue: #64b8eb;
   --ve-gizmo-bg: linear-gradient(180deg, #2d3740 0%, #1b2229 100%);
+  --ve-sum-bg: linear-gradient(180deg, #1d242d 0%, #161b22 100%);
+  --ve-sum-hover: linear-gradient(180deg, #252e3a 0%, #1c222b 100%);
 }
 
 [data-bs-theme="light"] .rt-mod-page {
-  --ve-bg-panel: #f6f8fa;
-  --ve-bg-recess: #e9eef3;
-  --ve-bg-flavor: #eaeff5;
-  --ve-border: #8c98a6;
-  --ve-line: #c6d0db;
+  --ve-bg-panel: #ffffff;
+  --ve-bg-recess: #eef2f6;
+  --ve-bg-flavor: #f2f5f9;
+  --ve-border: #96a4b3;
+  --ve-line: #ccd6e0;
   --ve-text: #202933;
   --ve-white: #0f141a;
   --ve-muted: #52606e;
@@ -5520,6 +5536,28 @@ html.rt-age-locked #search-results {
   --ve-warn: #8c6a0e;
   --ve-blue: #146291;
   --ve-gizmo-bg: linear-gradient(180deg, #f1f5f8 0%, #dde5ed 100%);
+  --ve-sum-bg: linear-gradient(180deg, #f2f5f8 0%, #e6ecf2 100%);
+  --ve-sum-hover: linear-gradient(180deg, #fafcfe 0%, #edf2f7 100%);
+}
+
+/* Override global article 66ch prose cap inside VE cards & flow */
+.rt-mod-page .rt-ve-flow p,
+.rt-mod-page .rt-ve-flow li {
+  max-width: none;
+}
+
+.rt-mod-page .rt-download-button,
+.rt-mod-page .rt-page-footer a {
+  display: inline-flex;
+  align-items: center;
+  gap: 7px;
+}
+
+.rt-mod-page .rt-download-button svg,
+.rt-mod-page .rt-page-footer a svg {
+  width: 15px;
+  height: 15px;
+  flex: 0 0 15px;
 }
 
 .rt-mod-page .ve-mi {
@@ -5890,24 +5928,27 @@ html.rt-age-locked #search-results {
   z-index: 1;
 }
 
-/* Collapsible full RimWorld stat sheet */
+/* Collapsible RimWorld Inspector Drawer */
 .rt-mod-page .ve-all-stats {
   border-top: 1px solid var(--ve-line);
   background: var(--ve-bg-recess);
 }
 
 .rt-mod-page .ve-all-stats summary {
-  padding: 8px 14px;
+  padding: 9px 14px;
   cursor: pointer;
   list-style: none;
+  background: var(--ve-sum-bg);
+  border-left: 3px solid transparent;
   display: flex;
   align-items: center;
   justify-content: space-between;
   gap: 10px;
   font-size: 12px;
   font-weight: 700;
-  color: var(--ve-muted);
+  color: var(--ve-text);
   user-select: none;
+  transition: background 0.14s ease, border-color 0.14s ease, color 0.14s ease;
 }
 
 .rt-mod-page .ve-all-stats summary::-webkit-details-marker {
@@ -5915,39 +5956,248 @@ html.rt-age-locked #search-results {
 }
 
 .rt-mod-page .ve-all-stats summary:hover {
+  background: var(--ve-sum-hover);
   color: var(--ve-white);
-  background: rgba(128, 148, 170, 0.08);
 }
 
 .rt-mod-page .ve-all-stats summary .ve-sum-l {
   display: inline-flex;
   align-items: center;
-  gap: 7px;
+  gap: 8px;
   min-width: 0;
 }
 
-.rt-mod-page .ve-all-stats summary::after {
-  content: "▸ Expand";
-  font-size: 11px;
-  color: var(--ve-blue);
-  font-weight: 600;
-  white-space: nowrap;
+.rt-mod-page .ve-all-stats summary .ve-sum-l .ve-mi {
+  color: var(--rw-tan-rim);
 }
 
-.rt-mod-page .ve-all-stats[open] summary::after {
-  content: "▾ Collapse";
+.rt-mod-page .ve-toggle-pill {
+  display: inline-flex;
+  align-items: center;
+  gap: 5px;
+  padding: 3px 9px;
+  background: var(--ve-bg-panel);
+  border: 1px solid var(--ve-border);
+  border-radius: 2px;
+  font-size: 11px;
+  font-weight: 700;
+  letter-spacing: 0.03em;
+  color: var(--ve-blue);
+  white-space: nowrap;
+  flex: 0 0 auto;
+}
+
+.rt-mod-page .ve-chevron {
+  width: 13px;
+  height: 13px;
+  display: block;
+  transition: transform 0.16s ease;
+}
+
+.rt-mod-page .ve-all-stats:not([open]) .ve-t-close {
+  display: none;
+}
+
+.rt-mod-page .ve-all-stats[open] .ve-t-open {
+  display: none;
+}
+
+.rt-mod-page .ve-all-stats[open] .ve-chevron {
+  transform: rotate(180deg);
 }
 
 .rt-mod-page .ve-all-stats[open] summary {
   color: var(--ve-white);
+  border-left-color: var(--ve-ideo-gold);
   border-bottom: 1px solid var(--ve-line);
 }
 
+.rt-mod-page .ve-all-stats[open] .ve-toggle-pill {
+  border-color: var(--ve-ideo-gold);
+  color: var(--ve-white);
+}
+
 .rt-mod-page .ve-stat-sheet {
-  padding: 12px 14px;
+  padding: 13px 14px;
   display: flex;
   flex-direction: column;
   gap: 12px;
+}
+
+.rt-mod-page .ve-stat-cells {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(168px, 1fr));
+  gap: 7px;
+}
+
+.rt-mod-page .ve-stat-cells.c2 {
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+}
+
+.rt-mod-page .ve-stat-cell {
+  background: var(--ve-bg-panel);
+  border: 1px solid var(--ve-line);
+  border-radius: 2px;
+  padding: 7px 10px;
+  display: flex;
+  flex-direction: column;
+  gap: 2px;
+  min-width: 0;
+}
+
+.rt-mod-page .ve-stat-k {
+  font-size: 10.5px;
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 0.04em;
+  color: var(--ve-muted);
+  line-height: 1.2;
+}
+
+.rt-mod-page .ve-stat-v {
+  font-size: 12.5px;
+  font-weight: 600;
+  color: var(--ve-white);
+  line-height: 1.32;
+}
+
+.rt-mod-page .ve-grid-3 {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 12px;
+}
+
+.rt-mod-page .ve-grid-3 .ve-vpe-tile {
+  flex-direction: column;
+  gap: 10px;
+}
+
+.rt-mod-page .ve-grid-3 .ve-vpe-ico {
+  width: 54px;
+  height: 54px;
+  flex: 0 0 54px;
+}
+
+.rt-mod-page .ve-grid-3 .ve-vpe-ico svg {
+  width: 36px;
+  height: 36px;
+}
+
+.rt-mod-page .ve-grid-3 .ve-vpe-body {
+  width: 100%;
+}
+
+.rt-mod-page .ve-source-tag {
+  display: inline-flex;
+  align-items: center;
+  padding: 1px 6px;
+  border-radius: 2px;
+  font-size: 10px;
+  font-weight: 700;
+  letter-spacing: 0.04em;
+  text-transform: uppercase;
+  vertical-align: middle;
+  margin-right: 6px;
+  white-space: nowrap;
+  background: rgba(142, 161, 174, 0.16);
+  border: 1px solid rgba(142, 161, 174, 0.42);
+  color: var(--ve-text);
+}
+
+.rt-mod-page .ve-source-tag.is-core {
+  background: var(--ve-req-bg);
+  border-color: var(--ve-req-border);
+  color: var(--ve-req-ink);
+}
+
+.rt-mod-page .ve-tag-grid {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 6px;
+}
+
+.rt-mod-page .ve-step-list {
+  margin: 0;
+  padding: 0;
+  list-style: none;
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 8px;
+}
+
+.rt-mod-page .ve-step-list li {
+  background: var(--ve-bg-panel);
+  border: 1px solid var(--ve-line);
+  border-left: 3px solid var(--ve-blue);
+  padding: 8px 10px;
+  font-size: 12px;
+  line-height: 1.4;
+  color: var(--ve-text);
+}
+
+.rt-mod-page .ve-step-list li strong {
+  display: block;
+  color: var(--ve-white);
+  margin-bottom: 2px;
+  font-size: 12px;
+}
+
+.rt-mod-page .ve-pose-group {
+  background: var(--ve-bg-panel);
+  border: 1px solid var(--ve-border);
+  padding: 13px 15px;
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+  min-width: 0;
+}
+
+.rt-mod-page .ve-pose-group h4 {
+  margin: 0;
+  padding: 0 0 6px;
+  border: 0;
+  border-bottom: 1px solid var(--ve-line);
+  font-size: 13px;
+  font-weight: 700;
+  color: var(--ve-ideo-gold);
+  text-transform: uppercase;
+  letter-spacing: 0.04em;
+  display: flex;
+  align-items: center;
+  gap: 7px;
+}
+
+.rt-mod-page .ve-pose-list {
+  margin: 0;
+  padding: 0;
+  list-style: none;
+  display: flex;
+  flex-direction: column;
+  gap: 5px;
+  font-size: 12.5px;
+  line-height: 1.42;
+  color: var(--ve-text);
+}
+
+.rt-mod-page .ve-pose-list li {
+  display: flex;
+  align-items: flex-start;
+  gap: 7px;
+}
+
+.rt-mod-page .ve-pose-list li::before {
+  content: "";
+  width: 11px;
+  height: 11px;
+  flex: 0 0 11px;
+  margin-top: 4px;
+  background-color: var(--ve-muted);
+  -webkit-mask: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='black' stroke-width='2.8' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='M9 6l6 6-6 6'/%3E%3C/svg%3E") center / contain no-repeat;
+  mask: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='black' stroke-width='2.8' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='M9 6l6 6-6 6'/%3E%3C/svg%3E") center / contain no-repeat;
+}
+
+.rt-mod-page .ve-pose-list strong {
+  color: var(--ve-white);
 }
 
 .rt-mod-page .ve-target-note {
@@ -6649,9 +6899,25 @@ html.rt-age-locked #search-results {
   color: var(--ve-text);
 }
 
+.rt-mod-page .ve-era li {
+  display: flex;
+  align-items: flex-start;
+  gap: 6px;
+}
+
 .rt-mod-page .ve-era li::before {
-  content: "▸ ";
-  color: var(--ve-white);
+  content: "";
+  width: 11px;
+  height: 11px;
+  flex: 0 0 11px;
+  margin-top: 4px;
+  background-color: var(--el);
+  -webkit-mask: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='black' stroke-width='2.8' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='M9 6l6 6-6 6'/%3E%3C/svg%3E") center / contain no-repeat;
+  mask: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='black' stroke-width='2.8' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='M9 6l6 6-6 6'/%3E%3C/svg%3E") center / contain no-repeat;
+}
+
+[data-bs-theme="light"] .rt-mod-page .ve-era li::before {
+  background-color: var(--e);
 }
 
 .rt-mod-page .ve-info-bar {
@@ -6724,19 +6990,29 @@ html.rt-age-locked #search-results {
 
 @media (max-width: 1120px) {
   .rt-mod-page .ve-gizmo-row,
-  .rt-mod-page .ve-outcomes {
+  .rt-mod-page .ve-outcomes,
+  .rt-mod-page .ve-step-list {
     grid-template-columns: repeat(2, minmax(0, 1fr));
   }
-  .rt-mod-page .ve-era-grid {
+  .rt-mod-page .ve-era-grid,
+  .rt-mod-page .ve-grid-3 {
     grid-template-columns: 1fr;
   }
 }
 
 @media (max-width: 767px) {
+  .rt-ve-flow {
+    padding: 18px 16px;
+    gap: 26px;
+  }
   .rt-mod-page .ve-grid-2,
+  .rt-mod-page .ve-grid-3,
   .rt-mod-page .ve-stats,
   .rt-mod-page .ve-stats.c4,
   .rt-mod-page .ve-sheet-grid,
+  .rt-mod-page .ve-stat-cells,
+  .rt-mod-page .ve-stat-cells.c2,
+  .rt-mod-page .ve-step-list,
   .rt-mod-page .ve-sheet-list.is-cols,
   .rt-mod-page .ve-ideo-matrix,
   .rt-mod-page .ve-gizmo-row,
