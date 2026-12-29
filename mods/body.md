@@ -12,7 +12,7 @@ _disableBreadcrumb: true
 <header class="rt-mod-masthead">
 <div class="rt-page-cover rt-illustrated-cover rt-cover-body">
 <img class="rt-cover-artwork" src="../images/cover-body.png" width="1248" height="832" alt="Dr. Mei seated on an exam bench in a dim colony infirmary beside a glowing diagnostic screen, in inked cel-shaded style." fetchpriority="high">
-<span class="rt-cover-badges" aria-hidden="true"><span class="rt-cover-version"><span class="rt-ver-tag">RW</span> 1.7</span></span>
+<span class="rt-cover-badges" aria-hidden="true"><span class="rt-cover-version">1.7</span></span>
 <span class="rt-cover-ribbon rt-ribbon-dev" aria-hidden="true">In dev</span>
 <span class="rt-cover-dlc" aria-hidden="true"><img class="rt-cover-dlc-logo" src="../images/brand/logo-body.svg" width="916" height="256" alt=""></span>
 </div>

@@ -12,7 +12,7 @@ _disableBreadcrumb: true
 <header class="rt-mod-masthead">
 <div class="rt-page-cover rt-illustrated-cover rt-cover-core">
 <img class="rt-cover-artwork" src="../images/colony-evening.png" width="1774" height="887" alt="Two adult frontier colonists against a planet and a starfield." fetchpriority="high">
-<span class="rt-cover-badges" aria-hidden="true"><span class="rt-cover-version"><span class="rt-ver-tag">RW</span> 1.7</span></span>
+<span class="rt-cover-badges" aria-hidden="true"><span class="rt-cover-version">1.7</span></span>
 <span class="rt-cover-ribbon rt-ribbon-dev" aria-hidden="true">In dev</span>
 <span class="rt-cover-dlc rt-cover-dlc-flagship" aria-hidden="true"><img class="rt-cover-dlc-logo" src="../images/brand/logo-rimtease.svg" width="930" height="160" alt=""></span>
 </div>

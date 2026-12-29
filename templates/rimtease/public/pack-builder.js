@@ -106,6 +106,31 @@ function syncUrlAndLinks(state, catalog) {
   return url;
 }
 
+const SVG_NS = "http://www.w3.org/2000/svg";
+
+function createSvgIcon(className, pathData, strokeWidth = 2.4, extra = null) {
+  const svg = document.createElementNS(SVG_NS, "svg");
+  svg.setAttribute("class", className);
+  svg.setAttribute("viewBox", "0 0 16 16");
+  svg.setAttribute("aria-hidden", "true");
+  svg.setAttribute("fill", "none");
+  svg.setAttribute("stroke", "currentColor");
+  svg.setAttribute("stroke-width", String(strokeWidth));
+  svg.setAttribute("stroke-linecap", "round");
+  svg.setAttribute("stroke-linejoin", "round");
+  const path = document.createElementNS(SVG_NS, "path");
+  path.setAttribute("d", pathData);
+  svg.append(path);
+  if (extra) {
+    const node = document.createElementNS(SVG_NS, extra.tag);
+    for (const [k, v] of Object.entries(extra.attrs)) {
+      node.setAttribute(k, String(v));
+    }
+    svg.append(node);
+  }
+  return svg;
+}
+
 function formatToggleLabel(modId, resolved) {
   const requiredBy = resolved.requiredBy[modId] || [];
   const isPicked = resolved.selected.includes(modId);
@@ -123,7 +148,8 @@ function formatToggleLabel(modId, resolved) {
   }
   if (isPicked) {
     return {
-      text: "✓ In pack",
+      text: "In pack",
+      hoverText: "Remove",
       title: "Click to remove from your pack",
       disabled: false,
       pressed: true,
@@ -131,7 +157,7 @@ function formatToggleLabel(modId, resolved) {
     };
   }
   return {
-    text: "+ Add to pack",
+    text: "Add to pack",
     title: "Add this mod and its required dependencies to your pack",
     disabled: false,
     pressed: false,
@@ -141,7 +167,36 @@ function formatToggleLabel(modId, resolved) {
 
 function applyToggleState(button, modId, resolved) {
   const info = formatToggleLabel(modId, resolved);
-  button.textContent = info.text;
+  const iconWrap = el("span", { className: "rt-pack-icon", "aria-hidden": "true" });
+  if (info.state === "picked") {
+    iconWrap.append(
+      createSvgIcon("rt-pack-svg-check", "M3 8.5L6.4 11.8L13 4.5"),
+      createSvgIcon("rt-pack-svg-remove", "M4 4L12 12M12 4L4 12")
+    );
+  } else if (info.state === "required") {
+    iconWrap.append(
+      createSvgIcon("rt-pack-svg-lock", "M5.2 7V5.3a2.8 2.8 0 0 1 5.6 0V7", 1.8, {
+        tag: "rect",
+        attrs: { x: 3.5, y: 7, width: 9, height: 6.5, rx: 1.2 }
+      })
+    );
+  } else {
+    iconWrap.append(
+      createSvgIcon("rt-pack-svg-plus", "M8 3.25V12.75M3.25 8H12.75")
+    );
+  }
+
+  let labelNode;
+  if (info.state === "picked") {
+    labelNode = el("span", { className: "rt-pack-label rt-pack-label-swap" }, [
+      el("span", { className: "rt-pack-label-default", text: info.text }),
+      el("span", { className: "rt-pack-label-hover", "aria-hidden": "true", text: info.hoverText })
+    ]);
+  } else {
+    labelNode = el("span", { className: "rt-pack-label", text: info.text });
+  }
+
+  button.replaceChildren(iconWrap, labelNode);
   button.title = info.title;
   button.disabled = info.disabled;
   button.setAttribute("aria-pressed", String(info.pressed));
@@ -207,7 +262,7 @@ function setupIndexCards(catalogRoot, onToggle) {
       type: "button",
       className: "rt-pack-toggle",
       "data-pack-toggle": modId,
-      text: "+ Add to pack"
+      text: "Add to pack"
     });
     button.addEventListener("click", () => onToggle(modId));
     actions.append(button);
@@ -231,7 +286,7 @@ function setupModPageControls(modPage, onToggle) {
     type: "button",
     className: "rt-pack-toggle rt-pack-toggle-lg",
     "data-pack-toggle": modId,
-    text: "+ Add to pack"
+    text: "Add to pack"
   });
   toggleBtn.addEventListener("click", () => onToggle(modId));
   ctaRow.append(toggleBtn, downloadBtn);

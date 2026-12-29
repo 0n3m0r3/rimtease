@@ -1828,45 +1828,41 @@ body:has(.rt-catalog) #search {
   max-height: 17cqw;
 }
 
-/* Flush version / DLC strips (top-left) and 45-degree status ribbon (top-right) */
+/* Vanilla Expanded-style top-left version triangle, DLC strip, and 45-degree status ribbon */
 .rt-cover-badges {
   position: absolute;
-  top: 10px;
-  left: 0;
+  inset: 0;
   z-index: 3;
-  display: flex;
-  flex-direction: column;
-  align-items: flex-start;
-  gap: 5px;
   pointer-events: none;
 }
 
 .rt-cover-version {
-  display: inline-flex;
-  align-items: center;
-  gap: 4px;
-  padding: 3px 9px 3px 10px;
-  background: linear-gradient(180deg, rgba(45, 56, 64, 0.96) 0%, rgba(32, 42, 48, 0.96) 52%, rgba(22, 32, 38, 0.97) 100%);
-  border: 1px solid #7f919e;
-  border-left: 0;
-  border-radius: 0 2px 2px 0;
-  box-shadow: inset 0 1px 0 rgba(165, 200, 220, 0.30), 0 2px 8px rgba(0, 0, 0, 0.55);
-  color: #ffffff;
-  font-size: 11px;
-  font-weight: 700;
-  letter-spacing: 0.04em;
-  line-height: 1.25;
+  position: absolute;
+  top: -10px;
+  left: -37px;
+  width: 100px;
+  height: 46px;
+  transform: rotate(-45deg);
+  display: flex;
+  align-items: flex-end;
+  justify-content: center;
+  padding-bottom: 5px;
+  background: linear-gradient(180deg, #7c6238 0%, #654e2d 62%, #574225 88%, #47361d 100%);
+  border-bottom: 2px solid #090b0d;
+  box-shadow: inset 0 -2px 0 #3a2b15, inset 0 -3px 0 rgba(212, 180, 120, 0.22), 0 2px 8px rgba(0, 0, 0, 0.60);
+  color: #f7f3ea;
+  font-size: 14px;
+  font-weight: 600;
+  letter-spacing: 0.02em;
+  line-height: 1;
+  text-shadow: 0 1px 2px rgba(0, 0, 0, 0.72);
   white-space: nowrap;
 }
 
-.rt-cover-version .rt-ver-tag {
-  color: #a9becd;
-  font-weight: 600;
-  font-size: 10px;
-  letter-spacing: 0.06em;
-}
-
 .rt-cover-dlc-req {
+  position: absolute;
+  top: 64px;
+  left: 0;
   display: inline-flex;
   align-items: center;
   padding: 2px 8px 2px 10px;
@@ -1923,17 +1919,25 @@ body:has(.rt-catalog) #search {
   color: #ced7df;
 }
 
-.rt-page-cover .rt-cover-badges {
-  top: 14px;
-  gap: 6px;
+.rt-ribbon-concept {
+  background: linear-gradient(180deg, #3b2d42 0%, #2a2030 55%, #1d1622 100%);
+  border-top: 1px solid #9d7fb0;
+  border-bottom: 1px solid #130e17;
+  color: #e6d6f2;
 }
 
 .rt-page-cover .rt-cover-version {
-  padding: 4px 11px 4px 12px;
-  font-size: 12px;
+  top: -13px;
+  left: -46px;
+  width: 124px;
+  height: 58px;
+  padding-bottom: 6px;
+  font-size: 18px;
 }
 
 .rt-page-cover .rt-cover-dlc-req {
+  top: 80px;
+  left: 0;
   padding: 3px 10px 3px 12px;
   font-size: 10.5px;
 }
@@ -2009,80 +2013,215 @@ body:has(.rt-catalog) #search {
   width: 100%;
   display: flex;
   flex-wrap: wrap;
-  align-items: center;
-  justify-content: space-between;
+  align-items: stretch;
   gap: 8px;
   margin-top: auto;
   border-top: 1px solid var(--rw-row-line);
   padding-top: 12px;
 }
 
+/* Classic RimWorld beveled tan action button */
 .rt-card-more {
-  display: inline-flex;
-  align-items: center;
-  gap: 4px;
-  font-size: 13px;
-  font-weight: 500;
-  color: var(--rw-link);
-  text-decoration: none;
-}
-
-.rt-card-more:hover {
-  color: var(--rw-link-hover);
-  text-decoration: underline;
-}
-
-/* Authentic RimWorld beveled pack toggle button */
-.rt-pack-toggle {
+  flex: 1 1 102px;
   display: inline-flex;
   align-items: center;
   justify-content: center;
-  min-height: 32px;
-  padding: 6px 12px;
+  gap: 6px;
+  min-height: 34px;
+  padding: 6px 10px;
   font-family: inherit;
   font-size: 12.5px;
-  font-weight: 500;
+  font-weight: 600;
+  line-height: 1.2;
+  text-decoration: none;
+  white-space: nowrap;
+  border-radius: 2px;
+  cursor: pointer;
+  background: linear-gradient(180deg, var(--rw-tan-top) 0%, var(--rw-tan-mid) 52%, var(--rw-tan-bot) 100%);
+  border: 1px solid var(--rw-tan-rim);
+  box-shadow: inset 0 1px 0 var(--rw-tan-hi), inset 0 -1px 0 rgba(0, 0, 0, 0.35), 0 1px 2px rgba(0, 0, 0, 0.35);
+  color: #ffffff;
+  text-shadow: 0 1px 1px rgba(0, 0, 0, 0.45);
+  transition: background 0.12s ease, border-color 0.12s ease, transform 0.08s ease;
+}
+
+.rt-card-more:hover {
+  background: linear-gradient(180deg, #836b4c 0%, #685339 52%, #52412c 100%);
+  border-color: #c2aa84;
+  color: #ffffff;
+  text-decoration: none;
+}
+
+.rt-card-more:active {
+  background: linear-gradient(180deg, #4b3b27 0%, #57452f 100%);
+  box-shadow: inset 0 1px 3px rgba(0, 0, 0, 0.45);
+  transform: translateY(1px);
+}
+
+/* Steam Workshop-style Subscribe / Subscribed / Remove button */
+.rt-pack-toggle {
+  flex: 1.18 1 118px;
+  min-width: 0;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 6px;
+  min-height: 34px;
+  padding: 6px 10px;
+  font-family: inherit;
+  font-size: 12.5px;
+  font-weight: 600;
   line-height: 1.2;
   border-radius: 2px;
-  background: var(--rw-btn-bg);
-  border: 1px solid var(--rw-btn-border);
-  box-shadow: inset 0 1px 0 var(--rw-btn-hi);
-  color: var(--rw-btn-ink);
   cursor: pointer;
   white-space: nowrap;
-  transition: background 0.12s ease, border-color 0.12s ease, color 0.12s ease;
+  background: linear-gradient(180deg, #6fa31e 0%, #568216 54%, #456a10 100%);
+  border: 1px solid #8bc53f;
+  box-shadow: inset 0 1px 0 rgba(210, 232, 133, 0.42), inset 0 -1px 0 rgba(20, 34, 4, 0.42), 0 1px 2px rgba(0, 0, 0, 0.38);
+  color: #f3fade;
+  text-shadow: 0 1px 1px rgba(0, 0, 0, 0.48);
+  transition: background 0.12s ease, border-color 0.12s ease, color 0.12s ease, transform 0.08s ease;
 }
 
 .rt-pack-toggle:hover:not(:disabled) {
-  background: var(--rw-btn-bg-hover);
-  border-color: var(--rw-btn-border-hover);
-  color: var(--rw-white);
-}
-
-.rt-pack-toggle[data-pack-state="picked"] {
-  background: var(--rw-ok-btn-bg);
-  border-color: var(--rw-ok-btn-border);
-  box-shadow: inset 0 1px 0 rgba(120, 230, 120, 0.22);
-  color: var(--rw-ok-btn-ink);
-}
-
-.rt-pack-toggle[data-pack-state="picked"]:hover:not(:disabled) {
-  filter: brightness(1.08);
+  background: linear-gradient(180deg, #81bc26 0%, #65991b 54%, #528014 100%);
+  border-color: #a8dc59;
   color: #ffffff;
 }
 
+.rt-pack-toggle:active:not(:disabled) {
+  transform: translateY(1px);
+  box-shadow: inset 0 1px 3px rgba(0, 0, 0, 0.45);
+}
+
+.rt-pack-icon {
+  display: inline-grid;
+  place-items: center;
+  width: 14px;
+  height: 14px;
+  flex: 0 0 14px;
+}
+
+.rt-pack-icon svg {
+  grid-area: 1 / 1;
+  width: 14px;
+  height: 14px;
+  display: block;
+  transition: opacity 0.12s ease;
+}
+
+.rt-pack-svg-remove {
+  opacity: 0;
+}
+
+.rt-pack-label {
+  min-width: 0;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+
+.rt-pack-label-swap {
+  display: inline-grid;
+  align-items: center;
+  justify-items: center;
+}
+
+.rt-pack-label-default,
+.rt-pack-label-hover {
+  grid-area: 1 / 1;
+  transition: opacity 0.12s ease, visibility 0.12s ease;
+}
+
+.rt-pack-label-hover {
+  opacity: 0;
+  visibility: hidden;
+}
+
+.rt-pack-toggle[data-pack-state="picked"] {
+  background: linear-gradient(180deg, #212e3a 0%, #18232d 55%, #121b23 100%);
+  border-color: #4e7ca3;
+  box-shadow: inset 0 1px 0 rgba(102, 192, 244, 0.20), inset 0 -1px 0 rgba(0, 0, 0, 0.45), 0 1px 2px rgba(0, 0, 0, 0.35);
+  color: #d6ecfa;
+}
+
+.rt-pack-toggle[data-pack-state="picked"] .rt-pack-svg-check {
+  color: #66c0f4;
+}
+
+[data-bs-theme="light"] .rt-pack-toggle[data-pack-state="picked"] {
+  background: linear-gradient(180deg, #eaf2f8 0%, #dae8f3 100%);
+  border-color: #4b7da8;
+  box-shadow: inset 0 1px 0 rgba(255, 255, 255, 0.75);
+  color: #133550;
+  text-shadow: none;
+}
+
+[data-bs-theme="light"] .rt-pack-toggle[data-pack-state="picked"] .rt-pack-svg-check {
+  color: #156594;
+}
+
+.rt-pack-toggle[data-pack-state="picked"]:hover:not(:disabled),
+[data-bs-theme="light"] .rt-pack-toggle[data-pack-state="picked"]:hover:not(:disabled) {
+  background: linear-gradient(180deg, #962f2f 0%, #782222 55%, #5f1818 100%);
+  border-color: #d65e5e;
+  box-shadow: inset 0 1px 0 rgba(255, 196, 196, 0.24), inset 0 -1px 0 rgba(0, 0, 0, 0.40);
+  color: #ffffff;
+  text-shadow: 0 1px 1px rgba(0, 0, 0, 0.45);
+}
+
+.rt-pack-toggle[data-pack-state="picked"]:hover:not(:disabled) .rt-pack-svg-check {
+  opacity: 0;
+}
+
+.rt-pack-toggle[data-pack-state="picked"]:hover:not(:disabled) .rt-pack-svg-remove {
+  opacity: 1;
+  color: #ffffff;
+}
+
+.rt-pack-toggle[data-pack-state="picked"]:hover:not(:disabled) .rt-pack-label-default {
+  opacity: 0;
+  visibility: hidden;
+}
+
+.rt-pack-toggle[data-pack-state="picked"]:hover:not(:disabled) .rt-pack-label-hover {
+  opacity: 1;
+  visibility: visible;
+}
+
 .rt-pack-toggle[data-pack-state="required"] {
-  background: var(--rw-section);
-  border-color: var(--rw-row-line);
+  background: linear-gradient(180deg, #1d232a 0%, #161b21 100%);
+  border-color: #3c4752;
   box-shadow: none;
   color: var(--rw-muted);
+  text-shadow: none;
   cursor: not-allowed;
 }
 
+.rt-pack-toggle[data-pack-state="required"] .rt-pack-svg-lock {
+  color: var(--rw-tan-rim);
+}
+
+[data-bs-theme="light"] .rt-pack-toggle[data-pack-state="required"] {
+  background: #e9eef3;
+  border-color: #b4c0cc;
+  box-shadow: none;
+  color: #52606e;
+}
+
 .rt-pack-toggle-lg {
+  flex: 0 0 auto;
   min-height: 38px;
   padding: 9px 16px;
   font-size: 13.5px;
+  gap: 8px;
+}
+
+.rt-pack-toggle-lg .rt-pack-icon,
+.rt-pack-toggle-lg .rt-pack-icon svg {
+  width: 15px;
+  height: 15px;
+  flex-basis: 15px;
 }
 
 .rt-mod-cta-row {
@@ -2635,6 +2774,7 @@ body:has(.rt-catalog) #search {
   font: inherit;
   font-size: 13.5px;
   font-weight: 500;
+  line-height: 1.2;
   text-decoration: none;
   white-space: nowrap;
 }
@@ -3497,13 +3637,144 @@ body:has(.rt-catalog) #search {
   }
 }
 
+/* =====================================================================
+   18+ Age Verification Gate (RimWorld framed dialog)
+   ===================================================================== */
+html.rt-age-locked {
+  overflow: hidden;
+}
+
+html.rt-age-locked body > header,
+html.rt-age-locked body > main,
+html.rt-age-locked body > footer,
+html.rt-age-locked #search-results {
+  filter: blur(6px);
+  pointer-events: none;
+  user-select: none;
+}
+
+.rt-age-backdrop {
+  position: fixed;
+  inset: 0;
+  z-index: 2000;
+  display: grid;
+  place-items: center;
+  padding: 20px;
+  background: rgba(5, 8, 11, 0.86);
+  backdrop-filter: blur(8px);
+}
+
+.rt-age-modal {
+  max-width: 480px;
+  width: 100%;
+  background: var(--rw-window-bg);
+  border: 2px solid var(--rw-border);
+  border-radius: var(--rw-radius);
+  padding: 26px 28px;
+  box-shadow: inset 0 0 0 1px rgba(0, 0, 0, 0.55), 0 20px 56px rgba(0, 0, 0, 0.72);
+  color: var(--rw-ink);
+}
+
+.rt-age-head {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  margin-bottom: 14px;
+  padding-bottom: 12px;
+  border-bottom: 1px solid var(--rw-row-line);
+}
+
+.rt-age-head img {
+  width: 30px;
+  height: 30px;
+  display: block;
+}
+
+.rt-age-head .rt-kicker {
+  color: var(--rw-yellow);
+  font-size: 11px;
+}
+
+.rt-age-modal h2 {
+  margin: 0 0 10px;
+  font-size: 24px;
+  font-weight: 500;
+  color: var(--rw-white);
+}
+
+.rt-age-modal p {
+  margin: 0 0 22px;
+  font-size: 14.5px;
+  line-height: 1.6;
+  color: var(--rw-ink);
+}
+
+.rt-age-actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
+}
+
+.rt-age-confirm,
+.rt-age-leave {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  min-height: 40px;
+  padding: 9px 18px;
+  font-family: inherit;
+  font-size: 14px;
+  font-weight: 600;
+  line-height: 1.2;
+  border-radius: 2px;
+  cursor: pointer;
+  text-decoration: none;
+}
+
+.rt-age-confirm {
+  flex: 1 1 200px;
+  background: linear-gradient(180deg, var(--rw-tan-top) 0%, var(--rw-tan-mid) 52%, var(--rw-tan-bot) 100%);
+  border: 1px solid var(--rw-tan-rim);
+  box-shadow: inset 0 1px 0 var(--rw-tan-hi);
+  color: #ffffff;
+}
+
+.rt-age-confirm:hover {
+  background: linear-gradient(180deg, #836b4c 0%, #685339 52%, #52412c 100%);
+  border-color: #c2aa84;
+  color: #ffffff;
+}
+
+.rt-age-leave {
+  flex: 1 1 140px;
+  background: var(--rw-btn-bg);
+  border: 1px solid var(--rw-btn-border);
+  box-shadow: inset 0 1px 0 var(--rw-btn-hi);
+  color: var(--rw-btn-ink);
+}
+
+.rt-age-leave:hover {
+  background: var(--rw-btn-bg-hover);
+  border-color: var(--rw-btn-border-hover);
+  color: var(--rw-white);
+  text-decoration: none;
+}
+
+.rt-age-exit-link {
+  flex: 1 1 100%;
+}
+
 @media (prefers-reduced-motion: reduce) {
   html {
     scroll-behavior: auto;
   }
   .rt-cover-artwork,
   .rt-mod-card,
+  .rt-card-more,
   .rt-pack-toggle,
+  .rt-pack-icon svg,
+  .rt-pack-label-default,
+  .rt-pack-label-hover,
   #navbar .navbar-nav .nav-link,
   #toc a {
     transition: none !important;

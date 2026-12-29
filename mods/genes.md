@@ -12,7 +12,7 @@ _disableBreadcrumb: true
 <header class="rt-mod-masthead">
 <div class="rt-page-cover rt-illustrated-cover rt-cover-genes">
 <img class="rt-cover-artwork" src="../images/cover-genes.png" width="1248" height="832" alt="An adult frontier xenotype woman with dark curved horns beside a glowing emerald Biotech gene-assembler tube in a dim steel-slate laboratory, in inked cel-shaded style." fetchpriority="high">
-<span class="rt-cover-badges" aria-hidden="true"><span class="rt-cover-version"><span class="rt-ver-tag">RW</span> 1.7</span><span class="rt-cover-dlc-req">Biotech</span></span>
+<span class="rt-cover-badges" aria-hidden="true"><span class="rt-cover-version">1.7</span><span class="rt-cover-dlc-req">Biotech</span></span>
 <span class="rt-cover-ribbon rt-ribbon-soon" aria-hidden="true">Soon</span>
 <span class="rt-cover-dlc" aria-hidden="true"><img class="rt-cover-dlc-logo" src="../images/brand/logo-genes.svg" width="1028" height="256" alt=""></span>
 </div>

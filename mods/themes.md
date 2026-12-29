@@ -12,7 +12,7 @@ _disableBreadcrumb: true
 <header class="rt-mod-masthead">
 <div class="rt-page-cover rt-illustrated-cover rt-cover-themes">
 <img class="rt-cover-artwork" src="../images/cover-themes.png" width="1248" height="832" alt="Roxy trying on burgundy fabric beside a wooden wardrobe and vanity mirror, in inked cel-shaded style." fetchpriority="high">
-<span class="rt-cover-badges" aria-hidden="true"><span class="rt-cover-version"><span class="rt-ver-tag">RW</span> 1.7</span></span>
+<span class="rt-cover-badges" aria-hidden="true"><span class="rt-cover-version">1.7</span></span>
 <span class="rt-cover-ribbon rt-ribbon-dev" aria-hidden="true">In dev</span>
 <span class="rt-cover-dlc" aria-hidden="true"><img class="rt-cover-dlc-logo" src="../images/brand/logo-themes.svg" width="988" height="256" alt=""></span>
 </div>

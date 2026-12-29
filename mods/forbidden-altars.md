@@ -12,7 +12,7 @@ _disableBreadcrumb: true
 <header class="rt-mod-masthead">
 <div class="rt-page-cover rt-illustrated-cover rt-cover-forbidden-altars">
 <img class="rt-cover-artwork" src="../images/cover-forbidden-altars.png" width="1248" height="832" alt="Kira holding a brass lantern inside a dark bioferrite containment chamber beside a rune-inlaid obsidian ritual altar, in inked cel-shaded style." fetchpriority="high">
-<span class="rt-cover-badges" aria-hidden="true"><span class="rt-cover-version"><span class="rt-ver-tag">RW</span> 1.7</span><span class="rt-cover-dlc-req">Anomaly</span></span>
+<span class="rt-cover-badges" aria-hidden="true"><span class="rt-cover-version">1.7</span><span class="rt-cover-dlc-req">Anomaly</span></span>
 <span class="rt-cover-ribbon rt-ribbon-planned" aria-hidden="true">Planned</span>
 <span class="rt-cover-dlc" aria-hidden="true"><img class="rt-cover-dlc-logo" src="../images/brand/logo-forbidden-altars.svg" width="1028" height="256" alt=""></span>
 </div>

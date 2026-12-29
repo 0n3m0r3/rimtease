@@ -1,12 +1,135 @@
 import { initCatalog } from "./catalog.js";
 import { initPackBuilder } from "./pack-builder.js";
 
+const AGE_KEY = "rt-age-verified-v1";
+
+function isAgeVerified() {
+  try {
+    return localStorage.getItem(AGE_KEY) === "yes" || sessionStorage.getItem(AGE_KEY) === "yes";
+  } catch {
+    return false;
+  }
+}
+
+function saveAgeVerified() {
+  try {
+    localStorage.setItem(AGE_KEY, "yes");
+  } catch {
+    // Fall back to sessionStorage when localStorage is unavailable.
+  }
+  try {
+    sessionStorage.setItem(AGE_KEY, "yes");
+  } catch {
+    // Ignore storage errors in restricted browsing modes.
+  }
+}
+
+function initAgeGate() {
+  if (isAgeVerified()) return;
+
+  const logoSrc = document.querySelector("#logo")?.getAttribute("src") || "";
+  const backgroundEls = [
+    ...document.querySelectorAll("body > header, body > main, body > footer, #search-results")
+  ];
+  const prevInert = new Map();
+  for (const el of backgroundEls) {
+    prevInert.set(el, el.inert);
+    el.inert = true;
+  }
+  document.documentElement.classList.add("rt-age-locked");
+
+  const backdrop = document.createElement("div");
+  backdrop.className = "rt-age-backdrop";
+  backdrop.setAttribute("role", "dialog");
+  backdrop.setAttribute("aria-modal", "true");
+  backdrop.setAttribute("aria-labelledby", "rt-age-title");
+  backdrop.setAttribute("aria-describedby", "rt-age-desc");
+
+  const modal = document.createElement("div");
+  modal.className = "rt-age-modal";
+
+  const head = document.createElement("div");
+  head.className = "rt-age-head";
+  if (logoSrc) {
+    const img = document.createElement("img");
+    img.src = logoSrc;
+    img.alt = "";
+    img.width = 32;
+    img.height = 32;
+    head.append(img);
+  }
+  const kicker = document.createElement("span");
+  kicker.className = "rt-kicker";
+  kicker.textContent = "Adult content · 18+";
+  head.append(kicker);
+
+  const title = document.createElement("h2");
+  title.id = "rt-age-title";
+  title.textContent = "Are you 18 or older?";
+
+  const desc = document.createElement("p");
+  desc.id = "rt-age-desc";
+  desc.textContent =
+    "RimTease is an unofficial 18+ RimWorld mod collection containing adult themes, suggestive illustrations and mature gameplay documentation. By entering, you confirm that you are at least 18 years old (or the age of majority in your jurisdiction).";
+
+  const actions = document.createElement("div");
+  actions.className = "rt-age-actions";
+
+  const confirmBtn = document.createElement("button");
+  confirmBtn.type = "button";
+  confirmBtn.className = "rt-age-confirm";
+  confirmBtn.textContent = "Yes, I am 18 or older";
+
+  const leaveBtn = document.createElement("button");
+  leaveBtn.type = "button";
+  leaveBtn.className = "rt-age-leave";
+  leaveBtn.textContent = "No, leave site";
+
+  actions.append(confirmBtn, leaveBtn);
+  modal.append(head, title, desc, actions);
+  backdrop.append(modal);
+  document.body.append(backdrop);
+
+  const onKeydown = event => {
+    if (event.key === "Escape") {
+      event.preventDefault();
+      event.stopPropagation();
+    }
+  };
+  document.addEventListener("keydown", onKeydown, true);
+
+  confirmBtn.addEventListener("click", () => {
+    saveAgeVerified();
+    document.removeEventListener("keydown", onKeydown, true);
+    document.documentElement.classList.remove("rt-age-locked");
+    for (const el of backgroundEls) {
+      el.inert = Boolean(prevInert.get(el));
+    }
+    backdrop.remove();
+  });
+
+  leaveBtn.addEventListener("click", () => {
+    title.textContent = "Access restricted";
+    desc.textContent = "This site is reserved for adults (18+). You can return to the official RimWorld website below.";
+    const exitLink = document.createElement("a");
+    exitLink.className = "rt-age-leave rt-age-exit-link";
+    exitLink.href = "https://rimworldgame.com/";
+    exitLink.rel = "noopener noreferrer";
+    exitLink.textContent = "Go to rimworldgame.com";
+    actions.replaceChildren(exitLink);
+    exitLink.focus();
+  });
+
+  confirmBtn.focus();
+}
+
 export default {
   defaultTheme: "dark",
   showLightbox(image) {
     return !image.closest(".rt-catalog, .rt-mod-page, a") && image.naturalWidth > 200 && image.naturalHeight > 200;
   },
   start() {
+    initAgeGate();
     initCatalog();
     initPackBuilder();
     document.querySelector(".navbar-brand")?.insertAdjacentHTML(
