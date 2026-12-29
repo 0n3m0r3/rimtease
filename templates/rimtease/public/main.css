@@ -5661,9 +5661,9 @@ html.rt-age-locked #search-results {
 }
 
 .rt-mod-page .ve-brackets {
-  width: 104px;
-  height: 104px;
-  flex: 0 0 104px;
+  width: 116px;
+  height: 116px;
+  flex: 0 0 116px;
   display: grid;
   place-items: center;
   background-image:
@@ -5696,14 +5696,14 @@ html.rt-age-locked #search-results {
 }
 
 .rt-mod-page .ve-brackets.sm {
-  width: 78px;
-  height: 78px;
-  flex: 0 0 78px;
+  width: 102px;
+  height: 102px;
+  flex: 0 0 102px;
   background-size:
-    12px 3.5px, 3.5px 12px,
-    12px 3.5px, 3.5px 12px,
-    12px 3.5px, 3.5px 12px,
-    12px 3.5px, 3.5px 12px;
+    14px 3.5px, 3.5px 14px,
+    14px 3.5px, 3.5px 14px,
+    14px 3.5px, 3.5px 14px,
+    14px 3.5px, 3.5px 14px;
 }
 
 .rt-mod-page .ve-brackets.sm svg {
@@ -5712,9 +5712,9 @@ html.rt-age-locked #search-results {
 }
 
 .rt-mod-page .ve-thumb {
-  width: 104px;
-  height: 104px;
-  flex: 0 0 104px;
+  width: 116px;
+  height: 116px;
+  flex: 0 0 116px;
   display: grid;
   place-items: center;
   background: var(--ve-bg-recess);
@@ -5729,9 +5729,9 @@ html.rt-age-locked #search-results {
 }
 
 .rt-mod-page .ve-thumb.sm {
-  width: 74px;
-  height: 74px;
-  flex: 0 0 74px;
+  width: 102px;
+  height: 102px;
+  flex: 0 0 102px;
 }
 
 .rt-mod-page .ve-thumb.sm svg {
@@ -6073,14 +6073,14 @@ html.rt-age-locked #search-results {
 }
 
 .rt-mod-page .ve-grid-3 .ve-vpe-ico {
-  width: 54px;
-  height: 54px;
-  flex: 0 0 54px;
+  width: 102px;
+  height: 102px;
+  flex: 0 0 102px;
 }
 
 .rt-mod-page .ve-grid-3 .ve-vpe-ico svg {
-  width: 36px;
-  height: 36px;
+  width: 72px;
+  height: 72px;
 }
 
 .rt-mod-page .ve-grid-3 .ve-vpe-body {
@@ -6292,9 +6292,9 @@ html.rt-age-locked #search-results {
 }
 
 .rt-mod-page .ve-ideo-crest {
-  width: 102px;
-  height: 102px;
-  flex: 0 0 102px;
+  width: 104px;
+  height: 104px;
+  flex: 0 0 104px;
   display: grid;
   place-items: center;
   background: radial-gradient(circle, rgba(201, 167, 78, 0.22) 0%, rgba(16, 14, 10, 0.88) 76%);
@@ -6314,14 +6314,14 @@ html.rt-age-locked #search-results {
 }
 
 .rt-mod-page .ve-ideo-crest.sm {
-  width: 74px;
-  height: 74px;
-  flex: 0 0 74px;
+  width: 102px;
+  height: 102px;
+  flex: 0 0 102px;
 }
 
 .rt-mod-page .ve-ideo-crest.sm svg {
-  width: 54px;
-  height: 54px;
+  width: 76px;
+  height: 76px;
 }
 
 .rt-mod-page .ve-impact-pips {
@@ -6561,9 +6561,9 @@ html.rt-age-locked #search-results {
 }
 
 .rt-mod-page .ve-vpe-ico {
-  width: 62px;
-  height: 62px;
-  flex: 0 0 62px;
+  width: 102px;
+  height: 102px;
+  flex: 0 0 102px;
   background: var(--ve-bg-recess);
   border: 1px solid var(--ve-line);
   display: grid;
@@ -6572,11 +6572,14 @@ html.rt-age-locked #search-results {
 }
 
 .rt-mod-page .ve-vpe-ico svg {
-  width: 42px;
-  height: 42px;
+  width: 72px;
+  height: 72px;
 }
 
 .rt-mod-page .ve-vpe-ico.hex {
+  width: 108px;
+  height: 108px;
+  flex: 0 0 108px;
   background: #539e62;
   padding: 2px;
   border: 0;
@@ -6708,17 +6711,17 @@ html.rt-age-locked #search-results {
 }
 
 .rt-mod-page .ve-mood-num {
-  width: 88px;
-  flex: 0 0 88px;
+  width: 114px;
+  flex: 0 0 114px;
   display: flex;
   flex-direction: column;
   align-items: center;
   justify-content: center;
-  gap: 3px;
+  gap: 5px;
   border-right: 1px solid var(--ve-line);
   font-weight: 800;
   text-align: center;
-  padding: 8px 4px;
+  padding: 10px 8px;
 }
 
 .rt-mod-page .ve-mood-num.pos {
@@ -7023,53 +7026,53 @@ html.rt-age-locked #search-results {
 }
 
 .rt-mod-page .ve-brackets img {
+  width: 100px;
+  height: 100px;
+}
+
+.rt-mod-page .ve-brackets.sm img {
   width: 88px;
   height: 88px;
 }
 
-.rt-mod-page .ve-brackets.sm img {
-  width: 66px;
-  height: 66px;
-}
-
 .rt-mod-page .ve-thumb img {
-  width: 86px;
-  height: 86px;
+  width: 100px;
+  height: 100px;
 }
 
 .rt-mod-page .ve-thumb.sm img {
-  width: 62px;
-  height: 62px;
+  width: 88px;
+  height: 88px;
 }
 
 .rt-mod-page .ve-vpe-ico img {
-  width: 52px;
-  height: 52px;
+  width: 88px;
+  height: 88px;
 }
 
 .rt-mod-page .ve-grid-3 .ve-vpe-ico img {
-  width: 46px;
-  height: 46px;
+  width: 88px;
+  height: 88px;
 }
 
 .rt-mod-page .ve-vpe-ico.hex > div img {
-  width: 46px;
-  height: 46px;
-}
-
-.rt-mod-page .ve-ideo-crest img {
   width: 86px;
   height: 86px;
 }
 
+.rt-mod-page .ve-ideo-crest img {
+  width: 90px;
+  height: 90px;
+}
+
 .rt-mod-page .ve-ideo-crest.sm img {
-  width: 60px;
-  height: 60px;
+  width: 88px;
+  height: 88px;
 }
 
 .rt-mod-page .ve-mood-num img {
-  width: 42px;
-  height: 42px;
+  width: 86px;
+  height: 86px;
 }
 
 /* Screenshot Carousel */
@@ -7446,6 +7449,10 @@ html.rt-age-locked #search-results {
     padding: 8px 12px;
     border-right: 0;
     border-bottom: 1px solid var(--ve-line);
+  }
+  .rt-mod-page .ve-mood-num img {
+    width: 64px;
+    height: 64px;
   }
 }
 
