@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1536 1024" width="1536" height="1024" role="img" aria-label="Placeholder: Dual-Use Infirmary with Bondage Bed and Exam Chair">
+  <defs>
+    <radialGradient id="g3" cx="50%" cy="46%" r="58%">
+      <stop offset="0%" stop-color="#1d3544"/>
+      <stop offset="55%" stop-color="#131f28"/>
+      <stop offset="100%" stop-color="#0e1217"/>
+    </radialGradient>
+    <pattern id="grid3" width="64" height="64" patternUnits="userSpaceOnUse">
+      <path d="M64 0H0v64" fill="none" stroke="#64b8eb" stroke-opacity="0.06" stroke-width="1"/>
+    </pattern>
+  </defs>
+  <rect width="1536" height="1024" fill="url(#g3)"/>
+  <rect width="1536" height="1024" fill="url(#grid3)"/>
+  <rect x="64" y="64" width="1408" height="896" fill="none" stroke="#64b8eb" stroke-opacity="0.32" stroke-width="3" stroke-dasharray="14 10"/>
+  <path d="M64 118V64h54M1418 64h54v54M1472 906v54h-54M118 960H64v-54" fill="none" stroke="#64b8eb" stroke-width="5"/>
+  <g transform="translate(768 415)">
+    <circle r="118" fill="#111a21" stroke="#64b8eb" stroke-width="4" stroke-opacity="0.65"/>
+    <rect x="-62" y="-34" width="124" height="68" rx="8" fill="#2c3e4c" stroke="#dce6ef" stroke-width="6"/>
+    <rect x="-50" y="-56" width="38" height="28" rx="4" fill="#dce6ef" stroke="#0b0e12" stroke-width="4"/>
+    <path d="M18 -14v28M4 -0h28" stroke="#6ce072" stroke-width="8" stroke-linecap="round"/>
+    <circle cx="-58" cy="-34" r="9" fill="#c9a74e" stroke="#0b0e12" stroke-width="3"/>
+    <circle cx="58" cy="-34" r="9" fill="#c9a74e" stroke="#0b0e12" stroke-width="3"/>
+    <circle cx="-58" cy="34" r="9" fill="#c9a74e" stroke="#0b0e12" stroke-width="3"/>
+    <circle cx="58" cy="34" r="9" fill="#c9a74e" stroke="#0b0e12" stroke-width="3"/>
+  </g>
+  <g text-anchor="middle" font-family="Arial, Helvetica, sans-serif">
+    <text x="768" y="610" fill="#64b8eb" font-size="20" font-weight="700" letter-spacing="4">SCREENSHOT PLACEHOLDER · 03 / 04</text>
+    <text x="768" y="668" fill="#eef4f8" font-size="44" font-weight="700">Dual-Use Infirmary &amp; Exam Chair</text>
+    <text x="768" y="718" fill="#9aa3ae" font-size="24">Clinical Bondage Bed containment alongside Biotech fertility examinations</text>
+  </g>
+</svg>

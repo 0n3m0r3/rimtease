@@ -6988,6 +6988,405 @@ html.rt-age-locked #search-results {
   border-radius: 2px;
 }
 
+.rt-mod-page .ve-compat-warn b svg,
+.rt-mod-page .ve-info-circle svg {
+  width: 15px;
+  height: 15px;
+  display: block;
+}
+
+.rt-mod-page .ve-title-ico {
+  width: 17px;
+  height: 17px;
+  flex: 0 0 17px;
+  color: var(--ve-blue);
+  display: block;
+}
+
+.rt-mod-page .ve-card.is-ideo .ve-title-ico {
+  color: var(--ve-ideo-gold);
+}
+
+/* Nano Banana mini-logo icon framing */
+.rt-mod-page .ve-brackets img,
+.rt-mod-page .ve-thumb img,
+.rt-mod-page .ve-vpe-ico img,
+.rt-mod-page .ve-ideo-crest img,
+.rt-mod-page .ve-mood-num img {
+  display: block;
+  object-fit: contain;
+  filter: drop-shadow(0 2px 5px rgba(0, 0, 0, 0.48));
+}
+
+.rt-mod-page .ve-brackets img {
+  width: 88px;
+  height: 88px;
+}
+
+.rt-mod-page .ve-brackets.sm img {
+  width: 66px;
+  height: 66px;
+}
+
+.rt-mod-page .ve-thumb img {
+  width: 86px;
+  height: 86px;
+}
+
+.rt-mod-page .ve-thumb.sm img {
+  width: 62px;
+  height: 62px;
+}
+
+.rt-mod-page .ve-vpe-ico img {
+  width: 52px;
+  height: 52px;
+}
+
+.rt-mod-page .ve-grid-3 .ve-vpe-ico img {
+  width: 46px;
+  height: 46px;
+}
+
+.rt-mod-page .ve-vpe-ico.hex > div img {
+  width: 46px;
+  height: 46px;
+}
+
+.rt-mod-page .ve-ideo-crest img {
+  width: 86px;
+  height: 86px;
+}
+
+.rt-mod-page .ve-ideo-crest.sm img {
+  width: 60px;
+  height: 60px;
+}
+
+.rt-mod-page .ve-mood-num img {
+  width: 42px;
+  height: 42px;
+}
+
+/* Screenshot Carousel */
+.rt-mod-page .ve-carousel {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+  outline: none;
+}
+
+.rt-mod-page .ve-carousel:focus-visible .ve-carousel-shell {
+  outline: 2px solid var(--ve-blue);
+  outline-offset: 2px;
+}
+
+.rt-mod-page .ve-carousel-shell {
+  position: relative;
+  background: var(--rw-border);
+  padding: 1px;
+  clip-path: polygon(0 0, 100% 0, 100% calc(100% - 20px), calc(100% - 20px) 100%, 0 100%);
+  filter: drop-shadow(0 8px 20px rgba(0, 0, 0, 0.38));
+}
+
+[data-bs-theme="light"] .rt-mod-page .ve-carousel-shell {
+  filter: drop-shadow(0 6px 14px rgba(16, 22, 28, 0.14));
+}
+
+.rt-mod-page .ve-carousel-stage {
+  background: var(--rw-window-bg);
+  padding: 10px 10px 0;
+  clip-path: polygon(0 0, 100% 0, 100% calc(100% - 19px), calc(100% - 19px) 100%, 0 100%);
+}
+
+.rt-mod-page .ve-carousel-viewport {
+  position: relative;
+  aspect-ratio: 3 / 2;
+  background: #0e1216;
+  border: 1px solid var(--rw-card-border);
+  overflow: hidden;
+}
+
+.rt-mod-page .ve-carousel-slide {
+  position: absolute;
+  inset: 0;
+  margin: 0;
+}
+
+.rt-mod-page .ve-carousel-slide img {
+  display: block;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+.rt-mod-page .ve-carousel-nav {
+  position: absolute;
+  top: 50%;
+  transform: translateY(-50%);
+  z-index: 2;
+  width: 38px;
+  height: 48px;
+  display: grid;
+  place-items: center;
+  cursor: pointer;
+  background: linear-gradient(180deg, rgba(28, 36, 44, 0.88), rgba(14, 19, 24, 0.92));
+  border: 1px solid rgba(201, 167, 78, 0.55);
+  color: #f4f7fa;
+  border-radius: 2px;
+  transition: background 0.14s ease, border-color 0.14s ease;
+}
+
+.rt-mod-page .ve-carousel-nav:hover {
+  background: linear-gradient(180deg, rgba(116, 93, 64, 0.94), rgba(75, 59, 39, 0.96));
+  border-color: #e2be6c;
+  color: #ffffff;
+}
+
+.rt-mod-page .ve-carousel-nav.is-prev {
+  left: 10px;
+}
+
+.rt-mod-page .ve-carousel-nav.is-next {
+  right: 10px;
+}
+
+.rt-mod-page .ve-carousel-nav svg {
+  width: 20px;
+  height: 20px;
+  display: block;
+}
+
+.rt-mod-page .ve-carousel-meta {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+  padding: 9px 26px 10px 4px;
+  font-size: 12.5px;
+  color: var(--ve-text);
+}
+
+.rt-mod-page .ve-carousel-cap {
+  display: inline-flex;
+  align-items: center;
+  gap: 7px;
+  min-width: 0;
+}
+
+.rt-mod-page .ve-carousel-cap svg {
+  width: 14px;
+  height: 14px;
+  flex: 0 0 14px;
+  color: var(--rw-tan-rim);
+}
+
+.rt-mod-page .ve-carousel-counter {
+  font-size: 11px;
+  font-weight: 700;
+  letter-spacing: 0.05em;
+  padding: 2px 7px;
+  background: var(--ve-bg-recess);
+  border: 1px solid var(--ve-line);
+  color: var(--ve-muted);
+  white-space: nowrap;
+}
+
+.rt-mod-page .ve-carousel-thumbs {
+  display: grid;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  gap: 8px;
+}
+
+.rt-mod-page .ve-carousel-thumb {
+  position: relative;
+  padding: 0;
+  margin: 0;
+  aspect-ratio: 3 / 2;
+  background: var(--ve-bg-recess);
+  border: 2px solid var(--ve-line);
+  cursor: pointer;
+  overflow: hidden;
+  opacity: 0.68;
+  transition: opacity 0.14s ease, border-color 0.14s ease;
+}
+
+.rt-mod-page .ve-carousel-thumb:hover {
+  opacity: 0.94;
+  border-color: var(--ve-border);
+}
+
+.rt-mod-page .ve-carousel-thumb.on {
+  opacity: 1;
+  border-color: var(--ve-ideo-gold);
+}
+
+.rt-mod-page .ve-carousel-thumb img {
+  display: block;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+.rt-mod-page .ve-thumb-tag {
+  position: absolute;
+  left: 4px;
+  bottom: 4px;
+  padding: 1px 5px;
+  font-size: 9.5px;
+  font-weight: 700;
+  letter-spacing: 0.04em;
+  text-transform: uppercase;
+  background: rgba(12, 16, 20, 0.85);
+  border: 1px solid rgba(255, 255, 255, 0.18);
+  color: #f0f3f5;
+  line-height: 1.2;
+}
+
+/* Existing Trait Axes Pole Cards */
+.rt-mod-page .ve-axes-grid {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 10px;
+}
+
+.rt-mod-page .ve-axis-card {
+  background: var(--ve-bg-recess);
+  border: 1px solid var(--ve-line);
+  padding: 10px 12px;
+  display: flex;
+  flex-direction: column;
+  gap: 7px;
+  min-width: 0;
+}
+
+.rt-mod-page .ve-axis-head {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 6px;
+  font-size: 11px;
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 0.04em;
+  color: var(--ve-muted);
+}
+
+.rt-mod-page .ve-axis-poles {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) auto minmax(0, 1fr);
+  align-items: center;
+  gap: 6px;
+  font-size: 12px;
+}
+
+.rt-mod-page .ve-pole {
+  background: var(--ve-bg-panel);
+  border: 1px solid var(--ve-line);
+  padding: 6px 8px;
+  text-align: center;
+  min-width: 0;
+}
+
+.rt-mod-page .ve-pole strong {
+  display: block;
+  color: var(--ve-white);
+  font-size: 12px;
+  line-height: 1.2;
+}
+
+.rt-mod-page .ve-pole span {
+  display: block;
+  font-size: 11px;
+  font-weight: 700;
+  margin-top: 2px;
+}
+
+.rt-mod-page .ve-pole.is-pos span {
+  color: var(--ve-pos);
+}
+
+.rt-mod-page .ve-pole.is-neg span {
+  color: var(--ve-neg);
+}
+
+.rt-mod-page .ve-pole.is-neu span {
+  color: var(--ve-blue);
+}
+
+.rt-mod-page .ve-axis-vs {
+  width: 16px;
+  height: 16px;
+  color: var(--ve-muted);
+  display: block;
+}
+
+/* Safeword Stances Strip */
+.rt-mod-page .ve-stance-strip {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 8px;
+}
+
+.rt-mod-page .ve-stance {
+  padding: 9px 11px;
+  background: var(--ve-bg-recess);
+  border: 1px solid var(--ve-line);
+  border-top: 3px solid var(--sc);
+  display: flex;
+  flex-direction: column;
+  gap: 3px;
+  min-width: 0;
+}
+
+.rt-mod-page .ve-stance strong {
+  font-size: 12.5px;
+  color: var(--sc-ink, var(--ve-white));
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  line-height: 1.2;
+}
+
+.rt-mod-page .ve-stance small {
+  font-size: 11.5px;
+  color: var(--ve-muted);
+  line-height: 1.35;
+}
+
+.rt-mod-page .ve-stance.is-safe {
+  --sc: #4ca85a;
+  --sc-ink: var(--ve-pos);
+}
+
+.rt-mod-page .ve-stance.is-risk {
+  --sc: #d4a644;
+  --sc-ink: var(--ve-warn);
+}
+
+.rt-mod-page .ve-stance.is-ignore {
+  --sc: #d95252;
+  --sc-ink: var(--ve-neg);
+}
+
+.rt-mod-page .ve-mod-val {
+  display: inline-block;
+  font-weight: 700;
+  color: var(--ve-white);
+}
+
+.rt-mod-page .ve-mod-val.is-pos {
+  color: var(--ve-pos);
+}
+
+.rt-mod-page .ve-mod-val.is-neg {
+  color: var(--ve-neg);
+}
+
+.rt-mod-page .ve-mod-val.is-warn {
+  color: var(--ve-warn);
+}
+
 @media (max-width: 1120px) {
   .rt-mod-page .ve-gizmo-row,
   .rt-mod-page .ve-outcomes,
@@ -6995,7 +7394,9 @@ html.rt-age-locked #search-results {
     grid-template-columns: repeat(2, minmax(0, 1fr));
   }
   .rt-mod-page .ve-era-grid,
-  .rt-mod-page .ve-grid-3 {
+  .rt-mod-page .ve-grid-3,
+  .rt-mod-page .ve-axes-grid,
+  .rt-mod-page .ve-stance-strip {
     grid-template-columns: 1fr;
   }
 }
@@ -7005,8 +7406,13 @@ html.rt-age-locked #search-results {
     padding: 18px 16px;
     gap: 26px;
   }
+  .rt-mod-page .ve-carousel-thumbs {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
   .rt-mod-page .ve-grid-2,
   .rt-mod-page .ve-grid-3,
+  .rt-mod-page .ve-axes-grid,
+  .rt-mod-page .ve-stance-strip,
   .rt-mod-page .ve-stats,
   .rt-mod-page .ve-stats.c4,
   .rt-mod-page .ve-sheet-grid,

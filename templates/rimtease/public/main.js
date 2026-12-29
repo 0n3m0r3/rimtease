@@ -144,6 +144,49 @@ function initVePrecepts() {
   });
 }
 
+function initVeCarousels() {
+  document.querySelectorAll("[data-ve-carousel]").forEach(root => {
+    const slides = [...root.querySelectorAll("[data-ve-slide]")];
+    const thumbs = [...root.querySelectorAll("[data-ve-thumb]")];
+    const prevBtn = root.querySelector("[data-ve-prev]");
+    const nextBtn = root.querySelector("[data-ve-next]");
+    const counter = root.querySelector("[data-ve-counter]");
+    const caption = root.querySelector("[data-ve-caption]");
+    if (!slides.length) return;
+    let index = Math.max(0, slides.findIndex(s => !s.hidden));
+
+    const show = nextIndex => {
+      index = ((nextIndex % slides.length) + slides.length) % slides.length;
+      slides.forEach((slide, i) => {
+        slide.hidden = i !== index;
+      });
+      thumbs.forEach((thumb, i) => {
+        const active = i === index;
+        thumb.classList.toggle("on", active);
+        thumb.setAttribute("aria-selected", active ? "true" : "false");
+      });
+      if (counter) counter.textContent = `${index + 1} / ${slides.length}`;
+      if (caption) caption.textContent = slides[index].dataset.veCaption || "";
+    };
+
+    prevBtn?.addEventListener("click", () => show(index - 1));
+    nextBtn?.addEventListener("click", () => show(index + 1));
+    thumbs.forEach((thumb, i) => {
+      thumb.addEventListener("click", () => show(i));
+    });
+    root.addEventListener("keydown", event => {
+      if (event.key === "ArrowLeft") {
+        event.preventDefault();
+        show(index - 1);
+      } else if (event.key === "ArrowRight") {
+        event.preventDefault();
+        show(index + 1);
+      }
+    });
+    show(index);
+  });
+}
+
 export default {
   defaultTheme: "dark",
   showLightbox(image) {
@@ -154,6 +197,7 @@ export default {
     initCatalog();
     initPackBuilder();
     initVePrecepts();
+    initVeCarousels();
     document.querySelector(".navbar-brand")?.insertAdjacentHTML(
       "beforeend", '<span class="rt-nav-status">In development</span>');
     document.querySelector("#logo")?.setAttribute("alt", "");

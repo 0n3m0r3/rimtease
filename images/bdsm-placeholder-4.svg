@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1536 1024" width="1536" height="1024" role="img" aria-label="Placeholder: Aerial Shibari and Restraint Stations">
+  <defs>
+    <radialGradient id="g4" cx="50%" cy="46%" r="58%">
+      <stop offset="0%" stop-color="#3c2026"/>
+      <stop offset="55%" stop-color="#1e1518"/>
+      <stop offset="100%" stop-color="#101216"/>
+    </radialGradient>
+    <pattern id="grid4" width="64" height="64" patternUnits="userSpaceOnUse">
+      <path d="M64 0H0v64" fill="none" stroke="#d96678" stroke-opacity="0.06" stroke-width="1"/>
+    </pattern>
+  </defs>
+  <rect width="1536" height="1024" fill="url(#g4)"/>
+  <rect width="1536" height="1024" fill="url(#grid4)"/>
+  <rect x="64" y="64" width="1408" height="896" fill="none" stroke="#d96678" stroke-opacity="0.32" stroke-width="3" stroke-dasharray="14 10"/>
+  <path d="M64 118V64h54M1418 64h54v54M1472 906v54h-54M118 960H64v-54" fill="none" stroke="#d96678" stroke-width="5"/>
+  <g transform="translate(768 415)">
+    <circle r="118" fill="#181214" stroke="#d96678" stroke-width="4" stroke-opacity="0.65"/>
+    <path d="M-76 68V-62h152V68" fill="none" stroke="#b9986b" stroke-width="14" stroke-linejoin="round"/>
+    <path d="M-40 -62v58M40 -62v58M-40 -4L0 20 40 -4M0 20v36" fill="none" stroke="#e06f6b" stroke-width="10" stroke-linecap="round" stroke-linejoin="round"/>
+    <circle cy="20" r="10" fill="#f5e3b0" stroke="#0b0e12" stroke-width="3"/>
+  </g>
+  <g text-anchor="middle" font-family="Arial, Helvetica, sans-serif">
+    <text x="768" y="610" fill="#e08090" font-size="20" font-weight="700" letter-spacing="4">SCREENSHOT PLACEHOLDER · 04 / 04</text>
+    <text x="768" y="668" fill="#f5eef0" font-size="44" font-weight="700">Aerial Shibari &amp; Restraint Stations</text>
+    <text x="768" y="718" fill="#9aa3ae" font-size="24">Suspension Frame showcase, St. Andrew’s Cross, Pillory and Submission Cage</text>
+  </g>
+</svg>
