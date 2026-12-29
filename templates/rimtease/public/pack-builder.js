@@ -304,11 +304,23 @@ function setupModPageControls(modPage, onToggle) {
   return { modId, toggleBtn, summaryLink };
 }
 
-function renderPanel(panel, state, resolved, catalog, shareUrl, handlers, feedbackState) {
+function renderPanel(panel, state, resolved, catalog, shareUrl, handlers, feedbackState, uiState) {
+  const prevScroll = panel.querySelector(".rt-pack-scroll")?.scrollTop || 0;
   const modById = new Map(catalog.mods.map(m => [m.id, m]));
   const dlcById = new Map(catalog.dlcs.map(d => [d.id, d]));
   const count = resolved.loadOrder.length;
   const isOpen = panel.dataset.drawerOpen === "true";
+  const missingSet = new Set(resolved.missingDlcs);
+  const requiredDlcSet = new Set(resolved.requiredDlcs);
+  const ownedSet = state.ownedDlcs === null ? null : new Set(state.ownedDlcs);
+
+  // Mobile bottom-drawer toggle bar
+  const drawerMissingBadge = resolved.missingDlcs.length > 0
+    ? el("span", {
+      className: "rt-pack-drawer-alert",
+      text: `${resolved.missingDlcs.length} missing DLC`
+    })
+    : null;
 
   const drawerToggle = el("button", {
     type: "button",
@@ -316,10 +328,13 @@ function renderPanel(panel, state, resolved, catalog, shareUrl, handlers, feedba
     "aria-expanded": String(isOpen),
     "aria-controls": "pack-builder-body"
   }, [
-    el("span", {
-      className: "rt-pack-drawer-label",
-      text: count > 0 ? `Your pack · ${count} ${count === 1 ? "mod" : "mods"}` : "Your pack · Empty"
-    }),
+    el("span", { className: "rt-pack-drawer-title" }, [
+      el("span", {
+        className: "rt-pack-drawer-label",
+        text: count > 0 ? `Your pack · ${count} ${count === 1 ? "mod" : "mods"}` : "Your pack · Empty"
+      }),
+      drawerMissingBadge
+    ]),
     el("span", {
       className: "rt-pack-drawer-chevron",
       "aria-hidden": "true",
@@ -331,134 +346,109 @@ function renderPanel(panel, state, resolved, catalog, shareUrl, handlers, feedba
     handlers.rerender();
   });
 
-  const clearBtn = el("button", {
-    type: "button",
-    className: "rt-pack-link-btn",
-    disabled: state.selected.length === 0,
-    text: "Clear"
-  });
-  clearBtn.addEventListener("click", handlers.clear);
-
-  const header = el("div", { className: "rt-pack-header" }, [
-    el("div", {}, [
-      el("span", { className: "rt-kicker", text: "Pack builder" }),
-      el("h2", { id: "pack-builder-title", text: "Your pack" })
-    ]),
-    el("div", { className: "rt-pack-header-meta" }, [
-      el("span", {
-        className: "rt-pack-count",
-        role: "status",
-        "aria-live": "polite",
-        text: count === 0 ? "0 mods" : `${count} ${count === 1 ? "mod" : "mods"}`
-      }),
-      clearBtn
-    ])
-  ]);
-
-  const previewBanner = el("p", {
-    className: "rt-pack-preview-note",
-    text: "Preview only · Dependencies auto-resolve for RimWorld " + catalog.gameVersion + ". No releases yet."
-  });
-
-  const presetButtons = (catalog.presets || []).map(preset => {
-    const active = matchesPreset(state.selected, preset, catalog);
-    const btn = el("button", {
-      type: "button",
-      className: "rt-pack-pill" + (active ? " is-active" : ""),
-      "aria-pressed": String(active),
-      title: preset.description,
-      text: preset.label
-    });
-    btn.addEventListener("click", () => handlers.applyPreset(preset.id));
-    return btn;
-  });
-
-  const presetsSection = el("section", { className: "rt-pack-section", "aria-label": "Presets" }, [
-    el("div", { className: "rt-pack-section-head" }, [
-      el("span", { className: "rt-pack-label", text: "Quick presets" })
-    ]),
-    el("div", { className: "rt-pack-pills" }, presetButtons)
-  ]);
-
-  const allDlcsBtn = el("button", {
-    type: "button",
-    className: "rt-pack-mini-btn",
-    text: "All"
-  });
-  allDlcsBtn.addEventListener("click", () => handlers.setDlcs(catalog.dlcs.map(d => d.id)));
-
-  const noneDlcsBtn = el("button", {
-    type: "button",
-    className: "rt-pack-mini-btn",
-    text: "None"
-  });
-  noneDlcsBtn.addEventListener("click", () => handlers.setDlcs([]));
-
-  const resetDlcsBtn = state.ownedDlcs !== null
+  // A. Pinned RimWorld header
+  const clearBtn = state.selected.length > 0
     ? el("button", {
       type: "button",
-      className: "rt-pack-mini-btn",
-      text: "Any"
+      className: "rt-pack-clear-btn",
+      title: "Remove all mods from your pack",
+      text: "Clear"
     })
     : null;
-  if (resetDlcsBtn) {
-    resetDlcsBtn.addEventListener("click", () => handlers.setDlcs(null));
-  }
+  if (clearBtn) clearBtn.addEventListener("click", handlers.clear);
 
-  const missingSet = new Set(resolved.missingDlcs);
-  const ownedSet = state.ownedDlcs === null ? null : new Set(state.ownedDlcs);
-
-  const dlcPills = catalog.dlcs.map(dlc => {
-    const isOwned = ownedSet ? ownedSet.has(dlc.id) : false;
-    const isMissing = missingSet.has(dlc.id);
-    const pill = el("button", {
-      type: "button",
-      className: "rt-pack-pill rt-pack-dlc-pill"
-        + (isOwned ? " is-owned" : "")
-        + (isMissing ? " is-missing" : ""),
-      "aria-pressed": ownedSet ? String(isOwned) : "mixed",
-      title: dlc.fullName,
-      text: dlc.name
-    });
-    pill.addEventListener("click", () => handlers.toggleDlc(dlc.id));
-    return pill;
-  });
-
-  const dlcHint = state.ownedDlcs === null
-    ? "Optional: mark DLCs you own to flag missing requirements."
-    : state.ownedDlcs.length === 0
-      ? "Marked as owning no DLCs."
-      : `${state.ownedDlcs.length} of ${catalog.dlcs.length} owned.`;
-
-  const dlcSection = el("section", { className: "rt-pack-section", "aria-label": "Owned RimWorld DLCs" }, [
-    el("div", { className: "rt-pack-section-head" }, [
-      el("span", { className: "rt-pack-label", text: "My DLCs" }),
-      el("div", { className: "rt-pack-mini-actions" }, [allDlcsBtn, noneDlcsBtn, resetDlcsBtn])
+  const headerTop = el("div", { className: "rt-pack-header-top" }, [
+    el("div", { className: "rt-pack-header-title" }, [
+      el("h2", { id: "pack-builder-title", text: "Your pack" }),
+      el("span", {
+        className: "rt-pack-count" + (count > 0 ? " is-active" : ""),
+        role: "status",
+        "aria-live": "polite",
+        text: count === 0 ? "Empty" : `${count} ${count === 1 ? "mod" : "mods"}`
+      })
     ]),
-    el("div", { className: "rt-pack-pills" }, dlcPills),
-    el("p", { className: "rt-pack-hint", text: dlcHint })
+    clearBtn
   ]);
 
-  let warningBanner = null;
-  if (resolved.missingDlcs.length > 0) {
-    const names = resolved.missingDlcs.map(id => dlcById.get(id)?.name || id).join(", ");
-    warningBanner = el("div", {
-      className: "rt-pack-warning",
-      role: "alert"
-    }, [
-      el("strong", { text: "Missing DLC" + (resolved.missingDlcs.length > 1 ? "s" : "") + ": " + names }),
-      el("span", { text: "Uncheck the DLC extension or update your owned DLCs above." })
+  let summaryRow = null;
+  if (count > 0) {
+    const summaryParts = [
+      el("span", { className: "rt-pack-stat" }, [
+        el("span", { className: "rt-pack-dot is-picked", "aria-hidden": "true" }),
+        el("span", { text: `${resolved.selected.length} picked` })
+      ])
+    ];
+    if (resolved.autoRequired.length > 0) {
+      summaryParts.push(el("span", { className: "rt-pack-stat" }, [
+        el("span", { className: "rt-pack-dot is-auto", "aria-hidden": "true" }),
+        el("span", { text: `${resolved.autoRequired.length} auto` })
+      ]));
+    }
+    let dlcSummary = null;
+    if (resolved.missingDlcs.length > 0) {
+      dlcSummary = el("span", {
+        className: "rt-pack-stat-alert",
+        text: `${resolved.missingDlcs.length} missing DLC`
+      });
+    } else if (resolved.requiredDlcs.length > 0) {
+      dlcSummary = el("span", {
+        className: "rt-pack-stat-dlc",
+        title: `Requires: ${resolved.requiredDlcs.map(id => dlcById.get(id)?.name || id).join(", ")}`,
+        text: resolved.requiredDlcs.map(id => dlcById.get(id)?.name || id).join(", ")
+      });
+    }
+    summaryRow = el("div", { className: "rt-pack-summary" }, [
+      el("div", { className: "rt-pack-stats" }, summaryParts),
+      dlcSummary
     ]);
   }
 
-  let orderContent;
+  const header = el("div", { className: "rt-pack-header" }, [headerTop, summaryRow]);
+
+  // B. Scrollable body
+  const scrollChildren = [];
+
   if (count === 0) {
-    orderContent = el("p", {
-      className: "rt-pack-empty",
-      text: "Pick mods from the catalogue or start with a preset."
+    const presetCards = (catalog.presets || []).map(preset => {
+      const resolvedPreset = resolvePack(catalog, applyPreset(catalog, preset.id));
+      const total = resolvedPreset.loadOrder.length;
+      const card = el("button", {
+        type: "button",
+        className: "rt-pack-preset-card"
+      }, [
+        el("div", { className: "rt-pack-preset-card-top" }, [
+          el("span", { className: "rt-pack-preset-name", text: preset.label }),
+          el("span", { className: "rt-pack-preset-count", text: `${total} ${total === 1 ? "mod" : "mods"}` })
+        ]),
+        el("span", { className: "rt-pack-preset-desc", text: preset.description })
+      ]);
+      card.addEventListener("click", () => handlers.applyPreset(preset.id));
+      return card;
     });
+
+    scrollChildren.push(
+      el("div", { className: "rt-pack-empty-hero" }, [
+        el("p", { className: "rt-pack-empty-title", text: "Build your load order" }),
+        el("p", {
+          className: "rt-pack-empty-desc",
+          text: "Click Add to pack on any mod, or start from a preset:"
+        })
+      ]),
+      el("div", { className: "rt-pack-preset-cards", "aria-label": "Starter presets" }, presetCards)
+    );
   } else {
-    const items = resolved.loadOrder.map((id, idx) => {
+    if (resolved.missingDlcs.length > 0) {
+      const names = resolved.missingDlcs.map(id => dlcById.get(id)?.name || id).join(", ");
+      scrollChildren.push(el("div", { className: "rt-pack-warning", role: "alert" }, [
+        createSvgIcon("rt-pack-warning-icon", "M8 2.2L14 13H2L8 2.2zM8 6.3v3M8 11.2v.15", 1.7),
+        el("div", { className: "rt-pack-warning-copy" }, [
+          el("strong", { text: `Missing DLC: ${names}` }),
+          el("span", { text: "Mark owned below or uncheck the DLC mod." })
+        ])
+      ]));
+    }
+
+    const orderItems = resolved.loadOrder.map((id, idx) => {
       const mod = modById.get(id);
       const isPicked = resolved.selected.includes(id);
       const reqBy = resolved.requiredBy[id] || [];
@@ -466,142 +456,298 @@ function renderPanel(panel, state, resolved, catalog, shareUrl, handlers, feedba
         ? resolveCatalogHref(mod.page, shareUrl.searchParams)
         : mod.externalUrl;
 
+      const originIcon = isPicked
+        ? el("span", { className: "rt-pack-origin is-picked", title: "Picked by you", "aria-label": "Picked" }, [
+          createSvgIcon("rt-pack-origin-svg", "M3 8.5L6.4 11.8L13 4.5", 2.4)
+        ])
+        : el("span", {
+          className: "rt-pack-origin is-auto",
+          title: reqBy.length ? `Required by ${reqBy.join(", ")}` : "Required dependency",
+          "aria-label": "Auto-required"
+        }, [
+          createSvgIcon("rt-pack-origin-svg", "M5.2 7V5.3a2.8 2.8 0 0 1 5.6 0V7", 1.8, {
+            tag: "rect",
+            attrs: { x: 3.5, y: 7, width: 9, height: 6.5, rx: 1.2 }
+          })
+        ]);
+
       const nameNode = linkHref
         ? el("a", {
+          className: "rt-pack-item-name",
           href: linkHref,
+          title: mod.name,
           ...(mod.page ? { "data-mod-link": "" } : { target: "_blank", rel: "noopener noreferrer" }),
           text: mod.name
         })
-        : el("span", { text: mod.name });
+        : el("span", { className: "rt-pack-item-name", title: mod.name, text: mod.name });
 
-      const badges = [];
-      if (isPicked) {
-        badges.push(el("span", { className: "rt-pack-badge is-picked", text: "Picked" }));
-      }
-      if (reqBy.length > 0) {
-        badges.push(el("span", {
-          className: "rt-pack-badge is-required",
-          text: `Required by ${reqBy.join(", ")}`
-        }));
-      }
-      for (const dlcId of mod.requiresDlc || []) {
+      const dlcTags = (mod.requiresDlc || []).map(dlcId => {
         const dlcName = dlcById.get(dlcId)?.name || dlcId;
-        badges.push(el("span", {
-          className: "rt-pack-badge" + (missingSet.has(dlcId) ? " is-missing" : " is-dlc"),
-          text: missingSet.has(dlcId) ? `${dlcName} missing` : dlcName
-        }));
-      }
+        const isMissing = missingSet.has(dlcId);
+        return el("span", {
+          className: "rt-pack-dlc-tag" + (isMissing ? " is-missing" : ""),
+          title: isMissing ? `${dlcName} is missing` : `Requires ${dlcName} DLC`,
+          text: dlcName
+        });
+      });
 
-      let removeBtn = null;
+      let endControl = null;
       if (isPicked && reqBy.length === 0) {
-        removeBtn = el("button", {
+        endControl = el("button", {
           type: "button",
           className: "rt-pack-remove",
           "aria-label": `Remove ${mod.name} from pack`,
-          title: `Remove ${mod.name}`,
-          text: "×"
+          title: `Remove ${mod.name}`
+        }, [createSvgIcon("rt-pack-remove-svg", "M4 4L12 12M12 4L4 12", 2.2)]);
+        endControl.addEventListener("click", () => handlers.toggleMod(id));
+      } else if (reqBy.length > 0) {
+        endControl = el("span", {
+          className: "rt-pack-dep-tag",
+          title: `Required by ${reqBy.join(", ")}`,
+          text: reqBy.length === 1 ? `← ${reqBy[0]}` : `← ${reqBy.length} mods`
         });
-        removeBtn.addEventListener("click", () => handlers.toggleMod(id));
       }
 
-      return el("li", { className: "rt-pack-item" + (isPicked ? " is-picked" : " is-required") }, [
+      return el("li", { className: "rt-pack-item" + (isPicked ? " is-picked" : " is-auto") }, [
         el("span", { className: "rt-pack-index", "aria-hidden": "true", text: String(idx + 1) }),
-        el("div", { className: "rt-pack-item-body" }, [
-          el("div", { className: "rt-pack-item-title" }, [nameNode, removeBtn]),
-          el("div", { className: "rt-pack-item-badges" }, badges)
-        ])
+        originIcon,
+        el("div", { className: "rt-pack-item-main" }, [nameNode, ...dlcTags]),
+        el("div", { className: "rt-pack-item-end" }, [endControl])
       ]);
     });
-    orderContent = el("ol", { className: "rt-pack-order" }, items);
+
+    scrollChildren.push(
+      el("section", { className: "rt-pack-section", "aria-label": "Resolved load order" }, [
+        el("div", { className: "rt-pack-section-head" }, [
+          el("span", { className: "rt-pack-label", text: `Load order · RW ${catalog.gameVersion}` }),
+          el("div", { className: "rt-pack-legend", "aria-hidden": "true" }, [
+            el("span", { className: "rt-pack-legend-item" }, [
+              el("span", { className: "rt-pack-dot is-picked" }),
+              "Picked"
+            ]),
+            el("span", { className: "rt-pack-legend-item" }, [
+              el("span", { className: "rt-pack-dot is-auto" }),
+              "Auto"
+            ])
+          ])
+        ]),
+        el("ol", { className: "rt-pack-order" }, orderItems)
+      ])
+    );
+
+    const presetPills = (catalog.presets || []).map(preset => {
+      const active = matchesPreset(state.selected, preset, catalog);
+      const pill = el("button", {
+        type: "button",
+        className: "rt-pack-preset-pill" + (active ? " is-active" : ""),
+        "aria-pressed": String(active),
+        title: preset.description,
+        text: preset.label
+      });
+      pill.addEventListener("click", () => handlers.applyPreset(preset.id));
+      return pill;
+    });
+
+    scrollChildren.push(
+      el("section", { className: "rt-pack-presets-bar", "aria-label": "Switch preset" }, [
+        el("span", { className: "rt-pack-label", text: "Presets" }),
+        el("div", { className: "rt-pack-preset-pills" }, presetPills)
+      ])
+    );
+
+    if (resolved.recommendedOptional.length > 0) {
+      const optButtons = resolved.recommendedOptional.map(optId => {
+        const optMod = modById.get(optId);
+        const btn = el("button", {
+          type: "button",
+          className: "rt-pack-opt-btn",
+          title: `Add optional pairing: ${optMod.name}`
+        }, [
+          createSvgIcon("rt-pack-opt-svg", "M8 3.25V12.75M3.25 8H12.75", 2.3),
+          el("span", { text: optMod.name })
+        ]);
+        btn.addEventListener("click", () => handlers.toggleMod(optId));
+        return btn;
+      });
+      scrollChildren.push(
+        el("section", { className: "rt-pack-section rt-pack-optional", "aria-label": "Recommended pairings" }, [
+          el("span", { className: "rt-pack-label", text: "Pairs well with" }),
+          el("div", { className: "rt-pack-opt-list" }, optButtons)
+        ])
+      );
+    }
   }
 
-  const orderSection = el("section", { className: "rt-pack-section", "aria-label": "Resolved load order" }, [
-    el("div", { className: "rt-pack-section-head" }, [
-      el("span", { className: "rt-pack-label", text: "Load order" })
+  // Collapsible Owned DLCs checker
+  const dlcStatusClass = resolved.missingDlcs.length > 0
+    ? " is-missing"
+    : state.ownedDlcs === null
+      ? ""
+      : " is-set";
+  const dlcStatusText = resolved.missingDlcs.length > 0
+    ? `${resolved.missingDlcs.length} missing`
+    : state.ownedDlcs === null
+      ? "Not set"
+      : `${state.ownedDlcs.length}/${catalog.dlcs.length} owned`;
+
+  const dlcDrawer = el("details", { className: "rt-pack-dlc-drawer" });
+  const isDlcOpen = Boolean(uiState.dlcOpen || resolved.missingDlcs.length > 0);
+  if (isDlcOpen) dlcDrawer.open = true;
+
+  const dlcSummary = el("summary", { className: "rt-pack-dlc-summary" }, [
+    el("span", { className: "rt-pack-dlc-summary-left" }, [
+      el("span", { className: "rt-pack-label", text: "Owned DLCs" })
     ]),
-    warningBanner,
-    orderContent
+    el("span", { className: "rt-pack-dlc-summary-right" }, [
+      el("span", { className: "rt-pack-dlc-status" + dlcStatusClass, text: dlcStatusText }),
+      createSvgIcon("rt-pack-dlc-chevron", "M4 6.2L8 10.2L12 6.2", 2)
+    ])
+  ]);
+  dlcSummary.addEventListener("click", () => {
+    uiState.dlcOpen = !dlcDrawer.open;
+  });
+
+  const dlcChecks = catalog.dlcs.map(dlc => {
+    const isOwned = ownedSet ? ownedSet.has(dlc.id) : false;
+    const isMissing = missingSet.has(dlc.id);
+    const isNeeded = requiredDlcSet.has(dlc.id);
+    const checkedState = ownedSet === null ? "mixed" : String(isOwned);
+
+    const boxChildren = [];
+    if (ownedSet === null) {
+      boxChildren.push(createSvgIcon("rt-pack-check-svg", "M4.2 8H11.8", 2.3));
+    } else if (isOwned) {
+      boxChildren.push(createSvgIcon("rt-pack-check-svg", "M3.2 8.4L6.5 11.6L12.8 4.6", 2.4));
+    }
+
+    const checkBtn = el("button", {
+      type: "button",
+      role: "checkbox",
+      "aria-checked": checkedState,
+      className: "rt-pack-dlc-check"
+        + (isOwned ? " is-owned" : "")
+        + (isMissing ? " is-missing" : "")
+        + (ownedSet === null ? " is-unset" : ""),
+      title: isMissing
+        ? `${dlc.fullName} (required by your pack)`
+        : isNeeded
+          ? `${dlc.fullName} (used by your pack)`
+          : dlc.fullName
+    }, [
+      el("span", { className: "rt-pack-checkbox-box", "aria-hidden": "true" }, boxChildren),
+      el("span", { className: "rt-pack-dlc-name", text: dlc.name }),
+      isNeeded
+        ? el("span", {
+          className: "rt-pack-dlc-req-dot" + (isMissing ? " is-missing" : ""),
+          title: isMissing ? "Missing requirement" : "Required by pack",
+          "aria-hidden": "true"
+        })
+        : null
+    ]);
+    checkBtn.addEventListener("click", () => handlers.toggleDlc(dlc.id));
+    return checkBtn;
+  });
+
+  const allDlcsBtn = el("button", { type: "button", className: "rt-pack-mini-btn", text: "All" });
+  allDlcsBtn.addEventListener("click", () => handlers.setDlcs(catalog.dlcs.map(d => d.id)));
+  const noneDlcsBtn = el("button", { type: "button", className: "rt-pack-mini-btn", text: "None" });
+  noneDlcsBtn.addEventListener("click", () => handlers.setDlcs([]));
+  const resetDlcsBtn = state.ownedDlcs !== null
+    ? el("button", { type: "button", className: "rt-pack-mini-btn", text: "Reset" })
+    : null;
+  if (resetDlcsBtn) resetDlcsBtn.addEventListener("click", () => handlers.setDlcs(null));
+
+  const dlcBody = el("div", { className: "rt-pack-dlc-body" }, [
+    el("div", { className: "rt-pack-dlc-grid", role: "group", "aria-label": "Owned RimWorld DLCs" }, dlcChecks),
+    el("div", { className: "rt-pack-dlc-foot" }, [
+      el("span", {
+        className: "rt-pack-dlc-hint",
+        text: ownedSet === null ? "Optional check to flag missing DLCs." : "Click to toggle owned DLCs."
+      }),
+      el("div", { className: "rt-pack-mini-actions" }, [allDlcsBtn, noneDlcsBtn, resetDlcsBtn])
+    ])
   ]);
 
-  let optionalSection = null;
-  if (resolved.recommendedOptional.length > 0) {
-    const optButtons = resolved.recommendedOptional.map(optId => {
-      const optMod = modById.get(optId);
-      const btn = el("button", {
-        type: "button",
-        className: "rt-pack-opt-btn",
-        text: `+ Add ${optMod.name}`
-      });
-      btn.addEventListener("click", () => handlers.toggleMod(optId));
-      return btn;
+  dlcDrawer.append(dlcSummary, dlcBody);
+  scrollChildren.push(dlcDrawer);
+
+  const scrollArea = el("div", { className: "rt-pack-scroll" }, scrollChildren);
+
+  // C. Pinned footer
+  let footer;
+  if (count === 0) {
+    footer = el("div", { className: "rt-pack-footer is-idle" }, [
+      el("p", {
+        className: "rt-pack-footer-idle",
+        text: `RimWorld ${catalog.gameVersion} · Dependencies auto-resolve`
+      })
+    ]);
+  } else {
+    const copyOrderBtn = el("button", {
+      type: "button",
+      className: "rt-pack-primary-btn"
+    }, [
+      createSvgIcon("rt-pack-btn-svg", "M10.5 3.5H12a1 1 0 0 1 1 1v8.5a1 1 0 0 1-1 1H4a1 1 0 0 1-1-1V4.5a1 1 0 0 1 1-1h1.5", 1.7, {
+        tag: "rect",
+        attrs: { x: 5.5, y: 2, width: 5, height: 2.6, rx: 0.7 }
+      }),
+      el("span", { text: "Copy load order" })
+    ]);
+    copyOrderBtn.addEventListener("click", handlers.copyOrder);
+
+    const copyLinkBtn = el("button", {
+      type: "button",
+      className: "rt-pack-sec-btn"
+    }, [
+      createSvgIcon("rt-pack-btn-svg", "M6.8 9.2l2.4-2.4M8.9 4.7l1.2-1.2a2.6 2.6 0 0 1 3.7 3.7l-1.2 1.2M7.1 11.3l-1.2 1.2a2.6 2.6 0 0 1-3.7-3.7l1.2-1.2", 1.7),
+      el("span", { text: "Share link" })
+    ]);
+    copyLinkBtn.addEventListener("click", handlers.copyLink);
+
+    const exportBtn = el("button", {
+      type: "button",
+      className: "rt-pack-sec-btn"
+    }, [
+      createSvgIcon("rt-pack-btn-svg", "M8 2.5v7.6M4.9 7.3L8 10.4l3.1-3.1M2.5 13h11", 1.7),
+      el("span", { text: "Export JSON" })
+    ]);
+    exportBtn.addEventListener("click", handlers.exportJson);
+
+    const zipBtn = el("button", {
+      type: "button",
+      className: "rt-pack-zip-btn",
+      disabled: !resolved.downloadable,
+      title: resolved.downloadable ? "Download assembled ZIP" : "Preview only · No releases yet"
+    }, [
+      el("span", { text: "Download ZIP" }),
+      resolved.downloadable ? null : el("span", { className: "rt-pack-soon-tag", text: "Soon" })
+    ]);
+    zipBtn.addEventListener("click", handlers.download);
+
+    const feedbackEl = el("p", {
+      className: "rt-pack-feedback" + (feedbackState.isError ? " is-error" : ""),
+      role: "status",
+      "aria-live": "polite",
+      text: feedbackState.text
     });
-    optionalSection = el("section", { className: "rt-pack-section", "aria-label": "Optional additions" }, [
-      el("span", { className: "rt-pack-label", text: "Optional pairings" }),
-      el("div", { className: "rt-pack-pills" }, optButtons)
+
+    footer = el("div", { className: "rt-pack-footer" }, [
+      copyOrderBtn,
+      el("div", { className: "rt-pack-secondary-row" }, [copyLinkBtn, exportBtn]),
+      zipBtn,
+      feedbackState.text ? feedbackEl : null
     ]);
   }
 
-  const copyLinkBtn = el("button", {
-    type: "button",
-    className: "rt-pack-action-btn",
-    text: "Copy share link"
-  });
-  copyLinkBtn.addEventListener("click", handlers.copyLink);
-
-  const copyOrderBtn = el("button", {
-    type: "button",
-    className: "rt-pack-action-btn",
-    disabled: count === 0,
-    text: "Copy load order"
-  });
-  copyOrderBtn.addEventListener("click", handlers.copyOrder);
-
-  const exportBtn = el("button", {
-    type: "button",
-    className: "rt-pack-action-btn",
-    disabled: count === 0,
-    text: "Export JSON"
-  });
-  exportBtn.addEventListener("click", handlers.exportJson);
-
-  const downloadBtn = el("button", {
-    type: "button",
-    className: "rt-pack-download-btn",
-    disabled: !resolved.downloadable,
-    title: resolved.downloadable ? "Download assembled ZIP" : "Preview only · No releases yet",
-    text: "Download ZIP"
-  });
-  downloadBtn.addEventListener("click", handlers.download);
-
-  const feedbackEl = el("p", {
-    className: "rt-pack-feedback" + (feedbackState.isError ? " is-error" : ""),
-    role: "status",
-    "aria-live": "polite",
-    text: feedbackState.text
-  });
-
-  const footer = el("div", { className: "rt-pack-footer" }, [
-    el("div", { className: "rt-pack-actions-grid" }, [copyLinkBtn, copyOrderBtn, exportBtn]),
-    downloadBtn,
-    el("span", {
-      className: "rt-pack-download-note",
-      text: resolved.downloadable ? "Verified releases ready." : "Preview only · No releases yet"
-    }),
-    feedbackState.text ? feedbackEl : null
-  ]);
-
   const body = el("div", { className: "rt-pack-body", id: "pack-builder-body" }, [
     header,
-    previewBanner,
-    presetsSection,
-    dlcSection,
-    orderSection,
-    optionalSection,
+    scrollArea,
     footer
   ]);
 
   panel.replaceChildren(drawerToggle, body);
   panel.classList.toggle("is-empty", count === 0);
+  if (prevScroll > 0) scrollArea.scrollTop = prevScroll;
 }
 
 export async function initPackBuilder() {
@@ -622,6 +768,7 @@ export async function initPackBuilder() {
   let state = readInitialState(catalog);
   let feedbackState = { text: "", isError: false };
   let feedbackTimer = null;
+  const uiState = { dlcOpen: false };
 
   const showFeedback = (text, isError = false) => {
     feedbackState = { text, isError };
@@ -666,7 +813,7 @@ export async function initPackBuilder() {
     }
 
     if (panel) {
-      renderPanel(panel, state, resolved, catalog, shareUrl, handlers, feedbackState);
+      renderPanel(panel, state, resolved, catalog, shareUrl, handlers, feedbackState, uiState);
     }
   };
 
