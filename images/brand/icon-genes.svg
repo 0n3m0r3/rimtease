@@ -2,26 +2,107 @@
      width="256" height="256" viewBox="0 0 256 256"
      role="img" aria-labelledby="rt-title rt-description">
   <title id="rt-title">RimTease Genes emblem</title>
-  <desc id="rt-description">A stylized Biotech emerald DNA double helix inside a rounded diamond frame.</desc>
+  <desc id="rt-description">Biotech emerald DNA double helix cradling a glowing coral-pink heart.</desc>
   <defs>
-<linearGradient id="rt-genes-grad" gradientUnits="userSpaceOnUse" x1="0" x2="0" y1="22" y2="234"><stop offset="0" stop-color="#7ee0a2"/><stop offset="0.51" stop-color="#4eb877"/><stop offset="1" stop-color="#2d8252"/></linearGradient>
-<linearGradient id="rt-genes-alt" gradientUnits="userSpaceOnUse" x1="0" x2="0" y1="22" y2="234"><stop offset="0" stop-color="#c3f7d6"/><stop offset="0.55" stop-color="#7ee0a2"/><stop offset="1" stop-color="#3c9c64"/></linearGradient>
-<g id="rt-emblem-genes" stroke="#0d0f14" stroke-width="8.5" stroke-linejoin="round" stroke-linecap="round">
-  <path d="M128 22 L214 72 V184 L128 234 L42 184 V72 Z" fill="#183329"/>
-  <path d="M128 34 L202 77 V179 L128 222 L54 179 V77 Z" fill="none" stroke="url(#rt-genes-grad)" stroke-width="7"/>
-  <line x1="94" y1="74" x2="162" y2="74" stroke="#9bf0bb" stroke-width="11"/>
-  <line x1="96" y1="104" x2="160" y2="104" stroke="#4eb877" stroke-width="10"/>
-  <line x1="96" y1="152" x2="160" y2="152" stroke="#9bf0bb" stroke-width="10"/>
-  <line x1="94" y1="182" x2="162" y2="182" stroke="#4eb877" stroke-width="11"/>
-  <path d="M88 52 C88 94 168 112 168 128 C168 144 88 162 88 204" fill="none" stroke="#0d0f14" stroke-width="25"/>
-  <path d="M88 52 C88 94 168 112 168 128 C168 144 88 162 88 204" fill="none" stroke="url(#rt-genes-alt)" stroke-width="12"/>
-  <path d="M168 52 C168 94 88 112 88 128 C88 144 168 162 168 204" fill="none" stroke="#0d0f14" stroke-width="25"/>
-  <path d="M168 52 C168 94 88 112 88 128 C88 144 168 162 168 204" fill="none" stroke="url(#rt-genes-grad)" stroke-width="12"/>
-  <circle cx="88" cy="52" r="10" fill="#c3f7d6" stroke-width="6"/>
-  <circle cx="168" cy="52" r="10" fill="#7ee0a2" stroke-width="6"/>
-  <circle cx="88" cy="204" r="10" fill="#c3f7d6" stroke-width="6"/>
-  <circle cx="168" cy="204" r="10" fill="#7ee0a2" stroke-width="6"/>
-  <path d="M52 78 L128 34 L164 55" fill="none" stroke="#e4fff0" stroke-width="4" opacity=".48"/>
+<linearGradient id="rt-genes-strand" gradientUnits="userSpaceOnUse" x1="0" x2="0" y1="20" y2="236">
+  <stop offset="0" stop-color="#a2f2c0"/>
+  <stop offset="0.48" stop-color="#4cb876"/>
+  <stop offset="1" stop-color="#2b7b4e"/>
+</linearGradient>
+<radialGradient id="rt-genes-bead" cx="35%" cy="32%" r="68%">
+  <stop offset="0" stop-color="#b8ffd2"/>
+  <stop offset="0.52" stop-color="#53c27d"/>
+  <stop offset="1" stop-color="#287349"/>
+</radialGradient>
+<linearGradient id="rt-genes-heart" gradientUnits="userSpaceOnUse" x1="100" x2="156" y1="95" y2="158">
+  <stop offset="0" stop-color="#ff85a2"/>
+  <stop offset="0.48" stop-color="#e0486c"/>
+  <stop offset="1" stop-color="#a62246"/>
+</linearGradient>
+<path id="rt-genes-a" d="M84 24 C84 46 105 61 128 76 C151 91 184 100 184 128 C184 156 151 165 128 180 C105 195 84 210 84 232"/>
+<path id="rt-genes-b" d="M172 24 C172 46 151 61 128 76 C105 91 72 100 72 128 C72 156 105 165 128 180 C151 195 172 210 172 232"/>
+<path id="rt-genes-heart-shape" d="M128 158 C128 158 95 136 95 116 C95 103 105 95 115 95 C121 95 125 99 128 104 C131 99 135 95 141 95 C151 95 161 103 161 116 C161 136 128 158 128 158 Z"/>
+<clipPath id="rt-genes-heart-clip"><use xlink:href="#rt-genes-heart-shape"/></clipPath>
+<clipPath id="rt-genes-bot-cross"><circle cx="128" cy="180" r="34"/></clipPath>
+<g id="rt-emblem-genes" fill="none" stroke-linecap="round" stroke-linejoin="round">
+  <!-- 1. Rungs & round beads cleanly visible inside the helix bays -->
+  <g>
+    <line x1="88.0" y1="40" x2="146.0" y2="40" stroke="#0d0f14" stroke-width="11.5" stroke-linecap="round"/>
+    <line x1="88.0" y1="40" x2="146.0" y2="40" stroke="url(#rt-genes-strand)" stroke-width="5.2" stroke-linecap="round"/>
+    <line x1="88.0" y1="38.7" x2="146.0" y2="38.7" stroke="#d8ffe6" stroke-width="1.3" opacity=".58"/>
+    <circle cx="146.0" cy="40" r="6.8" fill="url(#rt-genes-bead)" stroke="#0d0f14" stroke-width="5"/>
+    <circle cx="144.0" cy="37.8" r="2.1" fill="#ecfff3" opacity=".9"/>
+  </g>
+  <g>
+    <line x1="125.1" y1="58" x2="152.9" y2="58" stroke="#0d0f14" stroke-width="11.5" stroke-linecap="round"/>
+    <line x1="125.1" y1="58" x2="152.9" y2="58" stroke="url(#rt-genes-strand)" stroke-width="5.2" stroke-linecap="round"/>
+    <line x1="125.1" y1="56.7" x2="152.9" y2="56.7" stroke="#d8ffe6" stroke-width="1.3" opacity=".58"/>
+    <circle cx="125.1" cy="58" r="6.8" fill="url(#rt-genes-bead)" stroke="#0d0f14" stroke-width="5"/>
+    <circle cx="123.1" cy="55.8" r="2.1" fill="#ecfff3" opacity=".9"/>
+  </g>
+  <g>
+    <line x1="77.0" y1="111" x2="160.0" y2="111" stroke="#0d0f14" stroke-width="11.5" stroke-linecap="round"/>
+    <line x1="77.0" y1="111" x2="160.0" y2="111" stroke="url(#rt-genes-strand)" stroke-width="5.2" stroke-linecap="round"/>
+    <line x1="77.0" y1="109.7" x2="160.0" y2="109.7" stroke="#d8ffe6" stroke-width="1.3" opacity=".58"/>
+    <circle cx="160.0" cy="111" r="6.6" fill="url(#rt-genes-bead)" stroke="#0d0f14" stroke-width="5"/>
+    <circle cx="158.0" cy="108.8" r="2.1" fill="#ecfff3" opacity=".9"/>
+  </g>
+  <g>
+    <line x1="72.0" y1="128" x2="184.0" y2="128" stroke="#0d0f14" stroke-width="11.5" stroke-linecap="round"/>
+    <line x1="72.0" y1="128" x2="184.0" y2="128" stroke="url(#rt-genes-strand)" stroke-width="5.2" stroke-linecap="round"/>
+    <line x1="72.0" y1="126.7" x2="184.0" y2="126.7" stroke="#d8ffe6" stroke-width="1.3" opacity=".55"/>
+  </g>
+  <g>
+    <line x1="96.0" y1="145" x2="179.0" y2="145" stroke="#0d0f14" stroke-width="11.5" stroke-linecap="round"/>
+    <line x1="96.0" y1="145" x2="179.0" y2="145" stroke="url(#rt-genes-strand)" stroke-width="5.2" stroke-linecap="round"/>
+    <line x1="96.0" y1="143.7" x2="179.0" y2="143.7" stroke="#d8ffe6" stroke-width="1.3" opacity=".58"/>
+    <circle cx="96.0" cy="145" r="6.6" fill="url(#rt-genes-bead)" stroke="#0d0f14" stroke-width="5"/>
+    <circle cx="94.0" cy="142.8" r="2.1" fill="#ecfff3" opacity=".9"/>
+  </g>
+  <g>
+    <line x1="103.1" y1="198" x2="130.9" y2="198" stroke="#0d0f14" stroke-width="11.5" stroke-linecap="round"/>
+    <line x1="103.1" y1="198" x2="130.9" y2="198" stroke="url(#rt-genes-strand)" stroke-width="5.2" stroke-linecap="round"/>
+    <line x1="103.1" y1="196.7" x2="130.9" y2="196.7" stroke="#d8ffe6" stroke-width="1.3" opacity=".58"/>
+    <circle cx="130.9" cy="198" r="6.8" fill="url(#rt-genes-bead)" stroke="#0d0f14" stroke-width="5"/>
+    <circle cx="128.9" cy="195.8" r="2.1" fill="#ecfff3" opacity=".9"/>
+  </g>
+  <g>
+    <line x1="110.0" y1="216" x2="168.0" y2="216" stroke="#0d0f14" stroke-width="11.5" stroke-linecap="round"/>
+    <line x1="110.0" y1="216" x2="168.0" y2="216" stroke="url(#rt-genes-strand)" stroke-width="5.2" stroke-linecap="round"/>
+    <line x1="110.0" y1="214.7" x2="168.0" y2="214.7" stroke="#d8ffe6" stroke-width="1.3" opacity=".58"/>
+    <circle cx="110.0" cy="216" r="6.8" fill="url(#rt-genes-bead)" stroke="#0d0f14" stroke-width="5"/>
+    <circle cx="108.0" cy="213.8" r="2.1" fill="#ecfff3" opacity=".9"/>
+  </g>
+  <!-- 2. Strand A (top-left -> mid-right -> bot-left) full pass -->
+  <use xlink:href="#rt-genes-a" stroke="#0d0f14" stroke-width="24"/>
+  <use xlink:href="#rt-genes-a" stroke="url(#rt-genes-strand)" stroke-width="13"/>
+  <!-- 3. Strand B (top-right -> mid-left -> bot-right) full pass: IN FRONT at top crossing y=76 -->
+  <use xlink:href="#rt-genes-b" stroke="#0d0f14" stroke-width="24"/>
+  <use xlink:href="#rt-genes-b" stroke="url(#rt-genes-strand)" stroke-width="13"/>
+  <!-- 4. Strand A over-pass clipped cleanly around lower crossing (y=180): zero seam, zero stray shadow bar -->
+  <g clip-path="url(#rt-genes-bot-cross)">
+    <use xlink:href="#rt-genes-a" stroke="#0d0f14" stroke-width="24"/>
+    <use xlink:href="#rt-genes-a" stroke="url(#rt-genes-strand)" stroke-width="13"/>
+  </g>
+  <!-- 5. Crisp upper-left cel specular strokes centered neatly on ribbon highlight ridges -->
+  <path d="M83 28 C83 44 93 54 104 61" stroke="#e4ffef" stroke-width="2.6" opacity=".82"/>
+  <path d="M169 28 C168 46 151 60 133 72" stroke="#e4ffef" stroke-width="2.6" opacity=".76"/>
+  <path d="M123 79 C99 94 72 104 72 128 C72 144 83 155 97 163" stroke="#d8ffe6" stroke-width="2.5" opacity=".70"/>
+  <path d="M182 128 C182 151 154 161 131 176" stroke="#d8ffe6" stroke-width="2.4" opacity=".62"/>
+  <!-- 6. Crisp dark inner shade edge along outer lower curves for dimensional cel depth -->
+  <path d="M186 128 C186 152 162 164 140 177" stroke="#194d31" stroke-width="2.2" opacity=".46"/>
+  <path d="M87 228 C87 212 102 200 120 189" stroke="#194d31" stroke-width="2.2" opacity=".42"/>
+  <!-- 7. Glossy central coral-rose heart -->
+  <use xlink:href="#rt-genes-heart-shape" fill="url(#rt-genes-heart)" stroke="none"/>
+  <g clip-path="url(#rt-genes-heart-clip)" stroke="none">
+    <!-- Bottom-right cel shadow crescent -->
+    <path d="M162 104 C168 128 148 152 124 162 L166 162 L168 104 Z" fill="#821536" opacity=".44"/>
+    <path d="M153 103 C158 124 141 144 120 154 C138 149 156 134 159 112 Z" fill="#9c1c42" opacity=".35"/>
+    <!-- Two crisp specular droplets on upper-left lobe (matching genes.png) -->
+    <path d="M104 114 C104 106 110 101 117 102 C112 105 108 110 107 116 C106 118 104 117 104 114 Z" fill="#ffe6ee" opacity=".92"/>
+    <circle cx="105.5" cy="121.5" r="2.2" fill="#ffe6ee" opacity=".88"/>
+  </g>
+  <use xlink:href="#rt-genes-heart-shape" fill="none" stroke="#0d0f14" stroke-width="6.5"/>
 </g>
   </defs>
 <use xlink:href="#rt-emblem-genes"/>

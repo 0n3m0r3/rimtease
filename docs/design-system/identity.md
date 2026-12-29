@@ -37,7 +37,7 @@ Each mod in the RimTease collection owns a distinct signature hue—mirroring ho
 <div class="rt-swatch"><span class="rt-swatch-chip" style="background:linear-gradient(180deg,#f39ec4,#a64675)"></span><strong>Lingerie</strong><code>#f39ec4 → #a64675</code><span>Satin rose-pink · underwear &amp; wardrobe</span></div>
 <div class="rt-swatch"><span class="rt-swatch-chip" style="background:linear-gradient(180deg,#f2b974,#a65b28)"></span><strong>Sins &amp; Precepts</strong><code>#f2b974 → #a65b28</code><span>Ceremonial amber · precepts &amp; court</span></div>
 <div class="rt-swatch"><span class="rt-swatch-chip" style="background:linear-gradient(180deg,#7ee0a2,#2d8252)"></span><strong>Genes</strong><code>#7ee0a2 → #2d8252</code><span>Biotech emerald · genetics &amp; xenotypes</span></div>
-<div class="rt-swatch"><span class="rt-swatch-chip" style="background:linear-gradient(180deg,#88b8f5,#395fa3)"></span><strong>Red Light</strong><code>#88b8f5 → #395fa3</code><span>Velvet sapphire · lounges &amp; courtesans</span></div>
+<div class="rt-swatch"><span class="rt-swatch-chip" style="background:linear-gradient(180deg,#ff5a6e,#8c1226)"></span><strong>Red Light</strong><code>#ff5a6e → #8c1226</code><span>Neon ruby · lounges &amp; courtesans</span></div>
 <div class="rt-swatch"><span class="rt-swatch-chip" style="background:linear-gradient(180deg,#999ff2,#444594)"></span><strong>Forbidden Altars</strong><code>#999ff2 → #444594</code><span>Abyssal void-indigo · relics &amp; altars</span></div>
 <div class="rt-swatch"><span class="rt-swatch-chip" style="background:linear-gradient(180deg,#d6eb7c,#788f28)"></span><strong>Lust &amp; Chemistry</strong><code>#d6eb7c → #788f28</code><span>Alchemical lime-citrine · serums &amp; tonics</span></div>
 <div class="rt-swatch"><span class="rt-swatch-chip" style="background:linear-gradient(180deg,#e05a5a,#7a1419)"></span><strong>Lewd Warcrimes</strong><code>#e05a5a → #7a1419</code><span>Blood crimson · captives &amp; coercion</span></div>
@@ -90,28 +90,28 @@ RimTease treats the core mod as a flagship RimWorld DLC, and every expansion as 
 <figcaption><strong>Themes</strong> — Painter’s palette &amp; brush (<code>logo-themes.svg</code>)</figcaption>
 </figure>
 <figure class="rt-logo-card">
-<img src="../../images/brand/logo-positions.svg" alt="RimTease Positions expansion logo with the circular yin-yang silhouettes emblem.">
-<figcaption><strong>Positions</strong> — Circular yin-yang intertwined silhouettes (<code>logo-positions.svg</code>)</figcaption>
+<img src="../../images/brand/logo-positions.svg" alt="RimTease Positions expansion logo with the coral and ivory seated embracing silhouettes emblem.">
+<figcaption><strong>Positions</strong> — Coral &amp; ivory seated embracing silhouettes (<code>logo-positions.svg</code>)</figcaption>
 </figure>
 <figure class="rt-logo-card">
-<img src="../../images/brand/logo-bdsm.svg" alt="RimTease BDSM expansion logo with the orchid-violet linked handcuffs emblem.">
-<figcaption><strong>BDSM</strong> — Linked handcuffs (<code>logo-bdsm.svg</code>)</figcaption>
+<img src="../../images/brand/logo-bdsm.svg" alt="RimTease BDSM expansion logo with the orchid-violet leather paddle and heart cutout emblem.">
+<figcaption><strong>BDSM</strong> — Orchid-violet leather paddle with heart cutout (<code>logo-bdsm.svg</code>)</figcaption>
 </figure>
 <figure class="rt-logo-card">
-<img src="../../images/brand/logo-lingerie.svg" alt="RimTease Lingerie expansion logo with the satin rose-pink half-untied ribbon bow emblem.">
-<figcaption><strong>Lingerie</strong> — Half-untied satin ribbon bow (<code>logo-lingerie.svg</code>)</figcaption>
+<img src="../../images/brand/logo-lingerie.svg" alt="RimTease Lingerie expansion logo with the satin rose-pink laced bustier corset and garters emblem.">
+<figcaption><strong>Lingerie</strong> — Satin rose-pink laced bustier corset with garters (<code>logo-lingerie.svg</code>)</figcaption>
 </figure>
 <figure class="rt-logo-card">
 <img src="../../images/brand/logo-sins-precepts.svg" alt="RimTease Sins &amp; Precepts expansion logo with the ceremonial amber chalice and dual-ring emblem.">
 <figcaption><strong>Sins &amp; Precepts</strong> — Ceremonial chalice &amp; dual rings (<code>logo-sins-precepts.svg</code>)</figcaption>
 </figure>
 <figure class="rt-logo-card">
-<img src="../../images/brand/logo-genes.svg" alt="RimTease Genes expansion logo with the Biotech emerald DNA double-helix emblem.">
-<figcaption><strong>Genes</strong> — DNA double helix (<code>logo-genes.svg</code>)</figcaption>
+<img src="../../images/brand/logo-genes.svg" alt="RimTease Genes expansion logo with the Biotech emerald DNA double-helix and glowing coral heart emblem.">
+<figcaption><strong>Genes</strong> — DNA double helix &amp; glowing coral heart (<code>logo-genes.svg</code>)</figcaption>
 </figure>
 <figure class="rt-logo-card">
-<img src="../../images/brand/logo-red-light.svg" alt="RimTease Red Light expansion logo with the velvet sapphire high-heel stiletto emblem.">
-<figcaption><strong>Red Light</strong> — High-heel stiletto (<code>logo-red-light.svg</code>)</figcaption>
+<img src="../../images/brand/logo-red-light.svg" alt="RimTease Red Light expansion logo with the glowing neon ruby lips emblem.">
+<figcaption><strong>Red Light</strong> — Glowing neon ruby lips (<code>logo-red-light.svg</code>)</figcaption>
 </figure>
 <figure class="rt-logo-card">
 <img src="../../images/brand/logo-forbidden-altars.svg" alt="RimTease Forbidden Altars expansion logo with the void-indigo veiled monolith eye sigil emblem.">
@@ -178,12 +178,12 @@ RimTease treats the core mod as a flagship RimWorld DLC, and every expansion as 
 <figure><img src="../../images/favicon.svg" width="72" height="72" alt="Compact RimTease horned-heart favicon."><figcaption>Favicon (16px)</figcaption></figure>
 <figure><img src="../../images/brand/icon-body.svg" width="72" height="72" alt="Body anatomical X-chromosome emblem."><figcaption>Body</figcaption></figure>
 <figure><img src="../../images/brand/icon-themes.svg" width="72" height="72" alt="Themes palette emblem."><figcaption>Themes</figcaption></figure>
-<figure><img src="../../images/brand/icon-positions.svg" width="72" height="72" alt="Positions yin-yang emblem."><figcaption>Positions</figcaption></figure>
-<figure><img src="../../images/brand/icon-bdsm.svg" width="72" height="72" alt="BDSM handcuffs emblem."><figcaption>BDSM</figcaption></figure>
-<figure><img src="../../images/brand/icon-lingerie.svg" width="72" height="72" alt="Lingerie satin ribbon emblem."><figcaption>Lingerie</figcaption></figure>
+<figure><img src="../../images/brand/icon-positions.svg" width="72" height="72" alt="Positions coral and ivory embracing silhouettes emblem."><figcaption>Positions</figcaption></figure>
+<figure><img src="../../images/brand/icon-bdsm.svg" width="72" height="72" alt="BDSM leather paddle with heart cutout emblem."><figcaption>BDSM</figcaption></figure>
+<figure><img src="../../images/brand/icon-lingerie.svg" width="72" height="72" alt="Lingerie laced bustier corset emblem."><figcaption>Lingerie</figcaption></figure>
 <figure><img src="../../images/brand/icon-sins-precepts.svg" width="72" height="72" alt="Sins &amp; Precepts chalice emblem."><figcaption>Sins &amp; Precepts</figcaption></figure>
-<figure><img src="../../images/brand/icon-genes.svg" width="72" height="72" alt="Genes DNA double-helix emblem."><figcaption>Genes</figcaption></figure>
-<figure><img src="../../images/brand/icon-red-light.svg" width="72" height="72" alt="Red Light high-heel stiletto emblem."><figcaption>Red Light</figcaption></figure>
+<figure><img src="../../images/brand/icon-genes.svg" width="72" height="72" alt="Genes DNA double-helix and heart emblem."><figcaption>Genes</figcaption></figure>
+<figure><img src="../../images/brand/icon-red-light.svg" width="72" height="72" alt="Red Light glowing neon ruby lips emblem."><figcaption>Red Light</figcaption></figure>
 <figure><img src="../../images/brand/icon-forbidden-altars.svg" width="72" height="72" alt="Forbidden Altars monolith eye emblem."><figcaption>Forbidden Altars</figcaption></figure>
 <figure><img src="../../images/brand/icon-lust-chemistry.svg" width="72" height="72" alt="Lust &amp; Chemistry serum flask emblem."><figcaption>Lust &amp; Chemistry</figcaption></figure>
 <figure><img src="../../images/brand/icon-lewd-warcrimes.svg" width="72" height="72" alt="Lewd Warcrimes impaled silhouette emblem."><figcaption>Lewd Warcrimes</figcaption></figure>
@@ -204,6 +204,6 @@ RimTease treats the core mod as a flagship RimWorld DLC, and every expansion as 
 
 - **Never substitute unreadable letters**: replacing a glyph with a symbol is only allowed when the word still reads effortlessly at first glance (as in *Biotech* or *Ideology*). Never turn an `A` or `E` into an `O`-like badge inside `RIMTEASE`.
 - **Separate artwork and logos**: covers and hero banners keep artwork and logo overlays as independent layers so titles stay crisp at every screen size.
-- **Reserved motif bank for future extensions**: from the original reserve set, the **half-untied satin ribbon** now anchors **Lingerie**, the **high-heel stiletto** now anchors **Red Light**, and the **heart padlock** now anchors **Chastity Tech**. The **bitten apple** remains in reserve for future themed extensions rather than diluting the core mark.
+- **Reserved motif bank for future extensions**: from the original reserve set, the **heart padlock** now anchors **Chastity Tech**, while the **bitten apple**, **half-untied satin ribbon**, and **high-heel stiletto** remain in reserve for future themed extensions rather than diluting the core mark.
 
 [Design system overview](index.md) · [Next: Illustration direction →](illustrations.md)
