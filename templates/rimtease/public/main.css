@@ -2115,26 +2115,26 @@ body:has(.rt-catalog) #search {
   opacity: 0;
 }
 
-.rt-pack-label {
+.rt-pack-toggle-label {
   min-width: 0;
   overflow: hidden;
   text-overflow: ellipsis;
   white-space: nowrap;
 }
 
-.rt-pack-label-swap {
+.rt-pack-toggle-label-swap {
   display: inline-grid;
   align-items: center;
   justify-items: center;
 }
 
-.rt-pack-label-default,
-.rt-pack-label-hover {
+.rt-pack-toggle-label-default,
+.rt-pack-toggle-label-hover {
   grid-area: 1 / 1;
   transition: opacity 0.12s ease, visibility 0.12s ease;
 }
 
-.rt-pack-label-hover {
+.rt-pack-toggle-label-hover {
   opacity: 0;
   visibility: hidden;
 }
@@ -2180,12 +2180,12 @@ body:has(.rt-catalog) #search {
   color: #ffffff;
 }
 
-.rt-pack-toggle[data-pack-state="picked"]:hover:not(:disabled) .rt-pack-label-default {
+.rt-pack-toggle[data-pack-state="picked"]:hover:not(:disabled) .rt-pack-toggle-label-default {
   opacity: 0;
   visibility: hidden;
 }
 
-.rt-pack-toggle[data-pack-state="picked"]:hover:not(:disabled) .rt-pack-label-hover {
+.rt-pack-toggle[data-pack-state="picked"]:hover:not(:disabled) .rt-pack-toggle-label-hover {
   opacity: 1;
   visibility: visible;
 }
@@ -3774,8 +3774,8 @@ html.rt-age-locked #search-results {
   .rt-card-more,
   .rt-pack-toggle,
   .rt-pack-icon svg,
-  .rt-pack-label-default,
-  .rt-pack-label-hover,
+  .rt-pack-toggle-label-default,
+  .rt-pack-toggle-label-hover,
   #navbar .navbar-nav .nav-link,
   #toc a {
     transition: none !important;

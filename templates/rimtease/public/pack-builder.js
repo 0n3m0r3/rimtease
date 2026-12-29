@@ -188,12 +188,12 @@ function applyToggleState(button, modId, resolved) {
 
   let labelNode;
   if (info.state === "picked") {
-    labelNode = el("span", { className: "rt-pack-label rt-pack-label-swap" }, [
-      el("span", { className: "rt-pack-label-default", text: info.text }),
-      el("span", { className: "rt-pack-label-hover", "aria-hidden": "true", text: info.hoverText })
+    labelNode = el("span", { className: "rt-pack-toggle-label rt-pack-toggle-label-swap" }, [
+      el("span", { className: "rt-pack-toggle-label-default", text: info.text }),
+      el("span", { className: "rt-pack-toggle-label-hover", "aria-hidden": "true", text: info.hoverText })
     ]);
   } else {
-    labelNode = el("span", { className: "rt-pack-label", text: info.text });
+    labelNode = el("span", { className: "rt-pack-toggle-label", text: info.text });
   }
 
   button.replaceChildren(iconWrap, labelNode);
