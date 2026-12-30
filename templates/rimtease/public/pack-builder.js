@@ -275,12 +275,13 @@ function setupModPageControls(modPage, onToggle) {
   const modId = modPage.dataset.mod;
   const heading = modPage.querySelector(".rt-mod-heading");
   const downloadBtn = heading?.querySelector(".rt-download-button");
-  if (!heading || !downloadBtn) return null;
+  if (!heading) return null;
 
   let ctaRow = heading.querySelector(".rt-mod-cta-row");
   if (!ctaRow) {
     ctaRow = el("div", { className: "rt-mod-cta-row" });
-    downloadBtn.replaceWith(ctaRow);
+    if (downloadBtn) downloadBtn.replaceWith(ctaRow);
+    else heading.append(ctaRow);
   }
   const toggleBtn = el("button", {
     type: "button",
@@ -289,11 +290,13 @@ function setupModPageControls(modPage, onToggle) {
     text: "Add to pack"
   });
   toggleBtn.addEventListener("click", () => onToggle(modId));
-  ctaRow.append(toggleBtn, downloadBtn);
+  ctaRow.append(toggleBtn);
+  if (downloadBtn) ctaRow.append(downloadBtn);
 
   const existingBack = modPage.querySelector("[data-catalog-back]");
+  const hideMastheadSummary = heading.hasAttribute("data-no-pack-summary");
   let summaryLink = null;
-  if (existingBack) {
+  if (existingBack && !hideMastheadSummary) {
     summaryLink = el("a", {
       className: "rt-pack-summary-link",
       href: existingBack.href,
@@ -833,7 +836,7 @@ export async function initPackBuilder() {
       const count = resolved.loadOrder.length;
       const summaryText = count > 0
         ? `Your pack · ${count} ${count === 1 ? "mod" : "mods"} →`
-        : "Your pack is empty · Open builder →";
+        : "Open Pack Builder →";
       for (const link of modUi.summaryLinks) {
         link.textContent = summaryText;
       }

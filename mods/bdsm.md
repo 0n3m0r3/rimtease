@@ -47,7 +47,7 @@ _disableBreadcrumb: true
 <span class="rt-cover-badges" aria-hidden="true"><span class="rt-cover-version">1.7</span></span>
 <span class="rt-cover-dlc" aria-hidden="true"><img class="rt-cover-dlc-logo" src="../images/brand/logo-bdsm.svg" width="1028" height="256" alt=""></span>
 </div>
-<div class="rt-mod-heading"><span class="rt-kicker">RimTease collection · Activities &amp; equipment</span><h1>BDSM</h1><p class="rt-mod-tagline">Leather, rope, keys and quiet trust.</p><p>Turn power exchange into a living colony system: carve out a private Dungeon, forge padlocks and Keyholder keys, balance Denial and Aftercare, and run four secular ceremonies from tribal camp to industrial infirmary.</p><div class="rt-page-badges"><span>RimWorld 1.7</span><span>18+</span><span>No DLC required</span><span>Ideology &amp; Biotech ready</span></div><a class="rt-download-button" href="#load-order"><span>Load order &amp; install</span><svg width="15" height="15" aria-hidden="true"><use href="#i-arrow-down"/></svg></a></div>
+<div class="rt-mod-heading" data-no-pack-summary><span class="rt-kicker">RimTease collection · Activities &amp; equipment</span><h1>BDSM</h1><p class="rt-mod-tagline">Leather, rope, keys and quiet trust.</p><p>Turn power exchange into a living colony system: carve out a private Dungeon, forge padlocks and Keyholder keys, balance Denial and Aftercare, and run four secular ceremonies from tribal camp to industrial infirmary.</p><div class="rt-page-badges"><span class="rt-version-tag" title="RimWorld 1.7">1.7</span><span>18+</span><span>No DLC required</span><span>Ideology &amp; Biotech ready</span></div></div>
 </header>
 <div class="rt-mod-layout">
 <div class="rt-ve-flow">
@@ -1093,10 +1093,10 @@ _disableBreadcrumb: true
 </div>
 </section>
 </div>
-<aside class="rt-requirements rt-mod-sidebar rt-mod-rail" aria-label="BDSM quick panel">
+<aside class="rt-requirements rt-mod-sidebar rt-mod-rail" aria-label="BDSM mod details">
 <div class="rt-sidebar-head">
-<span>Quick panel</span>
-<span class="rt-sidebar-status">RimWorld 1.7</span>
+<span>Mod details</span>
+<span class="rt-version-tag" title="RimWorld 1.7">1.7</span>
 </div>
 <div class="rt-sidebar-body">
 <div class="rt-sidebar-block">
@@ -1107,7 +1107,7 @@ _disableBreadcrumb: true
 <div class="rt-sidebar-block">
 <h3>Technical specs</h3>
 <div class="rt-spec-grid">
-<div class="rt-spec-row"><span class="rt-spec-k">Version</span><span class="rt-spec-v">RimWorld 1.7</span></div>
+<div class="rt-spec-row"><span class="rt-spec-k">Version</span><span class="rt-spec-v"><span class="rt-version-tag" title="RimWorld 1.7">1.7</span></span></div>
 <div class="rt-spec-row"><span class="rt-spec-k">Required DLC</span><span class="rt-spec-v">None<small>Ideology &amp; Biotech bonus layers</small></span></div>
 <div class="rt-spec-row"><span class="rt-spec-k">Mid-save</span><span class="rt-spec-pills"><span class="rt-spec-pill is-good">Add safe ✓</span><span class="rt-spec-pill is-warn">No removal ✕</span></span></div>
 <div class="rt-spec-row"><span class="rt-spec-k">Scope</span><span class="rt-spec-v">3 traits · 11 structures · 6 gear sets<small>20 poses · 4 rituals · 2 techs</small></span></div>
@@ -1116,7 +1116,8 @@ _disableBreadcrumb: true
 </div>
 </div>
 <div class="rt-sidebar-block">
-<h3>On this page</h3>
+<details class="rt-rail-details">
+<summary class="rt-rail-summary"><span>On this page</span><span class="rt-rail-summary-meta">8 sections</span><svg class="rt-rail-chev" viewBox="0 0 24 24" aria-hidden="true"><use href="#i-chevron"/></svg></summary>
 <nav class="rt-rail-toc" data-rt-scrollspy aria-label="On this page">
 <a href="#details">Overview</a>
 <a href="#traits">Traits, Moods &amp; Locks</a>
@@ -1127,9 +1128,12 @@ _disableBreadcrumb: true
 <a href="#progression">Research &amp; Progression</a>
 <a href="#faq">Compatibility &amp; FAQ</a>
 </nav>
+</details>
 </div>
 <div class="rt-sidebar-block" id="load-order">
-<h3>Load order (1 → 6)</h3>
+<details class="rt-rail-details">
+<summary class="rt-rail-summary"><span>Load order</span><span class="rt-rail-summary-meta">6 mods</span><svg class="rt-rail-chev" viewBox="0 0 24 24" aria-hidden="true"><use href="#i-chevron"/></svg></summary>
+<div class="rt-rail-details-body">
 <ol class="rt-load-list" data-load-order-list>
 <li><span class="rt-load-name">RimWorld 1.7</span><span class="rt-load-role">Base</span></li>
 <li><span class="rt-load-name"><a href="https://0n3m0r3.github.io/rimweave-docs/">RimWeave <svg width="10" height="10" style="vertical-align:-1px" aria-hidden="true"><use href="#i-ext"/></svg></a></span><span class="rt-load-role">Framework</span></li>
@@ -1139,6 +1143,8 @@ _disableBreadcrumb: true
 <li class="is-self"><span class="rt-load-name">BDSM</span><span class="rt-load-role">This mod</span></li>
 </ol>
 <button type="button" class="rt-copy-order-btn" data-copy-load-order="RimWorld 1.7&#10;RimWeave&#10;Body&#10;RimTease&#10;Positions&#10;BDSM"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="9" y="9" width="12" height="12" rx="2"/><path d="M5 15H4a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2h9a2 2 0 0 1 2 2v1"/></svg><span data-copy-label>Copy load order</span></button>
+</div>
+</details>
 </div>
 <div class="rt-sidebar-block">
 <h3>Collection synergies</h3>

@@ -7409,8 +7409,96 @@ html.rt-age-locked #search-results {
 }
 
 /* Redesigned Sticky Right Rail (.rt-mod-rail) */
+.rt-version-tag,
+.rt-page-badges .rt-version-tag {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  padding: 2px 9px;
+  background: linear-gradient(180deg, #7c6238 0%, #654e2d 62%, #574225 88%, #47361d 100%);
+  border: 1px solid #16110a;
+  border-bottom-color: #090b0d;
+  border-radius: 2px;
+  box-shadow: inset 0 1px 0 rgba(212, 180, 120, 0.34), inset 0 -1px 0 #3a2b15, 0 1px 4px rgba(0, 0, 0, 0.45);
+  color: #f7f3ea;
+  font-size: 11.5px;
+  font-weight: 700;
+  letter-spacing: 0.03em;
+  line-height: 1.25;
+  text-shadow: 0 1px 2px rgba(0, 0, 0, 0.72);
+  white-space: nowrap;
+}
+
+.rt-sidebar-head .rt-version-tag {
+  flex: 0 0 auto;
+  padding: 2px 8px;
+  font-size: 11px;
+}
+
 .rt-mod-page .rt-mod-rail .rt-sidebar-body {
   gap: 15px;
+}
+
+.rt-mod-page .rt-rail-details {
+  margin: 0;
+}
+
+.rt-mod-page .rt-rail-summary {
+  list-style: none;
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  padding: 6px 8px;
+  margin: -6px -8px;
+  border-radius: 2px;
+  cursor: pointer;
+  user-select: none;
+  color: var(--rw-white);
+  font-size: 13px;
+  font-weight: 700;
+  transition: background 0.14s ease;
+}
+
+.rt-mod-page .rt-rail-summary::-webkit-details-marker {
+  display: none;
+}
+
+.rt-mod-page .rt-rail-summary:hover {
+  background: rgba(255, 255, 255, 0.05);
+}
+
+[data-bs-theme="light"] .rt-mod-page .rt-rail-summary:hover {
+  background: rgba(20, 28, 36, 0.05);
+}
+
+.rt-mod-page .rt-rail-summary:focus-visible {
+  outline: 2px solid var(--ve-ideo-gold);
+  outline-offset: 1px;
+}
+
+.rt-mod-page .rt-rail-summary-meta {
+  margin-left: auto;
+  font-size: 11px;
+  font-weight: 600;
+  color: var(--rw-muted);
+  white-space: nowrap;
+}
+
+.rt-mod-page .rt-rail-chev {
+  width: 15px;
+  height: 15px;
+  flex: 0 0 15px;
+  color: var(--rw-muted);
+  transition: transform 0.18s ease;
+}
+
+.rt-mod-page .rt-rail-details[open] > .rt-rail-summary .rt-rail-chev {
+  transform: rotate(180deg);
+}
+
+.rt-mod-page .rt-rail-details > .rt-rail-toc,
+.rt-mod-page .rt-rail-details-body {
+  margin-top: 10px;
 }
 
 .rt-mod-page .rt-side-pack {
