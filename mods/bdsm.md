@@ -234,7 +234,7 @@ _disableBreadcrumb: true
 </div>
 </details>
 </div>
-<h3 class="rt-ve-subhead">Relations, moods &amp; locks</h3>
+<h3 class="rt-ve-subhead" id="relations">Relations, moods &amp; locks</h3>
 <div class="ve-grid-2">
 <div class="ve-card"><div class="ve-inner">
 <div class="ve-brackets sm"><img src="../images/bdsm-icons/rel-master-sub.webp" width="256" height="256" alt="" loading="lazy"></div>
@@ -409,7 +409,7 @@ _disableBreadcrumb: true
 </div>
 </details>
 </div>
-<h3 class="rt-ve-subhead">Dedicated room role</h3>
+<h3 class="rt-ve-subhead" id="room-dungeon">Dedicated room role</h3>
 <div class="ve-card">
 <div class="ve-inner">
 <div class="ve-icon-wrap"><span class="ve-vert">RT</span><div class="ve-brackets"><img src="../images/bdsm-icons/room-dungeon.webp" width="256" height="256" alt="" loading="lazy"></div></div>
@@ -693,7 +693,7 @@ _disableBreadcrumb: true
 <div class="ve-content"><h3 class="ve-title sm">Aftercare &amp; Recovery</h3><p class="ve-flavor">Tending temporary impact marks, grounding hugs and shared rest to lock in mood highs and prevent <em>Sub-drop</em>.</p></div>
 </div></div>
 </div>
-<h3 class="rt-ve-subhead">20 BDSM poses (extends <a href="positions.md" data-mod-link>Positions</a>)</h3>
+<h3 class="rt-ve-subhead" id="poses">20 BDSM poses (extends <a href="positions.md" data-mod-link>Positions</a>)</h3>
 <div class="ve-pose-section" data-ve-pose-section>
 <div class="ve-pose-toolbar">
 <div class="ve-req-banner"><span class="ve-req-banner-l"><svg class="ve-mi" aria-hidden="true"><use href="#i-puzzle"/></svg>Requires <strong>Positions</strong></span><small>Shared pose framework &amp; furniture anchors · 20 poses</small></div>
@@ -875,7 +875,7 @@ _disableBreadcrumb: true
 </div>
 </div>
 </div>
-<h3 class="rt-ve-subhead">Optional Ideology DLC suite</h3>
+<h3 class="rt-ve-subhead" id="ideology">Optional Ideology DLC suite</h3>
 <div class="ve-card is-ideo">
 <div class="ve-req-banner is-dlc"><span class="ve-req-banner-l"><svg class="ve-mi" aria-hidden="true"><use href="#i-puzzle"/></svg>Optional layer · Requires <strong>Ideology DLC</strong></span><small>Pairs with <a href="sins-precepts.md" data-mod-link>Sins &amp; Precepts</a></small></div>
 <div class="ve-ideo-head">
@@ -1031,7 +1031,7 @@ _disableBreadcrumb: true
 </div>
 </div>
 </div>
-<h3 class="rt-ve-subhead">Optional Biotech DLC genes</h3>
+<h3 class="rt-ve-subhead" id="biotech">Optional Biotech DLC genes</h3>
 <div class="ve-card">
 <div class="ve-req-banner is-dlc"><span class="ve-req-banner-l"><svg class="ve-mi" aria-hidden="true"><use href="#i-puzzle"/></svg>Optional layer · Requires <strong>Biotech DLC</strong></span><small>0% random spawn · standalone from <a href="genes.md" data-mod-link>Genes</a></small></div>
 <div class="ve-inner">
@@ -1143,12 +1143,25 @@ _disableBreadcrumb: true
 <div class="rt-spec-row"><span class="rt-spec-k">Required DLC</span><span class="rt-spec-v">None<small>Ideology &amp; Biotech bonus layers</small></span></div>
 <div class="rt-spec-row"><span class="rt-spec-k">Mid-save</span><span class="rt-spec-pills"><span class="rt-spec-pill is-good">Add safe ✓</span><span class="rt-spec-pill is-warn">No removal ✕</span></span></div>
 <div class="rt-spec-row is-stack"><span class="rt-spec-k">Scope</span><div class="rt-scope-grid">
-<a class="rt-scope-tile" href="#traits"><strong>3</strong><span>Traits</span></a>
-<a class="rt-scope-tile" href="#structures"><strong>11</strong><span>Structures</span></a>
-<a class="rt-scope-tile" href="#gear"><strong>6</strong><span>Gear sets</span></a>
-<a class="rt-scope-tile" href="#activities"><strong>20</strong><span>Poses</span></a>
-<a class="rt-scope-tile" href="#rituals"><strong>4</strong><span>Rituals</span></a>
-<a class="rt-scope-tile" href="#progression"><strong>2</strong><span>Techs</span></a>
+<a class="rt-scope-tile" href="#traits" title="Dominant, Submissive &amp; Switch (+10 existing-trait synergies)"><strong>3</strong><span>Traits</span></a>
+<a class="rt-scope-tile" href="#relations" title="Master/Submissive &amp; Keyholder relations, moods &amp; locks"><strong>2</strong><span>Relations</span></a>
+<a class="rt-scope-tile" href="#room-dungeon" title="Dedicated bed-safe Dungeon room role (+2 to +8 mood)"><strong>1</strong><span>Room role</span></a>
+<a class="rt-scope-tile" href="#structures" title="2 dual-use flagship stations + 8 Dungeon structures"><strong>10</strong><span>Buildings</span></a>
+<a class="rt-scope-tile" href="#gear" title="27+ portable gear &amp; impact items across 6 families (+ keys &amp; timers)"><strong>27+</strong><span>Gear items</span></a>
+<a class="rt-scope-tile" href="#activities" title="6 daily BDSM activity loops"><strong>6</strong><span>Activities</span></a>
+<a class="rt-scope-tile" href="#poses" title="20 BDSM poses extending Positions"><strong>20</strong><span>Poses</span></a>
+<a class="rt-scope-tile" href="#rituals" title="4 secular colony ceremonies (upgraded with Ideology)"><strong>4</strong><span>Rituals</span></a>
+<a class="rt-scope-tile" href="#progression" title="Restraints &amp; Locksmithing + Dungeon Equipment"><strong>2</strong><span>Techs</span></a>
+</div>
+<div class="rt-scope-dlc-list">
+<a class="rt-scope-dlc is-ideo" href="#ideology" title="Optional Ideology DLC layer + Dungeon Submissive slave slot">
+<span class="rt-scope-dlc-head"><span class="rt-scope-dlc-tag">Ideology · optional</span><svg class="rt-scope-dlc-arr" viewBox="0 0 24 24" aria-hidden="true"><use href="#i-chevron-right"/></svg></span>
+<span class="rt-scope-dlc-val">1 Meme · 2 Precepts · 1 Role · 2 Presets</span>
+</a>
+<a class="rt-scope-dlc is-bio" href="#biotech" title="Optional Biotech DLC instinct genes + Exam Chair fertility boosts">
+<span class="rt-scope-dlc-head"><span class="rt-scope-dlc-tag">Biotech · optional</span><svg class="rt-scope-dlc-arr" viewBox="0 0 24 24" aria-hidden="true"><use href="#i-chevron-right"/></svg></span>
+<span class="rt-scope-dlc-val">2 Genes · 6 Fertility boosts</span>
+</a>
 </div></div>
 <div class="rt-spec-row is-stack"><span class="rt-spec-k">Playstyle</span><div class="rt-card-spectrum rt-spec-spectrum" role="img" aria-label="Playstyle focus: Balanced, 3 out of 5 between Gooner and Gamer"><div class="rt-spectrum-head"><span class="rt-spectrum-pole">Gooner</span><span class="rt-spectrum-tag">Balanced</span><span class="rt-spectrum-pole">Gamer</span></div><div class="rt-spectrum-track"><span class="rt-spectrum-mid" aria-hidden="true"></span><span class="rt-spectrum-fill is-balanced" style="--fill-left:42%;--fill-w:16%" aria-hidden="true"></span><span class="rt-spectrum-pip" style="--pos:50%" aria-hidden="true"></span></div></div></div>
 <div class="rt-spec-row is-stack"><span class="rt-spec-k">Profile</span><span class="rt-spec-pills is-left"><span class="rt-spec-pill" data-metric="gameplay" data-score="4">Gameplay 4/5</span><span class="rt-spec-pill" data-metric="spice" data-score="5">Spice 5/5</span><span class="rt-spec-pill" data-metric="kink" data-score="5">Kink 5/5</span><span class="rt-spec-pill" data-metric="weight" data-score="4">Weight 4/5</span><span class="rt-spec-pill" data-metric="rp" data-score="4">RP 4/5</span></span></div>
