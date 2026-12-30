@@ -151,7 +151,7 @@ function initVeCarousels() {
     const prevBtn = root.querySelector("[data-ve-prev]");
     const nextBtn = root.querySelector("[data-ve-next]");
     const counter = root.querySelector("[data-ve-counter]");
-    const caption = root.querySelector("[data-ve-caption]");
+    const caption = root.querySelector("[data-ve-caption-out], .ve-carousel-cap [data-ve-caption]");
     if (!slides.length) return;
     let index = Math.max(0, slides.findIndex(s => !s.hidden));
 
@@ -187,6 +187,140 @@ function initVeCarousels() {
   });
 }
 
+function initVePoseFilters() {
+  document.querySelectorAll("[data-ve-pose-section]").forEach(section => {
+    const tabs = [...section.querySelectorAll("[data-ve-pose-tab]")];
+    const cards = [...section.querySelectorAll("[data-pose-cat]")];
+    if (!tabs.length || !cards.length) return;
+    tabs.forEach(tab => {
+      tab.addEventListener("click", () => {
+        const target = tab.dataset.vePoseTab;
+        tabs.forEach(other => {
+          const active = other === tab;
+          other.classList.toggle("on", active);
+          other.setAttribute("aria-pressed", active ? "true" : "false");
+        });
+        cards.forEach(card => {
+          card.hidden = target !== "all" && card.dataset.poseCat !== target;
+        });
+      });
+    });
+  });
+}
+
+function initModScrollspy() {
+  document.querySelectorAll("[data-rt-scrollspy]").forEach(nav => {
+    const links = [...nav.querySelectorAll("a[href^='#']")];
+    const items = links
+      .map(link => {
+        const id = decodeURIComponent(link.getAttribute("href").slice(1));
+        const target = document.getElementById(id);
+        return target ? { link, target } : null;
+      })
+      .filter(Boolean);
+    if (!items.length) return;
+
+    const setActive = activeLink => {
+      items.forEach(({ link }) => {
+        const isCurrent = link === activeLink;
+        link.classList.toggle("is-active", isCurrent);
+        if (isCurrent) link.setAttribute("aria-current", "location");
+        else link.removeAttribute("aria-current");
+      });
+    };
+
+    const visible = new Set();
+    const pickActive = () => {
+      if (visible.size > 0) {
+        const firstVisible = items.find(({ target }) => visible.has(target));
+        if (firstVisible) {
+          setActive(firstVisible.link);
+          return;
+        }
+      }
+      const threshold = window.innerHeight * 0.28;
+      let current = items[0];
+      for (const item of items) {
+        if (item.target.getBoundingClientRect().top <= threshold) current = item;
+        else break;
+      }
+      setActive(current.link);
+    };
+
+    if ("IntersectionObserver" in window) {
+      const observer = new IntersectionObserver(entries => {
+        for (const entry of entries) {
+          if (entry.isIntersecting) visible.add(entry.target);
+          else visible.delete(entry.target);
+        }
+        pickActive();
+      }, { rootMargin: "-15% 0px -70% 0px", threshold: 0 });
+      items.forEach(({ target }) => observer.observe(target));
+    }
+
+    let rafId = 0;
+    window.addEventListener("scroll", () => {
+      if (rafId) return;
+      rafId = window.requestAnimationFrame(() => {
+        rafId = 0;
+        pickActive();
+      });
+    }, { passive: true });
+    window.addEventListener("hashchange", pickActive);
+    pickActive();
+  });
+}
+
+function initCopyLoadOrder() {
+  document.querySelectorAll("[data-copy-load-order]").forEach(btn => {
+    const labelEl = btn.querySelector("[data-copy-label]") || btn;
+    const defaultLabel = labelEl.textContent;
+    let timer = null;
+
+    btn.addEventListener("click", async () => {
+      let text = (btn.dataset.copyLoadOrder || "").replace(/\\n/g, "\n").trim();
+      if (!text) {
+        const list = btn.closest(".rt-sidebar-block")?.querySelector("[data-load-order-list]");
+        if (list) {
+          text = [...list.querySelectorAll("li")]
+            .map(li => (li.querySelector("strong, a")?.textContent || li.textContent).trim())
+            .filter(Boolean)
+            .join("\n");
+        }
+      }
+      if (!text) return;
+
+      let copied = false;
+      try {
+        await navigator.clipboard.writeText(text);
+        copied = true;
+      } catch {
+        try {
+          const ta = document.createElement("textarea");
+          ta.value = text;
+          ta.setAttribute("readonly", "");
+          ta.style.position = "fixed";
+          ta.style.opacity = "0";
+          document.body.append(ta);
+          ta.select();
+          copied = document.execCommand("copy");
+          ta.remove();
+        } catch {
+          copied = false;
+        }
+      }
+
+      if (timer) clearTimeout(timer);
+      labelEl.textContent = copied ? "Copied ✓" : "Copy failed";
+      btn.classList.toggle("is-copied", copied);
+      timer = setTimeout(() => {
+        labelEl.textContent = defaultLabel;
+        btn.classList.remove("is-copied");
+      }, 2200);
+    });
+  });
+}
+
 export default {
   defaultTheme: "dark",
   showLightbox(image) {
@@ -198,6 +332,9 @@ export default {
     initPackBuilder();
     initVePrecepts();
     initVeCarousels();
+    initVePoseFilters();
+    initModScrollspy();
+    initCopyLoadOrder();
     document.querySelector(".navbar-brand")?.insertAdjacentHTML(
       "beforeend", '<span class="rt-nav-status">In development</span>');
     document.querySelector("#logo")?.setAttribute("alt", "");

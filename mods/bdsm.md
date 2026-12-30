@@ -47,19 +47,8 @@ _disableBreadcrumb: true
 <span class="rt-cover-badges" aria-hidden="true"><span class="rt-cover-version">1.7</span></span>
 <span class="rt-cover-dlc" aria-hidden="true"><img class="rt-cover-dlc-logo" src="../images/brand/logo-bdsm.svg" width="1028" height="256" alt=""></span>
 </div>
-<div class="rt-mod-heading"><span class="rt-kicker">RimTease collection · Activities &amp; equipment</span><h1>BDSM</h1><p class="rt-mod-tagline">Leather, rope, keys and quiet trust.</p><p>Turn power exchange into a living colony system: carve out a private Dungeon, forge padlocks and Keyholder keys, balance Denial and Aftercare, and run four secular ceremonies from tribal camp to industrial infirmary.</p><div class="rt-page-badges"><span>RimWorld 1.7</span><span>18+</span><span>No DLC required</span><span>Ideology &amp; Biotech ready</span></div><a class="rt-download-button" href="#installation"><span>Load order &amp; install</span><svg width="15" height="15" aria-hidden="true"><use href="#i-arrow-down"/></svg></a></div>
+<div class="rt-mod-heading"><span class="rt-kicker">RimTease collection · Activities &amp; equipment</span><h1>BDSM</h1><p class="rt-mod-tagline">Leather, rope, keys and quiet trust.</p><p>Turn power exchange into a living colony system: carve out a private Dungeon, forge padlocks and Keyholder keys, balance Denial and Aftercare, and run four secular ceremonies from tribal camp to industrial infirmary.</p><div class="rt-page-badges"><span>RimWorld 1.7</span><span>18+</span><span>No DLC required</span><span>Ideology &amp; Biotech ready</span></div><a class="rt-download-button" href="#load-order"><span>Load order &amp; install</span><svg width="15" height="15" aria-hidden="true"><use href="#i-arrow-down"/></svg></a></div>
 </header>
-<nav class="rt-mod-subnav" aria-label="Page sections">
-<span class="rt-subnav-label">Sections</span>
-<a class="rt-subnav-link" href="#details">Overview</a>
-<a class="rt-subnav-link" href="#traits">Traits &amp; Locks</a>
-<a class="rt-subnav-link" href="#structures">Structures &amp; Dungeon</a>
-<a class="rt-subnav-link" href="#gear">Gear</a>
-<a class="rt-subnav-link" href="#activities">Activities &amp; Poses</a>
-<a class="rt-subnav-link" href="#rituals">Rituals &amp; Ideology</a>
-<a class="rt-subnav-link" href="#progression">Tech Tree</a>
-<a class="rt-subnav-link" href="#faq">Compat &amp; FAQ</a>
-</nav>
 <div class="rt-mod-layout">
 <div class="rt-ve-flow">
 <section class="rt-ve-section" id="details" aria-labelledby="details-title">
@@ -93,7 +82,7 @@ _disableBreadcrumb: true
 <button type="button" class="ve-carousel-nav is-next" data-ve-next aria-label="Next screenshot"><svg aria-hidden="true"><use href="#i-chevron-right"/></svg></button>
 </div>
 <div class="ve-carousel-meta">
-<span class="ve-carousel-cap"><svg aria-hidden="true"><use href="#i-image"/></svg><span data-ve-caption>A dedicated Dungeon room with restraint stations, impact gear and a spare-key cabinet</span></span>
+<span class="ve-carousel-cap"><svg aria-hidden="true"><use href="#i-image"/></svg><span data-ve-caption-out>A dedicated Dungeon room with restraint stations, impact gear and a spare-key cabinet</span></span>
 <span class="ve-carousel-counter" data-ve-counter>1 / 4</span>
 </div>
 </div>
@@ -683,72 +672,98 @@ _disableBreadcrumb: true
 </div></div>
 </div>
 <h3 class="rt-ve-subhead">20 BDSM poses (extends <a href="positions.md" data-mod-link>Positions</a>)</h3>
-<div class="ve-grid-2">
-<div class="ve-card">
-<div class="ve-req-banner"><span class="ve-req-banner-l"><svg class="ve-mi" aria-hidden="true"><use href="#i-puzzle"/></svg>Requires <strong>Positions</strong></span></div>
-<div class="ve-inner">
-<div class="ve-brackets sm"><img src="../images/bdsm-icons/pose-aerial-shibari.webp" width="256" height="256" alt="" loading="lazy"></div>
-<div class="ve-content">
-<h3 class="ve-title sm">Aerial Shibari</h3>
-<p class="ve-flavor">Suspended hemp rigging practiced as both recreation and colony artistry.</p>
-<div class="ve-fields">
-<div class="ve-field"><svg class="ve-mi" aria-hidden="true"><use href="#i-people"/></svg><div><span class="ve-field-k">Format</span><span class="ve-field-v">2P · Art / Dexterity</span></div></div>
-<div class="ve-field"><svg class="ve-mi" aria-hidden="true"><use href="#i-grid"/></svg><div><span class="ve-field-k">Anchor</span><span class="ve-field-v">Suspension Frame</span></div></div>
+<div class="ve-pose-section" data-ve-pose-section>
+<div class="ve-pose-toolbar">
+<div class="ve-req-banner"><span class="ve-req-banner-l"><svg class="ve-mi" aria-hidden="true"><use href="#i-puzzle"/></svg>Requires <strong>Positions</strong></span><small>Shared pose framework &amp; furniture anchors · 20 poses</small></div>
+<div class="ve-lvl-tabs" role="group" aria-label="Filter poses by category">
+<button type="button" class="ve-lvl-btn on" data-ve-pose-tab="all" aria-pressed="true">All (20)</button>
+<button type="button" class="ve-lvl-btn" data-ve-pose-tab="floor" aria-pressed="false">Floor &amp; Early (5)</button>
+<button type="button" class="ve-lvl-btn" data-ve-pose-tab="stations" aria-pressed="false">Restraint Stations (8)</button>
+<button type="button" class="ve-lvl-btn" data-ve-pose-tab="suspension" aria-pressed="false">Suspension &amp; Sensory (3)</button>
+<button type="button" class="ve-lvl-btn" data-ve-pose-tab="service" aria-pressed="false">Service &amp; Dominance (4)</button>
 </div>
 </div>
+<div class="ve-pose-grid">
+<div class="ve-pose-card" data-pose-cat="floor">
+<div class="ve-brackets sm"><img src="../images/bdsm-icons/pose-otk-spanking.webp" width="256" height="256" alt="" loading="lazy"></div>
+<div class="ve-pose-card-body"><h4>Over-the-Knee Spanking</h4><p>Classic day-one disciplinary scene across a chair, bed edge or floor.</p><div class="ve-pose-chips"><span class="ve-pose-chip"><svg aria-hidden="true"><use href="#i-people"/></svg>2P · Day 1</span><span class="ve-pose-chip"><svg aria-hidden="true"><use href="#i-grid"/></svg>Chair / Bed / Floor</span></div></div>
 </div>
+<div class="ve-pose-card" data-pose-cat="floor">
+<div class="ve-brackets sm"><img src="../images/bdsm-icons/pose-ground-shibari.webp" width="256" height="256" alt="" loading="lazy"></div>
+<div class="ve-pose-card-body"><h4>Ground Shibari</h4><p>Seated or kneeling hemp rope restraint with zero furniture required.</p><div class="ve-pose-chips"><span class="ve-pose-chip"><svg aria-hidden="true"><use href="#i-people"/></svg>2P · Day 1</span><span class="ve-pose-chip"><svg aria-hidden="true"><use href="#i-grid"/></svg>Floor / Bed</span></div></div>
 </div>
-<div class="ve-card">
-<div class="ve-req-banner"><span class="ve-req-banner-l"><svg class="ve-mi" aria-hidden="true"><use href="#i-puzzle"/></svg>Requires <strong>Positions</strong></span></div>
-<div class="ve-inner">
+<div class="ve-pose-card" data-pose-cat="floor">
+<div class="ve-brackets sm"><img src="../images/bdsm-icons/pose-wrists-overhead.webp" width="256" height="256" alt="" loading="lazy"></div>
+<div class="ve-pose-card-body"><h4>Wrists Tied Overhead</h4><p>Upright or headboard-bound arms opening the torso for teasing and play.</p><div class="ve-pose-chips"><span class="ve-pose-chip"><svg aria-hidden="true"><use href="#i-people"/></svg>2P · Day 1</span><span class="ve-pose-chip"><svg aria-hidden="true"><use href="#i-grid"/></svg>Bed / Post</span></div></div>
+</div>
+<div class="ve-pose-card" data-pose-cat="floor">
+<div class="ve-brackets sm"><img src="../images/bdsm-icons/pose-wall-pin.webp" width="256" height="256" alt="" loading="lazy"></div>
+<div class="ve-pose-card-body"><h4>Pinned Against Wall</h4><p>Quick standing dominance holding a partner flat against any nearby wall.</p><div class="ve-pose-chips"><span class="ve-pose-chip"><svg aria-hidden="true"><use href="#i-people"/></svg>2P · Day 1</span><span class="ve-pose-chip"><svg aria-hidden="true"><use href="#i-grid"/></svg>Any Wall</span></div></div>
+</div>
+<div class="ve-pose-card" data-pose-cat="floor">
+<div class="ve-brackets sm"><img src="../images/bdsm-icons/pose-bed-four-point.webp" width="256" height="256" alt="" loading="lazy"></div>
+<div class="ve-pose-card-body"><h4>Four-Point Bed Restraint</h4><p>Wrists and ankles secured to bedposts in a classic spread hold.</p><div class="ve-pose-chips"><span class="ve-pose-chip"><svg aria-hidden="true"><use href="#i-people"/></svg>2P · Spread</span><span class="ve-pose-chip"><svg aria-hidden="true"><use href="#i-grid"/></svg>Bed / Bondage Bed</span></div></div>
+</div>
+<div class="ve-pose-card" data-pose-cat="stations">
+<div class="ve-brackets sm"><img src="../images/bdsm-icons/pose-bench-bent.webp" width="256" height="256" alt="" loading="lazy"></div>
+<div class="ve-pose-card-body"><h4>Bench / Table Bend-Over</h4><p>Leaned forward across a padded bench, trestle or dining table edge.</p><div class="ve-pose-chips"><span class="ve-pose-chip"><svg aria-hidden="true"><use href="#i-people"/></svg>2P · Impact</span><span class="ve-pose-chip"><svg aria-hidden="true"><use href="#i-grid"/></svg>Spanking Bench / Table</span></div></div>
+</div>
+<div class="ve-pose-card" data-pose-cat="stations">
+<div class="ve-brackets sm"><img src="../images/bdsm-icons/pose-tying-post.webp" width="256" height="256" alt="" loading="lazy"></div>
+<div class="ve-pose-card-body"><h4>Standing Tying Post</h4><p>Bound upright around a single wooden column with arms secured.</p><div class="ve-pose-chips"><span class="ve-pose-chip"><svg aria-hidden="true"><use href="#i-people"/></svg>2P · Restraint</span><span class="ve-pose-chip"><svg aria-hidden="true"><use href="#i-grid"/></svg>Tying Post</span></div></div>
+</div>
+<div class="ve-pose-card" data-pose-cat="stations">
+<div class="ve-brackets sm"><img src="../images/bdsm-icons/pose-cross-front.webp" width="256" height="256" alt="" loading="lazy"></div>
+<div class="ve-pose-card-body"><h4>St. Andrew’s Cross (Front)</h4><p>Front-facing X-frame tie built for sensory play, teasing and close control.</p><div class="ve-pose-chips"><span class="ve-pose-chip"><svg aria-hidden="true"><use href="#i-people"/></svg>2P · Spread</span><span class="ve-pose-chip"><svg aria-hidden="true"><use href="#i-grid"/></svg>St. Andrew’s Cross</span></div></div>
+</div>
+<div class="ve-pose-card" data-pose-cat="stations">
+<div class="ve-brackets sm"><img src="../images/bdsm-icons/pose-cross-rear.webp" width="256" height="256" alt="" loading="lazy"></div>
+<div class="ve-pose-card-body"><h4>St. Andrew’s Cross (Rear)</h4><p>Rear-facing X-frame tie tailored for impact scenes and firm discipline.</p><div class="ve-pose-chips"><span class="ve-pose-chip"><svg aria-hidden="true"><use href="#i-people"/></svg>2P · Impact / Rear</span><span class="ve-pose-chip"><svg aria-hidden="true"><use href="#i-grid"/></svg>St. Andrew’s Cross</span></div></div>
+</div>
+<div class="ve-pose-card" data-pose-cat="stations">
+<div class="ve-brackets sm"><img src="../images/bdsm-icons/pose-pillory-duo.webp" width="256" height="256" alt="" loading="lazy"></div>
+<div class="ve-pose-card-body"><h4>Pillory / Stocks (2P)</h4><p>Neck and wrists locked through oak stocks for front or rear play.</p><div class="ve-pose-chips"><span class="ve-pose-chip"><svg aria-hidden="true"><use href="#i-people"/></svg>2P · Front &amp; Rear</span><span class="ve-pose-chip"><svg aria-hidden="true"><use href="#i-grid"/></svg>Pillory (2×1)</span></div></div>
+</div>
+<div class="ve-pose-card" data-pose-cat="stations">
 <div class="ve-brackets sm"><img src="../images/bdsm-icons/pose-pillory-group.webp" width="256" height="256" alt="" loading="lazy"></div>
-<div class="ve-content">
-<h3 class="ve-title sm">3P Pillory Spitroast</h3>
-<p class="ve-flavor">Three-colonist choreography anchored directly to locked wooden stocks.</p>
-<div class="ve-fields">
-<div class="ve-field"><svg class="ve-mi" aria-hidden="true"><use href="#i-people"/></svg><div><span class="ve-field-k">Format</span><span class="ve-field-v">3P · Group</span></div></div>
-<div class="ve-field"><svg class="ve-mi" aria-hidden="true"><use href="#i-grid"/></svg><div><span class="ve-field-k">Anchor</span><span class="ve-field-v">Pillory (2×1)</span></div></div>
+<div class="ve-pose-card-body"><h4>3P Pillory Spitroast</h4><p>Three-colonist choreography anchored directly to locked wooden stocks.</p><div class="ve-pose-chips"><span class="ve-pose-chip"><svg aria-hidden="true"><use href="#i-people"/></svg>3P · Group</span><span class="ve-pose-chip"><svg aria-hidden="true"><use href="#i-grid"/></svg>Pillory (2×1)</span></div></div>
 </div>
+<div class="ve-pose-card" data-pose-cat="stations">
+<div class="ve-brackets sm"><img src="../images/bdsm-icons/pose-cage-submission.webp" width="256" height="256" alt="" loading="lazy"></div>
+<div class="ve-pose-card-body"><h4>Submission Cage Play</h4><p>Kneeling confinement inside iron bars with locked door inspection.</p><div class="ve-pose-chips"><span class="ve-pose-chip"><svg aria-hidden="true"><use href="#i-people"/></svg>2P · Confined</span><span class="ve-pose-chip"><svg aria-hidden="true"><use href="#i-grid"/></svg>Submission Cage</span></div></div>
 </div>
+<div class="ve-pose-card" data-pose-cat="stations">
+<div class="ve-brackets sm"><img src="../images/bdsm-icons/pose-exam-chair.webp" width="256" height="256" alt="" loading="lazy"></div>
+<div class="ve-pose-card-body"><h4>Exam Chair Stirrups</h4><p>Reclined stirrup positioning suited to Dungeon checks and clinical scenes.</p><div class="ve-pose-chips"><span class="ve-pose-chip"><svg aria-hidden="true"><use href="#i-people"/></svg>2P · Exposed</span><span class="ve-pose-chip"><svg aria-hidden="true"><use href="#i-grid"/></svg>Exam Chair</span></div></div>
 </div>
+<div class="ve-pose-card" data-pose-cat="suspension">
+<div class="ve-brackets sm"><img src="../images/bdsm-icons/pose-aerial-shibari.webp" width="256" height="256" alt="" loading="lazy"></div>
+<div class="ve-pose-card-body"><h4>Aerial Shibari Suspension</h4><p>Suspended two-point Kinbaku rigging training Art and Dexterity.</p><div class="ve-pose-chips"><span class="ve-pose-chip"><svg aria-hidden="true"><use href="#i-people"/></svg>2P · Art / Dexterity</span><span class="ve-pose-chip"><svg aria-hidden="true"><use href="#i-grid"/></svg>Suspension Frame</span></div></div>
 </div>
-<div class="ve-pose-group">
-<h4><svg class="ve-mi" aria-hidden="true"><use href="#i-flame"/></svg>Floor &amp; early colony (5)</h4>
-<ul class="ve-pose-list">
-<li><strong>Over-the-knee spanking</strong> (chair, bed or floor, day 1)</li>
-<li><strong>Ground Shibari</strong> (no furniture required)</li>
-<li><strong>Wrists tied overhead</strong></li>
-<li><strong>Pinned against wall</strong></li>
-<li><strong>Four-point bed restraint</strong></li>
-</ul>
+<div class="ve-pose-card" data-pose-cat="suspension">
+<div class="ve-brackets sm"><img src="../images/bdsm-icons/pose-sensory-play.webp" width="256" height="256" alt="" loading="lazy"></div>
+<div class="ve-pose-card-body"><h4>Pure Sensory Play</h4><p>Blindfold, gag, warm wax, ice or feather teasing without heavy impact.</p><div class="ve-pose-chips"><span class="ve-pose-chip"><svg aria-hidden="true"><use href="#i-people"/></svg>2P · Blindfold / Wax</span><span class="ve-pose-chip"><svg aria-hidden="true"><use href="#i-grid"/></svg>Bed / Bench</span></div></div>
 </div>
-<div class="ve-pose-group">
-<h4><svg class="ve-mi" aria-hidden="true"><use href="#i-grid"/></svg>Restraint stations (8)</h4>
-<ul class="ve-pose-list">
-<li><strong>Bent over bench / table / bed edge</strong></li>
-<li><strong>Standing Tying Post</strong></li>
-<li><strong>St. Andrew’s Cross</strong> (front &amp; rear)</li>
-<li><strong>Pillory / Stocks</strong> (front &amp; rear + 3P Spitroast)</li>
-<li><strong>Inside Submission Cage</strong></li>
-<li><strong>Exam / gynecological chair</strong></li>
-</ul>
+<div class="ve-pose-card" data-pose-cat="suspension">
+<div class="ve-brackets sm"><img src="../images/bdsm-icons/pose-breath-control.webp" width="256" height="256" alt="" loading="lazy"></div>
+<div class="ve-pose-card-body"><h4>Breath-Control Hold</h4><p>High-intensity consensual edge play gated strictly by active Safeword.</p><div class="ve-pose-chips"><span class="ve-pose-chip"><svg aria-hidden="true"><use href="#i-people"/></svg>2P · Hard + Safeword</span><span class="ve-pose-chip"><svg aria-hidden="true"><use href="#i-grid"/></svg>Bed / Floor</span></div></div>
 </div>
-<div class="ve-pose-group">
-<h4><svg class="ve-mi" aria-hidden="true"><use href="#i-star"/></svg>Suspension &amp; sensory (3)</h4>
-<ul class="ve-pose-list">
-<li><strong>Aerial Shibari suspension</strong> (gantry frame)</li>
-<li><strong>Pure sensory scene</strong> (blindfold, gag, wax, ice or feather)</li>
-<li><strong>Soft breath-control modifier</strong> (hard intensity + Safeword)</li>
-</ul>
+<div class="ve-pose-card" data-pose-cat="service">
+<div class="ve-brackets sm"><img src="../images/bdsm-icons/pose-leash-kneel.webp" width="256" height="256" alt="" loading="lazy"></div>
+<div class="ve-pose-card-body"><h4>Kneeling on Leash</h4><p>Collared kneeling wait, oral devotion and taut-leash guidance.</p><div class="ve-pose-chips"><span class="ve-pose-chip"><svg aria-hidden="true"><use href="#i-people"/></svg>2P · Oral &amp; Service</span><span class="ve-pose-chip"><svg aria-hidden="true"><use href="#i-grid"/></svg>Collar + Leash</span></div></div>
 </div>
-<div class="ve-pose-group">
-<h4><svg class="ve-mi" aria-hidden="true"><use href="#i-crown"/></svg>Service &amp; dominance (4)</h4>
-<ul class="ve-pose-list">
-<li><strong>Kneeling on leash</strong> (oral &amp; service)</li>
-<li><strong>Foot &amp; boot worship</strong></li>
-<li><strong>Dominant facesitting / human furniture</strong></li>
-<li><strong>Strap-on / Pegging variants</strong></li>
-</ul>
+<div class="ve-pose-card" data-pose-cat="service">
+<div class="ve-brackets sm"><img src="../images/bdsm-icons/pose-foot-worship.webp" width="256" height="256" alt="" loading="lazy"></div>
+<div class="ve-pose-card-body"><h4>Foot &amp; Boot Worship</h4><p>Kneeling service focused on polished heels, boots and humble devotion.</p><div class="ve-pose-chips"><span class="ve-pose-chip"><svg aria-hidden="true"><use href="#i-people"/></svg>2P · Devotion</span><span class="ve-pose-chip"><svg aria-hidden="true"><use href="#i-grid"/></svg>Chair / Floor</span></div></div>
+</div>
+<div class="ve-pose-card" data-pose-cat="service">
+<div class="ve-brackets sm"><img src="../images/bdsm-icons/pose-facesitting.webp" width="256" height="256" alt="" loading="lazy"></div>
+<div class="ve-pose-card-body"><h4>Facesitting / Human Furniture</h4><p>Claimed seat dominance blending oral service and posture control.</p><div class="ve-pose-chips"><span class="ve-pose-chip"><svg aria-hidden="true"><use href="#i-people"/></svg>2P · Domination</span><span class="ve-pose-chip"><svg aria-hidden="true"><use href="#i-grid"/></svg>Floor / Bed</span></div></div>
+</div>
+<div class="ve-pose-card" data-pose-cat="service">
+<div class="ve-brackets sm"><img src="../images/bdsm-icons/pose-pegging.webp" width="256" height="256" alt="" loading="lazy"></div>
+<div class="ve-pose-card-body"><h4>Strap-On / Pegging</h4><p>Role-reversal pairing giving any Dominant or Switch full command.</p><div class="ve-pose-chips"><span class="ve-pose-chip"><svg aria-hidden="true"><use href="#i-people"/></svg>2P · Role Reversal</span><span class="ve-pose-chip"><svg aria-hidden="true"><use href="#i-grid"/></svg>Bed / Bench</span></div></div>
+</div>
 </div>
 </div>
 </section>
@@ -1078,36 +1093,63 @@ _disableBreadcrumb: true
 </div>
 </section>
 </div>
-<aside class="rt-requirements rt-mod-sidebar" aria-labelledby="requirements-title">
+<aside class="rt-requirements rt-mod-sidebar rt-mod-rail" aria-label="BDSM quick panel">
 <div class="rt-sidebar-head">
-<span>At a glance</span>
+<span>Quick panel</span>
 <span class="rt-sidebar-status">RimWorld 1.7</span>
 </div>
 <div class="rt-sidebar-body">
-<section class="rt-mod-profile" aria-labelledby="profile-title"><span class="rt-kicker">Mod profile</span><h2 id="profile-title">Playstyle balance</h2><p class="rt-profile-note">Restraint, lock and station mechanics paired with bold kink play.</p><div class="rt-meter-list"><div class="rt-meter-row" data-metric="gameplay" data-score="4"><div class="rt-meter-head"><span class="rt-meter-name">Gameplay</span><span class="rt-meter-val">4/5 · Rich</span></div><div class="rt-meter-bar" role="img" aria-label="Gameplay: 4 out of 5, Rich"><div class="rt-meter-fill is-gameplay" style="--val:80%"></div><span class="rt-meter-ticks" aria-hidden="true"></span></div></div><div class="rt-meter-row" data-metric="spice" data-score="5"><div class="rt-meter-head"><span class="rt-meter-name">Visuals &amp; spice</span><span class="rt-meter-val">5/5 · Focus</span></div><div class="rt-meter-bar" role="img" aria-label="Visuals and spice: 5 out of 5, Focus"><div class="rt-meter-fill is-spice" style="--val:100%"></div><span class="rt-meter-ticks" aria-hidden="true"></span></div></div><div class="rt-meter-row" data-metric="kink" data-score="5"><div class="rt-meter-head"><span class="rt-meter-name">Tone / Kink</span><span class="rt-meter-val">5/5 · Kink</span></div><div class="rt-meter-bar" role="img" aria-label="Tone / Kink: 5 out of 5, Kink"><div class="rt-meter-fill is-kink" style="--val:100%"></div><span class="rt-meter-ticks" aria-hidden="true"></span></div></div><div class="rt-meter-row" data-metric="weight" data-score="4"><div class="rt-meter-head"><span class="rt-meter-name">Colony weight</span><span class="rt-meter-val">4/5 · Heavy</span></div><div class="rt-meter-bar" role="img" aria-label="Colony weight: 4 out of 5, Heavy"><div class="rt-meter-fill is-weight" style="--val:80%"></div><span class="rt-meter-ticks" aria-hidden="true"></span></div></div><div class="rt-meter-row" data-metric="rp" data-score="4"><div class="rt-meter-head"><span class="rt-meter-name">Story &amp; RP</span><span class="rt-meter-val">4/5 · Strong</span></div><div class="rt-meter-bar" role="img" aria-label="Story and RP: 4 out of 5, Strong"><div class="rt-meter-fill is-rp" style="--val:80%"></div><span class="rt-meter-ticks" aria-hidden="true"></span></div></div></div></section>
 <div class="rt-sidebar-block">
-<span class="rt-kicker">Before you play</span>
-<h2 id="requirements-title">Required mods</h2>
-<ul class="rt-requirement-list"><li><a href="positions.md" data-mod-link>Positions</a><span>Shared poses &amp; furniture anchors.</span></li></ul>
-<h3>Auto-included dependencies</h3>
-<ul class="rt-dep-chips">
-<li><a href="core.md" data-mod-link>RimTease</a></li>
-<li><a href="body.md" data-mod-link>Body</a></li>
-<li><a href="https://0n3m0r3.github.io/rimweave-docs/">RimWeave <svg width="11" height="11" style="vertical-align:-1px" aria-hidden="true"><use href="#i-ext"/></svg></a></li>
-</ul>
-<details class="rt-dependency-tree"><summary>How they fit together</summary><ul><li><a href="positions.md" data-mod-link>Positions</a><ul><li><a href="core.md" data-mod-link>RimTease</a><ul><li><a href="https://0n3m0r3.github.io/rimweave-docs/">RimWeave <svg width="11" height="11" style="vertical-align:-1px" aria-hidden="true"><use href="#i-ext"/></svg></a></li></ul></li><li><a href="body.md" data-mod-link>Body</a><ul><li><a href="https://0n3m0r3.github.io/rimweave-docs/">RimWeave <svg width="11" height="11" style="vertical-align:-1px" aria-hidden="true"><use href="#i-ext"/></svg></a></li></ul></li></ul></li></ul></details>
+<div class="rt-side-pack" data-sidebar-pack-slot>
+<a class="rt-side-pack-link" href="../index.md#the-mods" data-catalog-back>Open Pack Builder →</a>
+</div>
 </div>
 <div class="rt-sidebar-block">
-<h3>Optional pairings</h3>
-<ul class="rt-dep-chips">
-<li><a href="themes.md" data-mod-link>Themes</a></li>
-<li><a href="lingerie.md" data-mod-link>Lingerie</a></li>
-<li><a href="sins-precepts.md" data-mod-link>Sins &amp; Precepts</a></li>
-</ul>
-<p style="margin:8px 0 0;font-size:12px">Ideology &amp; Biotech DLCs unlock optional layers only — neither is required.</p>
+<h3>Technical specs</h3>
+<div class="rt-spec-grid">
+<div class="rt-spec-row"><span class="rt-spec-k">Version</span><span class="rt-spec-v">RimWorld 1.7</span></div>
+<div class="rt-spec-row"><span class="rt-spec-k">Required DLC</span><span class="rt-spec-v">None<small>Ideology &amp; Biotech bonus layers</small></span></div>
+<div class="rt-spec-row"><span class="rt-spec-k">Mid-save</span><span class="rt-spec-pills"><span class="rt-spec-pill is-good">Add safe ✓</span><span class="rt-spec-pill is-warn">No removal ✕</span></span></div>
+<div class="rt-spec-row"><span class="rt-spec-k">Scope</span><span class="rt-spec-v">3 traits · 11 structures · 6 gear sets<small>20 poses · 4 rituals · 2 techs</small></span></div>
+<div class="rt-spec-row"><span class="rt-spec-k">Rules</span><span class="rt-spec-v">18+ · Non-lethal</span></div>
+<div class="rt-spec-row"><span class="rt-spec-k">Profile</span><span class="rt-spec-pills"><span class="rt-spec-pill" data-metric="gameplay" data-score="4">Gameplay 4/5</span><span class="rt-spec-pill" data-metric="spice" data-score="5">Spice 5/5</span><span class="rt-spec-pill" data-metric="kink" data-score="5">Kink 5/5</span><span class="rt-spec-pill" data-metric="weight" data-score="4">Weight 4/5</span><span class="rt-spec-pill" data-metric="rp" data-score="4">RP 4/5</span></span></div>
+</div>
 </div>
 <div class="rt-sidebar-block">
-<details class="rt-install-panel" id="installation"><summary>Load order &amp; install</summary><ol><li>RimWorld 1.7</li><li><a href="https://0n3m0r3.github.io/rimweave-docs/">RimWeave <svg width="11" height="11" style="vertical-align:-1px" aria-hidden="true"><use href="#i-ext"/></svg></a></li><li><a href="body.md" data-mod-link>Body</a></li><li><a href="core.md" data-mod-link>RimTease</a></li><li><a href="positions.md" data-mod-link>Positions</a></li><li><a href="bdsm.md" data-mod-link>BDSM</a></li></ol></details>
+<h3>On this page</h3>
+<nav class="rt-rail-toc" data-rt-scrollspy aria-label="On this page">
+<a href="#details">Overview</a>
+<a href="#traits">Traits, Moods &amp; Locks</a>
+<a href="#structures">Structures &amp; Dungeon</a>
+<a href="#gear">Gear</a>
+<a href="#activities">Activities &amp; 20 Poses</a>
+<a href="#rituals">Rituals, Ideology &amp; Biotech</a>
+<a href="#progression">Research &amp; Progression</a>
+<a href="#faq">Compatibility &amp; FAQ</a>
+</nav>
+</div>
+<div class="rt-sidebar-block" id="load-order">
+<h3>Load order (1 → 6)</h3>
+<ol class="rt-load-list" data-load-order-list>
+<li><span class="rt-load-name">RimWorld 1.7</span><span class="rt-load-role">Base</span></li>
+<li><span class="rt-load-name"><a href="https://0n3m0r3.github.io/rimweave-docs/">RimWeave <svg width="10" height="10" style="vertical-align:-1px" aria-hidden="true"><use href="#i-ext"/></svg></a></span><span class="rt-load-role">Framework</span></li>
+<li><span class="rt-load-name"><a href="body.md" data-mod-link>Body</a></span><span class="rt-load-role">Required</span></li>
+<li><span class="rt-load-name"><a href="core.md" data-mod-link>RimTease</a></span><span class="rt-load-role">Required</span></li>
+<li><span class="rt-load-name"><a href="positions.md" data-mod-link>Positions</a></span><span class="rt-load-role">Required</span></li>
+<li class="is-self"><span class="rt-load-name">BDSM</span><span class="rt-load-role">This mod</span></li>
+</ol>
+<button type="button" class="rt-copy-order-btn" data-copy-load-order="RimWorld 1.7&#10;RimWeave&#10;Body&#10;RimTease&#10;Positions&#10;BDSM"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="9" y="9" width="12" height="12" rx="2"/><path d="M5 15H4a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2h9a2 2 0 0 1 2 2v1"/></svg><span data-copy-label>Copy load order</span></button>
+</div>
+<div class="rt-sidebar-block">
+<h3>Collection synergies</h3>
+<ul class="rt-synergy-list">
+<li class="rt-synergy-item"><a href="positions.md" data-mod-link>Positions</a><span>Unlocks all 20 BDSM poses &amp; anchors</span></li>
+<li class="rt-synergy-item"><a href="lingerie.md" data-mod-link>Lingerie</a><span>Dungeon &amp; ceremonial outfits</span></li>
+<li class="rt-synergy-item"><a href="sins-precepts.md" data-mod-link>Sins &amp; Precepts</a><span>Complementary adult ideology precepts</span></li>
+<li class="rt-synergy-item"><a href="lust-chemistry.md" data-mod-link>Lust &amp; Chemistry</a><span>Arousal &amp; denial serum synergies</span></li>
+<li class="rt-synergy-item"><a href="red-light.md" data-mod-link>Red Light</a><span>Brothel &amp; dungeon venue pairing</span></li>
+<li class="rt-synergy-item is-dlc"><strong>Ideology &amp; Biotech DLCs</strong><span>Optional meme, precepts, role &amp; 2 instinct genes</span></li>
+</ul>
 </div>
 </div>
 </aside>

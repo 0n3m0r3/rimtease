@@ -301,7 +301,31 @@ function setupModPageControls(modPage, onToggle) {
     });
     heading.append(summaryLink);
   }
-  return { modId, toggleBtn, summaryLink };
+
+  let sidebarToggleBtn = null;
+  let sidebarSummaryLink = null;
+  const sidebarSlot = modPage.querySelector("[data-sidebar-pack-slot]");
+  if (sidebarSlot) {
+    sidebarToggleBtn = el("button", {
+      type: "button",
+      className: "rt-pack-toggle rt-pack-toggle-lg rt-side-pack-btn",
+      "data-pack-toggle": modId,
+      text: "Add to pack"
+    });
+    sidebarToggleBtn.addEventListener("click", () => onToggle(modId));
+    sidebarSummaryLink = el("a", {
+      className: "rt-side-pack-link",
+      href: existingBack?.href || "../index.html#the-mods",
+      "data-catalog-back": ""
+    });
+    sidebarSlot.replaceChildren(sidebarToggleBtn, sidebarSummaryLink);
+  }
+
+  return {
+    modId,
+    toggleBtns: [toggleBtn, ...(sidebarToggleBtn ? [sidebarToggleBtn] : [])],
+    summaryLinks: [summaryLink, sidebarSummaryLink].filter(Boolean)
+  };
 }
 
 function renderPanel(panel, state, resolved, catalog, shareUrl, handlers, feedbackState, uiState) {
@@ -803,12 +827,15 @@ export async function initPackBuilder() {
     }
 
     if (modUi) {
-      applyToggleState(modUi.toggleBtn, modUi.modId, resolved);
-      if (modUi.summaryLink) {
-        const count = resolved.loadOrder.length;
-        modUi.summaryLink.textContent = count > 0
-          ? `In your pack · ${count} ${count === 1 ? "mod" : "mods"} →`
-          : "Your pack is empty · Open builder →";
+      for (const btn of modUi.toggleBtns) {
+        applyToggleState(btn, modUi.modId, resolved);
+      }
+      const count = resolved.loadOrder.length;
+      const summaryText = count > 0
+        ? `Your pack · ${count} ${count === 1 ? "mod" : "mods"} →`
+        : "Your pack is empty · Open builder →";
+      for (const link of modUi.summaryLinks) {
+        link.textContent = summaryText;
       }
     }
 
