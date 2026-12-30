@@ -188,17 +188,225 @@ function initVeCarousels() {
   });
 }
 
+function initModTabs() {
+  document.querySelectorAll("[data-rt-mod-tabs]").forEach(root => {
+    const tabs = [...root.querySelectorAll("[data-rt-tab]")];
+    const panels = [...root.querySelectorAll("[data-rt-panel]")];
+    const tabbar = root.querySelector(".rt-rw-tabbar");
+    if (!tabs.length || !panels.length) return;
+
+    const validIds = new Set(panels.map(p => p.dataset.rtPanel));
+
+    const activate = (tabId, { scroll = false, focus = false } = {}) => {
+      if (!validIds.has(tabId)) return false;
+      tabs.forEach(tab => {
+        const active = tab.dataset.rtTab === tabId;
+        tab.classList.toggle("on", active);
+        tab.setAttribute("aria-selected", active ? "true" : "false");
+        tab.setAttribute("tabindex", active ? "0" : "-1");
+        if (active && focus) tab.focus();
+      });
+      panels.forEach(panel => {
+        panel.hidden = panel.dataset.rtPanel !== tabId;
+      });
+      if (scroll && tabbar) {
+        tabbar.scrollIntoView({ behavior: "smooth", block: "start" });
+      }
+      return true;
+    };
+
+    const activateForHash = (rawHash, { scroll = true } = {}) => {
+      if (!rawHash || rawHash.length < 2) return false;
+      let id;
+      try { id = decodeURIComponent(rawHash.slice(1)); } catch { return false; }
+      const target = document.getElementById(id);
+      if (!target) return false;
+      const panel = target.closest("[data-rt-panel]");
+      if (!panel || !root.contains(panel)) return false;
+      activate(panel.dataset.rtPanel, { scroll: false });
+      if (scroll) {
+        window.requestAnimationFrame(() => {
+          target.scrollIntoView({ behavior: "smooth", block: "start" });
+        });
+      }
+      return true;
+    };
+
+    tabs.forEach((tab, index) => {
+      tab.addEventListener("click", () => {
+        activate(tab.dataset.rtTab, { scroll: false });
+      });
+      tab.addEventListener("keydown", event => {
+        let nextIndex = -1;
+        if (event.key === "ArrowRight") nextIndex = (index + 1) % tabs.length;
+        else if (event.key === "ArrowLeft") nextIndex = (index - 1 + tabs.length) % tabs.length;
+        else if (event.key === "Home") nextIndex = 0;
+        else if (event.key === "End") nextIndex = tabs.length - 1;
+        if (nextIndex >= 0) {
+          event.preventDefault();
+          activate(tabs[nextIndex].dataset.rtTab, { scroll: false, focus: true });
+        }
+      });
+    });
+
+    root.closest(".rt-mod-page")?.querySelectorAll("[data-rt-jump-tab]").forEach(btn => {
+      btn.addEventListener("click", () => {
+        activate(btn.dataset.rtJumpTab, { scroll: true });
+      });
+    });
+
+    root.closest(".rt-mod-page")?.querySelectorAll('a[href^="#"]').forEach(link => {
+      link.addEventListener("click", event => {
+        const href = link.getAttribute("href");
+        if (activateForHash(href, { scroll: true })) {
+          event.preventDefault();
+          if (window.location.hash !== href) {
+            history.replaceState(null, "", href);
+          }
+        }
+      });
+    });
+
+    window.addEventListener("hashchange", () => activateForHash(window.location.hash, { scroll: true }));
+    if (window.location.hash) {
+      activateForHash(window.location.hash, { scroll: true });
+    }
+  });
+}
+
+function initRwInspectors() {
+  document.querySelectorAll("[data-rw-inspector]").forEach(root => {
+    const triggers = [...root.querySelectorAll("[data-rw-trigger]")];
+    const panes = [...root.querySelectorAll("[data-rw-pane]")];
+    if (!triggers.length || !panes.length) return;
+
+    const select = key => {
+      if (!key) return;
+      triggers.forEach(btn => {
+        const active = btn.dataset.rwTrigger === key;
+        btn.classList.toggle("is-selected", active);
+        btn.setAttribute("aria-pressed", active ? "true" : "false");
+      });
+      panes.forEach(pane => {
+        pane.hidden = pane.dataset.rwPane !== key;
+      });
+    };
+
+    const syncVisible = () => {
+      const current = triggers.find(btn => btn.classList.contains("is-selected") && !btn.hidden);
+      if (current) {
+        select(current.dataset.rwTrigger);
+        return;
+      }
+      const firstVisible = triggers.find(btn => !btn.hidden);
+      if (firstVisible) {
+        select(firstVisible.dataset.rwTrigger);
+      } else {
+        triggers.forEach(btn => {
+          btn.classList.remove("is-selected");
+          btn.setAttribute("aria-pressed", "false");
+        });
+        panes.forEach(pane => { pane.hidden = true; });
+      }
+    };
+
+    triggers.forEach(btn => {
+      btn.addEventListener("click", () => {
+        select(btn.dataset.rwTrigger);
+      });
+    });
+
+    root.addEventListener("rw:sync-selection", syncVisible);
+    syncVisible();
+  });
+}
+
+function initRwPolicyTabs() {
+  document.querySelectorAll("[data-rw-policy-group]").forEach(group => {
+    const btns = [...group.querySelectorAll("[data-rw-policy-btn]")];
+    const panels = [...group.querySelectorAll("[data-rw-policy-panel]")];
+    if (!btns.length || !panels.length) return;
+
+    const select = key => {
+      btns.forEach(btn => {
+        const active = btn.dataset.rwPolicyBtn === key;
+        btn.classList.toggle("on", active);
+        btn.setAttribute("aria-pressed", active ? "true" : "false");
+      });
+      panels.forEach(panel => {
+        panel.hidden = panel.dataset.rwPolicyPanel !== key;
+      });
+    };
+
+    btns.forEach(btn => {
+      btn.addEventListener("click", () => {
+        select(btn.dataset.rwPolicyBtn);
+      });
+    });
+
+    const initial = btns.find(btn => btn.classList.contains("on")) || btns[0];
+    if (initial) select(initial.dataset.rwPolicyBtn);
+  });
+}
+
+function initRwEraFilter() {
+  document.querySelectorAll("[data-rw-era-scope]").forEach(scope => {
+    const btns = [...scope.querySelectorAll("[data-rw-era-btn]")];
+    const items = [...scope.querySelectorAll("[data-rw-era]")];
+    const countEl = scope.querySelector("[data-rw-era-count]");
+    const defaultCount = countEl ? countEl.textContent : "";
+    if (!btns.length || !items.length) return;
+
+    const apply = era => {
+      btns.forEach(btn => {
+        const active = btn.dataset.rwEraBtn === era;
+        btn.classList.toggle("on", active);
+        btn.setAttribute("aria-pressed", active ? "true" : "false");
+      });
+      let visibleCount = 0;
+      items.forEach(item => {
+        const eras = (item.dataset.rwEra || "").split(/\s+/).filter(Boolean);
+        const show = era === "all" || eras.includes(era);
+        item.hidden = !show;
+        if (show) visibleCount += 1;
+      });
+      if (countEl) {
+        countEl.textContent = era === "all" ? defaultCount : `${visibleCount} shown`;
+      }
+      scope.querySelectorAll("[data-rw-inspector]").forEach(insp => {
+        insp.dispatchEvent(new CustomEvent("rw:sync-selection"));
+      });
+    };
+
+    btns.forEach(btn => {
+      btn.addEventListener("click", () => apply(btn.dataset.rwEraBtn));
+    });
+    const initial = btns.find(btn => btn.classList.contains("on")) || btns[0];
+    if (initial) apply(initial.dataset.rwEraBtn);
+  });
+}
+
 function initVePoseFilters() {
   document.querySelectorAll("[data-ve-pose-section]").forEach(section => {
     const tabs = [...section.querySelectorAll("[data-ve-pose-tab]")];
     const cards = [...section.querySelectorAll("[data-pose-cat]")];
     if (!tabs.length || !cards.length) return;
+    const isInspector = section.hasAttribute("data-rw-inspector") || Boolean(section.querySelector("[data-rw-inspector]"));
     const syncOddSpan = () => {
+      if (isInspector) return;
       cards.forEach(card => card.classList.remove("is-wide"));
       const visible = cards.filter(card => !card.hidden);
       if (visible.length > 1 && visible.length % 2 === 1) {
         visible[visible.length - 1].classList.add("is-wide");
       }
+    };
+    const syncInspectors = () => {
+      if (section.matches("[data-rw-inspector]")) {
+        section.dispatchEvent(new CustomEvent("rw:sync-selection"));
+      }
+      section.querySelectorAll("[data-rw-inspector]").forEach(insp => {
+        insp.dispatchEvent(new CustomEvent("rw:sync-selection"));
+      });
     };
     syncOddSpan();
     tabs.forEach(tab => {
@@ -213,6 +421,7 @@ function initVePoseFilters() {
           card.hidden = target !== "all" && card.dataset.poseCat !== target;
         });
         syncOddSpan();
+        syncInspectors();
       });
     });
   });
@@ -384,6 +593,10 @@ export default {
     const coverMode = initCoverMode();
     initVePrecepts();
     initVeCarousels();
+    initModTabs();
+    initRwInspectors();
+    initRwPolicyTabs();
+    initRwEraFilter();
     initVePoseFilters();
     initModScrollspy();
     initCopyLoadOrder();

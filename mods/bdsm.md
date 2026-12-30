@@ -15,69 +15,37 @@ _disableBreadcrumb: true
 <symbol id="i-chevron-left" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M15 6l-6 6 6 6"/></symbol>
 <symbol id="i-chevron-right" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M9 6l6 6-6 6"/></symbol>
 <symbol id="i-arrows-h" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 12h16M8 8l-4 4 4 4M16 8l4 4-4 4"/></symbol>
-<symbol id="i-shield" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round"><path d="M12 3l8 3.5V12c0 4.8-3.3 8.2-8 9.8-4.7-1.6-8-5-8-9.8V6.5z"/></symbol>
 <symbol id="i-check" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12.5l4.5 4.5L19 7.5"/></symbol>
-<symbol id="i-puzzle" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round"><path d="M19 11h-2V7a2 2 0 0 0-2-2h-4V3.5a1.5 1.5 0 0 0-3 0V5H4v4h1.5a1.5 1.5 0 0 1 0 3H4v4h4v1.5a1.5 1.5 0 0 0 3 0V16h4a2 2 0 0 0 2-2v-3h2a1 1 0 0 0 0-2z"/></symbol>
-<symbol id="i-grid" viewBox="0 0 24 24" fill="currentColor"><path d="M3 3h8v8H3zm10 0h8v8h-8zM3 13h8v8H3zm10 0h8v8h-8z"/></symbol>
-<symbol id="i-tech" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round"><path d="M9 3h6m-4 0v6l-5.5 9.5A2 2 0 0 0 7.2 21h9.6a2 2 0 0 0 1.7-2.5L13 9V3M8 15h8"/></symbol>
-<symbol id="i-craft" viewBox="0 0 24 24" fill="currentColor"><path d="M21 7.2l-4.2 4.2-3.2-3.2L17.8 4a5 5 0 0 0-6.6 6.4L4 17.6 6.4 20l7.2-7.2A5 5 0 0 0 21 7.2z"/></symbol>
-<symbol id="i-clock" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3.5 2" stroke-linecap="round"/></symbol>
-<symbol id="i-era" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M6 3h12M6 21h12M7 3c0 5 5 6 5 9s-5 4-5 9m10-18c0 5-5 6-5 9s5 4 5 9"/></symbol>
 <symbol id="i-bolt" viewBox="0 0 24 24" fill="currentColor"><path d="M13 2L4 14h6l-1 8 9-12h-6z"/></symbol>
 <symbol id="i-food" viewBox="0 0 24 24" fill="currentColor"><path d="M12 21c5.2 0 8.5-3.6 8.5-8.8C20.5 6.5 15.5 3 12 3S3.5 6.5 3.5 12.2C3.5 17.4 6.8 21 12 21z"/></symbol>
-<symbol id="i-people" viewBox="0 0 24 24" fill="currentColor"><circle cx="9" cy="7.5" r="3.2"/><path d="M3 19.5c0-3.5 2.7-5.5 6-5.5s6 2 6 5.5z"/><circle cx="17" cy="8.5" r="2.6"/><path d="M15 14c3 .3 6 2 6 5.5h-5.2c-.2-2-.8-3.8-1.8-5.2z"/></symbol>
-<symbol id="i-crown" viewBox="0 0 24 24" fill="currentColor"><path d="M4 18L2 7l5.5 4.5L12 4l4.5 7.5L22 7l-2 11z"/></symbol>
-<symbol id="i-room" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M3 20V6h18v14H3zm7 0v-6h4v6"/></symbol>
-<symbol id="i-key" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><circle cx="8" cy="12" r="4"/><path d="M12 12h9m-3 0v4m3-4v3"/></symbol>
-<symbol id="i-heart" viewBox="0 0 24 24" fill="currentColor"><path d="M12 21s-8-5.2-8-10.6A4.7 4.7 0 0 1 12 7.2a4.7 4.7 0 0 1 8 3.2C20 15.8 12 21 12 21z"/></symbol>
-<symbol id="i-star" viewBox="0 0 24 24" fill="currentColor"><path d="M12 2l2.9 6.2 6.8.9-5 4.7 1.3 6.7L12 17.2 6 20.5l1.3-6.7-5-4.7 6.8-.9z"/></symbol>
-<symbol id="i-flame" viewBox="0 0 24 24" fill="currentColor"><path d="M12 2.5c3.8 4 6.5 7.4 6.5 11.4a6.5 6.5 0 1 1-13 0c0-2.8 1.6-5.2 3.2-6.8.1 2 1.1 2.9 1.1 2.9S11.2 6.6 12 2.5z"/></symbol>
-<symbol id="i-book" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M4 5a2 2 0 0 1 2-2h13v16H6a2 2 0 0 0-2 2V5zm0 14h15"/></symbol>
-<symbol id="i-shirt" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round"><path d="M8 4l4 2 4-2 5 4-2.5 3.5-2.5-1.5V20H8V10l-2.5 1.5L3 8z"/></symbol>
 <symbol id="i-ban" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="9"/><path d="M5.6 5.6l12.8 12.8"/></symbol>
-<symbol id="i-sliders" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M4 6h10m4 0h2M4 12h4m4 0h8M4 18h12m4 0h0"/><circle cx="16" cy="6" r="2"/><circle cx="10" cy="12" r="2"/><circle cx="18" cy="18" r="2"/></symbol>
 <symbol id="i-chevron" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M6 9l6 6 6-6"/></symbol>
-<symbol id="i-arrow-down" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M12 5v14m-6-6 6 6 6-6"/></symbol>
 <symbol id="i-arrow-left" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M19 12H5m6-6-6 6 6 6"/></symbol>
 <symbol id="i-ext" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M14 5h5v5m0-5-9 9M19 14v5H5V5h5"/></symbol>
 <symbol id="i-copy" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="9" y="9" width="12" height="12" rx="2"/><path d="M5 15H4a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2h9a2 2 0 0 1 2 2v1"/></symbol>
 </svg>
+
 <header class="rt-mod-masthead">
 <div class="rt-page-cover rt-illustrated-cover rt-cover-bdsm">
 <img class="rt-cover-artwork" src="../images/cover-bdsm.png" width="1248" height="832" alt="Kira in a leather corset harness and thigh-high boots holding a riding crop beside Roxy bound in shibari on a wooden St. Andrew's cross in a stone dungeon, in inked cel-shaded style." fetchpriority="high">
 <span class="rt-cover-badges" aria-hidden="true"><span class="rt-cover-version">1.7</span></span>
 <span class="rt-cover-dlc" aria-hidden="true"><img class="rt-cover-dlc-logo" src="../images/brand/logo-bdsm.svg" width="1028" height="256" alt=""></span>
 </div>
-<div class="rt-mod-heading" data-no-pack-summary data-no-masthead-pack><span class="rt-kicker">RimTease collection · Activities &amp; equipment</span><h1>BDSM</h1><p class="rt-mod-tagline">Leather, rope, keys and quiet trust.</p><p>Build a private Dungeon, lock collars and chastity with physical Keyholder keys, balance Denial against Aftercare, and run four secular ceremonies from camp to industrial infirmary.</p><div class="rt-page-badges"><span class="rt-badge-age">18+</span><span class="rt-badge-ok">No DLC required</span><span class="rt-badge-dlc">Ideology &amp; Biotech ready</span></div></div>
+<div class="rt-mod-heading" data-no-pack-summary><span class="rt-kicker">RimTease collection · Activities &amp; equipment</span><h1>BDSM</h1><p class="rt-mod-tagline">Leather, rope, keys and quiet trust.</p><p>Build a private Dungeon, lock collars and chastity with physical Keyholder keys, balance Denial against Aftercare, and run four secular ceremonies from camp to industrial infirmary.</p><div class="rt-page-badges"><span class="rt-badge-age">18+</span><span class="rt-badge-ok">No DLC required</span><span class="rt-badge-dlc">Ideology &amp; Biotech ready</span></div></div>
 </header>
+
 <div class="rt-mod-layout">
-<div class="rt-ve-flow">
-<section class="rt-ve-section" id="details" aria-labelledby="details-title">
-<div class="rt-ve-banner">
-<span class="rt-ve-banner-ico" aria-hidden="true"><svg viewBox="0 0 24 24"><use href="#i-info"/></svg></span>
-<h2 id="details-title">Overview</h2>
-<span class="rt-ve-banner-rule" aria-hidden="true"></span>
-<span class="rt-ve-banner-tag">RimTease · BDSM</span>
+<div class="rt-rw-window" data-rt-mod-tabs>
+<div class="rt-rw-tabbar" role="tablist" aria-label="BDSM sections">
+<button type="button" class="rt-rw-tab on" role="tab" aria-selected="true" tabindex="0" data-rt-tab="overview">Overview</button>
+<button type="button" class="rt-rw-tab" role="tab" aria-selected="false" tabindex="-1" data-rt-tab="traits">Traits &amp; Consent</button>
+<button type="button" class="rt-rw-tab" role="tab" aria-selected="false" tabindex="-1" data-rt-tab="dungeon">Dungeon &amp; Gear <span class="rt-rw-tab-n">10+6</span></button>
+<button type="button" class="rt-rw-tab" role="tab" aria-selected="false" tabindex="-1" data-rt-tab="poses">Poses <span class="rt-rw-tab-n">20</span></button>
+<button type="button" class="rt-rw-tab" role="tab" aria-selected="false" tabindex="-1" data-rt-tab="rituals">Rituals &amp; DLC</button>
+<button type="button" class="rt-rw-tab" role="tab" aria-selected="false" tabindex="-1" data-rt-tab="faq">Compat &amp; FAQ</button>
 </div>
-<p class="rt-ve-lead">Every restraint, collar and ceremony plugs directly into RimWorld’s daily loop: bind lovers behind a closed Dungeon door to dampen sound and lift mood, manage Keyholder custody or timers, and keep high-stress colonists steady through attentive Aftercare.</p>
-<div class="rt-ve-pillars">
-<div class="rt-ve-pillar">
-<span class="rt-ve-pillar-ico is-gold" aria-hidden="true"><svg viewBox="0 0 24 24"><use href="#i-shield"/></svg></span>
-<div class="rt-ve-pillar-body"><h3>Power Exchange &amp; Safewords</h3><p>Dominant, Submissive &amp; Switch traits, physical Keyholder keys, mechanical timers, Aftercare vs Sub-drop and raid/fire auto-release.</p></div>
-</div>
-<div class="rt-ve-pillar">
-<span class="rt-ve-pillar-ico is-blue" aria-hidden="true"><svg viewBox="0 0 24 24"><use href="#i-room"/></svg></span>
-<div class="rt-ve-pillar-body"><h3>Dungeon &amp; Dual-Use Infirmary</h3><p>Private Dungeon room role plus industrial Bondage Bed &amp; Exam Chair serving both play scenes and Biotech fertility or surgery.</p></div>
-</div>
-<div class="rt-ve-pillar">
-<span class="rt-ve-pillar-ico is-gold" aria-hidden="true"><svg viewBox="0 0 24 24"><use href="#i-craft"/></svg></span>
-<div class="rt-ve-pillar-body"><h3>Day-1 Rope to Industrial Gear</h3><p>Hemp ties and a tying post on day one, scaling through medieval locksmithing, chastity locks and 20 integrated Positions poses.</p></div>
-</div>
-<div class="rt-ve-pillar">
-<span class="rt-ve-pillar-ico is-blue" aria-hidden="true"><svg viewBox="0 0 24 24"><use href="#i-star"/></svg></span>
-<div class="rt-ve-pillar-body"><h3>Non-Lethal · Optional DLCs</h3><p>Zero mutilation and built-in anti-softlock rescues; runs vanilla-only with optional Ideology rituals/precepts and Biotech genes.</p></div>
-</div>
-</div>
+
+<section class="rt-rw-panel" role="tabpanel" data-rt-panel="overview" id="details" aria-label="Overview">
 <div class="ve-carousel" data-ve-carousel tabindex="0" aria-label="BDSM gallery">
 <div class="ve-carousel-shell">
 <div class="ve-carousel-stage">
@@ -110,584 +78,603 @@ _disableBreadcrumb: true
 <button type="button" class="ve-carousel-thumb" role="tab" aria-selected="false" data-ve-thumb aria-label="Slide 4: Aerial Shibari placeholder"><img src="../images/bdsm-placeholder-4.svg" width="384" height="256" alt="" loading="lazy"><span class="ve-thumb-tag">Placeholder</span></button>
 </div>
 </div>
+
+<div class="rt-rw-section">
+<div class="rt-rw-head"><h2>How it plays</h2><span class="rt-rw-head-note">Non-lethal · Zero softlocks</span></div>
+<div class="rt-rw-loop">
+<div class="rt-rw-loop-step"><span class="rt-rw-loop-n">01</span><strong>Traits &amp; Consent</strong><span>Dom / Sub / Switch traits, loving partners (≥ +40 opinion) and per-Dom Safeword rules.</span></div>
+<div class="rt-rw-loop-step"><span class="rt-rw-loop-n">02</span><strong>Play &amp; Restraints</strong><span>Bondage, shibari, service, discipline, teasing, impact &amp; sensory scenes across 20 poses.</span></div>
+<div class="rt-rw-loop-step"><span class="rt-rw-loop-n">03</span><strong>Locks &amp; Keys</strong><span>Physical Keyholder custody, 6 h–7 d timers and spare keys stored in the Dungeon Cabinet.</span></div>
+<div class="rt-rw-loop-step"><span class="rt-rw-loop-n">04</span><strong>Aftercare &amp; Recovery</strong><span>Comforting partners grants +10–15 mood; skipping recovery triggers −8 Sub-drop.</span></div>
+</div>
+</div>
+
+<div class="rt-rw-section" id="progression">
+<div class="rt-rw-head"><h3>Progression by era</h3><span class="rt-rw-head-note">2 custom techs</span></div>
+<div class="rt-rw-shelf c3">
+<div class="rt-rw-era">
+<span class="rt-rw-era-k">Tier 0 · Neolithic</span>
+<h4>Day 1</h4>
+<small>No research required</small>
+<ul><li>Simple collar &amp; Shibari ropes</li><li>Tying Post &amp; basic impact tools</li><li>OTK spanking &amp; ground Shibari</li></ul>
+</div>
+<div class="rt-rw-era is-med">
+<span class="rt-rw-era-k">Tier 1 · Medieval</span>
+<h4>Restraints &amp; Locksmithing</h4>
+<small>Requires: Smithing</small>
+<ul><li>Padlock collar, cuffs, anklets &amp; keys</li><li>Chastity belt &amp; cage</li><li>Cross, Bench, Pillory, Cage &amp; Sconce</li></ul>
+</div>
+<div class="rt-rw-era is-ind">
+<span class="rt-rw-era-k">Tier 2 · Industrial</span>
+<h4>Dungeon Equipment</h4>
+<small>Requires: ComplexFurniture + Machining</small>
+<ul><li>Mechanical timers &amp; mittens</li><li>Dual-use Bondage Bed &amp; Exam Chair</li><li>Suspension Frame &amp; Cabinet</li></ul>
+</div>
+</div>
+<p class="rt-rw-lead">With <em>Biotech</em> active, the Exam Chair’s Clinical mode also unlocks from vanilla <strong>Fertility Procedures</strong>. Recipes integrate cleanly into <em>Vanilla Furniture Expanded — Production</em> Large Benches.</p>
+</div>
+
+<div class="rt-rw-jumps">
+<span class="rt-rw-jumps-label">Explore</span>
+<button type="button" class="rt-rw-jump-btn" data-rt-jump-tab="traits">Traits &amp; Consent →</button>
+<button type="button" class="rt-rw-jump-btn" data-rt-jump-tab="dungeon">Dungeon &amp; Gear (10+6) →</button>
+<button type="button" class="rt-rw-jump-btn" data-rt-jump-tab="poses">Poses (20) →</button>
+<button type="button" class="rt-rw-jump-btn" data-rt-jump-tab="rituals">Rituals &amp; DLC →</button>
+</div>
 </section>
-<section class="rt-ve-section" id="traits" aria-labelledby="traits-title">
-<div class="rt-ve-banner">
-<span class="rt-ve-banner-ico" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><circle cx="12" cy="12" r="3.5"/><path d="M12 2v3m0 14v3M2 12h3m14 0h3M4.9 4.9l2.1 2.1m10 10l2.1 2.1m0-14.2L17 7m-10 10l-2.1 2.1" stroke-linecap="round"/></svg></span>
-<h2 id="traits-title">Traits, Moods &amp; Locks</h2>
-<span class="rt-ve-banner-rule" aria-hidden="true"></span>
-<span class="rt-ve-banner-tag">3 new traits · 10 synergies</span>
+
+<section class="rt-rw-panel" role="tabpanel" data-rt-panel="traits" id="traits" aria-label="Traits and Consent" hidden>
+<div class="rt-rw-section" data-rw-inspector>
+<div class="rt-rw-head"><h2>New traits</h2><span class="rt-rw-insp-hint"><svg aria-hidden="true"><use href="#i-info"/></svg>Click a tile to inspect</span></div>
+<div class="rt-rw-tile-grid c4">
+<button type="button" class="rt-tile is-selected" data-rw-trigger="dominant" aria-pressed="true">
+<span class="rt-tile-top"><span class="rt-tile-i" aria-hidden="true">i</span></span>
+<div class="ve-thumb sm is-sil"><img src="../images/bdsm-icons/trait-dominant.webp" width="256" height="256" alt="" loading="lazy"></div>
+<span class="rt-tile-body"><span class="rt-tile-title">Dominant</span><span class="rt-tile-sub">Leads scenes &amp; Safeword</span></span>
+</button>
+<button type="button" class="rt-tile" data-rw-trigger="submissive" aria-pressed="false">
+<span class="rt-tile-top"><span class="rt-tile-i" aria-hidden="true">i</span></span>
+<div class="ve-thumb sm is-sil"><img src="../images/bdsm-icons/trait-submissive.webp" width="256" height="256" alt="" loading="lazy"></div>
+<span class="rt-tile-body"><span class="rt-tile-title">Submissive</span><span class="rt-tile-sub">Deeper Aftercare highs</span></span>
+</button>
+<button type="button" class="rt-tile" data-rw-trigger="switch" aria-pressed="false">
+<span class="rt-tile-top"><span class="rt-tile-i" aria-hidden="true">i</span></span>
+<div class="ve-thumb sm is-sil"><img src="../images/bdsm-icons/trait-switch.webp" width="256" height="256" alt="" loading="lazy"></div>
+<span class="rt-tile-body"><span class="rt-tile-title">Switch</span><span class="rt-tile-sub">Either role by partner</span></span>
+</button>
+<button type="button" class="rt-tile is-text-tile" data-rw-trigger="synergies" aria-pressed="false">
+<span class="rt-tile-top"><span class="rt-tile-i" aria-hidden="true">i</span></span>
+<span class="rt-tile-body"><span class="rt-tile-title">Vanilla &amp; Core synergies</span><span class="rt-tile-sub">8 vanilla traits + 3 Core axes shaped by BDSM (not added by it)</span></span>
+</button>
 </div>
-<h3 class="rt-ve-subhead">New traits added by BDSM (mutually exclusive)</h3>
-<div class="ve-grid-3">
-<div class="ve-vpe-tile">
-<div class="ve-vpe-ico is-sil"><img src="../images/bdsm-icons/trait-dominant.webp" width="256" height="256" alt="" loading="lazy"></div>
-<div class="ve-vpe-body">
-<h4 class="ve-vpe-title">Dominant</h4>
-<p class="ve-flavor">Draws energy from taking command, setting boundaries and guiding partners.</p>
+<div class="rt-rw-inspector">
+<div class="rt-rw-inspect-pane" data-rw-pane="dominant">
+<div class="rt-rw-insp-head">
+<div class="rt-rw-insp-title-wrap"><div class="ve-thumb sm is-sil"><img src="../images/bdsm-icons/trait-dominant.webp" width="256" height="256" alt="" loading="lazy"></div><div><h4>Dominant</h4><div class="rt-rw-insp-badges"><span class="rt-rw-pill">New trait</span><span class="rt-rw-pill">Mutually exclusive</span></div></div></div>
+<span class="rt-rw-insp-mark"><svg aria-hidden="true"><use href="#i-info"/></svg>Inspector</span>
+</div>
+<div class="rt-rw-insp-grid">
+<div class="rt-rw-insp-main">
+<p>Thrives on taking command, guiding partners and upholding scene boundaries.</p>
 <ul class="ve-effects">
-<li><span class="ve-fx-mark ve-fx-pos">+</span><span>Initiates D/s scenes and sets each session’s location and Safeword stance.</span></li>
-<li><span class="ve-fx-mark ve-fx-pos">+</span><span>Stronger mood highs after structured play and Collar Ceremonies.</span></li>
+<li><span class="ve-fx-mark ve-fx-pos">+</span><span>Initiates D/s scenes and sets the Safeword stance.</span></li>
+<li><span class="ve-fx-mark ve-fx-pos">+</span><span>Bigger mood highs after scenes and Collar Ceremonies.</span></li>
 </ul>
 </div>
+<dl class="rt-rw-insp-meta">
+<div class="rt-rw-insp-row"><dt>Conflict group</dt><dd>Submissive, Switch</dd></div>
+<div class="rt-rw-insp-row"><dt>Biotech gene</dt><dd>Dominant Instinct (optional)</dd></div>
+<div class="rt-rw-insp-row"><dt>Ideology role</dt><dd>Eligible for Keyholder / Matriarch</dd></div>
+</dl>
 </div>
-<div class="ve-vpe-tile">
-<div class="ve-vpe-ico is-sil"><img src="../images/bdsm-icons/trait-submissive.webp" width="256" height="256" alt="" loading="lazy"></div>
-<div class="ve-vpe-body">
-<h4 class="ve-vpe-title">Submissive</h4>
-<p class="ve-flavor">Finds clarity and relief in yielding control to a trusted partner.</p>
+</div>
+<div class="rt-rw-inspect-pane" data-rw-pane="submissive" hidden>
+<div class="rt-rw-insp-head">
+<div class="rt-rw-insp-title-wrap"><div class="ve-thumb sm is-sil"><img src="../images/bdsm-icons/trait-submissive.webp" width="256" height="256" alt="" loading="lazy"></div><div><h4>Submissive</h4><div class="rt-rw-insp-badges"><span class="rt-rw-pill">New trait</span><span class="rt-rw-pill">Mutually exclusive</span></div></div></div>
+<span class="rt-rw-insp-mark"><svg aria-hidden="true"><use href="#i-info"/></svg>Inspector</span>
+</div>
+<div class="rt-rw-insp-grid">
+<div class="rt-rw-insp-main">
+<p>Finds clarity and relief yielding control to a trusted partner.</p>
 <ul class="ve-effects">
-<li><span class="ve-fx-mark ve-fx-pos">+</span><span>Higher willingness and deeper <em>Aftercare Glow</em> / <em>Subspace</em> highs.</span></li>
-<li><span class="ve-fx-mark ve-fx-neg">−</span><span>Takes sharper <em>Sub-drop</em> (−8) when Aftercare is skipped.</span></li>
+<li><span class="ve-fx-mark ve-fx-pos">+</span><span>Higher willingness and deeper <em>Aftercare Glow</em> highs (+10–15 mood).</span></li>
+<li><span class="ve-fx-mark ve-fx-neg">−</span><span>Sharper <em>Sub-drop</em> (−8 mood) if Aftercare is skipped.</span></li>
 </ul>
 </div>
+<dl class="rt-rw-insp-meta">
+<div class="rt-rw-insp-row"><dt>Conflict group</dt><dd>Dominant, Switch</dd></div>
+<div class="rt-rw-insp-row"><dt>Biotech gene</dt><dd>Submissive Instinct (optional)</dd></div>
+<div class="rt-rw-insp-row"><dt>Ideology slot</dt><dd>Eligible for Dungeon Submissive</dd></div>
+</dl>
 </div>
-<div class="ve-vpe-tile">
-<div class="ve-vpe-ico is-sil"><img src="../images/bdsm-icons/trait-switch.webp" width="256" height="256" alt="" loading="lazy"></div>
-<div class="ve-vpe-body">
-<h4 class="ve-vpe-title">Switch</h4>
-<p class="ve-flavor">Comfortable leading one night and kneeling the next depending on the partner.</p>
+</div>
+<div class="rt-rw-inspect-pane" data-rw-pane="switch" hidden>
+<div class="rt-rw-insp-head">
+<div class="rt-rw-insp-title-wrap"><div class="ve-thumb sm is-sil"><img src="../images/bdsm-icons/trait-switch.webp" width="256" height="256" alt="" loading="lazy"></div><div><h4>Switch</h4><div class="rt-rw-insp-badges"><span class="rt-rw-pill">New trait</span><span class="rt-rw-pill">Mutually exclusive</span></div></div></div>
+<span class="rt-rw-insp-mark"><svg aria-hidden="true"><use href="#i-info"/></svg>Inspector</span>
+</div>
+<div class="rt-rw-insp-grid">
+<div class="rt-rw-insp-main">
+<p>Comfortably leads or kneels depending on the partner and colony mood.</p>
 <ul class="ve-effects">
-<li><span class="ve-fx-mark ve-fx-pos">+</span><span>Can act as either Dominant or Submissive in any duo or group scene.</span></li>
-<li><span class="ve-fx-mark ve-fx-neu">•</span><span>Balances both roles with full synergy across vanilla and Core traits.</span></li>
+<li><span class="ve-fx-mark ve-fx-pos">+</span><span>Takes either role in duo or group scenes.</span></li>
+<li><span class="ve-fx-mark ve-fx-neu">•</span><span>Full synergy with vanilla and RimTease Core traits.</span></li>
 </ul>
 </div>
+<dl class="rt-rw-insp-meta">
+<div class="rt-rw-insp-row"><dt>Conflict group</dt><dd>Dominant, Submissive</dd></div>
+<div class="rt-rw-insp-row"><dt>Ideology role</dt><dd>Eligible for Keyholder / Matriarch</dd></div>
+</dl>
 </div>
 </div>
-<h3 class="rt-ve-subhead">How existing traits interact (not added by BDSM)</h3>
-<div class="ve-card">
-<div class="ve-inner col">
-<p class="ve-flavor"><strong>Vanilla &amp; Core synergies:</strong> <em>Kind / Empathic</em> (+50% Aftercare), <em>Neurotic</em> (<em>Reassuring Frame</em> keeps work speed), <em>Masochist</em>, <em>Wimp</em>, <em>Iron-willed</em>, <em>Ascetic</em>, <em>Jealous</em> &amp; <em>Bloodlust</em> reshape consent and reactions, plus 3 Core axes (<em>Shy ↔ Bold</em>, <em>Discreet ↔ Exhibitionist</em>, <em>Prude ↔ Voyeur</em>).</p>
+<div class="rt-rw-inspect-pane" data-rw-pane="synergies" hidden>
+<div class="rt-rw-insp-head">
+<div class="rt-rw-insp-title-wrap"><div><h4>Vanilla &amp; Core synergies (not added by BDSM)</h4><div class="rt-rw-insp-badges"><span class="rt-rw-pill">8 vanilla traits</span><span class="rt-rw-pill">3 Core axes</span></div></div></div>
+<span class="rt-rw-insp-mark"><svg aria-hidden="true"><use href="#i-info"/></svg>Inspector</span>
 </div>
-<details class="ve-all-stats">
-<summary><span class="ve-sum-l"><svg class="ve-mi" aria-hidden="true"><use href="#i-sliders"/></svg>View all 8 vanilla traits &amp; 3 Core axes</span><span class="ve-toggle-pill" aria-hidden="true"><span class="ve-t-open">Details</span><span class="ve-t-close">Hide</span><svg class="ve-chevron"><use href="#i-chevron"/></svg></span></summary>
-<div class="ve-stat-sheet">
-<div class="ve-table-wrap">
-<table class="ve-mod-table">
-<thead><tr><th class="left">Existing trait</th><th class="left">Effect in BDSM</th></tr></thead>
-<tbody>
-<tr><td class="left"><span class="ve-trait-cell"><span class="ve-source-tags"><span class="ve-source-tag">Vanilla</span><span class="ve-source-tag is-core">Core</span></span><strong>Kind / Empathic</strong></span></td><td class="left">Lowers gentle-play reluctance · <span class="ve-mod-val is-pos">+50% Aftercare</span> quality</td></tr>
-<tr><td class="left"><span class="ve-trait-cell"><span class="ve-source-tags"><span class="ve-source-tag">Vanilla</span></span><strong>Wimp</strong></span></td><td class="left">Easier gentle consent · capped comfortably at <strong>Gentle</strong> intensity</td></tr>
-<tr><td class="left"><span class="ve-trait-cell"><span class="ve-source-tags"><span class="ve-source-tag">Vanilla</span></span><strong>Neurotic / Very Neurotic</strong></span></td><td class="left"><em>Reassuring Frame</em> offsets <span class="ve-mod-val is-pos">+8% / +14%</span> break penalty; keeps <span class="ve-mod-val is-pos">+20% / +40%</span> work speed</td></tr>
-<tr><td class="left"><span class="ve-trait-cell"><span class="ve-source-tags"><span class="ve-source-tag">Vanilla</span></span><strong>Masochist</strong></span></td><td class="left">Thrives on hard scenes · <span class="ve-mod-val is-pos">zero penalty</span> from impact marks</td></tr>
-<tr><td class="left"><span class="ve-trait-cell"><span class="ve-source-tags"><span class="ve-source-tag">Vanilla</span></span><strong>Iron-willed / Steadfast</strong></span></td><td class="left">Holds steady longer under <em>Denial</em> · resists forced discipline harder</td></tr>
-<tr><td class="left"><span class="ve-trait-cell"><span class="ve-source-tags"><span class="ve-source-tag">Vanilla</span></span><strong>Ascetic</strong></span></td><td class="left">Ignores Dungeon luxury · handles deprivation and chastity calmly</td></tr>
-<tr><td class="left"><span class="ve-trait-cell"><span class="ve-source-tags"><span class="ve-source-tag">Vanilla</span></span><strong>Jealous / Greedy</strong></span></td><td class="left">Reacts if partner plays elsewhere or another couple owns a finer Dungeon</td></tr>
-<tr><td class="left"><span class="ve-trait-cell"><span class="ve-source-tags"><span class="ve-source-tag">Vanilla</span></span><strong>Abrasive · Bloodlust · Psychopath</strong></span></td><td class="left"><span class="ve-mod-val is-neg">Higher risk</span> of crossing limits, social friction and skipping Aftercare</td></tr>
-</tbody>
-</table>
+<div class="rt-rw-insp-grid is-stack">
+<div class="rt-rw-insp-main">
+<ul class="rt-rw-insp-list">
+<li><strong>Kind / Empathic:</strong> +50% Aftercare quality</li>
+<li><strong>Wimp:</strong> gentler consent, capped at Gentle</li>
+<li><strong>Neurotic:</strong> <em>Reassuring Frame</em> offsets break risk</li>
+<li><strong>Masochist:</strong> zero penalty from impact marks</li>
+<li><strong>Iron-willed:</strong> steadier under Denial &amp; locks</li>
+<li><strong>Ascetic:</strong> ignores Dungeon luxury, calm in chastity</li>
+<li><strong>Jealous / Greedy:</strong> reacts to outside play or nicer rooms</li>
+<li><strong>Abrasive / Bloodlust / Psychopath:</strong> higher limit-crossing risk</li>
+</ul>
 </div>
-<div class="ve-axes-grid">
-<div class="ve-axis-card">
-<div class="ve-axis-head"><span><span class="ve-source-tag is-core">Core</span>Initiation rate</span></div>
-<div class="ve-axis-poles">
-<div class="ve-pole is-neg"><strong>Shy</strong><span>×0.5 rate</span></div>
-<svg class="ve-axis-vs" aria-hidden="true"><use href="#i-arrows-h"/></svg>
-<div class="ve-pole is-pos"><strong>Bold</strong><span>×1.5 rate</span></div>
-</div>
-</div>
-<div class="ve-axis-card">
-<div class="ve-axis-head"><span><span class="ve-source-tag is-core">Core</span>Seen in public</span></div>
-<div class="ve-axis-poles">
-<div class="ve-pole is-neg"><strong>Discreet</strong><span>Lower mood</span></div>
-<svg class="ve-axis-vs" aria-hidden="true"><use href="#i-arrows-h"/></svg>
-<div class="ve-pole is-pos"><strong>Exhibitionist</strong><span>+4 / +6 mood</span></div>
-</div>
-</div>
-<div class="ve-axis-card">
-<div class="ve-axis-head"><span><span class="ve-source-tag is-core">Core</span>Witnessing play</span></div>
-<div class="ve-axis-poles">
-<div class="ve-pole is-neg"><strong>Prude</strong><span>−5 mood</span></div>
-<svg class="ve-axis-vs" aria-hidden="true"><use href="#i-arrows-h"/></svg>
-<div class="ve-pole is-pos"><strong>Voyeur</strong><span>+5 mood</span></div>
+<div class="ve-axes-grid" style="margin-top:0">
+<div class="ve-axis-card"><div class="ve-axis-head"><span><span class="ve-source-tag is-core">Core</span>Initiation rate</span></div><div class="ve-axis-poles"><div class="ve-pole is-neg"><strong>Shy</strong><span>×0.5 rate</span></div><svg class="ve-axis-vs" aria-hidden="true"><use href="#i-arrows-h"/></svg><div class="ve-pole is-pos"><strong>Bold</strong><span>×1.5 rate</span></div></div></div>
+<div class="ve-axis-card"><div class="ve-axis-head"><span><span class="ve-source-tag is-core">Core</span>Seen in public</span></div><div class="ve-axis-poles"><div class="ve-pole is-neg"><strong>Discreet</strong><span>Lower mood</span></div><svg class="ve-axis-vs" aria-hidden="true"><use href="#i-arrows-h"/></svg><div class="ve-pole is-pos"><strong>Exhibitionist</strong><span>+4 / +6 mood</span></div></div></div>
+<div class="ve-axis-card"><div class="ve-axis-head"><span><span class="ve-source-tag is-core">Core</span>Witnessing play</span></div><div class="ve-axis-poles"><div class="ve-pole is-neg"><strong>Prude</strong><span>−5 mood</span></div><svg class="ve-axis-vs" aria-hidden="true"><use href="#i-arrows-h"/></svg><div class="ve-pole is-pos"><strong>Voyeur</strong><span>+5 mood</span></div></div></div>
 </div>
 </div>
 </div>
 </div>
-</details>
 </div>
-<div class="ve-card">
-<div class="ve-inner">
-<div class="ve-thumb sm is-sil"><img src="../images/bdsm-icons/mech-safeword.webp" width="256" height="256" alt="" loading="lazy"></div>
-<div class="ve-content">
-<div class="ve-head"><h3 class="ve-title sm">Initiation &amp; Safeword Rules</h3><span class="ve-right">Per-Dom policy · Non-lethal</span></div>
-<p class="ve-flavor">One motivated colonist (<em>Dominant</em>, <em>Submissive</em>, <em>Switch</em>, <em>Sadistic</em> or <em>Masochist</em>) is enough to start a dynamic — loving neutral partners (<span class="ve-mod-val is-pos">≥ +40 opinion</span>) may adopt gentle or firm preferences without altering their core traits.</p>
-<div class="ve-stance-strip">
-<div class="ve-stance is-safe"><strong><svg class="ve-mi" aria-hidden="true"><use href="#i-check"/></svg>Respect</strong><small>Always halts on limit. Zero trauma or trust loss.</small></div>
-<div class="ve-stance is-risk"><strong><svg class="ve-mi" aria-hidden="true"><use href="#i-alert"/></svg>Autonomous Risk</strong><small>Harsh traits (<em>Sadistic, Bloodlust, Abrasive</em>) may push past.</small></div>
-<div class="ve-stance is-ignore"><strong><svg class="ve-mi" aria-hidden="true"><use href="#i-ban"/></svg>Ignore</strong><small>Player-forced override. Always non-lethal, zero mutilation.</small></div>
+
+<div class="rt-rw-section" data-rw-policy-group>
+<div class="rt-rw-head"><h3>Initiation &amp; Safeword simulator</h3><span class="rt-rw-head-note">Per-Dom policy · Non-lethal</span></div>
+<p class="rt-rw-lead">One inclined colonist can start a dynamic; loving partners (<span class="ve-mod-val is-pos">≥ +40 opinion</span>) join gently without changing traits. Select a Safeword policy to inspect its outcomes:</p>
+<div class="rt-rw-policy-tabs" role="group" aria-label="Safeword policy simulator">
+<button type="button" class="rt-rw-policy-btn is-safe on" data-rw-policy-btn="respect" aria-pressed="true"><strong><svg class="ve-mi" aria-hidden="true"><use href="#i-check"/></svg>Respect</strong><small>Default · Always halts on limit</small></button>
+<button type="button" class="rt-rw-policy-btn is-risk" data-rw-policy-btn="risk" aria-pressed="false"><strong><svg class="ve-mi" aria-hidden="true"><use href="#i-alert"/></svg>Autonomous Risk</strong><small>Harsh traits may push past limits</small></button>
+<button type="button" class="rt-rw-policy-btn is-ignore" data-rw-policy-btn="ignore" aria-pressed="false"><strong><svg class="ve-mi" aria-hidden="true"><use href="#i-ban"/></svg>Ignore</strong><small>Player override · Compare 5 archetypes</small></button>
 </div>
+<div class="rt-rw-policy-panel" data-rw-policy-panel="respect">
+<p><strong>Zero trauma guarantee:</strong> every scene ends immediately when a pawn signals their limit and transitions straight into Aftercare. Recommended for steady colonies and nurturing dynamics.</p>
 </div>
+<div class="rt-rw-policy-panel" data-rw-policy-panel="risk" hidden>
+<p><strong>Trait-driven tension:</strong> Kind or Empathic Dominants still halt automatically, while Abrasive, Bloodlust or Psychopath Dominants may occasionally cross a limit when tension runs high — never lethal, zero mutilation.</p>
 </div>
-<details class="ve-all-stats">
-<summary><span class="ve-sum-l"><svg class="ve-mi" aria-hidden="true"><use href="#i-sliders"/></svg>When a Safeword is ignored — outcomes by pawn type</span><span class="ve-toggle-pill" aria-hidden="true"><span class="ve-t-open">Details</span><span class="ve-t-close">Hide</span><svg class="ve-chevron"><use href="#i-chevron"/></svg></span></summary>
-<div class="ve-stat-sheet">
-<div class="ve-table-wrap">
-<table class="ve-mod-table">
-<thead><tr><th>Pawn archetype</th><th>If Aftercare follows</th><th>Without Aftercare / Direct impact</th></tr></thead>
-<tbody>
-<tr><td class="left"><strong>Masochist</strong></td><td class="left pos">Loves the push · deep Subspace</td><td class="left">Minor residual marks only</td></tr>
-<tr><td class="left"><strong>Submissive (non-masochist)</strong></td><td class="left">Fearful devotion</td><td class="left neg">−20 trust · heavy Sub-drop</td></tr>
-<tr><td class="left"><strong>Wimp / Neurotic</strong></td><td class="left neg">Panic &amp; −12 to −18 trauma</td><td class="left neg">Temporary refusal · mental break risk</td></tr>
-<tr><td class="left"><strong>Iron-willed / Dom / Bloodlust</strong></td><td class="left neg">−30 grudge · breakup risk</td><td class="left neg">Relationship ends · social brawl risk</td></tr>
-<tr><td class="left"><strong>Kind / Empathic Dominant</strong></td><td class="left">Never crosses limits on their own</td><td class="left neg">Heavy guilt if forced by the player</td></tr>
-</tbody>
-</table>
+<div class="rt-rw-policy-panel" data-rw-policy-panel="ignore" hidden>
+<div class="rt-rw-outcome-row is-head"><span>Pawn archetype</span><span>With Aftercare</span><span>Without Aftercare / Direct impact</span></div>
+<div class="rt-rw-outcome-row"><strong>Masochist</strong><span class="is-pos">Loves the push · deep Subspace</span><span>Minor residual marks only</span></div>
+<div class="rt-rw-outcome-row"><strong>Submissive (non-masochist)</strong><span>Fearful devotion</span><span class="is-neg">−20 trust · heavy Sub-drop</span></div>
+<div class="rt-rw-outcome-row"><strong>Wimp / Neurotic</strong><span class="is-neg">Panic &amp; −12 to −18 trauma</span><span class="is-neg">Temporary refusal · break risk</span></div>
+<div class="rt-rw-outcome-row"><strong>Iron-willed / Dom / Bloodlust</strong><span class="is-neg">−30 grudge · breakup risk</span><span class="is-neg">Relationship ends · brawl risk</span></div>
+<div class="rt-rw-outcome-row"><strong>Kind / Empathic Dominant</strong><span>Never crosses limits autonomously</span><span class="is-neg">Heavy guilt if player-forced</span></div>
 </div>
 </div>
-</details>
-</div>
-<h3 class="rt-ve-subhead" id="relations">Relations, moods &amp; locks</h3>
-<div class="ve-grid-2">
-<div class="ve-card"><div class="ve-inner">
+
+<div class="rt-rw-section" id="relations">
+<div class="rt-rw-head"><h3>Relations, moods &amp; physical keys</h3><span class="rt-rw-head-note">2 bonds · 2 thoughts · 3 lock modes</span></div>
+<div class="rt-rw-shelf c2">
+<div class="rt-rw-row-item">
 <div class="ve-thumb sm is-sil"><img src="../images/bdsm-icons/rel-master-sub.webp" width="256" height="256" alt="" loading="lazy"></div>
-<div class="ve-content">
-<h3 class="ve-title sm">Master / Mistress &amp; Submissive</h3>
-<p class="ve-flavor">A lasting pledge sealed before colony witnesses during the Collar Ceremony.</p>
-<ul class="ve-effects">
-<li><span class="ve-fx-mark ve-fx-pos">+</span><span>Boosts willingness and Aftercare highs between bonded partners.</span></li>
-<li><span class="ve-fx-mark ve-fx-neg">−</span><span>Sparks jealousy if a <em>Jealous</em> partner plays outside the bond.</span></li>
-</ul>
-<span class="ve-gold-bar"><svg class="ve-mi" aria-hidden="true"><use href="#i-heart"/></svg>+20 opinion · Collar</span>
+<div class="rt-rw-row-body"><h4>Master / Mistress &amp; Submissive</h4><p>Pledged bond sealed at the Collar Ceremony. Higher willingness and Aftercare highs.</p><span class="rt-rw-meta"><strong>+20 opinion</strong> · Collar Ceremony</span></div>
 </div>
-</div></div>
-<div class="ve-card"><div class="ve-inner">
+<div class="rt-rw-row-item">
 <div class="ve-thumb sm is-sil"><img src="../images/bdsm-icons/rel-keyholder.webp" width="256" height="256" alt="" loading="lazy"></div>
-<div class="ve-content">
-<h3 class="ve-title sm">Keyholder &amp; Lock-wearer</h3>
-<p class="ve-flavor">One colonist holds physical custody of the other’s locks and timers.</p>
-<ul class="ve-effects">
-<li><span class="ve-fx-mark ve-fx-pos">+</span><span>Grants formal control over chastity gear and caged display sessions.</span></li>
-<li><span class="ve-fx-mark ve-fx-neu">•</span><span>Sealed via the <em>Caging &amp; Key Handover</em> ceremony.</span></li>
-</ul>
-<span class="ve-gold-bar"><svg class="ve-mi" aria-hidden="true"><use href="#i-key"/></svg>+12 opinion · Key Handover</span>
-</div>
-</div></div>
-<div class="ve-mood-strip">
-<div class="ve-mood-num pos"><img src="../images/bdsm-icons/mood-aftercare.webp" width="256" height="256" alt="" loading="lazy"><b>+10–15</b><small>24–48 h</small></div>
-<div class="ve-mood-txt"><h4>Aftercare Glow / Subspace</h4><p class="ve-flavor">“My partner stayed afterward to ground me and tend every mark. I feel steady and safe.”</p><ul class="ve-effects"><li><span class="ve-fx-mark ve-fx-pos">+</span><span>+50% stronger with a <strong>Kind</strong> or <strong>Empathic</strong> partner; grants <em>Reassuring Frame</em>.</span></li></ul></div>
-</div>
-<div class="ve-mood-strip">
-<div class="ve-mood-num neg"><img src="../images/bdsm-icons/mood-subdrop.webp" width="256" height="256" alt="" loading="lazy"><b>−8</b><small>24 h</small></div>
-<div class="ve-mood-txt"><h4>Sub-drop</h4><p class="ve-flavor">“Everything ended abruptly and nobody stayed to bring me back down.”</p><ul class="ve-effects"><li><span class="ve-fx-mark ve-fx-neg">−</span><span>Triggers when Aftercare is skipped; cleared early by comfort and shared rest.</span></li></ul></div>
+<div class="rt-rw-row-body"><h4>Keyholder &amp; Lock-wearer</h4><p>Physical custody of locks and timers for chastity gear and caged display sessions.</p><span class="rt-rw-meta"><strong>+12 opinion</strong> · Key Handover</span></div>
 </div>
 </div>
-<div class="ve-card">
-<div class="ve-inner">
-<div class="ve-brackets"><img src="../images/bdsm-icons/item-key-timer.webp" width="256" height="256" alt="" loading="lazy"></div>
-<div class="ve-content">
-<div class="ve-head"><h3 class="ve-title">Keyholder Key &amp; Mechanical Timers</h3><span class="ve-right">3 unified lock modes</span></div>
-<p class="ve-flavor">A numbered brass tumbler key stamped with the wearer’s mark — locking collars, cuffs, cages and chastity gear directly in place.</p>
-<ul class="ve-effects">
-<li><span class="ve-fx-mark ve-fx-pos">+</span><span>Physical <strong>Keyholder</strong> keys, industrial <strong>Mechanical Timers</strong> and third-party rescues — one item per piece of gear.</span></li>
-<li><span class="ve-fx-mark ve-fx-pos">+</span><span><strong>Anti-softlock safety:</strong> spare key in the Dungeon Cabinet, <em>Force Lock / Cut Ties</em> orders anytime, and simple ropes auto-release instantly during fires or raids.</span></li>
-<li><span class="ve-fx-mark ve-fx-neg">−</span><span>Forcing a lock without the key takes longer and causes minor distress.</span></li>
-</ul>
-<div class="ve-fields">
-<div class="ve-field"><svg class="ve-mi" aria-hidden="true"><use href="#i-craft"/></svg><div><span class="ve-field-k">Crafted at</span><span class="ve-field-v">Smithy · Machining</span></div></div>
-<div class="ve-field"><svg class="ve-mi" aria-hidden="true"><use href="#i-tech"/></svg><div><span class="ve-field-k">Unlocked by</span><span class="ve-field-v">Restraints &amp; Locksmithing</span></div></div>
-<div class="ve-field"><svg class="ve-mi" aria-hidden="true"><use href="#i-era"/></svg><div><span class="ve-field-k">Era</span><span class="ve-field-v">Medieval / Industrial</span></div></div>
+<div class="rt-rw-shelf c2">
+<div class="rt-rw-mood">
+<div class="rt-rw-mood-ico"><img src="../images/bdsm-icons/mood-aftercare.webp" width="256" height="256" alt="" loading="lazy"><span class="rt-rw-mood-val">+10–15</span></div>
+<div class="rt-rw-row-body"><h4>Aftercare Glow / Subspace <span class="rt-rw-meta">· 24–48 h</span></h4><p><em>“My partner stayed afterward to ground me.”</em> +50% with Kind / Empathic; grants <em>Reassuring Frame</em>.</p></div>
+</div>
+<div class="rt-rw-mood is-neg">
+<div class="rt-rw-mood-ico"><img src="../images/bdsm-icons/mood-subdrop.webp" width="256" height="256" alt="" loading="lazy"><span class="rt-rw-mood-val">−8</span></div>
+<div class="rt-rw-row-body"><h4>Sub-drop <span class="rt-rw-meta">· 24 h</span></h4><p><em>“Everything stopped and nobody stayed.”</em> Triggered when Aftercare is skipped; cleared early by comfort.</p></div>
 </div>
 </div>
-</div>
-<details class="ve-all-stats">
-<summary><span class="ve-sum-l"><svg class="ve-mi" aria-hidden="true"><use href="#i-sliders"/></svg>Lock recipes, timers &amp; hediff stats</span><span class="ve-toggle-pill" aria-hidden="true"><span class="ve-t-open">Stats</span><span class="ve-t-close">Hide</span><svg class="ve-chevron"><use href="#i-chevron"/></svg></span></summary>
-<div class="ve-stat-sheet">
-<div class="ve-stat-cells">
-<div class="ve-stat-cell"><span class="ve-stat-k">Key cost</span><span class="ve-stat-v">5 Steel / Silver / Gold</span></div>
-<div class="ve-stat-cell"><span class="ve-stat-k">Work / Mass / HP</span><span class="ve-stat-v">600 ticks · 0.05 kg · 60 HP</span></div>
-<div class="ve-stat-cell"><span class="ve-stat-k">Market value</span><span class="ve-stat-v">18 Silver (bound to lock)</span></div>
-<div class="ve-stat-cell"><span class="ve-stat-k">Timer cost</span><span class="ve-stat-v">10 Steel + 1 Component</span></div>
-<div class="ve-stat-cell"><span class="ve-stat-k">Timer window</span><span class="ve-stat-v">6 h – 7 days (Industrial)</span></div>
-<div class="ve-stat-cell"><span class="ve-stat-k">Cut-ties rescue</span><span class="ve-stat-v">3 s (simple ropes instant)</span></div>
-<div class="ve-stat-cell"><span class="ve-stat-k">Restrained / Gagged</span><span class="ve-stat-v">Manipulation −15% to −85% · Ring allows oral</span></div>
-<div class="ve-stat-cell"><span class="ve-stat-k">Denial &amp; Impact</span><span class="ve-stat-v">+8% zeal, +6 unlock · marks fade 12–24 h</span></div>
+<div class="rt-rw-room-bar">
+<div class="ve-brackets sm"><img src="../images/bdsm-icons/item-key-timer.webp" width="256" height="256" alt="" loading="lazy"></div>
+<div class="rt-rw-room-body">
+<div class="rt-rw-room-top"><h3>Keyholder Keys &amp; Mechanical Timers</h3><span class="rt-rw-head-note">Crafted at Smithy · Machining · Restraints &amp; Locksmithing</span></div>
+<p>Three lock modes: <strong>Keyholder custody</strong>, <strong>Mechanical Timers (6 h–7 d)</strong> and third-party rescues. <strong>Zero softlocks:</strong> spare keys sit in the Dungeon Cabinet, locks force-open anytime, and ropes auto-release on fires or raids. Pairs with <a href="remote-sextoys.md" data-mod-link>Remote Sextoys</a>.</p>
 </div>
 </div>
-</details>
-<div class="ve-addon-strip"><span class="ve-addon-tag">Companion</span><span class="ve-addon-txt"><a href="remote-sextoys.md" data-mod-link>Remote Sextoys</a> — Wireless wearable toys, Dom consoles &amp; Tease / Edging routines.</span></div>
 </div>
 </section>
-<section class="rt-ve-section" id="structures" aria-labelledby="structures-title">
-<div class="rt-ve-banner">
-<span class="rt-ve-banner-ico" aria-hidden="true"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M4 5h4v4H4zm6 0h4v4h-4zm6 0h4v4h-4zM4 11h4v4H4zm6 0h4v4h-4zm6 0h4v4h-4zM4 17h4v4H4zm6 0h4v4h-4zm6 0h4v4h-4z"/></svg></span>
-<h2 id="structures-title">Structures &amp; Dungeon Room</h2>
-<span class="rt-ve-banner-rule" aria-hidden="true"></span>
-<span class="rt-ve-banner-tag">10 buildings · 1 room role</span>
+
+<section class="rt-rw-panel" role="tabpanel" data-rt-panel="dungeon" id="structures" aria-label="Dungeon and Gear" hidden>
+<div data-rw-era-scope style="display:flex;flex-direction:column;gap:24px;min-width:0">
+<div class="rt-rw-filterbar">
+<div class="ve-lvl-tabs" role="group" aria-label="Filter buildings and gear by era">
+<button type="button" class="ve-lvl-btn on" data-rw-era-btn="all" aria-pressed="true">All eras</button>
+<button type="button" class="ve-lvl-btn" data-rw-era-btn="day1" aria-pressed="false">Day 1</button>
+<button type="button" class="ve-lvl-btn" data-rw-era-btn="med" aria-pressed="false">Medieval</button>
+<button type="button" class="ve-lvl-btn" data-rw-era-btn="ind" aria-pressed="false">Industrial</button>
 </div>
-<h3 class="rt-ve-subhead">Dual-use flagship stations</h3>
-<div class="ve-card">
-<div class="ve-inner">
-<div class="ve-brackets"><img src="../images/bdsm-icons/struct-bondage-bed.webp" width="256" height="256" alt="" loading="lazy"></div>
-<div class="ve-content">
-<div class="ve-head"><h3 class="ve-title">Bondage Bed</h3><span class="ve-right">2 visual styles · 3 modes</span></div>
-<p class="ve-flavor">A reinforced steel-and-leather frame fitted with recessed anchor rings — equally at home in a private dungeon or a frontier psychiatric ward.</p>
-<ul class="ve-effects">
-<li><span class="ve-fx-mark ve-fx-pos">+</span><span>Switches between <strong>Main Bed [Bedroom]</strong>, <strong>Play Station [Dungeon]</strong> and <strong>Containment [Infirmary]</strong>.</span></li>
-<li><span class="ve-fx-mark ve-fx-pos">+</span><span>Preventive containment for drug withdrawal or extreme break risk with zero prisoner status required.</span></li>
-<li><span class="ve-fx-mark ve-fx-neu">•</span><span>2 cosmetic styles: <strong>Dungeon Leather</strong> and <strong>Clinical Restraint</strong>.</span></li>
-</ul>
-<div class="ve-sw-row">
-<span class="ve-sw"><i style="--c:#4a2629"></i>Oxblood leather</span>
-<span class="ve-sw"><i style="--c:#c79e63"></i>Aged brass</span>
-<span class="ve-sw"><i style="--c:#dce6ef"></i>Clinical enamel</span>
-<span class="ve-sw"><i style="--c:#5c92b8"></i>Medical steel</span>
+<span class="rt-rw-head-note" data-rw-era-count>10 buildings · 6 gear families</span>
 </div>
-<div class="ve-fields">
-<div class="ve-field"><svg class="ve-mi" aria-hidden="true"><use href="#i-craft"/></svg><div><span class="ve-field-k">Built via</span><span class="ve-field-v">Architect / Furniture</span></div></div>
-<div class="ve-field"><svg class="ve-mi" aria-hidden="true"><use href="#i-tech"/></svg><div><span class="ve-field-k">Unlocked by</span><span class="ve-field-v">Dungeon Equipment</span></div></div>
-<div class="ve-field"><svg class="ve-mi" aria-hidden="true"><use href="#i-grid"/></svg><div><span class="ve-field-k">Size</span><span class="ve-field-v">2×2 cells</span></div></div>
-<div class="ve-field"><svg class="ve-mi" aria-hidden="true"><use href="#i-era"/></svg><div><span class="ve-field-k">Era</span><span class="ve-field-v">Industrial</span></div></div>
+
+<div class="rt-rw-room-bar" id="room-dungeon">
+<div class="ve-brackets sm"><img src="../images/bdsm-icons/room-dungeon.webp" width="256" height="256" alt="" loading="lazy"></div>
+<div class="rt-rw-room-body">
+<div class="rt-rw-room-top"><h3>Dungeon Room Role</h3><span class="rt-rw-head-note">Bed-safe · Blocks witness penalties</span></div>
+<p>Closed chamber with restraint fixtures, spare keys and dim light. Scores <strong>0</strong> if any normal, medical or prisoner bed is inside.</p>
+<div class="rt-rw-room-tiers">
+<span class="rt-rw-tier">Decent <strong>+2</strong></span>
+<span class="rt-rw-tier">Impressive <strong>+4</strong></span>
+<span class="rt-rw-tier">Very Imp. <strong>+6</strong></span>
+<span class="rt-rw-tier">Wondrous <strong>+8</strong></span>
 </div>
 </div>
 </div>
-<details class="ve-all-stats">
-<summary><span class="ve-sum-l"><svg class="ve-mi" aria-hidden="true"><use href="#i-sliders"/></svg>Berserk escalation &amp; full stats</span><span class="ve-toggle-pill" aria-hidden="true"><span class="ve-t-open">Stats</span><span class="ve-t-close">Hide</span><svg class="ve-chevron"><use href="#i-chevron"/></svg></span></summary>
-<div class="ve-stat-sheet">
-<div class="ve-sheet-sub">Non-lethal Berserk containment flow</div>
-<ol class="ve-step-list">
-<li><strong>1. Master’s Order</strong>Bonded Dominant attempts verbal de-escalation first.</li>
-<li><strong>2. Non-lethal takedown</strong>Compatible non-lethal weapon (e.g. <em>VWE - Non-Lethal</em>) or 2-pawn tackle.</li>
-<li><strong>3. Auto-transport</strong>Once <em>Downed</em>, colonists carry the pawn straight to Containment.</li>
-</ol>
-<div class="ve-stat-cells">
-<div class="ve-stat-cell"><span class="ve-stat-k">Cost</span><span class="ve-stat-v">90 Metal/Wood + 45 Leather</span></div>
-<div class="ve-stat-cell"><span class="ve-stat-k">Components</span><span class="ve-stat-v">2 Components</span></div>
-<div class="ve-stat-cell"><span class="ve-stat-k">Work / Skill</span><span class="ve-stat-v">2 600 ticks · Const. 6</span></div>
-<div class="ve-stat-cell"><span class="ve-stat-k">HP / Mass</span><span class="ve-stat-v">260 HP · 42 kg</span></div>
-<div class="ve-stat-cell"><span class="ve-stat-k">Flammability</span><span class="ve-stat-v">35% (scales w/ material)</span></div>
-<div class="ve-stat-cell"><span class="ve-stat-k">Market value</span><span class="ve-stat-v">380 Silver</span></div>
-<div class="ve-stat-cell"><span class="ve-stat-k">Rest / Comfort</span><span class="ve-stat-v">100% (105% Clinical) · 0.80</span></div>
-<div class="ve-stat-cell"><span class="ve-stat-k">Medical bonuses</span><span class="ve-stat-v">107% immunity · +5% tend</span></div>
-</div>
-</div>
-</details>
-</div>
-<div class="ve-card" id="exam-chair">
-<div class="ve-req-banner is-biotech"><span class="ve-req-banner-l"><svg class="ve-mi" aria-hidden="true"><use href="#i-puzzle"/></svg>Optional synergy · Enhanced by <strong>Biotech DLC</strong></span><small>Unlocks Clinical mode alongside <em>Fertility Procedures</em></small></div>
-<div class="ve-inner">
-<div class="ve-brackets"><img src="../images/bdsm-icons/struct-exam-chair.webp" width="256" height="256" alt="" loading="lazy"></div>
-<div class="ve-content">
-<div class="ve-head"><h3 class="ve-title">Exam / Gynecological Chair</h3><span class="ve-right">2 visual styles · 2 modes</span></div>
-<p class="ve-flavor">Precision articulated steel seating with adjustable stirrups, shifting seamlessly between sterile infirmary exams and dungeon play.</p>
-<ul class="ve-effects">
-<li><span class="ve-fx-mark ve-fx-pos">+</span><span><strong>Clinical mode:</strong> boosts all <strong>6 Biotech fertility procedures</strong>, childbirth and <a href="body.md" data-mod-link>Body</a> / <a href="genes.md" data-mod-link>Genes</a> / <a href="lust-chemistry.md" data-mod-link>Lust &amp; Chemistry</a> exams.</span></li>
-<li><span class="ve-fx-mark ve-fx-pos">+</span><span><strong>Dungeon mode:</strong> anchors themed medical-roleplay scenes cleanly.</span></li>
-<li><span class="ve-fx-mark ve-fx-neu">•</span><span>2 cosmetic styles: <strong>Clinical Medical</strong> and <strong>Dungeon Leather</strong>.</span></li>
-</ul>
-<div class="ve-sw-row">
-<span class="ve-sw"><i style="--c:#dce6ef"></i>Clinical enamel</span>
-<span class="ve-sw"><i style="--c:#5c92b8"></i>Medical steel</span>
-<span class="ve-sw"><i style="--c:#4a2629"></i>Oxblood leather</span>
-<span class="ve-sw"><i style="--c:#2c3138"></i>Matte iron</span>
-</div>
-<div class="ve-fields">
-<div class="ve-field"><svg class="ve-mi" aria-hidden="true"><use href="#i-craft"/></svg><div><span class="ve-field-k">Built via</span><span class="ve-field-v">Architect / Medical</span></div></div>
-<div class="ve-field"><svg class="ve-mi" aria-hidden="true"><use href="#i-tech"/></svg><div><span class="ve-field-k">Unlocked by</span><span class="ve-field-v">Dungeon Equip. / Fertility</span></div></div>
-<div class="ve-field"><svg class="ve-mi" aria-hidden="true"><use href="#i-grid"/></svg><div><span class="ve-field-k">Size</span><span class="ve-field-v">1×2 cells</span></div></div>
-<div class="ve-field"><svg class="ve-mi" aria-hidden="true"><use href="#i-era"/></svg><div><span class="ve-field-k">Era</span><span class="ve-field-v">Industrial</span></div></div>
-</div>
-</div>
-</div>
-<details class="ve-all-stats">
-<summary><span class="ve-sum-l"><svg class="ve-mi" aria-hidden="true"><use href="#i-sliders"/></svg>Supported procedures &amp; full stats</span><span class="ve-toggle-pill" aria-hidden="true"><span class="ve-t-open">Stats</span><span class="ve-t-close">Hide</span><svg class="ve-chevron"><use href="#i-chevron"/></svg></span></summary>
-<div class="ve-stat-sheet">
-<div class="ve-sheet-sub">Biotech fertility procedures &amp; colony exams</div>
-<div class="ve-tag-grid">
-<span class="ve-chip">Extract ovum</span>
-<span class="ve-chip">Implant embryo</span>
-<span class="ve-chip">IUD insertion / removal</span>
-<span class="ve-chip">Vasectomy</span>
-<span class="ve-chip">Tubal ligation</span>
-<span class="ve-chip">Terminate pregnancy</span>
-<span class="ve-chip">Childbirth quality</span>
-<span class="ve-chip">Body / Genes / Chemistry exams</span>
-</div>
-<div class="ve-stat-cells">
-<div class="ve-stat-cell"><span class="ve-stat-k">Cost</span><span class="ve-stat-v">65 Steel + 20 Leather + 2 Comp.</span></div>
-<div class="ve-stat-cell"><span class="ve-stat-k">Work / Skill</span><span class="ve-stat-v">2 200 ticks · Const. 6</span></div>
-<div class="ve-stat-cell"><span class="ve-stat-k">HP / Mass / Value</span><span class="ve-stat-v">210 HP · 32 kg · 340 Silver</span></div>
-<div class="ve-stat-cell"><span class="ve-stat-k">Surgery success</span><span class="ve-stat-v">+10% (fertility &amp; exams)</span></div>
-<div class="ve-stat-cell"><span class="ve-stat-k">Medical tend</span><span class="ve-stat-v">+8% (Clinical mode)</span></div>
-<div class="ve-stat-cell"><span class="ve-stat-k">Childbirth bonus</span><span class="ve-stat-v">+15% quality (Biotech)</span></div>
-</div>
-</div>
-</details>
-</div>
-<h3 class="rt-ve-subhead" id="room-dungeon">Dedicated room role</h3>
-<div class="ve-card">
-<div class="ve-inner">
-<div class="ve-brackets"><img src="../images/bdsm-icons/room-dungeon.webp" width="256" height="256" alt="" loading="lazy"></div>
-<div class="ve-content">
-<div class="ve-head"><h3 class="ve-title">Dungeon</h3><span class="ve-right">Room Role · Bed-safe</span></div>
-<p class="ve-flavor">A secluded chamber outfitted with restraint fixtures, spare-key cabinetry and dim sconce lighting behind a shut door.</p>
-<ul class="ve-effects">
-<li><span class="ve-fx-mark ve-fx-pos">+</span><span>Grants <strong>+2 to +8 mood</strong> by impressiveness and boosts all 4 secular rituals.</span></li>
-<li><span class="ve-fx-mark ve-fx-pos">+</span><span>Closed doors dampen sound and block witness reactions; optional reserved-room toggle.</span></li>
-<li><span class="ve-fx-mark ve-fx-neu">•</span><span>Scores <strong>0</strong> whenever any normal, medical or prisoner bed is present — zero bedroom or hospital conflicts.</span></li>
-</ul>
-<div class="ve-stats c4">
-<div class="ve-stat" style="--v:25%"><span>Decent</span><strong>+2</strong></div>
-<div class="ve-stat" style="--v:50%"><span>Impressive</span><strong>+4</strong></div>
-<div class="ve-stat" style="--v:75%"><span>Very Imp.</span><strong>+6</strong></div>
-<div class="ve-stat" style="--v:100%"><span>Wondrous</span><strong>+8</strong></div>
-</div>
-</div>
-</div>
-</div>
-<h3 class="rt-ve-subhead">Dungeon structures (8)</h3>
-<div class="ve-grid-2">
-<div class="ve-card">
-<div class="ve-inner">
+
+<div class="rt-rw-section" data-rw-inspector>
+<div class="rt-rw-head"><h2>Buildings</h2><span class="rt-rw-insp-hint"><svg aria-hidden="true"><use href="#i-info"/></svg>Click a station to inspect</span></div>
+<div class="rt-rw-tile-grid c4">
+<button type="button" class="rt-tile is-featured is-selected" data-rw-trigger="bondage-bed" data-rw-era="ind" aria-pressed="true">
+<span class="rt-tile-top"><span class="rt-era-tag is-ind">Ind</span><span class="rt-tile-i" aria-hidden="true">i</span></span>
+<div class="ve-brackets sm"><img src="../images/bdsm-icons/struct-bondage-bed.webp" width="256" height="256" alt="" loading="lazy"></div>
+<span class="rt-tile-body"><span class="rt-tile-title">Bondage Bed</span><span class="rt-tile-sub">2 styles · 3 modes (Bed, Play, Containment)</span></span>
+</button>
+<button type="button" class="rt-tile is-featured" id="exam-chair" data-rw-trigger="exam-chair" data-rw-era="ind" aria-pressed="false">
+<span class="rt-tile-top"><span class="rt-era-tag is-ind">Ind</span><span class="rt-tile-i" aria-hidden="true">i</span></span>
+<div class="ve-brackets sm"><img src="../images/bdsm-icons/struct-exam-chair.webp" width="256" height="256" alt="" loading="lazy"></div>
+<span class="rt-tile-body"><span class="rt-tile-title">Exam / Gynecological Chair</span><span class="rt-tile-sub">+10% Fertility · +15% Birth · Biotech ready</span></span>
+</button>
+<button type="button" class="rt-tile" data-rw-trigger="tying-post" data-rw-era="day1" aria-pressed="false">
+<span class="rt-tile-top"><span class="rt-era-tag">Day 1</span><span class="rt-tile-i" aria-hidden="true">i</span></span>
 <div class="ve-brackets sm"><img src="../images/bdsm-icons/struct-tying-post.webp" width="256" height="256" alt="" loading="lazy"></div>
-<div class="ve-content">
-<h3 class="ve-title sm">Tying Post</h3>
-<p class="ve-flavor">Standing restraint, leash tether and day-1 discipline on a single post.</p>
-<div class="ve-meta-line"><span><svg class="ve-mi" aria-hidden="true"><use href="#i-grid"/></svg><strong>1×1</strong></span><span><svg class="ve-mi" aria-hidden="true"><use href="#i-tech"/></svg>Day 1</span><span><svg class="ve-mi" aria-hidden="true"><use href="#i-era"/></svg>Neolithic</span></div>
-</div>
-</div>
-</div>
-<div class="ve-card">
-<div class="ve-inner">
+<span class="rt-tile-body"><span class="rt-tile-title">Tying Post</span><span class="rt-tile-sub">1×1 · Standing tie</span></span>
+</button>
+<button type="button" class="rt-tile" data-rw-trigger="cross" data-rw-era="med" aria-pressed="false">
+<span class="rt-tile-top"><span class="rt-era-tag is-med">Med</span><span class="rt-tile-i" aria-hidden="true">i</span></span>
 <div class="ve-brackets sm"><img src="../images/bdsm-icons/struct-cross.webp" width="256" height="256" alt="" loading="lazy"></div>
-<div class="ve-content">
-<h3 class="ve-title sm">St. Andrew’s Cross</h3>
-<p class="ve-flavor">Four-point standing restraint for impact scenes with front and back poses.</p>
-<div class="ve-meta-line"><span><svg class="ve-mi" aria-hidden="true"><use href="#i-grid"/></svg><strong>1×2</strong></span><span><svg class="ve-mi" aria-hidden="true"><use href="#i-tech"/></svg>Locksmithing</span><span><svg class="ve-mi" aria-hidden="true"><use href="#i-era"/></svg>Medieval</span></div>
-</div>
-</div>
-</div>
-<div class="ve-card">
-<div class="ve-inner">
+<span class="rt-tile-body"><span class="rt-tile-title">St. Andrew’s Cross</span><span class="rt-tile-sub">1×2 · Front &amp; rear</span></span>
+</button>
+<button type="button" class="rt-tile" data-rw-trigger="bench" data-rw-era="med" aria-pressed="false">
+<span class="rt-tile-top"><span class="rt-era-tag is-med">Med</span><span class="rt-tile-i" aria-hidden="true">i</span></span>
 <div class="ve-brackets sm"><img src="../images/bdsm-icons/struct-bench.webp" width="256" height="256" alt="" loading="lazy"></div>
-<div class="ve-content">
-<h3 class="ve-title sm">Spanking Bench / Trestle</h3>
-<p class="ve-flavor">Padded correction bench built for bent-over spanking and discipline scenes.</p>
-<div class="ve-meta-line"><span><svg class="ve-mi" aria-hidden="true"><use href="#i-grid"/></svg><strong>2×1</strong></span><span><svg class="ve-mi" aria-hidden="true"><use href="#i-tech"/></svg>Locksmithing</span><span><svg class="ve-mi" aria-hidden="true"><use href="#i-era"/></svg>Medieval</span></div>
-</div>
-</div>
-</div>
-<div class="ve-card">
-<div class="ve-inner">
+<span class="rt-tile-body"><span class="rt-tile-title">Spanking Bench</span><span class="rt-tile-sub">2×1 · Discipline</span></span>
+</button>
+<button type="button" class="rt-tile" data-rw-trigger="pillory" data-rw-era="med" aria-pressed="false">
+<span class="rt-tile-top"><span class="rt-era-tag is-med">Med</span><span class="rt-tile-i" aria-hidden="true">i</span></span>
 <div class="ve-brackets sm"><img src="../images/bdsm-icons/struct-pillory.webp" width="256" height="256" alt="" loading="lazy"></div>
-<div class="ve-content">
-<h3 class="ve-title sm">Pillory / Stocks</h3>
-<p class="ve-flavor">Locks hands and head for front or rear poses, including 3P Spitroast.</p>
-<div class="ve-meta-line"><span><svg class="ve-mi" aria-hidden="true"><use href="#i-grid"/></svg><strong>2×1</strong></span><span><svg class="ve-mi" aria-hidden="true"><use href="#i-tech"/></svg>Locksmithing</span><span><svg class="ve-mi" aria-hidden="true"><use href="#i-era"/></svg>Medieval</span></div>
-</div>
-</div>
-</div>
-<div class="ve-card">
-<div class="ve-inner">
+<span class="rt-tile-body"><span class="rt-tile-title">Pillory / Stocks</span><span class="rt-tile-sub">2×1 · 2P &amp; 3P ready</span></span>
+</button>
+<button type="button" class="rt-tile" data-rw-trigger="cage" data-rw-era="med" aria-pressed="false">
+<span class="rt-tile-top"><span class="rt-era-tag is-med">Med</span><span class="rt-tile-i" aria-hidden="true">i</span></span>
 <div class="ve-brackets sm"><img src="../images/bdsm-icons/struct-cage.webp" width="256" height="256" alt="" loading="lazy"></div>
-<div class="ve-content">
-<h3 class="ve-title sm">Submission Cage</h3>
-<p class="ve-flavor">Locked D/s enclosure with keeper feeding and timed colony display.</p>
-<div class="ve-meta-line"><span><svg class="ve-mi" aria-hidden="true"><use href="#i-grid"/></svg><strong>1×1 / 2×1</strong></span><span><svg class="ve-mi" aria-hidden="true"><use href="#i-tech"/></svg>Locksmithing</span><span><svg class="ve-mi" aria-hidden="true"><use href="#i-era"/></svg>Medieval</span></div>
-</div>
-</div>
-<div class="ve-addon-strip is-addon"><span class="ve-addon-tag">Add-on</span><span class="ve-addon-txt"><a href="lewd-warcrimes.md" data-mod-link>Lewd Warcrimes</a> — Prisoner interrogations, detention cells &amp; breaking gauges.</span></div>
-</div>
-<div class="ve-card">
-<div class="ve-inner">
+<span class="rt-tile-body"><span class="rt-tile-title">Submission Cage</span><span class="rt-tile-sub">1×1 / 2×1 · Lockable</span></span>
+</button>
+<button type="button" class="rt-tile" data-rw-trigger="suspension-frame" data-rw-era="ind" aria-pressed="false">
+<span class="rt-tile-top"><span class="rt-era-tag is-ind">Ind</span><span class="rt-tile-i" aria-hidden="true">i</span></span>
 <div class="ve-brackets sm"><img src="../images/bdsm-icons/struct-suspension-frame.webp" width="256" height="256" alt="" loading="lazy"></div>
-<div class="ve-content">
-<h3 class="ve-title sm">Shibari Suspension Frame</h3>
-<p class="ve-flavor">Overhead rigging gantry built for aerial Shibari scenes and showcases.</p>
-<div class="ve-meta-line"><span><svg class="ve-mi" aria-hidden="true"><use href="#i-grid"/></svg><strong>2×2</strong></span><span><svg class="ve-mi" aria-hidden="true"><use href="#i-tech"/></svg>Dungeon Equip.</span><span><svg class="ve-mi" aria-hidden="true"><use href="#i-era"/></svg>Industrial</span></div>
-</div>
-</div>
-</div>
-<div class="ve-card">
-<div class="ve-inner">
+<span class="rt-tile-body"><span class="rt-tile-title">Suspension Frame</span><span class="rt-tile-sub">2×2 · Aerial Shibari</span></span>
+</button>
+<button type="button" class="rt-tile" data-rw-trigger="cabinet" data-rw-era="ind" aria-pressed="false">
+<span class="rt-tile-top"><span class="rt-era-tag is-ind">Ind</span><span class="rt-tile-i" aria-hidden="true">i</span></span>
 <div class="ve-brackets sm"><img src="../images/bdsm-icons/struct-cabinet.webp" width="256" height="256" alt="" loading="lazy"></div>
-<div class="ve-content">
-<h3 class="ve-title sm">Dungeon Cabinet / Rack</h3>
-<p class="ve-flavor">Gear storage holding the anti-softlock spare key and boosting room score.</p>
-<div class="ve-meta-line"><span><svg class="ve-mi" aria-hidden="true"><use href="#i-grid"/></svg><strong>2×1</strong></span><span><svg class="ve-mi" aria-hidden="true"><use href="#i-tech"/></svg>Dungeon Equip.</span><span><svg class="ve-mi" aria-hidden="true"><use href="#i-era"/></svg>Industrial</span></div>
-</div>
-</div>
-</div>
-<div class="ve-card">
-<div class="ve-inner">
+<span class="rt-tile-body"><span class="rt-tile-title">Dungeon Cabinet</span><span class="rt-tile-sub">2×1 · Spare keys</span></span>
+</button>
+<button type="button" class="rt-tile" data-rw-trigger="sconce" data-rw-era="med" aria-pressed="false">
+<span class="rt-tile-top"><span class="rt-era-tag is-med">Med</span><span class="rt-tile-i" aria-hidden="true">i</span></span>
 <div class="ve-brackets sm"><img src="../images/bdsm-icons/struct-sconce.webp" width="256" height="256" alt="" loading="lazy"></div>
-<div class="ve-content">
-<h3 class="ve-title sm">Dim Sconce / Candelabra</h3>
-<p class="ve-flavor">Warm low-glare lighting adding atmosphere and Dungeon room score.</p>
-<div class="ve-meta-line"><span><svg class="ve-mi" aria-hidden="true"><use href="#i-grid"/></svg><strong>1×1</strong></span><span><svg class="ve-mi" aria-hidden="true"><use href="#i-tech"/></svg>Locksmithing</span><span><svg class="ve-mi" aria-hidden="true"><use href="#i-era"/></svg>Med. / Ind.</span></div>
+<span class="rt-tile-body"><span class="rt-tile-title">Dim Sconce</span><span class="rt-tile-sub">1×1 · Warm dim glow</span></span>
+</button>
+</div>
+<div class="rt-rw-inspector">
+<div class="rt-rw-inspect-pane" data-rw-pane="bondage-bed">
+<div class="rt-rw-insp-head">
+<div class="rt-rw-insp-title-wrap"><div class="ve-brackets sm"><img src="../images/bdsm-icons/struct-bondage-bed.webp" width="256" height="256" alt="" loading="lazy"></div><div><h4>Bondage Bed</h4><div class="rt-rw-insp-badges"><span class="rt-rw-pill">Industrial</span><span class="rt-rw-pill">2 styles · 3 modes</span></div></div></div>
+<span class="rt-rw-insp-mark"><svg aria-hidden="true"><use href="#i-info"/></svg>Inspector</span>
+</div>
+<div class="rt-rw-insp-grid">
+<div class="rt-rw-insp-main">
+<p>Reinforced frame with recessed anchors — switchable between a private dungeon bed and a clinical ward restraint.</p>
+<ul class="ve-effects">
+<li><span class="ve-fx-mark ve-fx-pos">+</span><span><strong>Modes:</strong> Main Bed (100% / 105% Clinical rest), Play Station, or Containment (infirmary).</span></li>
+<li><span class="ve-fx-mark ve-fx-pos">+</span><span><strong>Berserk flow:</strong> 1) Master’s Order → 2) Non-lethal takedown / tackle → 3) Auto-carry to Containment without prisoner status.</span></li>
+</ul>
+</div>
+<dl class="rt-rw-insp-meta">
+<div class="rt-rw-insp-row"><dt>Architect</dt><dd>Furniture · 2×2 cells</dd></div>
+<div class="rt-rw-insp-row"><dt>Unlocked by</dt><dd>Dungeon Equipment</dd></div>
+<div class="rt-rw-insp-row"><dt>Materials</dt><dd>Metal / Wood + Leather + Components</dd></div>
+</dl>
+</div>
+</div>
+<div class="rt-rw-inspect-pane" data-rw-pane="exam-chair" hidden>
+<div class="rt-rw-insp-head">
+<div class="rt-rw-insp-title-wrap"><div class="ve-brackets sm"><img src="../images/bdsm-icons/struct-exam-chair.webp" width="256" height="256" alt="" loading="lazy"></div><div><h4>Exam / Gynecological Chair</h4><div class="rt-rw-insp-badges"><span class="rt-rw-pill">Industrial</span><span class="rt-rw-pill is-bio">Enhanced by Biotech DLC</span></div></div></div>
+<span class="rt-rw-insp-mark"><svg aria-hidden="true"><use href="#i-info"/></svg>Inspector</span>
+</div>
+<div class="rt-rw-insp-grid">
+<div class="rt-rw-insp-main">
+<p>Articulated steel chair with stirrups serving both as a sterile infirmary station and a medical-roleplay fixture.</p>
+<ul class="ve-effects">
+<li><span class="ve-fx-mark ve-fx-pos">+</span><span><strong>Biotech fertility:</strong> +10% surgery success across ovum extraction, embryo implant, IUD, vasectomy, tubal ligation &amp; termination; +15% childbirth quality.</span></li>
+<li><span class="ve-fx-mark ve-fx-pos">+</span><span><strong>Collection exams:</strong> supports <a href="body.md" data-mod-link>Body</a>, <a href="genes.md" data-mod-link>Genes</a> &amp; <a href="lust-chemistry.md" data-mod-link>Lust &amp; Chemistry</a> checkups (+8% tend).</span></li>
+</ul>
+</div>
+<dl class="rt-rw-insp-meta">
+<div class="rt-rw-insp-row"><dt>Architect</dt><dd>Medical · 1×2 cells</dd></div>
+<div class="rt-rw-insp-row"><dt>Unlocked by</dt><dd>Dungeon Equipment (or Biotech Fertility Procedures)</dd></div>
+<div class="rt-rw-insp-row"><dt>Materials</dt><dd>Steel + Leather + Components</dd></div>
+</dl>
+</div>
+</div>
+<div class="rt-rw-inspect-pane" data-rw-pane="tying-post" hidden>
+<div class="rt-rw-insp-head">
+<div class="rt-rw-insp-title-wrap"><div class="ve-brackets sm"><img src="../images/bdsm-icons/struct-tying-post.webp" width="256" height="256" alt="" loading="lazy"></div><div><h4>Tying Post</h4><div class="rt-rw-insp-badges"><span class="rt-rw-pill">Day 1</span><span class="rt-rw-pill">1×1</span></div></div></div>
+<span class="rt-rw-insp-mark"><svg aria-hidden="true"><use href="#i-info"/></svg>Inspector</span>
+</div>
+<div class="rt-rw-insp-grid">
+<div class="rt-rw-insp-main"><p>Entry-level upright anchor built straight from camp materials for standing Shibari, teasing and early Dungeon roleplay.</p></div>
+<dl class="rt-rw-insp-meta">
+<div class="rt-rw-insp-row"><dt>Unlocked by</dt><dd>Day 1 (no research)</dd></div>
+<div class="rt-rw-insp-row"><dt>Materials</dt><dd>Wood or stone/metal</dd></div>
+<div class="rt-rw-insp-row"><dt>Used by</dt><dd>Standing Tying Post pose</dd></div>
+</dl>
+</div>
+</div>
+<div class="rt-rw-inspect-pane" data-rw-pane="cross" hidden>
+<div class="rt-rw-insp-head">
+<div class="rt-rw-insp-title-wrap"><div class="ve-brackets sm"><img src="../images/bdsm-icons/struct-cross.webp" width="256" height="256" alt="" loading="lazy"></div><div><h4>St. Andrew’s Cross</h4><div class="rt-rw-insp-badges"><span class="rt-rw-pill">Medieval</span><span class="rt-rw-pill">1×2</span></div></div></div>
+<span class="rt-rw-insp-mark"><svg aria-hidden="true"><use href="#i-info"/></svg>Inspector</span>
+</div>
+<div class="rt-rw-insp-grid">
+<div class="rt-rw-insp-main"><p>Iconic padded X-frame supporting both front-facing sensory teasing and rear-facing impact discipline sessions.</p></div>
+<dl class="rt-rw-insp-meta">
+<div class="rt-rw-insp-row"><dt>Unlocked by</dt><dd>Restraints &amp; Locksmithing</dd></div>
+<div class="rt-rw-insp-row"><dt>Materials</dt><dd>Wood / Steel + Leather</dd></div>
+<div class="rt-rw-insp-row"><dt>Used by</dt><dd>Cross (Front &amp; Rear) poses · Discipline Session</dd></div>
+</dl>
+</div>
+</div>
+<div class="rt-rw-inspect-pane" data-rw-pane="bench" hidden>
+<div class="rt-rw-insp-head">
+<div class="rt-rw-insp-title-wrap"><div class="ve-brackets sm"><img src="../images/bdsm-icons/struct-bench.webp" width="256" height="256" alt="" loading="lazy"></div><div><h4>Spanking Bench / Trestle</h4><div class="rt-rw-insp-badges"><span class="rt-rw-pill">Medieval</span><span class="rt-rw-pill">2×1</span></div></div></div>
+<span class="rt-rw-insp-mark"><svg aria-hidden="true"><use href="#i-info"/></svg>Inspector</span>
+</div>
+<div class="rt-rw-insp-grid">
+<div class="rt-rw-insp-main"><p>Cushioned bend-over trestle built for impact correction, teasing and pegging role-reversal scenes.</p></div>
+<dl class="rt-rw-insp-meta">
+<div class="rt-rw-insp-row"><dt>Unlocked by</dt><dd>Restraints &amp; Locksmithing</dd></div>
+<div class="rt-rw-insp-row"><dt>Materials</dt><dd>Wood + Leather</dd></div>
+<div class="rt-rw-insp-row"><dt>Used by</dt><dd>Bench Bend-Over · Pegging · Discipline Session</dd></div>
+</dl>
+</div>
+</div>
+<div class="rt-rw-inspect-pane" data-rw-pane="pillory" hidden>
+<div class="rt-rw-insp-head">
+<div class="rt-rw-insp-title-wrap"><div class="ve-brackets sm"><img src="../images/bdsm-icons/struct-pillory.webp" width="256" height="256" alt="" loading="lazy"></div><div><h4>Pillory / Stocks</h4><div class="rt-rw-insp-badges"><span class="rt-rw-pill">Medieval</span><span class="rt-rw-pill">2×1 · 3P ready</span></div></div></div>
+<span class="rt-rw-insp-mark"><svg aria-hidden="true"><use href="#i-info"/></svg>Inspector</span>
+</div>
+<div class="rt-rw-insp-grid">
+<div class="rt-rw-insp-main"><p>Locking wooden stocks supporting both duo front/rear discipline and three-colonist group choreography.</p></div>
+<dl class="rt-rw-insp-meta">
+<div class="rt-rw-insp-row"><dt>Unlocked by</dt><dd>Restraints &amp; Locksmithing</dd></div>
+<div class="rt-rw-insp-row"><dt>Materials</dt><dd>Wood + Steel</dd></div>
+<div class="rt-rw-insp-row"><dt>Used by</dt><dd>Pillory 2P &amp; 3P Spitroast · Discipline Session</dd></div>
+</dl>
+</div>
+</div>
+<div class="rt-rw-inspect-pane" data-rw-pane="cage" hidden>
+<div class="rt-rw-insp-head">
+<div class="rt-rw-insp-title-wrap"><div class="ve-brackets sm"><img src="../images/bdsm-icons/struct-cage.webp" width="256" height="256" alt="" loading="lazy"></div><div><h4>Submission Cage</h4><div class="rt-rw-insp-badges"><span class="rt-rw-pill">Medieval</span><span class="rt-rw-pill">1×1 / 2×1 · Lockable</span></div></div></div>
+<span class="rt-rw-insp-mark"><svg aria-hidden="true"><use href="#i-info"/></svg>Inspector</span>
+</div>
+<div class="rt-rw-insp-grid">
+<div class="rt-rw-insp-main"><p>Iron confinement cage with Keyholder lock support, partner feeding and timed display sessions.</p></div>
+<dl class="rt-rw-insp-meta">
+<div class="rt-rw-insp-row"><dt>Unlocked by</dt><dd>Restraints &amp; Locksmithing</dd></div>
+<div class="rt-rw-insp-row"><dt>Materials</dt><dd>Steel</dd></div>
+<div class="rt-rw-insp-row"><dt>Add-on</dt><dd><a href="lewd-warcrimes.md" data-mod-link>Lewd Warcrimes</a> (captives &amp; coercion)</dd></div>
+</dl>
+</div>
+</div>
+<div class="rt-rw-inspect-pane" data-rw-pane="suspension-frame" hidden>
+<div class="rt-rw-insp-head">
+<div class="rt-rw-insp-title-wrap"><div class="ve-brackets sm"><img src="../images/bdsm-icons/struct-suspension-frame.webp" width="256" height="256" alt="" loading="lazy"></div><div><h4>Shibari Suspension Frame</h4><div class="rt-rw-insp-badges"><span class="rt-rw-pill">Industrial</span><span class="rt-rw-pill">2×2</span></div></div></div>
+<span class="rt-rw-insp-mark"><svg aria-hidden="true"><use href="#i-info"/></svg>Inspector</span>
+</div>
+<div class="rt-rw-insp-grid">
+<div class="rt-rw-insp-main"><p>Overhead gantry rigged for two-point Aerial Shibari displays that train Art and Dexterity during recreation.</p></div>
+<dl class="rt-rw-insp-meta">
+<div class="rt-rw-insp-row"><dt>Unlocked by</dt><dd>Dungeon Equipment</dd></div>
+<div class="rt-rw-insp-row"><dt>Materials</dt><dd>Wood / Steel + Cloth</dd></div>
+<div class="rt-rw-insp-row"><dt>Used by</dt><dd>Aerial Shibari · Suspension Showcase</dd></div>
+</dl>
+</div>
+</div>
+<div class="rt-rw-inspect-pane" data-rw-pane="cabinet" hidden>
+<div class="rt-rw-insp-head">
+<div class="rt-rw-insp-title-wrap"><div class="ve-brackets sm"><img src="../images/bdsm-icons/struct-cabinet.webp" width="256" height="256" alt="" loading="lazy"></div><div><h4>Dungeon Cabinet / Rack</h4><div class="rt-rw-insp-badges"><span class="rt-rw-pill">Industrial</span><span class="rt-rw-pill">2×1 · 6 gear slots</span></div></div></div>
+<span class="rt-rw-insp-mark"><svg aria-hidden="true"><use href="#i-info"/></svg>Inspector</span>
+</div>
+<div class="rt-rw-insp-grid">
+<div class="rt-rw-insp-main"><p>Dedicated storage rack keeping cuffs, collars and impact kits tidy inside the Dungeon — and holding spare master keys so no pawn can ever softlock.</p></div>
+<dl class="rt-rw-insp-meta">
+<div class="rt-rw-insp-row"><dt>Unlocked by</dt><dd>Dungeon Equipment</dd></div>
+<div class="rt-rw-insp-row"><dt>Capacity</dt><dd>6 gear slots + spare master key</dd></div>
+<div class="rt-rw-insp-row"><dt>Materials</dt><dd>Wood / Steel</dd></div>
+</dl>
+</div>
+</div>
+<div class="rt-rw-inspect-pane" data-rw-pane="sconce" hidden>
+<div class="rt-rw-insp-head">
+<div class="rt-rw-insp-title-wrap"><div class="ve-brackets sm"><img src="../images/bdsm-icons/struct-sconce.webp" width="256" height="256" alt="" loading="lazy"></div><div><h4>Dim Sconce / Candelabra</h4><div class="rt-rw-insp-badges"><span class="rt-rw-pill">Medieval</span><span class="rt-rw-pill">1×1</span></div></div></div>
+<span class="rt-rw-insp-mark"><svg aria-hidden="true"><use href="#i-info"/></svg>Inspector</span>
+</div>
+<div class="rt-rw-insp-grid">
+<div class="rt-rw-insp-main"><p>Low warm wall or standing lamp setting the atmosphere required for Dungeon Room Role scoring without harsh infirmary glare.</p></div>
+<dl class="rt-rw-insp-meta">
+<div class="rt-rw-insp-row"><dt>Unlocked by</dt><dd>Restraints &amp; Locksmithing</dd></div>
+<div class="rt-rw-insp-row"><dt>Lighting</dt><dd>Warm dim glow (4.5-cell radius)</dd></div>
+<div class="rt-rw-insp-row"><dt>Materials</dt><dd>Steel + Wood / Wax</dd></div>
+</dl>
 </div>
 </div>
 </div>
 </div>
-<details class="ve-all-stats is-standalone">
-<summary><span class="ve-sum-l"><svg class="ve-mi" aria-hidden="true"><use href="#i-sliders"/></svg>All 8 Dungeon structure build stats</span><span class="ve-toggle-pill" aria-hidden="true"><span class="ve-t-open">Stats</span><span class="ve-t-close">Hide</span><svg class="ve-chevron"><use href="#i-chevron"/></svg></span></summary>
-<div class="ve-stat-sheet">
-<div class="ve-table-wrap">
-<table class="ve-mod-table">
-<thead><tr><th class="left">Structure</th><th class="left">Cost</th><th>Work</th><th>Max HP</th><th class="left">Special / Mass</th></tr></thead>
-<tbody>
-<tr><td class="left"><strong>Tying Post</strong></td><td class="left">25 Wood / Material</td><td>450 ticks</td><td>120 HP</td><td class="left">12 kg</td></tr>
-<tr><td class="left"><strong>St. Andrew’s Cross</strong></td><td class="left">45 Wood/Steel + 10 Leather</td><td>1 100 ticks</td><td>170 HP</td><td class="left">22 kg</td></tr>
-<tr><td class="left"><strong>Spanking Bench / Trestle</strong></td><td class="left">40 Wood + 20 Leather</td><td>950 ticks</td><td>140 HP</td><td class="left">Comfort 0.60</td></tr>
-<tr><td class="left"><strong>Pillory / Stocks</strong></td><td class="left">45 Wood + 10 Steel</td><td>1 000 ticks</td><td>160 HP</td><td class="left">20 kg</td></tr>
-<tr><td class="left"><strong>Submission Cage</strong></td><td class="left">60–90 Steel</td><td>1 600 ticks</td><td>240 HP</td><td class="left">Keyholder lock &amp; feed</td></tr>
-<tr><td class="left"><strong>Shibari Suspension Frame</strong></td><td class="left">70 Wood/Steel + 20 Cloth</td><td>1 800 ticks</td><td>190 HP</td><td class="left">Art &amp; Dexterity</td></tr>
-<tr><td class="left"><strong>Dungeon Cabinet / Rack</strong></td><td class="left">55 Wood / Steel</td><td>1 200 ticks</td><td>—</td><td class="left">6 gear slots · Spare master key</td></tr>
-<tr><td class="left"><strong>Dim Sconce / Candelabra</strong></td><td class="left">15 Steel + 5 Wood/Wax</td><td>350 ticks</td><td>65 HP</td><td class="left">Glow radius 4.5 cells (warm dim)</td></tr>
-</tbody>
-</table>
-</div>
-</div>
-</details>
-</section>
-<section class="rt-ve-section" id="gear" aria-labelledby="gear-title">
-<div class="rt-ve-banner">
-<span class="rt-ve-banner-ico" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linejoin="round"><path d="M8 4l4 2 4-2 5 4-2.5 3.5-2.5-1.5V20H8V10l-2.5 1.5L3 8z"/></svg></span>
-<h2 id="gear-title">Portable Gear &amp; Impact Tools</h2>
-<span class="rt-ve-banner-rule" aria-hidden="true"></span>
-<span class="rt-ve-banner-tag">6 families · Dye &amp; materials</span>
-</div>
-<div class="ve-grid-2">
-<div class="ve-card">
-<div class="ve-inner">
+
+<div class="rt-rw-section" id="gear" data-rw-inspector>
+<div class="rt-rw-head"><h3>Portable gear &amp; impact tools</h3><span class="rt-rw-insp-hint"><svg aria-hidden="true"><use href="#i-info"/></svg>6 families · 27+ items</span></div>
+<div class="rt-rw-tile-grid c3">
+<button type="button" class="rt-tile is-row is-selected" data-rw-trigger="neck" data-rw-era="day1 med" aria-pressed="true">
+<span class="rt-tile-top"><span class="rt-tile-i" aria-hidden="true">i</span></span>
 <div class="ve-thumb sm"><img src="../images/bdsm-icons/gear-collar-leash.webp" width="256" height="256" alt="" loading="lazy"></div>
-<div class="ve-content">
-<h3 class="ve-title sm">Neck &amp; Allegiance</h3>
-<p class="ve-flavor">Visible marks of pledged trust, from hemp rope to padlocked metal.</p>
-<ul class="ve-effects"><li><span class="ve-fx-mark ve-fx-neu">•</span><span>Simple collar, Ring &amp; padlock collar, Leash.</span></li></ul>
-<div class="ve-meta-line"><span><svg class="ve-mi" aria-hidden="true"><use href="#i-craft"/></svg><strong>Crafting Spot / Smithy</strong></span><span><svg class="ve-mi" aria-hidden="true"><use href="#i-era"/></svg>Neol. – Med.</span></div>
-</div>
-</div>
-<div class="ve-addon-strip is-addon"><span class="ve-addon-tag">Add-on</span><span class="ve-addon-txt"><a href="good-pets.md" data-mod-link>Good Pets</a> — Petplay training, kennels, bowls &amp; tail-plugs.</span></div>
-</div>
-<div class="ve-card">
-<div class="ve-inner">
+<span class="rt-tile-body"><span class="rt-tile-title">Neck &amp; Allegiance</span><span class="rt-tile-sub">Collars &amp; leash</span></span>
+</button>
+<button type="button" class="rt-tile is-row" data-rw-trigger="restraints" data-rw-era="day1 med ind" aria-pressed="false">
+<span class="rt-tile-top"><span class="rt-tile-i" aria-hidden="true">i</span></span>
 <div class="ve-thumb sm"><img src="../images/bdsm-icons/gear-restraints.webp" width="256" height="256" alt="" loading="lazy"></div>
-<div class="ve-content">
-<h3 class="ve-title sm">Restraints &amp; Limbs</h3>
-<p class="ve-flavor">Soft rope ties, locking steel shackles and full-coverage bondage mittens.</p>
-<ul class="ve-effects"><li><span class="ve-fx-mark ve-fx-neu">•</span><span>Shibari ropes, Wrist cuffs, Anklets, Spreader bar, Bondage mittens, Leather/chain harness.</span></li></ul>
-<div class="ve-meta-line"><span><svg class="ve-mi" aria-hidden="true"><use href="#i-craft"/></svg><strong>Tailor / Smithy</strong></span><span><svg class="ve-mi" aria-hidden="true"><use href="#i-era"/></svg>Neol. – Ind.</span></div>
-</div>
-</div>
-</div>
-<div class="ve-card">
-<div class="ve-inner">
+<span class="rt-tile-body"><span class="rt-tile-title">Restraints &amp; Limbs</span><span class="rt-tile-sub">Ropes, cuffs &amp; mittens</span></span>
+</button>
+<button type="button" class="rt-tile is-row" data-rw-trigger="sensory" data-rw-era="day1 med ind" aria-pressed="false">
+<span class="rt-tile-top"><span class="rt-tile-i" aria-hidden="true">i</span></span>
 <div class="ve-thumb sm"><img src="../images/bdsm-icons/gear-sensory.webp" width="256" height="256" alt="" loading="lazy"></div>
-<div class="ve-content">
-<h3 class="ve-title sm">Face &amp; Sensory</h3>
-<p class="ve-flavor">Heightens touch and anticipation by muting sight or speech.</p>
-<ul class="ve-effects"><li><span class="ve-fx-mark ve-fx-neu">•</span><span>Blindfold, Cloth / Ball / Ring gag (<em>Ring</em> allows oral), Hood (open / blind / gagged).</span></li></ul>
-<div class="ve-meta-line"><span><svg class="ve-mi" aria-hidden="true"><use href="#i-craft"/></svg><strong>Tailor Bench</strong></span><span><svg class="ve-mi" aria-hidden="true"><use href="#i-era"/></svg>Neol. – Ind.</span></div>
-</div>
-</div>
-<div class="ve-addon-strip"><span class="ve-addon-tag">Companion</span><span class="ve-addon-txt"><a href="remote-sextoys.md" data-mod-link>Remote Sextoys</a> — Adds remote-triggered vibration &amp; wireless edging programs.</span></div>
-</div>
-<div class="ve-card">
-<div class="ve-inner">
+<span class="rt-tile-body"><span class="rt-tile-title">Face &amp; Sensory</span><span class="rt-tile-sub">Blindfold, gags &amp; hoods</span></span>
+</button>
+<button type="button" class="rt-tile is-row" data-rw-trigger="chastity" data-rw-era="med" aria-pressed="false">
+<span class="rt-tile-top"><span class="rt-tile-i" aria-hidden="true">i</span></span>
 <div class="ve-thumb sm"><img src="../images/bdsm-icons/gear-chastity.webp" width="256" height="256" alt="" loading="lazy"></div>
-<div class="ve-content">
-<h3 class="ve-title sm">Mechanical Chastity</h3>
-<p class="ve-flavor">Physical key-controlled denial built on medieval locksmithing.</p>
-<ul class="ve-effects"><li><span class="ve-fx-mark ve-fx-neu">•</span><span>Mechanical chastity belt and chastity cage, both locked with a Keyholder key.</span></li></ul>
-<div class="ve-meta-line"><span><svg class="ve-mi" aria-hidden="true"><use href="#i-craft"/></svg><strong>Smithy</strong></span><span><svg class="ve-mi" aria-hidden="true"><use href="#i-tech"/></svg>Locksmithing</span></div>
-</div>
-</div>
-<div class="ve-addon-strip is-addon"><span class="ve-addon-tag">Add-on</span><span class="ve-addon-txt"><a href="chastity-tech.md" data-mod-link>Chastity Tech</a> — Remote-locked smart chastity, OrgasmLock &amp; Keyholder schedules.</span></div>
-</div>
-<div class="ve-card">
-<div class="ve-inner">
+<span class="rt-tile-body"><span class="rt-tile-title">Mechanical Chastity</span><span class="rt-tile-sub">Locked belt &amp; cage</span></span>
+</button>
+<button type="button" class="rt-tile is-row" data-rw-trigger="accessories" data-rw-era="med ind" aria-pressed="false">
+<span class="rt-tile-top"><span class="rt-tile-i" aria-hidden="true">i</span></span>
 <div class="ve-thumb sm"><img src="../images/bdsm-icons/gear-accessories.webp" width="256" height="256" alt="" loading="lazy"></div>
-<div class="ve-content">
-<h3 class="ve-title sm">Body Accessories</h3>
-<p class="ve-flavor">Targeted sensation hardware and gender-agnostic harness attachments.</p>
-<ul class="ve-effects"><li><span class="ve-fx-mark ve-fx-neu">•</span><span>Nipple clamps (simple / chained), Nipple weights &amp; rings, Strap-on / Harness.</span></li></ul>
-<div class="ve-meta-line"><span><svg class="ve-mi" aria-hidden="true"><use href="#i-craft"/></svg><strong>Smithy / Tailor</strong></span><span><svg class="ve-mi" aria-hidden="true"><use href="#i-era"/></svg>Med. / Ind.</span></div>
-</div>
-</div>
-<div class="ve-addon-strip"><span class="ve-addon-tag">Companion</span><span class="ve-addon-txt"><a href="sealed-in-latex.md" data-mod-link>Sealed in Latex</a> — Glossy latex catsuits, full hoods &amp; vacbed enclosures.</span></div>
-</div>
-<div class="ve-card">
-<div class="ve-inner">
+<span class="rt-tile-body"><span class="rt-tile-title">Body Accessories</span><span class="rt-tile-sub">Clamps, rings &amp; harness</span></span>
+</button>
+<button type="button" class="rt-tile is-row" data-rw-trigger="impact" data-rw-era="day1 med ind" aria-pressed="false">
+<span class="rt-tile-top"><span class="rt-tile-i" aria-hidden="true">i</span></span>
 <div class="ve-thumb sm"><img src="../images/bdsm-icons/gear-impact-thermal.webp" width="256" height="256" alt="" loading="lazy"></div>
-<div class="ve-content">
-<h3 class="ve-title sm">Impact Tools &amp; Thermal Kit</h3>
-<p class="ve-flavor">Non-lethal stinging, thudding and temperature play that leave fading marks.</p>
-<ul class="ve-effects"><li><span class="ve-fx-mark ve-fx-neu">•</span><span>Flexible rod, Crafted whip, Paddle, Riding crop, Flogger, Cane, Precision whip, Wax / ice thermal kit.</span></li></ul>
-<div class="ve-meta-line"><span><svg class="ve-mi" aria-hidden="true"><use href="#i-craft"/></svg><strong>Crafting Spot / Tailor</strong></span><span><svg class="ve-mi" aria-hidden="true"><use href="#i-era"/></svg>Neol. – Ind.</span></div>
+<span class="rt-tile-body"><span class="rt-tile-title">Impact &amp; Thermal Kit</span><span class="rt-tile-sub">Paddle, crop &amp; wax</span></span>
+</button>
+</div>
+<div class="rt-rw-inspector">
+<div class="rt-rw-inspect-pane" data-rw-pane="neck">
+<div class="rt-rw-insp-head">
+<div class="rt-rw-insp-title-wrap"><div class="ve-thumb sm"><img src="../images/bdsm-icons/gear-collar-leash.webp" width="256" height="256" alt="" loading="lazy"></div><div><h4>Neck &amp; Allegiance</h4><div class="rt-rw-insp-badges"><span class="rt-rw-pill">Day 1 – Medieval</span><span class="rt-rw-pill">3 items</span></div></div></div>
+<span class="rt-rw-insp-mark"><svg aria-hidden="true"><use href="#i-info"/></svg>Inspector</span>
+</div>
+<div class="rt-rw-insp-grid">
+<ul class="rt-rw-insp-list is-1col">
+<li><strong>Simple Collar</strong> — Leather/Cloth · Day 1 · Quality Normal–Legendary</li>
+<li><strong>Ring &amp; Padlock Collar</strong> — Leather + Steel · Lockable via Keyholder / timer</li>
+<li><strong>Leash</strong> — Leather / Rope · Enables guided walks &amp; kneeling service</li>
+</ul>
+<dl class="rt-rw-insp-meta">
+<div class="rt-rw-insp-row"><dt>Crafted at</dt><dd>Crafting Spot / Smithy</dd></div>
+<div class="rt-rw-insp-row"><dt>Unlocked by</dt><dd>Day 1 / Restraints &amp; Locksmithing</dd></div>
+<div class="rt-rw-insp-row"><dt>Add-on</dt><dd><a href="good-pets.md" data-mod-link>Good Pets</a> (petplay expansion)</dd></div>
+</dl>
+</div>
+</div>
+<div class="rt-rw-inspect-pane" data-rw-pane="restraints" hidden>
+<div class="rt-rw-insp-head">
+<div class="rt-rw-insp-title-wrap"><div class="ve-thumb sm"><img src="../images/bdsm-icons/gear-restraints.webp" width="256" height="256" alt="" loading="lazy"></div><div><h4>Restraints &amp; Limbs</h4><div class="rt-rw-insp-badges"><span class="rt-rw-pill">Day 1 – Industrial</span><span class="rt-rw-pill">4 items</span></div></div></div>
+<span class="rt-rw-insp-mark"><svg aria-hidden="true"><use href="#i-info"/></svg>Inspector</span>
+</div>
+<div class="rt-rw-insp-grid">
+<ul class="rt-rw-insp-list is-1col">
+<li><strong>Shibari Ropes</strong> — Cloth / Leather · Day 1 · Instant cut-free on fires/raids</li>
+<li><strong>Cuffs &amp; Anklets</strong> — Steel · Lockable wrist &amp; ankle restraints</li>
+<li><strong>Spreader Bar</strong> — Steel / Wood · Fixed limb posture</li>
+<li><strong>Mittens / Harness</strong> — Leather · Reduces Manipulation (−15% to −85%)</li>
+</ul>
+<dl class="rt-rw-insp-meta">
+<div class="rt-rw-insp-row"><dt>Crafted at</dt><dd>Tailor Bench / Smithy</dd></div>
+<div class="rt-rw-insp-row"><dt>Unlocked by</dt><dd>Day 1 → Dungeon Equipment</dd></div>
+</dl>
+</div>
+</div>
+<div class="rt-rw-inspect-pane" data-rw-pane="sensory" hidden>
+<div class="rt-rw-insp-head">
+<div class="rt-rw-insp-title-wrap"><div class="ve-thumb sm"><img src="../images/bdsm-icons/gear-sensory.webp" width="256" height="256" alt="" loading="lazy"></div><div><h4>Face &amp; Sensory</h4><div class="rt-rw-insp-badges"><span class="rt-rw-pill">Day 1 – Industrial</span><span class="rt-rw-pill">4 items</span></div></div></div>
+<span class="rt-rw-insp-mark"><svg aria-hidden="true"><use href="#i-info"/></svg>Inspector</span>
+</div>
+<div class="rt-rw-insp-grid">
+<ul class="rt-rw-insp-list is-1col">
+<li><strong>Blindfold</strong> — Fabric · Sight 0% for sensory heightening</li>
+<li><strong>Cloth / Ball Gag</strong> — Fabric / Rubber · Mutes speech during play</li>
+<li><strong>Ring Gag</strong> — Leather + Steel · Holds mouth open, allows oral play</li>
+<li><strong>Sensory Hood</strong> — Leather · 3 variants (open, blind, gagged)</li>
+</ul>
+<dl class="rt-rw-insp-meta">
+<div class="rt-rw-insp-row"><dt>Crafted at</dt><dd>Tailor Bench</dd></div>
+<div class="rt-rw-insp-row"><dt>Pairs with</dt><dd><a href="remote-sextoys.md" data-mod-link>Remote Sextoys</a> (wireless teasing)</dd></div>
+</dl>
+</div>
+</div>
+<div class="rt-rw-inspect-pane" data-rw-pane="chastity" hidden>
+<div class="rt-rw-insp-head">
+<div class="rt-rw-insp-title-wrap"><div class="ve-thumb sm"><img src="../images/bdsm-icons/gear-chastity.webp" width="256" height="256" alt="" loading="lazy"></div><div><h4>Mechanical Chastity</h4><div class="rt-rw-insp-badges"><span class="rt-rw-pill">Medieval</span><span class="rt-rw-pill">2 items</span></div></div></div>
+<span class="rt-rw-insp-mark"><svg aria-hidden="true"><use href="#i-info"/></svg>Inspector</span>
+</div>
+<div class="rt-rw-insp-grid">
+<ul class="rt-rw-insp-list is-1col">
+<li><strong>Chastity Belt</strong> — Steel · Keyholder or timer lock · Builds Denial zeal</li>
+<li><strong>Chastity Cage</strong> — Steel · Keyholder or timer lock · Compatible with Ideology rules</li>
+</ul>
+<dl class="rt-rw-insp-meta">
+<div class="rt-rw-insp-row"><dt>Crafted at</dt><dd>Smithy</dd></div>
+<div class="rt-rw-insp-row"><dt>Unlocked by</dt><dd>Restraints &amp; Locksmithing</dd></div>
+<div class="rt-rw-insp-row"><dt>Add-on</dt><dd><a href="chastity-tech.md" data-mod-link>Chastity Tech</a> (smart &amp; spacer locks)</dd></div>
+</dl>
+</div>
+</div>
+<div class="rt-rw-inspect-pane" data-rw-pane="accessories" hidden>
+<div class="rt-rw-insp-head">
+<div class="rt-rw-insp-title-wrap"><div class="ve-thumb sm"><img src="../images/bdsm-icons/gear-accessories.webp" width="256" height="256" alt="" loading="lazy"></div><div><h4>Body Accessories</h4><div class="rt-rw-insp-badges"><span class="rt-rw-pill">Medieval – Industrial</span><span class="rt-rw-pill">2+ sets</span></div></div></div>
+<span class="rt-rw-insp-mark"><svg aria-hidden="true"><use href="#i-info"/></svg>Inspector</span>
+</div>
+<div class="rt-rw-insp-grid">
+<ul class="rt-rw-insp-list is-1col">
+<li><strong>Clamps / Weights / Rings</strong> — Steel / Gold · Sensation hardware</li>
+<li><strong>Strap-on / Harness</strong> — Leather + Wood · Enables pegging &amp; role-reversal poses</li>
+</ul>
+<dl class="rt-rw-insp-meta">
+<div class="rt-rw-insp-row"><dt>Crafted at</dt><dd>Smithy / Tailor Bench</dd></div>
+<div class="rt-rw-insp-row"><dt>Pairs with</dt><dd><a href="sealed-in-latex.md" data-mod-link>Sealed in Latex</a> (full-body suits)</dd></div>
+</dl>
+</div>
+</div>
+<div class="rt-rw-inspect-pane" data-rw-pane="impact" hidden>
+<div class="rt-rw-insp-head">
+<div class="rt-rw-insp-title-wrap"><div class="ve-thumb sm"><img src="../images/bdsm-icons/gear-impact-thermal.webp" width="256" height="256" alt="" loading="lazy"></div><div><h4>Impact &amp; Thermal Kit</h4><div class="rt-rw-insp-badges"><span class="rt-rw-pill">Day 1 – Industrial</span><span class="rt-rw-pill">Non-lethal marks</span></div></div></div>
+<span class="rt-rw-insp-mark"><svg aria-hidden="true"><use href="#i-info"/></svg>Inspector</span>
+</div>
+<div class="rt-rw-insp-grid">
+<ul class="rt-rw-insp-list is-1col">
+<li><strong>Rod / Paddle / Crop</strong> — Wood / Leather · Light-to-firm non-lethal impact</li>
+<li><strong>Flogger / Cane / Whips</strong> — Leather · Builds Subspace; marks fade in 12–24 h</li>
+<li><strong>Thermal Kit</strong> — Wax / Cloth · Warm candle wax &amp; cold ice sensory play</li>
+</ul>
+<dl class="rt-rw-insp-meta">
+<div class="rt-rw-insp-row"><dt>Crafted at</dt><dd>Crafting Spot / Tailor Bench</dd></div>
+<div class="rt-rw-insp-row"><dt>Safety</dt><dd>Zero permanent scars or mutilation</dd></div>
+</dl>
 </div>
 </div>
 </div>
 </div>
-<details class="ve-all-stats is-standalone">
-<summary><span class="ve-sum-l"><svg class="ve-mi" aria-hidden="true"><use href="#i-sliders"/></svg>All portable gear &amp; impact tool recipes</span><span class="ve-toggle-pill" aria-hidden="true"><span class="ve-t-open">Stats</span><span class="ve-t-close">Hide</span><svg class="ve-chevron"><use href="#i-chevron"/></svg></span></summary>
-<div class="ve-stat-sheet">
-<div class="ve-table-wrap">
-<table class="ve-mod-table">
-<thead><tr><th class="left">Family</th><th class="left">Item</th><th class="left">Cost / Recipe</th><th class="left">Notes</th></tr></thead>
-<tbody>
-<tr><td class="left">Neck &amp; Allegiance</td><td class="left"><strong>Simple Collar</strong></td><td class="left">15 Leather/Cloth</td><td class="left">Day 1 · Normal to Legendary</td></tr>
-<tr><td class="left">Neck &amp; Allegiance</td><td class="left"><strong>Ring &amp; Padlock Collar</strong></td><td class="left">15 Leather + 10 Steel</td><td class="left">Lockable</td></tr>
-<tr><td class="left">Neck &amp; Allegiance</td><td class="left"><strong>Leash</strong></td><td class="left">10 Leather/Rope</td><td class="left">Normal to Legendary</td></tr>
-<tr><td class="left">Restraints &amp; Limbs</td><td class="left"><strong>Shibari Ropes</strong></td><td class="left">20 Cloth/Leather</td><td class="left">Day 1</td></tr>
-<tr><td class="left">Restraints &amp; Limbs</td><td class="left"><strong>Cuffs &amp; Anklets</strong></td><td class="left">20 Steel</td><td class="left">Lockable</td></tr>
-<tr><td class="left">Restraints &amp; Limbs</td><td class="left"><strong>Spreader Bar</strong></td><td class="left">25 Steel/Wood</td><td class="left">Restraint</td></tr>
-<tr><td class="left">Restraints &amp; Limbs</td><td class="left"><strong>Mittens / Harness</strong></td><td class="left">25 Leather</td><td class="left">Limb control</td></tr>
-<tr><td class="left">Face &amp; Sensory</td><td class="left"><strong>Blindfold</strong></td><td class="left">10 Fabric</td><td class="left">Sight 0%</td></tr>
-<tr><td class="left">Face &amp; Sensory</td><td class="left"><strong>Cloth / Ball Gag</strong></td><td class="left">10–15 Material</td><td class="left">Mutes speech</td></tr>
-<tr><td class="left">Face &amp; Sensory</td><td class="left"><strong>Ring Gag</strong></td><td class="left">15 Leather + 5 Steel</td><td class="left">Allows oral</td></tr>
-<tr><td class="left">Face &amp; Sensory</td><td class="left"><strong>Sensory Hood</strong></td><td class="left">25 Leather</td><td class="left">3 variants (open / blind / gagged)</td></tr>
-<tr><td class="left">Mechanical Chastity</td><td class="left"><strong>Chastity Belt</strong></td><td class="left">35 Steel</td><td class="left">0.8 kg · 1 400 ticks · Craft 5 · Key/timer</td></tr>
-<tr><td class="left">Mechanical Chastity</td><td class="left"><strong>Chastity Cage</strong></td><td class="left">20 Steel</td><td class="left">0.2 kg · 1 400 ticks · Craft 5 · Key/timer</td></tr>
-<tr><td class="left">Body Accessories</td><td class="left"><strong>Clamps / Weights</strong></td><td class="left">10 Steel / Gold</td><td class="left">Sensation hardware</td></tr>
-<tr><td class="left">Body Accessories</td><td class="left"><strong>Strap-on / Harness</strong></td><td class="left">25 Leather + 10 Wood</td><td class="left">900 ticks · 0.3 kg · Pegging &amp; role swap</td></tr>
-<tr><td class="left">Impact &amp; Thermal</td><td class="left"><strong>Rod / Paddle / Crop</strong></td><td class="left">15–20 Wood / Leather</td><td class="left">Non-lethal temporary marks</td></tr>
-<tr><td class="left">Impact &amp; Thermal</td><td class="left"><strong>Flogger / Cane / Whips</strong></td><td class="left">25–30 Leather</td><td class="left">Non-lethal temporary marks</td></tr>
-<tr><td class="left">Impact &amp; Thermal</td><td class="left"><strong>Thermal Kit</strong></td><td class="left">20 Wax / Cloth</td><td class="left">Warm wax &amp; ice play</td></tr>
-</tbody>
-</table>
 </div>
-</div>
-</details>
 </section>
-<section class="rt-ve-section" id="activities" aria-labelledby="activities-title">
-<div class="rt-ve-banner">
-<span class="rt-ve-banner-ico" aria-hidden="true"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 2l2.9 6.2 6.8.9-5 4.7 1.3 6.7L12 17.2 6 20.5l1.3-6.7-5-4.7 6.8-.9z"/></svg></span>
-<h2 id="activities-title">Daily Activities &amp; Poses</h2>
-<span class="rt-ve-banner-rule" aria-hidden="true"></span>
-<span class="rt-ve-banner-tag">6 activities · 20 poses</span>
-</div>
-<h3 class="rt-ve-subhead">Daily BDSM activities</h3>
-<div class="ve-grid-2">
-<div class="ve-card"><div class="ve-inner">
-<div class="ve-thumb sm is-sil"><img src="../images/bdsm-icons/act-bondage.webp" width="256" height="256" alt="" loading="lazy"></div>
-<div class="ve-content"><h3 class="ve-title sm">Bondage &amp; Shibari</h3><p class="ve-flavor">Recreational rope-tying training Art and Dexterity, session preparation and timed restraint display.</p></div>
-</div></div>
-<div class="ve-card"><div class="ve-inner">
-<div class="ve-thumb sm is-sil"><img src="../images/bdsm-icons/act-domination.webp" width="256" height="256" alt="" loading="lazy"></div>
-<div class="ve-content"><h3 class="ve-title sm">Domination &amp; Service</h3><p class="ve-flavor">Dedicated partner chores for zeal, hallway collar and chastity inspections, leash walks and kneeling wait orders.</p></div>
-</div></div>
-<div class="ve-card"><div class="ve-inner">
-<div class="ve-thumb sm is-sil"><img src="../images/bdsm-icons/act-discipline.webp" width="256" height="256" alt="" loading="lazy"></div>
-<div class="ve-content"><h3 class="ve-title sm">Discipline &amp; Teasing</h3><p class="ve-flavor">Over-the-knee and bench correction, edging or teasing sessions, and formal release permission.</p></div>
-</div></div>
-<div class="ve-card"><div class="ve-inner">
-<div class="ve-thumb sm is-sil"><img src="../images/bdsm-icons/act-submission.webp" width="256" height="256" alt="" loading="lazy"></div>
-<div class="ve-content"><h3 class="ve-title sm">Submission &amp; Oaths</h3><p class="ve-flavor">Asking permission to rest or unlock, offering service or footstool duty, and renewing pledged oaths.</p></div>
-</div></div>
-<div class="ve-card"><div class="ve-inner">
-<div class="ve-thumb sm is-sil"><img src="../images/bdsm-icons/act-impact.webp" width="256" height="256" alt="" loading="lazy"></div>
-<div class="ve-content"><h3 class="ve-title sm">Impact &amp; Sensory Play</h3><p class="ve-flavor">Progressive impact sessions paired with warm wax, ice and blindfolds to climb steadily into <em>Subspace</em>.</p></div>
-</div></div>
-<div class="ve-card"><div class="ve-inner">
-<div class="ve-thumb sm is-sil"><img src="../images/bdsm-icons/act-aftercare.webp" width="256" height="256" alt="" loading="lazy"></div>
-<div class="ve-content"><h3 class="ve-title sm">Aftercare &amp; Recovery</h3><p class="ve-flavor">Tending temporary impact marks, grounding hugs and shared rest to lock in mood highs and prevent <em>Sub-drop</em>.</p></div>
-</div></div>
-</div>
-<h3 class="rt-ve-subhead" id="poses"><span>20 BDSM poses (extends <a href="positions.md" data-mod-link>Positions</a>)</span></h3>
-<div class="ve-pose-section" data-ve-pose-section>
-<div class="ve-pose-toolbar">
-<div class="ve-req-banner"><span class="ve-req-banner-l"><svg class="ve-mi" aria-hidden="true"><use href="#i-puzzle"/></svg>Requires <strong>Positions</strong></span><small>Shared pose framework &amp; furniture anchors · 20 poses</small></div>
+
+<section class="rt-rw-panel" role="tabpanel" data-rt-panel="poses" id="poses" aria-label="20 BDSM Poses" hidden>
+<div class="rt-rw-section" data-ve-pose-section data-rw-inspector>
+<div class="rt-rw-head"><h2>20 BDSM poses</h2><span class="rt-rw-head-note">Extends <a href="positions.md" data-mod-link>Positions</a></span></div>
+<div class="rt-rw-filterbar">
 <div class="ve-lvl-tabs" role="group" aria-label="Filter poses by category">
 <button type="button" class="ve-lvl-btn on" data-ve-pose-tab="floor" aria-pressed="true">Floor &amp; Early (5)</button>
 <button type="button" class="ve-lvl-btn" data-ve-pose-tab="stations" aria-pressed="false">Stations (8)</button>
@@ -695,193 +682,152 @@ _disableBreadcrumb: true
 <button type="button" class="ve-lvl-btn" data-ve-pose-tab="service" aria-pressed="false">Service (4)</button>
 <button type="button" class="ve-lvl-btn" data-ve-pose-tab="all" aria-pressed="false">All (20)</button>
 </div>
+<span class="rt-rw-insp-hint"><svg aria-hidden="true"><use href="#i-info"/></svg>Click a pose to inspect</span>
 </div>
-<div class="ve-pose-grid">
-<div class="ve-pose-card" data-pose-cat="floor">
-<div class="ve-thumb sm is-sil"><img src="../images/bdsm-icons/pose-otk-spanking.webp" width="256" height="256" alt="" loading="lazy"></div>
-<div class="ve-pose-card-body"><h4>Over-the-Knee Spanking</h4><p>Classic day-one disciplinary scene across a chair, bed edge or floor.</p><div class="ve-pose-chips"><span class="ve-pose-chip"><svg aria-hidden="true"><use href="#i-people"/></svg>2P · Day 1</span><span class="ve-pose-chip"><svg aria-hidden="true"><use href="#i-grid"/></svg>Chair / Bed / Floor</span></div></div>
+<div class="rt-rw-tile-grid c4">
+<button type="button" class="rt-tile is-selected" data-pose-cat="floor" data-rw-trigger="otk-spanking" aria-pressed="true"><span class="rt-tile-top"><span class="rt-tile-i" aria-hidden="true">i</span></span><div class="ve-thumb sm is-sil"><img src="../images/bdsm-icons/pose-otk-spanking.webp" width="256" height="256" alt="" loading="lazy"></div><span class="rt-tile-body"><span class="rt-tile-title">Over-the-Knee</span><span class="rt-tile-sub">2P · Day 1</span></span></button>
+<button type="button" class="rt-tile" data-pose-cat="floor" data-rw-trigger="ground-shibari" aria-pressed="false"><span class="rt-tile-top"><span class="rt-tile-i" aria-hidden="true">i</span></span><div class="ve-thumb sm is-sil"><img src="../images/bdsm-icons/pose-ground-shibari.webp" width="256" height="256" alt="" loading="lazy"></div><span class="rt-tile-body"><span class="rt-tile-title">Ground Shibari</span><span class="rt-tile-sub">2P · Day 1</span></span></button>
+<button type="button" class="rt-tile" data-pose-cat="floor" data-rw-trigger="wrists-overhead" aria-pressed="false"><span class="rt-tile-top"><span class="rt-tile-i" aria-hidden="true">i</span></span><div class="ve-thumb sm is-sil"><img src="../images/bdsm-icons/pose-wrists-overhead.webp" width="256" height="256" alt="" loading="lazy"></div><span class="rt-tile-body"><span class="rt-tile-title">Wrists Overhead</span><span class="rt-tile-sub">2P · Day 1</span></span></button>
+<button type="button" class="rt-tile" data-pose-cat="floor" data-rw-trigger="wall-pin" aria-pressed="false"><span class="rt-tile-top"><span class="rt-tile-i" aria-hidden="true">i</span></span><div class="ve-thumb sm is-sil"><img src="../images/bdsm-icons/pose-wall-pin.webp" width="256" height="256" alt="" loading="lazy"></div><span class="rt-tile-body"><span class="rt-tile-title">Pinned on Wall</span><span class="rt-tile-sub">2P · Day 1</span></span></button>
+<button type="button" class="rt-tile" data-pose-cat="floor" data-rw-trigger="bed-four-point" aria-pressed="false"><span class="rt-tile-top"><span class="rt-tile-i" aria-hidden="true">i</span></span><div class="ve-thumb sm is-sil"><img src="../images/bdsm-icons/pose-bed-four-point.webp" width="256" height="256" alt="" loading="lazy"></div><span class="rt-tile-body"><span class="rt-tile-title">4-Point Bed Tie</span><span class="rt-tile-sub">2P · Bed</span></span></button>
+<button type="button" class="rt-tile" data-pose-cat="stations" data-rw-trigger="bench-bent" aria-pressed="false" hidden><span class="rt-tile-top"><span class="rt-tile-i" aria-hidden="true">i</span></span><div class="ve-thumb sm is-sil"><img src="../images/bdsm-icons/pose-bench-bent.webp" width="256" height="256" alt="" loading="lazy"></div><span class="rt-tile-body"><span class="rt-tile-title">Bench Bend-Over</span><span class="rt-tile-sub">2P · Bench</span></span></button>
+<button type="button" class="rt-tile" data-pose-cat="stations" data-rw-trigger="tying-post" aria-pressed="false" hidden><span class="rt-tile-top"><span class="rt-tile-i" aria-hidden="true">i</span></span><div class="ve-thumb sm is-sil"><img src="../images/bdsm-icons/pose-tying-post.webp" width="256" height="256" alt="" loading="lazy"></div><span class="rt-tile-body"><span class="rt-tile-title">Tying Post</span><span class="rt-tile-sub">2P · Post</span></span></button>
+<button type="button" class="rt-tile" data-pose-cat="stations" data-rw-trigger="cross-front" aria-pressed="false" hidden><span class="rt-tile-top"><span class="rt-tile-i" aria-hidden="true">i</span></span><div class="ve-thumb sm is-sil"><img src="../images/bdsm-icons/pose-cross-front.webp" width="256" height="256" alt="" loading="lazy"></div><span class="rt-tile-body"><span class="rt-tile-title">Cross (Front)</span><span class="rt-tile-sub">2P · X-Frame</span></span></button>
+<button type="button" class="rt-tile" data-pose-cat="stations" data-rw-trigger="cross-rear" aria-pressed="false" hidden><span class="rt-tile-top"><span class="rt-tile-i" aria-hidden="true">i</span></span><div class="ve-thumb sm is-sil"><img src="../images/bdsm-icons/pose-cross-rear.webp" width="256" height="256" alt="" loading="lazy"></div><span class="rt-tile-body"><span class="rt-tile-title">Cross (Rear)</span><span class="rt-tile-sub">2P · X-Frame</span></span></button>
+<button type="button" class="rt-tile" data-pose-cat="stations" data-rw-trigger="pillory-duo" aria-pressed="false" hidden><span class="rt-tile-top"><span class="rt-tile-i" aria-hidden="true">i</span></span><div class="ve-thumb sm is-sil"><img src="../images/bdsm-icons/pose-pillory-duo.webp" width="256" height="256" alt="" loading="lazy"></div><span class="rt-tile-body"><span class="rt-tile-title">Pillory (2P)</span><span class="rt-tile-sub">2P · Stocks</span></span></button>
+<button type="button" class="rt-tile" data-pose-cat="stations" data-rw-trigger="pillory-group" aria-pressed="false" hidden><span class="rt-tile-top"><span class="rt-tile-i" aria-hidden="true">i</span></span><div class="ve-thumb sm is-sil"><img src="../images/bdsm-icons/pose-pillory-group.webp" width="256" height="256" alt="" loading="lazy"></div><span class="rt-tile-body"><span class="rt-tile-title">3P Pillory</span><span class="rt-tile-sub">3P · Group</span></span></button>
+<button type="button" class="rt-tile" data-pose-cat="stations" data-rw-trigger="cage-submission" aria-pressed="false" hidden><span class="rt-tile-top"><span class="rt-tile-i" aria-hidden="true">i</span></span><div class="ve-thumb sm is-sil"><img src="../images/bdsm-icons/pose-cage-submission.webp" width="256" height="256" alt="" loading="lazy"></div><span class="rt-tile-body"><span class="rt-tile-title">Cage Play</span><span class="rt-tile-sub">2P · Confined</span></span></button>
+<button type="button" class="rt-tile" data-pose-cat="stations" data-rw-trigger="exam-chair" aria-pressed="false" hidden><span class="rt-tile-top"><span class="rt-tile-i" aria-hidden="true">i</span></span><div class="ve-thumb sm is-sil"><img src="../images/bdsm-icons/pose-exam-chair.webp" width="256" height="256" alt="" loading="lazy"></div><span class="rt-tile-body"><span class="rt-tile-title">Exam Stirrups</span><span class="rt-tile-sub">2P · Chair</span></span></button>
+<button type="button" class="rt-tile" data-pose-cat="suspension" data-rw-trigger="aerial-shibari" aria-pressed="false" hidden><span class="rt-tile-top"><span class="rt-tile-i" aria-hidden="true">i</span></span><div class="ve-thumb sm is-sil"><img src="../images/bdsm-icons/pose-aerial-shibari.webp" width="256" height="256" alt="" loading="lazy"></div><span class="rt-tile-body"><span class="rt-tile-title">Aerial Shibari</span><span class="rt-tile-sub">2P · Art</span></span></button>
+<button type="button" class="rt-tile" data-pose-cat="suspension" data-rw-trigger="sensory-play" aria-pressed="false" hidden><span class="rt-tile-top"><span class="rt-tile-i" aria-hidden="true">i</span></span><div class="ve-thumb sm is-sil"><img src="../images/bdsm-icons/pose-sensory-play.webp" width="256" height="256" alt="" loading="lazy"></div><span class="rt-tile-body"><span class="rt-tile-title">Sensory Play</span><span class="rt-tile-sub">2P · Wax / Gag</span></span></button>
+<button type="button" class="rt-tile" data-pose-cat="suspension" data-rw-trigger="breath-control" aria-pressed="false" hidden><span class="rt-tile-top"><span class="rt-tile-i" aria-hidden="true">i</span></span><div class="ve-thumb sm is-sil"><img src="../images/bdsm-icons/pose-breath-control.webp" width="256" height="256" alt="" loading="lazy"></div><span class="rt-tile-body"><span class="rt-tile-title">Breath Control</span><span class="rt-tile-sub">2P · Safeword</span></span></button>
+<button type="button" class="rt-tile" data-pose-cat="service" data-rw-trigger="leash-kneel" aria-pressed="false" hidden><span class="rt-tile-top"><span class="rt-tile-i" aria-hidden="true">i</span></span><div class="ve-thumb sm is-sil"><img src="../images/bdsm-icons/pose-leash-kneel.webp" width="256" height="256" alt="" loading="lazy"></div><span class="rt-tile-body"><span class="rt-tile-title">Kneeling Leash</span><span class="rt-tile-sub">2P · Service</span></span></button>
+<button type="button" class="rt-tile" data-pose-cat="service" data-rw-trigger="foot-worship" aria-pressed="false" hidden><span class="rt-tile-top"><span class="rt-tile-i" aria-hidden="true">i</span></span><div class="ve-thumb sm is-sil"><img src="../images/bdsm-icons/pose-foot-worship.webp" width="256" height="256" alt="" loading="lazy"></div><span class="rt-tile-body"><span class="rt-tile-title">Foot Worship</span><span class="rt-tile-sub">2P · Devotion</span></span></button>
+<button type="button" class="rt-tile" data-pose-cat="service" data-rw-trigger="facesitting" aria-pressed="false" hidden><span class="rt-tile-top"><span class="rt-tile-i" aria-hidden="true">i</span></span><div class="ve-thumb sm is-sil"><img src="../images/bdsm-icons/pose-facesitting.webp" width="256" height="256" alt="" loading="lazy"></div><span class="rt-tile-body"><span class="rt-tile-title">Facesitting</span><span class="rt-tile-sub">2P · Dominance</span></span></button>
+<button type="button" class="rt-tile" data-pose-cat="service" data-rw-trigger="pegging" aria-pressed="false" hidden><span class="rt-tile-top"><span class="rt-tile-i" aria-hidden="true">i</span></span><div class="ve-thumb sm is-sil"><img src="../images/bdsm-icons/pose-pegging.webp" width="256" height="256" alt="" loading="lazy"></div><span class="rt-tile-body"><span class="rt-tile-title">Strap-On / Pegging</span><span class="rt-tile-sub">2P · Role swap</span></span></button>
 </div>
-<div class="ve-pose-card" data-pose-cat="floor">
-<div class="ve-thumb sm is-sil"><img src="../images/bdsm-icons/pose-ground-shibari.webp" width="256" height="256" alt="" loading="lazy"></div>
-<div class="ve-pose-card-body"><h4>Ground Shibari</h4><p>Seated or kneeling hemp rope restraint with zero furniture required.</p><div class="ve-pose-chips"><span class="ve-pose-chip"><svg aria-hidden="true"><use href="#i-people"/></svg>2P · Day 1</span><span class="ve-pose-chip"><svg aria-hidden="true"><use href="#i-grid"/></svg>Floor / Bed</span></div></div>
-</div>
-<div class="ve-pose-card" data-pose-cat="floor">
-<div class="ve-thumb sm is-sil"><img src="../images/bdsm-icons/pose-wrists-overhead.webp" width="256" height="256" alt="" loading="lazy"></div>
-<div class="ve-pose-card-body"><h4>Wrists Tied Overhead</h4><p>Upright or headboard-bound arms opening the torso for teasing and play.</p><div class="ve-pose-chips"><span class="ve-pose-chip"><svg aria-hidden="true"><use href="#i-people"/></svg>2P · Day 1</span><span class="ve-pose-chip"><svg aria-hidden="true"><use href="#i-grid"/></svg>Bed / Post</span></div></div>
-</div>
-<div class="ve-pose-card" data-pose-cat="floor">
-<div class="ve-thumb sm is-sil"><img src="../images/bdsm-icons/pose-wall-pin.webp" width="256" height="256" alt="" loading="lazy"></div>
-<div class="ve-pose-card-body"><h4>Pinned Against Wall</h4><p>Quick standing dominance holding a partner flat against any nearby wall.</p><div class="ve-pose-chips"><span class="ve-pose-chip"><svg aria-hidden="true"><use href="#i-people"/></svg>2P · Day 1</span><span class="ve-pose-chip"><svg aria-hidden="true"><use href="#i-grid"/></svg>Any Wall</span></div></div>
-</div>
-<div class="ve-pose-card is-wide" data-pose-cat="floor">
-<div class="ve-thumb sm is-sil"><img src="../images/bdsm-icons/pose-bed-four-point.webp" width="256" height="256" alt="" loading="lazy"></div>
-<div class="ve-pose-card-body"><h4>Four-Point Bed Restraint</h4><p>Wrists and ankles secured to bedposts in a classic spread hold.</p><div class="ve-pose-chips"><span class="ve-pose-chip"><svg aria-hidden="true"><use href="#i-people"/></svg>2P · Spread</span><span class="ve-pose-chip"><svg aria-hidden="true"><use href="#i-grid"/></svg>Bed / Bondage Bed</span></div></div>
-</div>
-<div class="ve-pose-card" data-pose-cat="stations" hidden>
-<div class="ve-thumb sm is-sil"><img src="../images/bdsm-icons/pose-bench-bent.webp" width="256" height="256" alt="" loading="lazy"></div>
-<div class="ve-pose-card-body"><h4>Bench / Table Bend-Over</h4><p>Leaned forward across a padded bench, trestle or dining table edge.</p><div class="ve-pose-chips"><span class="ve-pose-chip"><svg aria-hidden="true"><use href="#i-people"/></svg>2P · Impact</span><span class="ve-pose-chip"><svg aria-hidden="true"><use href="#i-grid"/></svg>Spanking Bench / Table</span></div></div>
-</div>
-<div class="ve-pose-card" data-pose-cat="stations" hidden>
-<div class="ve-thumb sm is-sil"><img src="../images/bdsm-icons/pose-tying-post.webp" width="256" height="256" alt="" loading="lazy"></div>
-<div class="ve-pose-card-body"><h4>Standing Tying Post</h4><p>Bound upright around a single wooden column with arms secured.</p><div class="ve-pose-chips"><span class="ve-pose-chip"><svg aria-hidden="true"><use href="#i-people"/></svg>2P · Restraint</span><span class="ve-pose-chip"><svg aria-hidden="true"><use href="#i-grid"/></svg>Tying Post</span></div></div>
-</div>
-<div class="ve-pose-card" data-pose-cat="stations" hidden>
-<div class="ve-thumb sm is-sil"><img src="../images/bdsm-icons/pose-cross-front.webp" width="256" height="256" alt="" loading="lazy"></div>
-<div class="ve-pose-card-body"><h4>St. Andrew’s Cross (Front)</h4><p>Front-facing X-frame tie built for sensory play, teasing and close control.</p><div class="ve-pose-chips"><span class="ve-pose-chip"><svg aria-hidden="true"><use href="#i-people"/></svg>2P · Spread</span><span class="ve-pose-chip"><svg aria-hidden="true"><use href="#i-grid"/></svg>St. Andrew’s Cross</span></div></div>
-</div>
-<div class="ve-pose-card" data-pose-cat="stations" hidden>
-<div class="ve-thumb sm is-sil"><img src="../images/bdsm-icons/pose-cross-rear.webp" width="256" height="256" alt="" loading="lazy"></div>
-<div class="ve-pose-card-body"><h4>St. Andrew’s Cross (Rear)</h4><p>Rear-facing X-frame tie tailored for impact scenes and firm discipline.</p><div class="ve-pose-chips"><span class="ve-pose-chip"><svg aria-hidden="true"><use href="#i-people"/></svg>2P · Impact / Rear</span><span class="ve-pose-chip"><svg aria-hidden="true"><use href="#i-grid"/></svg>St. Andrew’s Cross</span></div></div>
-</div>
-<div class="ve-pose-card" data-pose-cat="stations" hidden>
-<div class="ve-thumb sm is-sil"><img src="../images/bdsm-icons/pose-pillory-duo.webp" width="256" height="256" alt="" loading="lazy"></div>
-<div class="ve-pose-card-body"><h4>Pillory / Stocks (2P)</h4><p>Neck and wrists locked through oak stocks for front or rear play.</p><div class="ve-pose-chips"><span class="ve-pose-chip"><svg aria-hidden="true"><use href="#i-people"/></svg>2P · Front &amp; Rear</span><span class="ve-pose-chip"><svg aria-hidden="true"><use href="#i-grid"/></svg>Pillory (2×1)</span></div></div>
-</div>
-<div class="ve-pose-card" data-pose-cat="stations" hidden>
-<div class="ve-thumb sm is-sil"><img src="../images/bdsm-icons/pose-pillory-group.webp" width="256" height="256" alt="" loading="lazy"></div>
-<div class="ve-pose-card-body"><h4>3P Pillory Spitroast</h4><p>Three-colonist choreography anchored directly to locked wooden stocks.</p><div class="ve-pose-chips"><span class="ve-pose-chip"><svg aria-hidden="true"><use href="#i-people"/></svg>3P · Group</span><span class="ve-pose-chip"><svg aria-hidden="true"><use href="#i-grid"/></svg>Pillory (2×1)</span></div></div>
-</div>
-<div class="ve-pose-card" data-pose-cat="stations" hidden>
-<div class="ve-thumb sm is-sil"><img src="../images/bdsm-icons/pose-cage-submission.webp" width="256" height="256" alt="" loading="lazy"></div>
-<div class="ve-pose-card-body"><h4>Submission Cage Play</h4><p>Kneeling confinement inside iron bars with locked door inspection.</p><div class="ve-pose-chips"><span class="ve-pose-chip"><svg aria-hidden="true"><use href="#i-people"/></svg>2P · Confined</span><span class="ve-pose-chip"><svg aria-hidden="true"><use href="#i-grid"/></svg>Submission Cage</span></div></div>
-</div>
-<div class="ve-pose-card" data-pose-cat="stations" hidden>
-<div class="ve-thumb sm is-sil"><img src="../images/bdsm-icons/pose-exam-chair.webp" width="256" height="256" alt="" loading="lazy"></div>
-<div class="ve-pose-card-body"><h4>Exam Chair Stirrups</h4><p>Reclined stirrup positioning suited to Dungeon checks and clinical scenes.</p><div class="ve-pose-chips"><span class="ve-pose-chip"><svg aria-hidden="true"><use href="#i-people"/></svg>2P · Exposed</span><span class="ve-pose-chip"><svg aria-hidden="true"><use href="#i-grid"/></svg>Exam Chair</span></div></div>
-</div>
-<div class="ve-pose-card" data-pose-cat="suspension" hidden>
-<div class="ve-thumb sm is-sil"><img src="../images/bdsm-icons/pose-aerial-shibari.webp" width="256" height="256" alt="" loading="lazy"></div>
-<div class="ve-pose-card-body"><h4>Aerial Shibari Suspension</h4><p>Suspended two-point Kinbaku rigging training Art and Dexterity.</p><div class="ve-pose-chips"><span class="ve-pose-chip"><svg aria-hidden="true"><use href="#i-people"/></svg>2P · Art / Dexterity</span><span class="ve-pose-chip"><svg aria-hidden="true"><use href="#i-grid"/></svg>Suspension Frame</span></div></div>
-</div>
-<div class="ve-pose-card" data-pose-cat="suspension" hidden>
-<div class="ve-thumb sm is-sil"><img src="../images/bdsm-icons/pose-sensory-play.webp" width="256" height="256" alt="" loading="lazy"></div>
-<div class="ve-pose-card-body"><h4>Pure Sensory Play</h4><p>Blindfold, gag, warm wax, ice or feather teasing without heavy impact.</p><div class="ve-pose-chips"><span class="ve-pose-chip"><svg aria-hidden="true"><use href="#i-people"/></svg>2P · Blindfold / Wax</span><span class="ve-pose-chip"><svg aria-hidden="true"><use href="#i-grid"/></svg>Bed / Bench</span></div></div>
-</div>
-<div class="ve-pose-card" data-pose-cat="suspension" hidden>
-<div class="ve-thumb sm is-sil"><img src="../images/bdsm-icons/pose-breath-control.webp" width="256" height="256" alt="" loading="lazy"></div>
-<div class="ve-pose-card-body"><h4>Breath-Control Hold</h4><p>High-intensity consensual edge play gated strictly by active Safeword.</p><div class="ve-pose-chips"><span class="ve-pose-chip"><svg aria-hidden="true"><use href="#i-people"/></svg>2P · Hard + Safeword</span><span class="ve-pose-chip"><svg aria-hidden="true"><use href="#i-grid"/></svg>Bed / Floor</span></div></div>
-</div>
-<div class="ve-pose-card" data-pose-cat="service" hidden>
-<div class="ve-thumb sm is-sil"><img src="../images/bdsm-icons/pose-leash-kneel.webp" width="256" height="256" alt="" loading="lazy"></div>
-<div class="ve-pose-card-body"><h4>Kneeling on Leash</h4><p>Collared kneeling wait, oral devotion and taut-leash guidance.</p><div class="ve-pose-chips"><span class="ve-pose-chip"><svg aria-hidden="true"><use href="#i-people"/></svg>2P · Oral &amp; Service</span><span class="ve-pose-chip"><svg aria-hidden="true"><use href="#i-grid"/></svg>Collar + Leash</span></div><div class="ve-pose-addon is-addon"><svg class="ve-mi" aria-hidden="true"><use href="#i-puzzle"/></svg><span>Add-on: <a href="good-pets.md" data-mod-link>Good Pets</a> · petplay training, bowls &amp; kennels</span></div></div>
-</div>
-<div class="ve-pose-card" data-pose-cat="service" hidden>
-<div class="ve-thumb sm is-sil"><img src="../images/bdsm-icons/pose-foot-worship.webp" width="256" height="256" alt="" loading="lazy"></div>
-<div class="ve-pose-card-body"><h4>Foot &amp; Boot Worship</h4><p>Kneeling service focused on polished heels, boots and humble devotion.</p><div class="ve-pose-chips"><span class="ve-pose-chip"><svg aria-hidden="true"><use href="#i-people"/></svg>2P · Devotion</span><span class="ve-pose-chip"><svg aria-hidden="true"><use href="#i-grid"/></svg>Chair / Floor</span></div><div class="ve-pose-addon"><svg class="ve-mi" aria-hidden="true"><use href="#i-puzzle"/></svg><span>Pairs with <a href="boots-heels.md" data-mod-link>Boots &amp; Heels</a> · dedicated heels, thigh-highs &amp; boots</span></div></div>
-</div>
-<div class="ve-pose-card" data-pose-cat="service" hidden>
-<div class="ve-thumb sm is-sil"><img src="../images/bdsm-icons/pose-facesitting.webp" width="256" height="256" alt="" loading="lazy"></div>
-<div class="ve-pose-card-body"><h4>Facesitting / Human Furniture</h4><p>Claimed seat dominance blending oral service and posture control.</p><div class="ve-pose-chips"><span class="ve-pose-chip"><svg aria-hidden="true"><use href="#i-people"/></svg>2P · Domination</span><span class="ve-pose-chip"><svg aria-hidden="true"><use href="#i-grid"/></svg>Floor / Bed</span></div></div>
-</div>
-<div class="ve-pose-card" data-pose-cat="service" hidden>
-<div class="ve-thumb sm is-sil"><img src="../images/bdsm-icons/pose-pegging.webp" width="256" height="256" alt="" loading="lazy"></div>
-<div class="ve-pose-card-body"><h4>Strap-On / Pegging</h4><p>Role-reversal pairing giving any Dominant or Switch full command.</p><div class="ve-pose-chips"><span class="ve-pose-chip"><svg aria-hidden="true"><use href="#i-people"/></svg>2P · Role Reversal</span><span class="ve-pose-chip"><svg aria-hidden="true"><use href="#i-grid"/></svg>Bed / Bench</span></div></div>
-</div>
+<div class="rt-rw-inspector">
+<div class="rt-rw-inspect-pane" data-rw-pane="otk-spanking"><div class="rt-rw-insp-head"><div class="rt-rw-insp-title-wrap"><div class="ve-thumb sm is-sil"><img src="../images/bdsm-icons/pose-otk-spanking.webp" width="256" height="256" alt="" loading="lazy"></div><div><h4>Over-the-Knee Spanking</h4><div class="rt-rw-insp-badges"><span class="rt-rw-pill">Floor &amp; Early</span><span class="rt-rw-pill">2P · Day 1</span></div></div></div><span class="rt-rw-insp-mark"><svg aria-hidden="true"><use href="#i-info"/></svg>Inspector</span></div><div class="rt-rw-insp-grid"><div class="rt-rw-insp-main"><p>Day-1 discipline over a chair, bed edge or floor using open hand or light impact tools. Temporary non-lethal marks fade cleanly in 12–24 h.</p></div><dl class="rt-rw-insp-meta"><div class="rt-rw-insp-row"><dt>Anchor</dt><dd>Chair / Bed / Floor</dd></div><div class="rt-rw-insp-row"><dt>Role</dt><dd>Discipline &amp; teasing</dd></div></dl></div></div>
+<div class="rt-rw-inspect-pane" data-rw-pane="ground-shibari" hidden><div class="rt-rw-insp-head"><div class="rt-rw-insp-title-wrap"><div class="ve-thumb sm is-sil"><img src="../images/bdsm-icons/pose-ground-shibari.webp" width="256" height="256" alt="" loading="lazy"></div><div><h4>Ground Shibari</h4><div class="rt-rw-insp-badges"><span class="rt-rw-pill">Floor &amp; Early</span><span class="rt-rw-pill">2P · Day 1</span></div></div></div><span class="rt-rw-insp-mark"><svg aria-hidden="true"><use href="#i-info"/></svg>Inspector</span></div><div class="rt-rw-insp-grid"><div class="rt-rw-insp-main"><p>Kneeling rope restraint with zero furniture required. Trains Art &amp; Dexterity while keeping simple ropes instant to release during fires or raids.</p></div><dl class="rt-rw-insp-meta"><div class="rt-rw-insp-row"><dt>Anchor</dt><dd>Floor / Bed</dd></div><div class="rt-rw-insp-row"><dt>Gear</dt><dd>Shibari Ropes</dd></div></dl></div></div>
+<div class="rt-rw-inspect-pane" data-rw-pane="wrists-overhead" hidden><div class="rt-rw-insp-head"><div class="rt-rw-insp-title-wrap"><div class="ve-thumb sm is-sil"><img src="../images/bdsm-icons/pose-wrists-overhead.webp" width="256" height="256" alt="" loading="lazy"></div><div><h4>Wrists Tied Overhead</h4><div class="rt-rw-insp-badges"><span class="rt-rw-pill">Floor &amp; Early</span><span class="rt-rw-pill">2P · Day 1</span></div></div></div><span class="rt-rw-insp-mark"><svg aria-hidden="true"><use href="#i-info"/></svg>Inspector</span></div><div class="rt-rw-insp-grid"><div class="rt-rw-insp-main"><p>Arms bound together overhead for teasing, edging and close power-exchange control right from early camp.</p></div><dl class="rt-rw-insp-meta"><div class="rt-rw-insp-row"><dt>Anchor</dt><dd>Bed / Post</dd></div><div class="rt-rw-insp-row"><dt>Role</dt><dd>Restraint &amp; teasing</dd></div></dl></div></div>
+<div class="rt-rw-inspect-pane" data-rw-pane="wall-pin" hidden><div class="rt-rw-insp-head"><div class="rt-rw-insp-title-wrap"><div class="ve-thumb sm is-sil"><img src="../images/bdsm-icons/pose-wall-pin.webp" width="256" height="256" alt="" loading="lazy"></div><div><h4>Pinned Against Wall</h4><div class="rt-rw-insp-badges"><span class="rt-rw-pill">Floor &amp; Early</span><span class="rt-rw-pill">2P · Day 1</span></div></div></div><span class="rt-rw-insp-mark"><svg aria-hidden="true"><use href="#i-info"/></svg>Inspector</span></div><div class="rt-rw-insp-grid"><div class="rt-rw-insp-main"><p>Standing dominance scene pressed flat against any solid wall tile — quick to trigger anywhere without dedicated furniture.</p></div><dl class="rt-rw-insp-meta"><div class="rt-rw-insp-row"><dt>Anchor</dt><dd>Any Wall</dd></div><div class="rt-rw-insp-row"><dt>Role</dt><dd>Domination</dd></div></dl></div></div>
+<div class="rt-rw-inspect-pane" data-rw-pane="bed-four-point" hidden><div class="rt-rw-insp-head"><div class="rt-rw-insp-title-wrap"><div class="ve-thumb sm is-sil"><img src="../images/bdsm-icons/pose-bed-four-point.webp" width="256" height="256" alt="" loading="lazy"></div><div><h4>Four-Point Bed Restraint</h4><div class="rt-rw-insp-badges"><span class="rt-rw-pill">Floor &amp; Early</span><span class="rt-rw-pill">2P · Spread</span></div></div></div><span class="rt-rw-insp-mark"><svg aria-hidden="true"><use href="#i-info"/></svg>Inspector</span></div><div class="rt-rw-insp-grid"><div class="rt-rw-insp-main"><p>Wrists and ankles secured to bedposts in a classic spread hold; supports edging, sensory gear and gentle Aftercare without unbinding early.</p></div><dl class="rt-rw-insp-meta"><div class="rt-rw-insp-row"><dt>Anchor</dt><dd>Bed / Bondage Bed</dd></div><div class="rt-rw-insp-row"><dt>Gear</dt><dd>Ropes or cuffs</dd></div></dl></div></div>
+<div class="rt-rw-inspect-pane" data-rw-pane="bench-bent" hidden><div class="rt-rw-insp-head"><div class="rt-rw-insp-title-wrap"><div class="ve-thumb sm is-sil"><img src="../images/bdsm-icons/pose-bench-bent.webp" width="256" height="256" alt="" loading="lazy"></div><div><h4>Bench / Table Bend-Over</h4><div class="rt-rw-insp-badges"><span class="rt-rw-pill">Stations</span><span class="rt-rw-pill">2P · Impact</span></div></div></div><span class="rt-rw-insp-mark"><svg aria-hidden="true"><use href="#i-info"/></svg>Inspector</span></div><div class="rt-rw-insp-grid"><div class="rt-rw-insp-main"><p>Bent across a padded bench, trestle or table edge for impact play, discipline rituals and firm restraint.</p></div><dl class="rt-rw-insp-meta"><div class="rt-rw-insp-row"><dt>Anchor</dt><dd>Spanking Bench / Table</dd></div><div class="rt-rw-insp-row"><dt>Unlocked by</dt><dd>Restraints &amp; Locksmithing</dd></div></dl></div></div>
+<div class="rt-rw-inspect-pane" data-rw-pane="tying-post" hidden><div class="rt-rw-insp-head"><div class="rt-rw-insp-title-wrap"><div class="ve-thumb sm is-sil"><img src="../images/bdsm-icons/pose-tying-post.webp" width="256" height="256" alt="" loading="lazy"></div><div><h4>Standing Tying Post</h4><div class="rt-rw-insp-badges"><span class="rt-rw-pill">Stations</span><span class="rt-rw-pill">2P · Restraint</span></div></div></div><span class="rt-rw-insp-mark"><svg aria-hidden="true"><use href="#i-info"/></svg>Inspector</span></div><div class="rt-rw-insp-grid"><div class="rt-rw-insp-main"><p>Upright restraint anchored around a single 1×1 post for ropework, teasing and early Dungeon displays.</p></div><dl class="rt-rw-insp-meta"><div class="rt-rw-insp-row"><dt>Anchor</dt><dd>Tying Post (1×1)</dd></div><div class="rt-rw-insp-row"><dt>Unlocked by</dt><dd>Day 1</dd></div></dl></div></div>
+<div class="rt-rw-inspect-pane" data-rw-pane="cross-front" hidden><div class="rt-rw-insp-head"><div class="rt-rw-insp-title-wrap"><div class="ve-thumb sm is-sil"><img src="../images/bdsm-icons/pose-cross-front.webp" width="256" height="256" alt="" loading="lazy"></div><div><h4>St. Andrew’s Cross (Front)</h4><div class="rt-rw-insp-badges"><span class="rt-rw-pill">Stations</span><span class="rt-rw-pill">2P · Spread</span></div></div></div><span class="rt-rw-insp-mark"><svg aria-hidden="true"><use href="#i-info"/></svg>Inspector</span></div><div class="rt-rw-insp-grid"><div class="rt-rw-insp-main"><p>Front-facing X-frame tie tailored for close teasing, sensory play, clamps and wax/ice sessions.</p></div><dl class="rt-rw-insp-meta"><div class="rt-rw-insp-row"><dt>Anchor</dt><dd>St. Andrew’s Cross</dd></div><div class="rt-rw-insp-row"><dt>Unlocked by</dt><dd>Restraints &amp; Locksmithing</dd></div></dl></div></div>
+<div class="rt-rw-inspect-pane" data-rw-pane="cross-rear" hidden><div class="rt-rw-insp-head"><div class="rt-rw-insp-title-wrap"><div class="ve-thumb sm is-sil"><img src="../images/bdsm-icons/pose-cross-rear.webp" width="256" height="256" alt="" loading="lazy"></div><div><h4>St. Andrew’s Cross (Rear)</h4><div class="rt-rw-insp-badges"><span class="rt-rw-pill">Stations</span><span class="rt-rw-pill">2P · Impact</span></div></div></div><span class="rt-rw-insp-mark"><svg aria-hidden="true"><use href="#i-info"/></svg>Inspector</span></div><div class="rt-rw-insp-grid"><div class="rt-rw-insp-main"><p>Rear-facing X-frame tie pairing firm impact discipline with full limb restraint and visual symmetry.</p></div><dl class="rt-rw-insp-meta"><div class="rt-rw-insp-row"><dt>Anchor</dt><dd>St. Andrew’s Cross</dd></div><div class="rt-rw-insp-row"><dt>Unlocked by</dt><dd>Restraints &amp; Locksmithing</dd></div></dl></div></div>
+<div class="rt-rw-inspect-pane" data-rw-pane="pillory-duo" hidden><div class="rt-rw-insp-head"><div class="rt-rw-insp-title-wrap"><div class="ve-thumb sm is-sil"><img src="../images/bdsm-icons/pose-pillory-duo.webp" width="256" height="256" alt="" loading="lazy"></div><div><h4>Pillory / Stocks (2P)</h4><div class="rt-rw-insp-badges"><span class="rt-rw-pill">Stations</span><span class="rt-rw-pill">2P · Front &amp; Rear</span></div></div></div><span class="rt-rw-insp-mark"><svg aria-hidden="true"><use href="#i-info"/></svg>Inspector</span></div><div class="rt-rw-insp-grid"><div class="rt-rw-insp-main"><p>Neck and wrists locked in oak stocks for front service or rear correction during play and ceremonies.</p></div><dl class="rt-rw-insp-meta"><div class="rt-rw-insp-row"><dt>Anchor</dt><dd>Pillory / Stocks (2×1)</dd></div><div class="rt-rw-insp-row"><dt>Unlocked by</dt><dd>Restraints &amp; Locksmithing</dd></div></dl></div></div>
+<div class="rt-rw-inspect-pane" data-rw-pane="pillory-group" hidden><div class="rt-rw-insp-head"><div class="rt-rw-insp-title-wrap"><div class="ve-thumb sm is-sil"><img src="../images/bdsm-icons/pose-pillory-group.webp" width="256" height="256" alt="" loading="lazy"></div><div><h4>3P Pillory Spitroast</h4><div class="rt-rw-insp-badges"><span class="rt-rw-pill">Stations</span><span class="rt-rw-pill">3P · Group</span></div></div></div><span class="rt-rw-insp-mark"><svg aria-hidden="true"><use href="#i-info"/></svg>Inspector</span></div><div class="rt-rw-insp-grid"><div class="rt-rw-insp-main"><p>Three-colonist choreography anchored on wooden stocks, supporting Switch role flexibility and group dynamics.</p></div><dl class="rt-rw-insp-meta"><div class="rt-rw-insp-row"><dt>Anchor</dt><dd>Pillory / Stocks (2×1)</dd></div><div class="rt-rw-insp-row"><dt>Unlocked by</dt><dd>Restraints &amp; Locksmithing</dd></div></dl></div></div>
+<div class="rt-rw-inspect-pane" data-rw-pane="cage-submission" hidden><div class="rt-rw-insp-head"><div class="rt-rw-insp-title-wrap"><div class="ve-thumb sm is-sil"><img src="../images/bdsm-icons/pose-cage-submission.webp" width="256" height="256" alt="" loading="lazy"></div><div><h4>Submission Cage Play</h4><div class="rt-rw-insp-badges"><span class="rt-rw-pill">Stations</span><span class="rt-rw-pill">2P · Confined</span></div></div></div><span class="rt-rw-insp-mark"><svg aria-hidden="true"><use href="#i-info"/></svg>Inspector</span></div><div class="rt-rw-insp-grid"><div class="rt-rw-insp-main"><p>Kneeling confinement behind locked iron bars for Denial teasing, Keyholder checks and oath renewals.</p></div><dl class="rt-rw-insp-meta"><div class="rt-rw-insp-row"><dt>Anchor</dt><dd>Submission Cage</dd></div><div class="rt-rw-insp-row"><dt>Add-on</dt><dd><a href="lewd-warcrimes.md" data-mod-link>Lewd Warcrimes</a></dd></div></dl></div></div>
+<div class="rt-rw-inspect-pane" data-rw-pane="exam-chair" hidden><div class="rt-rw-insp-head"><div class="rt-rw-insp-title-wrap"><div class="ve-thumb sm is-sil"><img src="../images/bdsm-icons/pose-exam-chair.webp" width="256" height="256" alt="" loading="lazy"></div><div><h4>Exam Chair Stirrups</h4><div class="rt-rw-insp-badges"><span class="rt-rw-pill">Stations</span><span class="rt-rw-pill">2P · Exposed</span></div></div></div><span class="rt-rw-insp-mark"><svg aria-hidden="true"><use href="#i-info"/></svg>Inspector</span></div><div class="rt-rw-insp-grid"><div class="rt-rw-insp-main"><p>Reclined stirrup pose for playful medical roleplay, sensory teasing and clinical-themed Dungeon scenes.</p></div><dl class="rt-rw-insp-meta"><div class="rt-rw-insp-row"><dt>Anchor</dt><dd>Exam / Gynecological Chair</dd></div><div class="rt-rw-insp-row"><dt>Unlocked by</dt><dd>Dungeon Equipment</dd></div></dl></div></div>
+<div class="rt-rw-inspect-pane" data-rw-pane="aerial-shibari" hidden><div class="rt-rw-insp-head"><div class="rt-rw-insp-title-wrap"><div class="ve-thumb sm is-sil"><img src="../images/bdsm-icons/pose-aerial-shibari.webp" width="256" height="256" alt="" loading="lazy"></div><div><h4>Aerial Shibari Suspension</h4><div class="rt-rw-insp-badges"><span class="rt-rw-pill">Suspension</span><span class="rt-rw-pill">2P · Art / Dexterity</span></div></div></div><span class="rt-rw-insp-mark"><svg aria-hidden="true"><use href="#i-info"/></svg>Inspector</span></div><div class="rt-rw-insp-grid"><div class="rt-rw-insp-main"><p>Two-point Kinbaku rigging training Art &amp; Dexterity while hosting high-prestige colony display showcases.</p></div><dl class="rt-rw-insp-meta"><div class="rt-rw-insp-row"><dt>Anchor</dt><dd>Suspension Frame (2×2)</dd></div><div class="rt-rw-insp-row"><dt>Unlocked by</dt><dd>Dungeon Equipment</dd></div></dl></div></div>
+<div class="rt-rw-inspect-pane" data-rw-pane="sensory-play" hidden><div class="rt-rw-insp-head"><div class="rt-rw-insp-title-wrap"><div class="ve-thumb sm is-sil"><img src="../images/bdsm-icons/pose-sensory-play.webp" width="256" height="256" alt="" loading="lazy"></div><div><h4>Pure Sensory Play</h4><div class="rt-rw-insp-badges"><span class="rt-rw-pill">Suspension &amp; Sensory</span><span class="rt-rw-pill">2P · Wax / Ice</span></div></div></div><span class="rt-rw-insp-mark"><svg aria-hidden="true"><use href="#i-info"/></svg>Inspector</span></div><div class="rt-rw-insp-grid"><div class="rt-rw-insp-main"><p>Focused blindfold, gag, warm wax, cold ice or feather teasing designed to build anticipation and Subspace.</p></div><dl class="rt-rw-insp-meta"><div class="rt-rw-insp-row"><dt>Anchor</dt><dd>Bed / Bench</dd></div><div class="rt-rw-insp-row"><dt>Gear</dt><dd>Face &amp; Sensory / Thermal Kit</dd></div></dl></div></div>
+<div class="rt-rw-inspect-pane" data-rw-pane="breath-control" hidden><div class="rt-rw-insp-head"><div class="rt-rw-insp-title-wrap"><div class="ve-thumb sm is-sil"><img src="../images/bdsm-icons/pose-breath-control.webp" width="256" height="256" alt="" loading="lazy"></div><div><h4>Breath-Control Hold</h4><div class="rt-rw-insp-badges"><span class="rt-rw-pill">Suspension &amp; Sensory</span><span class="rt-rw-pill">2P · Hard + Safeword</span></div></div></div><span class="rt-rw-insp-mark"><svg aria-hidden="true"><use href="#i-info"/></svg>Inspector</span></div><div class="rt-rw-insp-grid"><div class="rt-rw-insp-main"><p>Hard-intensity edge play strictly gated by the active Safeword policy — always non-lethal with zero lasting damage.</p></div><dl class="rt-rw-insp-meta"><div class="rt-rw-insp-row"><dt>Anchor</dt><dd>Bed / Floor</dd></div><div class="rt-rw-insp-row"><dt>Safety</dt><dd>Safeword-gated · Non-lethal</dd></div></dl></div></div>
+<div class="rt-rw-inspect-pane" data-rw-pane="leash-kneel" hidden><div class="rt-rw-insp-head"><div class="rt-rw-insp-title-wrap"><div class="ve-thumb sm is-sil"><img src="../images/bdsm-icons/pose-leash-kneel.webp" width="256" height="256" alt="" loading="lazy"></div><div><h4>Kneeling on Leash</h4><div class="rt-rw-insp-badges"><span class="rt-rw-pill">Service</span><span class="rt-rw-pill">2P · Oral &amp; Service</span></div></div></div><span class="rt-rw-insp-mark"><svg aria-hidden="true"><use href="#i-info"/></svg>Inspector</span></div><div class="rt-rw-insp-grid"><div class="rt-rw-insp-main"><p>Collared wait, oral devotion and taut-leash guidance paired with partner chores and obedience oaths.</p></div><dl class="rt-rw-insp-meta"><div class="rt-rw-insp-row"><dt>Requires</dt><dd>Collar + Leash</dd></div><div class="rt-rw-insp-row"><dt>Add-on</dt><dd><a href="good-pets.md" data-mod-link>Good Pets</a> (petplay rules)</dd></div></dl></div></div>
+<div class="rt-rw-inspect-pane" data-rw-pane="foot-worship" hidden><div class="rt-rw-insp-head"><div class="rt-rw-insp-title-wrap"><div class="ve-thumb sm is-sil"><img src="../images/bdsm-icons/pose-foot-worship.webp" width="256" height="256" alt="" loading="lazy"></div><div><h4>Foot &amp; Boot Worship</h4><div class="rt-rw-insp-badges"><span class="rt-rw-pill">Service</span><span class="rt-rw-pill">2P · Devotion</span></div></div></div><span class="rt-rw-insp-mark"><svg aria-hidden="true"><use href="#i-info"/></svg>Inspector</span></div><div class="rt-rw-insp-grid"><div class="rt-rw-insp-main"><p>Kneeling devotion focused on polished boots, heels and posture control inside the Dungeon or private quarters.</p></div><dl class="rt-rw-insp-meta"><div class="rt-rw-insp-row"><dt>Anchor</dt><dd>Chair / Floor</dd></div><div class="rt-rw-insp-row"><dt>Pairs with</dt><dd><a href="boots-heels.md" data-mod-link>Boots &amp; Heels</a></dd></div></dl></div></div>
+<div class="rt-rw-inspect-pane" data-rw-pane="facesitting" hidden><div class="rt-rw-insp-head"><div class="rt-rw-insp-title-wrap"><div class="ve-thumb sm is-sil"><img src="../images/bdsm-icons/pose-facesitting.webp" width="256" height="256" alt="" loading="lazy"></div><div><h4>Facesitting / Human Furniture</h4><div class="rt-rw-insp-badges"><span class="rt-rw-pill">Service</span><span class="rt-rw-pill">2P · Domination</span></div></div></div><span class="rt-rw-insp-mark"><svg aria-hidden="true"><use href="#i-info"/></svg>Inspector</span></div><div class="rt-rw-insp-grid"><div class="rt-rw-insp-main"><p>Seat dominance pairing oral service with close control — gender-agnostic and playable from any bedroom or Dungeon.</p></div><dl class="rt-rw-insp-meta"><div class="rt-rw-insp-row"><dt>Anchor</dt><dd>Floor / Bed</dd></div><div class="rt-rw-insp-row"><dt>Role</dt><dd>Domination &amp; service</dd></div></dl></div></div>
+<div class="rt-rw-inspect-pane" data-rw-pane="pegging" hidden><div class="rt-rw-insp-head"><div class="rt-rw-insp-title-wrap"><div class="ve-thumb sm is-sil"><img src="../images/bdsm-icons/pose-pegging.webp" width="256" height="256" alt="" loading="lazy"></div><div><h4>Strap-On / Pegging</h4><div class="rt-rw-insp-badges"><span class="rt-rw-pill">Service</span><span class="rt-rw-pill">2P · Role Reversal</span></div></div></div><span class="rt-rw-insp-mark"><svg aria-hidden="true"><use href="#i-info"/></svg>Inspector</span></div><div class="rt-rw-insp-grid"><div class="rt-rw-insp-main"><p>Role-reversal pairing giving any partner full command using the Strap-on / Harness accessory.</p></div><dl class="rt-rw-insp-meta"><div class="rt-rw-insp-row"><dt>Anchor</dt><dd>Bed / Bench</dd></div><div class="rt-rw-insp-row"><dt>Gear</dt><dd>Strap-on / Harness</dd></div></dl></div></div>
 </div>
 </div>
 </section>
-<section class="rt-ve-section" id="rituals" aria-labelledby="rituals-title">
-<div class="rt-ve-banner">
-<span class="rt-ve-banner-ico" aria-hidden="true"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 2l2.3 7.7L22 12l-7.7 2.3L12 22l-2.3-7.7L2 12l7.7-2.3z"/></svg></span>
-<h2 id="rituals-title">Rituals, Ideology &amp; Biotech</h2>
-<span class="rt-ve-banner-rule" aria-hidden="true"></span>
-<span class="rt-ve-banner-tag">4 ceremonies · Optional DLC</span>
+
+<section class="rt-rw-panel" role="tabpanel" data-rt-panel="rituals" id="rituals" aria-label="Rituals and DLC" hidden>
+<div class="rt-rw-section" data-rw-inspector>
+<div class="rt-rw-head"><h2>Secular colony ceremonies</h2><span class="rt-rw-insp-hint"><svg aria-hidden="true"><use href="#i-info"/></svg>4 rituals · No DLC required</span></div>
+<div class="rt-rw-tile-grid c4">
+<button type="button" class="rt-tile is-selected" data-rw-trigger="collar" aria-pressed="true"><span class="rt-tile-top"><span class="rt-tile-i" aria-hidden="true">i</span></span><div class="ve-thumb sm is-sil"><img src="../images/bdsm-icons/ritual-collar.webp" width="256" height="256" alt="" loading="lazy"></div><span class="rt-tile-body"><span class="rt-tile-title">Collar Ceremony</span><span class="rt-tile-sub">2 h · 15 d · Day 1</span></span></button>
+<button type="button" class="rt-tile" data-rw-trigger="discipline" aria-pressed="false"><span class="rt-tile-top"><span class="rt-tile-i" aria-hidden="true">i</span></span><div class="ve-thumb sm is-sil"><img src="../images/bdsm-icons/ritual-discipline.webp" width="256" height="256" alt="" loading="lazy"></div><span class="rt-tile-body"><span class="rt-tile-title">Discipline Session</span><span class="rt-tile-sub">1.5 h · 10 d · Med</span></span></button>
+<button type="button" class="rt-tile" data-rw-trigger="shibari" aria-pressed="false"><span class="rt-tile-top"><span class="rt-tile-i" aria-hidden="true">i</span></span><div class="ve-thumb sm is-sil"><img src="../images/bdsm-icons/ritual-shibari.webp" width="256" height="256" alt="" loading="lazy"></div><span class="rt-tile-body"><span class="rt-tile-title">Shibari Showcase</span><span class="rt-tile-sub">2 h · 20 d · Ind</span></span></button>
+<button type="button" class="rt-tile" data-rw-trigger="key-handover" aria-pressed="false"><span class="rt-tile-top"><span class="rt-tile-i" aria-hidden="true">i</span></span><div class="ve-thumb sm is-sil"><img src="../images/bdsm-icons/ritual-key-handover.webp" width="256" height="256" alt="" loading="lazy"></div><span class="rt-tile-body"><span class="rt-tile-title">Key Handover</span><span class="rt-tile-sub">1.5 h · 15 d · Med</span></span></button>
 </div>
-<h3 class="rt-ve-subhead">Secular colony ceremonies (no DLC required)</h3>
-<div class="ve-grid-2">
-<div class="ve-card">
-<div class="ve-inner">
-<div class="ve-thumb sm is-sil"><img src="../images/bdsm-icons/ritual-collar.webp" width="256" height="256" alt="" loading="lazy"></div>
-<div class="ve-content">
-<h3 class="ve-title sm">Collar Ceremony</h3>
-<p class="ve-flavor">A kneeling pledge fastening a lasting collar around a willing submissive before invited colonists.</p>
-<div class="ve-meta-line"><span><svg class="ve-mi" aria-hidden="true"><use href="#i-room"/></svg><strong>Dungeon spot / Altar</strong></span><span><svg class="ve-mi" aria-hidden="true"><use href="#i-clock"/></svg>2 h · 15d</span><span><svg class="ve-mi" aria-hidden="true"><use href="#i-tech"/></svg>Day 1</span></div>
+<div class="rt-rw-inspector">
+<div class="rt-rw-inspect-pane" data-rw-pane="collar">
+<div class="rt-rw-insp-head">
+<div class="rt-rw-insp-title-wrap"><div class="ve-thumb sm is-sil"><img src="../images/bdsm-icons/ritual-collar.webp" width="256" height="256" alt="" loading="lazy"></div><div><h4>Collar Ceremony</h4><div class="rt-rw-insp-badges"><span class="rt-rw-pill">Day 1</span><span class="rt-rw-pill">2 h · 15 d cooldown</span></div></div></div>
+<span class="rt-rw-insp-mark"><svg aria-hidden="true"><use href="#i-info"/></svg>Inspector</span>
 </div>
+<div class="rt-rw-insp-grid">
+<div class="rt-rw-insp-main">
+<p>Kneeling pledge fastening a lasting collar before invited witnesses, sealing the <strong>Master / Mistress &amp; Submissive</strong> bond (+20 opinion).</p>
+<ul class="ve-effects">
+<li><span class="ve-fx-mark ve-fx-pos">+</span><span><strong>Quality boosts:</strong> Dungeon impressiveness (up to +40%), Keyholder presiding (+20%), invited spectators (+20%).</span></li>
+<li><span class="ve-fx-mark ve-fx-neg">−</span><span><strong>Penalty:</strong> normal bed inside the Dungeon (−30%, breaks room role).</span></li>
+</ul>
 </div>
-</div>
-<div class="ve-card">
-<div class="ve-inner">
-<div class="ve-thumb sm is-sil"><img src="../images/bdsm-icons/ritual-discipline.webp" width="256" height="256" alt="" loading="lazy"></div>
-<div class="ve-content">
-<h3 class="ve-title sm">Discipline / Correction Session</h3>
-<p class="ve-flavor">Formal corrective session tying rule-breaking and Denial directly into trait reactions and slave Suppression.</p>
-<div class="ve-meta-line"><span><svg class="ve-mi" aria-hidden="true"><use href="#i-room"/></svg><strong>Bench / Cross / Pillory</strong></span><span><svg class="ve-mi" aria-hidden="true"><use href="#i-clock"/></svg>1.5 h · 10d</span></div>
-</div>
-</div>
-<div class="ve-addon-strip is-addon"><span class="ve-addon-tag">Add-on</span><span class="ve-addon-txt"><a href="lewd-warcrimes.md" data-mod-link>Lewd Warcrimes</a> — Extends discipline into prisoner coercion &amp; public spectacle.</span></div>
-</div>
-<div class="ve-card">
-<div class="ve-inner">
-<div class="ve-thumb sm is-sil"><img src="../images/bdsm-icons/ritual-shibari.webp" width="256" height="256" alt="" loading="lazy"></div>
-<div class="ve-content">
-<h3 class="ve-title sm">Shibari / Suspension Showcase</h3>
-<p class="ve-flavor">Choreographed aerial ropework performed for gathered colonists — scales with Art, Dexterity and Dungeon impressiveness.</p>
-<div class="ve-meta-line"><span><svg class="ve-mi" aria-hidden="true"><use href="#i-room"/></svg><strong>Suspension Frame</strong></span><span><svg class="ve-mi" aria-hidden="true"><use href="#i-clock"/></svg>2 h · 20d</span></div>
+<dl class="rt-rw-insp-meta">
+<div class="rt-rw-insp-row"><dt>Location</dt><dd>Dungeon spot / Altar</dd></div>
+<div class="rt-rw-insp-row"><dt>Ideology upgrade</dt><dd>Full Ideology ritual with D/s Dynamic</dd></div>
+</dl>
 </div>
 </div>
+<div class="rt-rw-inspect-pane" data-rw-pane="discipline" hidden>
+<div class="rt-rw-insp-head">
+<div class="rt-rw-insp-title-wrap"><div class="ve-thumb sm is-sil"><img src="../images/bdsm-icons/ritual-discipline.webp" width="256" height="256" alt="" loading="lazy"></div><div><h4>Discipline / Correction Session</h4><div class="rt-rw-insp-badges"><span class="rt-rw-pill">Medieval</span><span class="rt-rw-pill">1.5 h · 10 d cooldown</span></div></div></div>
+<span class="rt-rw-insp-mark"><svg aria-hidden="true"><use href="#i-info"/></svg>Inspector</span>
 </div>
-<div class="ve-card">
-<div class="ve-inner">
-<div class="ve-thumb sm is-sil"><img src="../images/bdsm-icons/ritual-key-handover.webp" width="256" height="256" alt="" loading="lazy"></div>
-<div class="ve-content">
-<h3 class="ve-title sm">Caging &amp; Key Handover Ceremony</h3>
-<p class="ve-flavor">Publicly locks restraint or chastity gear and formally transfers key custody to the Keyholder.</p>
-<div class="ve-meta-line"><span><svg class="ve-mi" aria-hidden="true"><use href="#i-room"/></svg><strong>Submission Cage / Altar</strong></span><span><svg class="ve-mi" aria-hidden="true"><use href="#i-clock"/></svg>1.5 h · 15d</span></div>
-</div>
-</div>
-</div>
-</div>
-<details class="ve-all-stats is-standalone">
-<summary><span class="ve-sum-l"><svg class="ve-mi" aria-hidden="true"><use href="#i-sliders"/></svg>Collar Ceremony — quality factors &amp; outcomes at 100%</span><span class="ve-toggle-pill" aria-hidden="true"><span class="ve-t-open">Details</span><span class="ve-t-close">Hide</span><svg class="ve-chevron"><use href="#i-chevron"/></svg></span></summary>
-<div class="ve-stat-sheet">
-<div class="ve-table-wrap">
-<table class="ve-mod-table">
-<thead><tr><th>Quality source</th><th>Per unit</th><th>Maximum</th></tr></thead>
-<tbody>
-<tr><td class="left">Dungeon impressiveness</td><td>+10% / tier</td><td class="pos">+40%</td></tr>
-<tr><td class="left">Keyholder / Matriarch presiding (Ideology)</td><td>Flat bonus</td><td class="pos">+20%</td></tr>
-<tr><td class="left">Invited spectators</td><td>+5% each</td><td class="pos">+20%</td></tr>
-<tr><td class="left">Normal bed inside room (breaks Dungeon role)</td><td>Penalty</td><td class="neg">−30%</td></tr>
-</tbody>
-</table>
-</div>
-<div class="ve-sheet-sub" style="margin:4px 0 -4px">Outcomes at 100% quality</div>
-<div class="ve-outcomes">
-<div class="ve-out is-pos"><div class="ve-out-top"><span>Unforgettable</span><b>45%</b></div><small>+8 mood (6d) · Master/Sub bond · inspiration chance</small></div>
-<div class="ve-out is-blue"><div class="ve-out-top"><span>Satisfying</span><b>40%</b></div><small>+4 mood (4d) · Master/Sub bond sealed cleanly</small></div>
-<div class="ve-out is-warn"><div class="ve-out-top"><span>Awkward</span><b>12%</b></div><small>−2 mood (2d) · Bond sealed without bonus</small></div>
-<div class="ve-out is-neg"><div class="ve-out-top"><span>Terrible</span><b>3%</b></div><small>−5 mood (3d) · Aborted, retry anytime</small></div>
+<div class="rt-rw-insp-grid">
+<div class="rt-rw-insp-main"><p>Structured corrective session tying Denial zeal into traits and clean slave Suppression loops when Ideology is active.</p></div>
+<dl class="rt-rw-insp-meta">
+<div class="rt-rw-insp-row"><dt>Location</dt><dd>Bench / Cross / Pillory</dd></div>
+<div class="rt-rw-insp-row"><dt>Add-on</dt><dd><a href="lewd-warcrimes.md" data-mod-link>Lewd Warcrimes</a> (captive discipline)</dd></div>
+</dl>
 </div>
 </div>
-</details>
-<h3 class="rt-ve-subhead" id="ideology">Added with Ideology DLC</h3>
-<div class="ve-req-banner is-dlc is-standalone"><span class="ve-req-banner-l"><svg class="ve-mi" aria-hidden="true"><use href="#i-puzzle"/></svg>Requires <strong>Ideology DLC</strong></span><small>Pairs with <a href="sins-precepts.md" data-mod-link>Sins &amp; Precepts</a> &amp; <a href="chastity-tech.md" data-mod-link>Chastity Tech</a> · includes <em>Dungeon Submissive</em> slave slot</small></div>
-<h4 class="ve-ideo-kicker"><svg class="ve-mi" aria-hidden="true"><use href="#i-flame"/></svg><span>Meme</span><small>1</small></h4>
-<div class="ve-card is-ideo">
-<div class="ve-ideo-head">
+<div class="rt-rw-inspect-pane" data-rw-pane="shibari" hidden>
+<div class="rt-rw-insp-head">
+<div class="rt-rw-insp-title-wrap"><div class="ve-thumb sm is-sil"><img src="../images/bdsm-icons/ritual-shibari.webp" width="256" height="256" alt="" loading="lazy"></div><div><h4>Shibari / Suspension Showcase</h4><div class="rt-rw-insp-badges"><span class="rt-rw-pill">Industrial</span><span class="rt-rw-pill">2 h · 20 d cooldown</span></div></div></div>
+<span class="rt-rw-insp-mark"><svg aria-hidden="true"><use href="#i-info"/></svg>Inspector</span>
+</div>
+<div class="rt-rw-insp-grid">
+<div class="rt-rw-insp-main"><p>Aerial ropework exhibition celebrating craftsmanship and trust; scales strongly with the rigger’s Art and Dexterity.</p></div>
+<dl class="rt-rw-insp-meta">
+<div class="rt-rw-insp-row"><dt>Location</dt><dd>Suspension Frame (2×2)</dd></div>
+<div class="rt-rw-insp-row"><dt>Scales with</dt><dd>Art &amp; Dexterity</dd></div>
+</dl>
+</div>
+</div>
+<div class="rt-rw-inspect-pane" data-rw-pane="key-handover" hidden>
+<div class="rt-rw-insp-head">
+<div class="rt-rw-insp-title-wrap"><div class="ve-thumb sm is-sil"><img src="../images/bdsm-icons/ritual-key-handover.webp" width="256" height="256" alt="" loading="lazy"></div><div><h4>Caging &amp; Key Handover Ceremony</h4><div class="rt-rw-insp-badges"><span class="rt-rw-pill">Medieval</span><span class="rt-rw-pill">1.5 h · 15 d cooldown</span></div></div></div>
+<span class="rt-rw-insp-mark"><svg aria-hidden="true"><use href="#i-info"/></svg>Inspector</span>
+</div>
+<div class="rt-rw-insp-grid">
+<div class="rt-rw-insp-main"><p>Locks restraints or chastity publicly and formally transfers key custody, creating the <strong>Keyholder &amp; Lock-wearer</strong> bond (+12 opinion).</p></div>
+<dl class="rt-rw-insp-meta">
+<div class="rt-rw-insp-row"><dt>Location</dt><dd>Submission Cage / Altar</dd></div>
+<div class="rt-rw-insp-row"><dt>Outcome</dt><dd>Formal key custody transfer</dd></div>
+</dl>
+</div>
+</div>
+</div>
+</div>
+
+<div class="rt-rw-dlc-block is-ideo" id="ideology">
+<div class="rt-rw-head"><h3>Added with Ideology DLC</h3><span class="rt-rw-pill is-gold">Optional · Pairs with <a href="sins-precepts.md" data-mod-link>Sins &amp; Precepts</a> &amp; <a href="chastity-tech.md" data-mod-link>Chastity Tech</a></span></div>
+
+<div class="rt-rw-spotlight">
+<div class="rt-rw-spot-row">
 <div class="ve-ideo-crest"><img src="../images/bdsm-icons/ideo-meme-ds.webp" width="256" height="256" alt="" loading="lazy"></div>
-<div class="ve-content">
-<div class="ve-head"><h3 class="ve-title">D/s Dynamic</h3><span class="ve-impact-pips" aria-label="Impact 2 out of 3">Impact 2 / 3 <i class="ve-pip on"></i><i class="ve-pip on"></i><i class="ve-pip"></i></span></div>
-<p class="ve-flavor">Order brings peace: those who command carry the weight of care, and those who yield find clarity in devotion.</p>
+<div class="rt-rw-spot-body">
+<div class="rt-rw-spot-top"><h3>Meme: D/s Dynamic</h3><span class="ve-impact-pips" aria-label="Impact 2 out of 3">Impact 2 / 3 <i class="ve-pip on"></i><i class="ve-pip on"></i><i class="ve-pip"></i></span></div>
+<p>Order brings peace: those who command carry the weight of care, and those who yield find clarity in devotion.</p>
 <ul class="ve-effects">
 <li><span class="ve-fx-mark ve-fx-pos">+</span><span>Upgrades all 4 ceremonies into full Ideology rituals and unlocks clean slave Suppression loops.</span></li>
 <li><span class="ve-fx-mark ve-fx-neg">−</span><span>Believers expect an active Keyholder / Matriarch and react poorly when Aftercare is neglected.</span></li>
 </ul>
-<div class="ve-meta-line"><span><svg class="ve-mi" aria-hidden="true"><use href="#i-book"/></svg>Unlocks 2 Precepts, Role &amp; 2 Presets</span><span><svg class="ve-mi" aria-hidden="true"><use href="#i-ban"/></svg>Conflicts: <strong>Guilty</strong></span></div>
+<div class="rt-rw-spec-line"><span>Unlocks 2 Precepts, Role &amp; 2 Presets</span><span>Conflicts: <strong>Guilty</strong></span></div>
 </div>
 </div>
 </div>
-<h4 class="ve-ideo-kicker" id="ideo-precepts"><svg class="ve-mi" aria-hidden="true"><use href="#i-book"/></svg><span>Precepts</span><small>2 · click a level to inspect</small></h4>
-<div class="ve-grid-2">
-<div class="ve-card is-ideo" data-ve-precept="submissive-class">
-<div class="ve-ideo-head">
-<div class="ve-ideo-crest"><img src="../images/bdsm-icons/ideo-precept-class.webp" width="256" height="256" alt="" loading="lazy"></div>
-<div class="ve-content">
-<div class="ve-head"><h3 class="ve-title sm">Submissive Class</h3></div>
-<p class="ve-flavor">Sets whether authority follows disposition or colony-wide gender roles.</p>
+
+<div class="rt-rw-section" id="ideo-precepts">
+<div class="rt-rw-head"><h3>Precepts</h3><span class="rt-rw-head-note">Click a level to inspect</span></div>
+<div class="rt-rw-shelf c2">
+<div class="rt-rw-precept" data-ve-precept="submissive-class">
+<div class="rt-rw-precept-head">
+<div class="ve-ideo-crest sm"><img src="../images/bdsm-icons/ideo-precept-class.webp" width="256" height="256" alt="" loading="lazy"></div>
+<div><h4>Submissive Class</h4><p>Sets whether authority follows disposition or colony-wide gender roles.</p></div>
 </div>
-</div>
-<div class="ve-inner col">
 <div class="ve-lvl-tabs" role="group" aria-label="Submissive Class levels">
 <button type="button" class="ve-lvl-btn on" data-ve-lvl="disposition" aria-pressed="true">Disposition</button>
 <button type="button" class="ve-lvl-btn" data-ve-lvl="matriarchy" aria-pressed="false">Matriarchy</button>
@@ -906,16 +852,12 @@ _disableBreadcrumb: true
 </ul>
 </div>
 </div>
+
+<div class="rt-rw-precept" data-ve-precept="chastity">
+<div class="rt-rw-precept-head">
+<div class="ve-ideo-crest sm"><img src="../images/bdsm-icons/ideo-precept-chastity.webp" width="256" height="256" alt="" loading="lazy"></div>
+<div><h4>Mechanical Chastity</h4><p>Sets how strongly the colony expects locked belts or cages.</p></div>
 </div>
-<div class="ve-card is-ideo" data-ve-precept="chastity">
-<div class="ve-ideo-head">
-<div class="ve-ideo-crest"><img src="../images/bdsm-icons/ideo-precept-chastity.webp" width="256" height="256" alt="" loading="lazy"></div>
-<div class="ve-content">
-<div class="ve-head"><h3 class="ve-title sm">Mechanical Chastity</h3></div>
-<p class="ve-flavor">Sets how strongly the colony expects locked belts or cages.</p>
-</div>
-</div>
-<div class="ve-inner col">
 <div class="ve-lvl-tabs" role="group" aria-label="Mechanical Chastity levels">
 <button type="button" class="ve-lvl-btn on" data-ve-lvl="optional" aria-pressed="true">Optional</button>
 <button type="button" class="ve-lvl-btn" data-ve-lvl="respected" aria-pressed="false">Respected</button>
@@ -942,90 +884,60 @@ _disableBreadcrumb: true
 </div>
 </div>
 </div>
-<h4 class="ve-ideo-kicker" id="ideo-role"><svg class="ve-mi" aria-hidden="true"><use href="#i-crown"/></svg><span>Specialist Role &amp; Slave Slot</span><small>1 role · 3 abilities · 1 slave slot</small></h4>
-<div class="ve-card is-ideo">
-<div class="ve-ideo-head">
+
+<div class="rt-rw-spotlight" id="ideo-role">
+<div class="rt-rw-spot-row">
 <div class="ve-ideo-crest"><img src="../images/bdsm-icons/ideo-role-keyholder.webp" width="256" height="256" alt="" loading="lazy"></div>
-<div class="ve-content">
-<div class="ve-head"><h3 class="ve-title">Keyholder / Matriarch</h3></div>
-<p class="ve-flavor">Ceremonial keeper of the colony’s keys and presiding arbiter of pledged collars and Dungeon discipline.</p>
-<ul class="ve-effects">
-<li><span class="ve-fx-mark ve-fx-pos">+</span><span>Presides over all 4 Ideology ceremonies (+20% ritual quality).</span></li>
-<li><span class="ve-fx-mark ve-fx-neg">−</span><span>Raises expectations (+1 tier) and expects ceremonial collar or sash (−4 mood if missing).</span></li>
-</ul>
+<div class="rt-rw-spot-body">
+<div class="rt-rw-spot-top"><h3>Role: Keyholder / Matriarch</h3><span class="rt-rw-head-note">+ Dungeon Submissive slave slot</span></div>
+<p>Keeper of the colony’s keys and presiding arbiter of collars and Dungeon discipline (+20% ritual quality). Expects collar or sash (−4 mood if missing).</p>
+<div class="rt-rw-gizmos">
+<div class="rt-rw-gizmo"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="8" cy="12" r="4"/><path d="M12 12h9m-3 0v4m3-4v3"/></svg><div><strong>Custody Decree</strong><small>CD 3d · Remote lock control</small></div></div>
+<div class="rt-rw-gizmo"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 20.5S4.5 15.6 4.5 10.3a4.2 4.2 0 0 1 7.5-2.6 4.2 4.2 0 0 1 7.5 2.6c0 5.3-7.5 10.2-7.5 10.2z"/></svg><div><strong>Soothe Sub-drop</strong><small>CD 2d · Clears drop, +8 mood</small></div></div>
+<div class="rt-rw-gizmo"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 18L2.5 7.5l5 4L12 4.5l4.5 7 5-4L20 18z"/></svg><div><strong>Rally Devotion</strong><small>CD 6d · +15% work speed (24h)</small></div></div>
 </div>
-</div>
-<div class="ve-inner col">
-<div class="ve-sheet-sub" style="margin:0">Command gizmos</div>
-<div class="ve-gizmo-row">
-<div class="ve-gizmo"><div class="ve-gizmo-ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="8" cy="12" r="4"/><path d="M12 12h9m-3 0v4m3-4v3"/></svg></div><div class="ve-gizmo-body"><strong>Custody Decree</strong><small>CD 3d · Extend or release any lock remotely</small></div></div>
-<div class="ve-gizmo"><div class="ve-gizmo-ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 20.5S4.5 15.6 4.5 10.3a4.2 4.2 0 0 1 7.5-2.6 4.2 4.2 0 0 1 7.5 2.6c0 5.3-7.5 10.2-7.5 10.2z"/></svg></div><div class="ve-gizmo-body"><strong>Soothe Sub-drop</strong><small>CD 2d · Clears Sub-drop &amp; grants +8 mood</small></div></div>
-<div class="ve-gizmo"><div class="ve-gizmo-ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 18L2.5 7.5l5 4L12 4.5l4.5 7 5-4L20 18z"/></svg></div><div class="ve-gizmo-body"><strong>Rally Devotion</strong><small>CD 6d · +15% work speed aura (24h)</small></div></div>
-</div>
-<div class="ve-meta-line"><span><svg class="ve-mi" aria-hidden="true"><use href="#i-book"/></svg>D/s Dynamic Meme</span><span><svg class="ve-mi" aria-hidden="true"><use href="#i-star"/></svg><strong>Social 6+ · Dom / Switch</strong></span><span><svg class="ve-mi" aria-hidden="true"><use href="#i-shirt"/></svg>Collar / sash</span><span><svg class="ve-mi" aria-hidden="true"><use href="#i-people"/></svg>+ <strong>Dungeon Submissive</strong></span><span><svg class="ve-mi" aria-hidden="true"><use href="#i-ban"/></svg>No disabled work</span></div>
-</div>
-</div>
-<h4 class="ve-ideo-kicker" id="ideo-presets"><svg class="ve-mi" aria-hidden="true"><use href="#i-star"/></svg><span>Turnkey Ideoligion Presets</span><small>2</small></h4>
-<div class="ve-card is-ideo">
-<div class="ve-ideo-head">
-<div class="ve-ideo-crest"><img src="../images/bdsm-icons/ideo-presets.webp" width="256" height="256" alt="" loading="lazy"></div>
-<div class="ve-content">
-<div class="ve-head"><h3 class="ve-title">Order of the Collar &amp; Matriarchy / Femdom</h3><span class="ve-right">Colony creation</span></div>
-<p class="ve-flavor">Ready-to-play ideoligions selectable directly during colony creation.</p>
-</div>
-</div>
-<div class="ve-inner col">
-<div class="ve-preset-grid">
-<div class="ve-preset-box"><strong>Order of the Collar</strong><span>Gender-agnostic · Submissive Class: Disposition · Mechanical Chastity: Optional</span></div>
-<div class="ve-preset-box"><strong>Matriarchy / Femdom</strong><span>Female-led hierarchy · Submissive Class: Matriarchy · Mechanical Chastity: Respected</span></div>
+<div class="rt-rw-spec-line"><span>D/s Dynamic Meme</span><span><strong>Social 6+ · Dom / Switch</strong></span><span>No disabled work</span></div>
 </div>
 </div>
 </div>
-<h3 class="rt-ve-subhead" id="biotech">Added with Biotech DLC</h3>
-<div class="ve-req-banner is-biotech is-standalone"><span class="ve-req-banner-l"><svg class="ve-mi" aria-hidden="true"><use href="#i-puzzle"/></svg>Requires <strong>Biotech DLC</strong></span><small>0% random spawn · standalone from <a href="genes.md" data-mod-link>Genes</a></small></div>
-<div class="ve-grid-2">
-<div class="ve-vpe-tile">
+
+<div class="rt-rw-section" id="ideo-presets">
+<div class="rt-rw-head"><h3>Ideoligion presets</h3><span class="rt-rw-head-note">Colony creation</span></div>
+<div class="rt-rw-spot-row">
+<div class="ve-ideo-crest sm"><img src="../images/bdsm-icons/ideo-presets.webp" width="256" height="256" alt="" loading="lazy"></div>
+<div class="rt-rw-spot-body">
+<div class="rt-rw-preset-grid">
+<div class="rt-rw-preset"><strong>Order of the Collar</strong><span>Gender-agnostic · Disposition · Chastity Optional</span></div>
+<div class="rt-rw-preset"><strong>Matriarchy / Femdom</strong><span>Female-led hierarchy · Matriarchy · Chastity Respected</span></div>
+</div>
+</div>
+</div>
+</div>
+</div>
+
+<div class="rt-rw-dlc-block is-bio" id="biotech">
+<div class="rt-rw-head"><h3>Added with Biotech DLC</h3><span class="rt-rw-pill is-bio">0% random spawn · Standalone from <a href="genes.md" data-mod-link>Genes</a></span></div>
+<div class="rt-rw-shelf c2">
+<div class="rt-rw-row-item">
 <div class="ve-vpe-ico hex"><div><img src="../images/bdsm-icons/gene-dominant.webp" width="256" height="256" alt="" loading="lazy"></div></div>
-<div class="ve-vpe-body">
-<h4 class="ve-vpe-title">Dominant Instinct <span><span class="ve-gene-cpx"><svg class="ve-mi" aria-hidden="true"><use href="#i-bolt"/></svg>1</span> <span class="ve-gene-met"><svg class="ve-mi" aria-hidden="true"><use href="#i-food"/></svg>0</span></span></h4>
-<p class="ve-flavor">Grants the <em>Dominant</em> trait via genetic instinct. Excluded from random faction generation.</p>
+<div class="rt-rw-row-body"><h4 class="ve-vpe-title">Dominant Instinct <span><span class="ve-gene-cpx"><svg class="ve-mi" aria-hidden="true"><use href="#i-bolt"/></svg>1</span> <span class="ve-gene-met"><svg class="ve-mi" aria-hidden="true"><use href="#i-food"/></svg>0</span></span></h4><p>Grants the <em>Dominant</em> trait genetically. Never spawns on random factions.</p></div>
 </div>
-</div>
-<div class="ve-vpe-tile">
+<div class="rt-rw-row-item">
 <div class="ve-vpe-ico hex"><div><img src="../images/bdsm-icons/gene-submissive.webp" width="256" height="256" alt="" loading="lazy"></div></div>
-<div class="ve-vpe-body">
-<h4 class="ve-vpe-title">Submissive Instinct <span><span class="ve-gene-cpx"><svg class="ve-mi" aria-hidden="true"><use href="#i-bolt"/></svg>1</span> <span class="ve-gene-met"><svg class="ve-mi" aria-hidden="true"><use href="#i-food"/></svg>0</span></span></h4>
-<p class="ve-flavor">Grants the <em>Submissive</em> trait via genetic instinct. Excluded from random faction generation.</p>
+<div class="rt-rw-row-body"><h4 class="ve-vpe-title">Submissive Instinct <span><span class="ve-gene-cpx"><svg class="ve-mi" aria-hidden="true"><use href="#i-bolt"/></svg>1</span> <span class="ve-gene-met"><svg class="ve-mi" aria-hidden="true"><use href="#i-food"/></svg>0</span></span></h4><p>Grants the <em>Submissive</em> trait genetically. Never spawns on random factions.</p></div>
 </div>
 </div>
 </div>
 </section>
-<section class="rt-ve-section" id="progression" aria-labelledby="progression-title">
-<div class="rt-ve-banner">
-<span class="rt-ve-banner-ico" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linejoin="round"><path d="M9 3h6m-4 0v5.5L5.5 19a1.5 1.5 0 0 0 1.3 2h10.4a1.5 1.5 0 0 0 1.3-2L13 8.5V3"/><path d="M8 15h8"/></svg></span>
-<h2 id="progression-title">Research &amp; Progression</h2>
-<span class="rt-ve-banner-rule" aria-hidden="true"></span>
-<span class="rt-ve-banner-tag">2 custom techs</span>
-</div>
-<div class="ve-era-grid">
-<div class="ve-era is-neo"><div class="ve-era-top"><svg class="ve-mi" aria-hidden="true"><use href="#i-flame"/></svg>Tier 0 · Neolithic</div><h4>Unlocked on Day 1</h4><small>No research required</small><ul><li>Simple collar &amp; Shibari ropes</li><li>Tying Post (1×1)</li><li>OTK spanking &amp; ground Shibari</li><li>Basic impact tools</li></ul></div>
-<div class="ve-era is-med"><div class="ve-era-top"><svg class="ve-mi" aria-hidden="true"><use href="#i-craft"/></svg>Tier 1 · Medieval</div><h4>Restraints &amp; Locksmithing</h4><small>Requires: Smithing</small><ul><li>Padlocked collar, cuffs &amp; anklets</li><li>Chastity belt, cage &amp; keys</li><li>Cross, Bench, Pillory &amp; Cage</li><li>Dim sconces &amp; candelabras</li></ul></div>
-<div class="ve-era is-ind"><div class="ve-era-top"><svg class="ve-mi" aria-hidden="true"><use href="#i-grid"/></svg>Tier 2 · Industrial</div><h4>Dungeon Equipment</h4><small>Requires: ComplexFurniture + Machining</small><ul><li>Mechanical timers &amp; mittens</li><li>Dual-use Bondage Bed</li><li>Exam Chair (Biotech boost)</li><li>Suspension Frame &amp; Cabinet</li></ul></div>
-</div>
-<div class="ve-info-bar"><span class="ve-info-circle" aria-hidden="true"><svg><use href="#i-info"/></svg></span><div><strong>Mod-friendly crafting:</strong> With <em>Biotech</em> active, the Exam Chair’s Clinical mode also unlocks directly from vanilla <strong>Fertility Procedures</strong>. All recipes integrate cleanly into <em>Vanilla Furniture Expanded — Production</em> Large Benches.</div></div>
-</section>
-<section class="rt-ve-section" id="faq" aria-labelledby="faq-title">
-<div class="rt-ve-banner">
-<span class="rt-ve-banner-ico" aria-hidden="true"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 4a5 5 0 0 0-5 5h2.5a2.5 2.5 0 1 1 4.2 1.8C12.6 11.8 11 12.8 11 15h2.2c0-1.2.9-1.9 2-2.8A4.8 4.8 0 0 0 12 4zm-1 13v2.5h2.5V17z"/></svg></span>
-<h2 id="faq-title">Compatibility &amp; FAQ</h2>
-<span class="rt-ve-banner-rule" aria-hidden="true"></span>
-<span class="rt-ve-banner-tag">Load order &amp; Q&amp;A</span>
-</div>
-<div class="ve-compat-warn"><b aria-hidden="true"><svg><use href="#i-alert"/></svg></b><span><strong>Save warning:</strong> Safe to add mid-save, but <strong>do not remove mid-save</strong> once custom structures, locks, relations or hediffs exist on a map.</span></div>
+
+<section class="rt-rw-panel" role="tabpanel" data-rt-panel="faq" id="faq" aria-label="Compatibility and FAQ" hidden>
+<div class="rt-rw-section">
+<div class="rt-rw-head"><h2>Compatibility &amp; FAQ</h2><span class="rt-rw-head-note">Save safety · Load order · Q&amp;A</span></div>
+<div class="rt-rw-compat-warn"><svg aria-hidden="true"><use href="#i-alert"/></svg><span><strong>Save warning:</strong> Safe to add mid-save, but <strong>do not remove mid-save</strong> once custom structures, locks, relations or hediffs exist on a map.</span></div>
 <div class="rt-ve-compat-list">
 <div class="rt-ve-compat-row">
 <div class="rt-ve-compat-ico"><svg viewBox="0 0 32 32" aria-hidden="true"><path d="M16 5l9 6v10l-9 6-9-6V11z" fill="#6396b8" stroke="#11161b" stroke-width="1.8" stroke-linejoin="round"/><circle cx="16" cy="16" r="3.6" fill="#ece6da" stroke="#11161b" stroke-width="1.4"/></svg></div>
-<div class="rt-ve-compat-body"><strong>Ideology &amp; Biotech DLCs:</strong> <em>Ideology</em> adds the D/s Dynamic meme, 2 precepts, Keyholder role, 2 presets, 4 upgraded rituals &amp; <em>Dungeon Submissive</em> slot; <em>Biotech</em> adds 2 instinct genes (0% spawn) &amp; 6 Exam Chair fertility boosts.</div>
+<div class="rt-ve-compat-body"><strong>Ideology &amp; Biotech DLCs:</strong> Both optional — <em>Ideology</em> adds the D/s Dynamic layer; <em>Biotech</em> adds 2 instinct genes and Exam Chair fertility boosts.</div>
 </div>
 <div class="rt-ve-compat-row">
 <div class="rt-ve-compat-ico"><img src="../images/brand/icon-positions.svg" width="256" height="256" alt=""></div>
@@ -1036,27 +948,29 @@ _disableBreadcrumb: true
 <div class="rt-ve-compat-body"><strong>Third-party mods:</strong> supports non-lethal weapon mods (e.g. <em>VWE - Non-Lethal</em>) for Berserk containment and injects recipes into <em>Vanilla Furniture Expanded — Production</em> Large Benches.</div>
 </div>
 </div>
-<div class="rt-ve-faq">
-<div class="rt-ve-qa">
-<p class="rt-ve-q"><span>Q:</span>Do I need Ideology or Biotech?</p>
-<p class="rt-ve-a"><span>A:</span>No — core content runs on RimWorld 1.7 with <strong>RimWeave</strong>, <strong>Body</strong>, <strong>RimTease</strong> and <strong>Positions</strong>; both DLCs only add bonus layers.</p>
+<div class="rt-rw-list">
+<div class="rt-rw-qa"><strong>Do I need Ideology or Biotech?</strong><p>No — core content runs on RimWorld 1.7 with <strong>RimWeave</strong>, <strong>Body</strong>, <strong>RimTease</strong> and <strong>Positions</strong>; both DLCs only add bonus layers.</p></div>
+<div class="rt-rw-qa"><strong>Can a colonist get permanently stuck in restraints or chastity?</strong><p>No. Spare keys sit in the Dungeon Cabinet, locks/ties can be forced anytime, and simple ropes auto-release on fires or raids.</p></div>
+<div class="rt-rw-qa"><strong>Why keep torture, smart toys, petplay and latex outside this mod?</strong><p>To stay focused and bloat-free: classic non-lethal D/s lives here, while coercion, wireless toys, petplay and latex have dedicated add-ons below.</p></div>
+<div class="rt-rw-qa"><strong>Is there a separate Femdom mod?</strong><p>No — BDSM is gender-agnostic (pegging, chastity, facesitting, boot worship, leashes, OTK); matriarchy rules live in the Ideology layer.</p></div>
 </div>
-<div class="rt-ve-qa">
-<p class="rt-ve-q"><span>Q:</span>Can a colonist get permanently stuck in restraints or chastity?</p>
-<p class="rt-ve-a"><span>A:</span>No. Spare keys sit in the Dungeon Cabinet, locks/ties can be forced anytime, and simple ropes auto-release on fires or raids.</p>
 </div>
-<div class="rt-ve-qa">
-<p class="rt-ve-q"><span>Q:</span>Why keep torture, smart toys, petplay and latex outside this mod?</p>
-<p class="rt-ve-a"><span>A:</span>To stay focused and bloat-free: classic non-lethal D/s lives here, while coercion, wireless toys, petplay and latex have dedicated add-ons.</p>
-</div>
-<div class="rt-ve-qa">
-<p class="rt-ve-q"><span>Q:</span>Is there a separate Femdom mod?</p>
-<p class="rt-ve-a"><span>A:</span>No — BDSM is gender-agnostic (pegging, chastity, facesitting, boot worship, leashes, OTK); matriarchy rules live in the Ideology layer.</p>
+
+<div class="rt-rw-section">
+<div class="rt-rw-head"><h3>RimTease Add-ons</h3><span class="rt-rw-head-note">Optional companion modules</span></div>
+<div class="rt-rw-series-grid">
+<a class="rt-rw-series-card" href="chastity-tech.md" data-mod-link><strong>Chastity Tech</strong><span>Smart locks, remote release &amp; spacer cages</span></a>
+<a class="rt-rw-series-card" href="good-pets.md" data-mod-link><strong>Good Pets</strong><span>Dedicated petplay roles, beds &amp; leashes</span></a>
+<a class="rt-rw-series-card" href="lewd-warcrimes.md" data-mod-link><strong>Lewd Warcrimes</strong><span>Captives, coercion &amp; dark dungeon loops</span></a>
+<a class="rt-rw-series-card" href="remote-sextoys.md" data-mod-link><strong>Remote Sextoys</strong><span>Wireless toys &amp; Dom control consoles</span></a>
+<a class="rt-rw-series-card" href="sealed-in-latex.md" data-mod-link><strong>Sealed in Latex</strong><span>Full-body suits &amp; shiny enclosure gear</span></a>
+<a class="rt-rw-series-card" href="boots-heels.md" data-mod-link><strong>Boots &amp; Heels</strong><span>Footwear fetish gear &amp; status apparel</span></a>
 </div>
 </div>
 </section>
 </div>
-<aside class="rt-requirements rt-mod-sidebar rt-mod-rail" aria-label="BDSM mod details">
+
+<aside class="rt-requirements rt-mod-sidebar rt-mod-rail is-steam" aria-label="BDSM mod details">
 <div class="rt-sidebar-head">
 <span>Mod details</span>
 <span class="rt-version-tag" title="RimWorld 1.7">1.7</span>
@@ -1074,52 +988,22 @@ _disableBreadcrumb: true
 </div>
 </div>
 <div class="rt-sidebar-block">
-<h3>Technical specs</h3>
-<div class="rt-spec-grid">
-<div class="rt-spec-row"><span class="rt-spec-k">Package ID</span><span class="rt-pkg-id-wrap"><code class="rt-pkg-code">rimtease.bdsm</code><button type="button" class="rt-pkg-copy-btn" data-copy-text="rimtease.bdsm" aria-label="Copy package ID rimtease.bdsm"><svg viewBox="0 0 24 24" aria-hidden="true"><use href="#i-copy"/></svg><span data-copy-label>Copy</span></button></span></div>
-<div class="rt-spec-row"><span class="rt-spec-k">Required DLC</span><span class="rt-spec-v">None<small>Ideology &amp; Biotech bonus layers</small></span></div>
-<div class="rt-spec-row"><span class="rt-spec-k">Mid-save</span><span class="rt-spec-pills"><span class="rt-spec-pill is-good">Add safe ✓</span><span class="rt-spec-pill is-warn">No removal ✕</span></span></div>
-<div class="rt-spec-row is-stack"><span class="rt-spec-k">Scope</span><div class="rt-scope-grid">
-<a class="rt-scope-tile" href="#traits" title="Dominant, Submissive &amp; Switch (+10 existing-trait synergies)"><strong>3</strong><span>Traits</span></a>
-<a class="rt-scope-tile" href="#relations" title="Master/Submissive &amp; Keyholder relations, moods &amp; locks"><strong>2</strong><span>Relations</span></a>
-<a class="rt-scope-tile" href="#room-dungeon" title="Dedicated bed-safe Dungeon room role (+2 to +8 mood)"><strong>1</strong><span>Room role</span></a>
-<a class="rt-scope-tile" href="#structures" title="2 dual-use flagship stations + 8 Dungeon structures"><strong>10</strong><span>Buildings</span></a>
-<a class="rt-scope-tile" href="#gear" title="27+ portable gear &amp; impact items across 6 families (+ keys &amp; timers)"><strong>27+</strong><span>Gear items</span></a>
-<a class="rt-scope-tile" href="#activities" title="6 daily BDSM activity loops"><strong>6</strong><span>Activities</span></a>
-<a class="rt-scope-tile" href="#poses" title="20 BDSM poses extending Positions"><strong>20</strong><span>Poses</span></a>
-<a class="rt-scope-tile" href="#rituals" title="4 secular colony ceremonies (upgraded with Ideology)"><strong>4</strong><span>Rituals</span></a>
-<a class="rt-scope-tile" href="#progression" title="Restraints &amp; Locksmithing + Dungeon Equipment"><strong>2</strong><span>Techs</span></a>
-</div>
-<span class="rt-scope-sublabel is-ideo">+ With Ideology DLC</span>
-<div class="rt-scope-grid">
-<a class="rt-scope-tile is-ideo" href="#ideology" title="D/s Dynamic meme (Impact 2/3)"><strong>1</strong><span>Meme</span></a>
-<a class="rt-scope-tile is-ideo" href="#ideo-precepts" title="Submissive Class &amp; Mechanical Chastity precepts"><strong>2</strong><span>Precepts</span></a>
-<a class="rt-scope-tile is-ideo" href="#ideo-role" title="Keyholder / Matriarch specialist role"><strong>1</strong><span>Role</span></a>
-<a class="rt-scope-tile is-ideo" href="#ideo-role" title="Custody Decree, Soothe Sub-drop &amp; Rally Devotion command gizmos"><strong>3</strong><span>Abilities</span></a>
-<a class="rt-scope-tile is-ideo" href="#ideo-role" title="Dungeon Submissive slave assignment"><strong>1</strong><span>Slave role</span></a>
-<a class="rt-scope-tile is-ideo" href="#ideo-presets" title="Order of the Collar &amp; Matriarchy / Femdom presets"><strong>2</strong><span>Presets</span></a>
-</div>
-<span class="rt-scope-sublabel is-bio">+ With Biotech DLC</span>
-<div class="rt-scope-grid is-2col">
-<a class="rt-scope-tile is-bio" href="#biotech" title="Dominant Instinct &amp; Submissive Instinct genes (0% random spawn)"><strong>2</strong><span>Genes</span></a>
-<a class="rt-scope-tile is-bio" href="#exam-chair" title="Boosts all 6 Biotech fertility procedures &amp; childbirth on the Exam Chair"><strong>6</strong><span>Fertility ops</span></a>
-</div></div>
-</div>
+<h3>Details</h3>
+<dl class="rt-steam-dl">
+<div class="rt-steam-row"><dt>Game version</dt><dd>RimWorld 1.7</dd></div>
+<div class="rt-steam-row"><dt>Package ID</dt><dd><span class="rt-pkg-id-wrap"><code class="rt-pkg-code">rimtease.bdsm</code><button type="button" class="rt-pkg-copy-btn" data-copy-text="rimtease.bdsm" aria-label="Copy package ID rimtease.bdsm"><svg viewBox="0 0 24 24" aria-hidden="true"><use href="#i-copy"/></svg><span data-copy-label>Copy</span></button></span></dd></div>
+<div class="rt-steam-row"><dt>DLC</dt><dd>None required</dd></div>
+<div class="rt-steam-row"><dt>Mid-save</dt><dd><span class="rt-spec-pills"><span class="rt-spec-pill is-good">Add safe ✓</span><span class="rt-spec-pill is-warn">No removal ✕</span></span></dd></div>
+</dl>
 </div>
 <div class="rt-sidebar-block">
-<details class="rt-rail-details">
-<summary class="rt-rail-summary"><span>On this page</span><span class="rt-rail-summary-meta">8 sections</span><svg class="rt-rail-chev" viewBox="0 0 24 24" aria-hidden="true"><use href="#i-chevron"/></svg></summary>
-<nav class="rt-rail-toc" data-rt-scrollspy aria-label="On this page">
-<a href="#details">Overview</a>
-<a href="#traits">Traits, Moods &amp; Locks</a>
-<a href="#structures">Structures &amp; Dungeon</a>
-<a href="#gear">Gear</a>
-<a href="#activities">Activities &amp; 20 Poses</a>
-<a href="#rituals">Rituals, Ideology &amp; Biotech</a>
-<a href="#progression">Research &amp; Progression</a>
-<a href="#faq">Compatibility &amp; FAQ</a>
-</nav>
-</details>
+<h3>Required items</h3>
+<ul class="rt-steam-reqs">
+<li><a href="https://0n3m0r3.github.io/rimweave-docs/"><span>RimWeave</span><svg viewBox="0 0 24 24" aria-hidden="true"><use href="#i-ext"/></svg></a></li>
+<li><a href="body.md" data-mod-link><span>Body</span></a></li>
+<li><a href="core.md" data-mod-link><span>RimTease</span></a></li>
+<li><a href="positions.md" data-mod-link><span>Positions</span></a></li>
+</ul>
 </div>
 <div class="rt-sidebar-block" id="load-order">
 <details class="rt-rail-details">
@@ -1137,17 +1021,9 @@ _disableBreadcrumb: true
 </div>
 </details>
 </div>
-<div class="rt-sidebar-block rt-req-compact">
-<h3>Required items</h3>
-<ul class="rt-req-list is-compact">
-<li><a class="rt-req-item" href="https://0n3m0r3.github.io/rimweave-docs/" title="RimWeave Framework"><span class="rt-req-name">RimWeave</span><svg class="rt-req-ext" viewBox="0 0 24 24" aria-hidden="true"><use href="#i-ext"/></svg></a></li>
-<li><a class="rt-req-item" href="body.md" data-mod-link><span class="rt-req-name">Body</span></a></li>
-<li><a class="rt-req-item" href="core.md" data-mod-link><span class="rt-req-name">RimTease</span></a></li>
-<li><a class="rt-req-item" href="positions.md" data-mod-link><span class="rt-req-name">Positions</span></a></li>
-</ul>
-</div>
 </div>
 </aside>
 </div>
+
 <nav class="rt-page-footer" aria-label="Mod navigation"><a href="../index.md#the-mods" data-catalog-back><svg width="15" height="15" aria-hidden="true"><use href="#i-arrow-left"/></svg><span>Back to the collection</span></a></nav>
 </div>
