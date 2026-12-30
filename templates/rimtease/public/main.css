@@ -9823,10 +9823,10 @@ html.rt-age-locked #search-results {
   border-top-color: var(--bdsm-accent, #c892eb);
 }
 
-/* Unified 4-bay RimWorld dossier strip ("How it plays") */
+/* Unified 2x2 RimWorld dossier grid ("How it plays") */
 .rt-mod-page .rt-bdsm-loop {
   display: grid;
-  grid-template-columns: repeat(4, minmax(0, 1fr));
+  grid-template-columns: repeat(2, minmax(0, 1fr));
   background: var(--rw-inset);
   border: 1px solid var(--rw-card-border);
   border-top: 2px solid transparent;
@@ -9858,12 +9858,11 @@ html.rt-age-locked #search-results {
   flex-direction: column;
   align-items: flex-start;
   text-align: left;
-  gap: 7px;
+  gap: 8px;
   margin: 0;
-  padding: 14px 13px 13px;
+  padding: 15px 16px 14px;
   background: transparent;
   border: 0;
-  border-right: 1px solid var(--rw-row-line);
   color: var(--rw-ink);
   font: inherit;
   cursor: pointer;
@@ -9871,18 +9870,22 @@ html.rt-age-locked #search-results {
   transition: background 0.14s ease;
 }
 
-.rt-mod-page button.rt-bdsm-bay:last-child {
-  border-right: 0;
+.rt-mod-page button.rt-bdsm-bay:nth-child(odd) {
+  border-right: 1px solid var(--rw-row-line);
 }
 
-.rt-mod-page button.rt-bdsm-bay:not(:last-child)::after {
+.rt-mod-page button.rt-bdsm-bay:nth-child(-n+2) {
+  border-bottom: 1px solid var(--rw-row-line);
+}
+
+.rt-mod-page button.rt-bdsm-bay:nth-child(odd)::after {
   content: "›";
   position: absolute;
-  top: 29px;
+  top: 50%;
   right: -6px;
   transform: translateY(-50%);
   width: 12px;
-  height: 16px;
+  height: 18px;
   background: var(--rw-inset);
   color: var(--bdsm-accent, #c892eb);
   font-size: 13px;
@@ -9894,7 +9897,7 @@ html.rt-age-locked #search-results {
   pointer-events: none;
 }
 
-[data-bs-theme="light"] .rt-mod-page button.rt-bdsm-bay:not(:last-child)::after {
+[data-bs-theme="light"] .rt-mod-page button.rt-bdsm-bay:nth-child(odd)::after {
   background: #f5f7fa;
 }
 
@@ -9910,15 +9913,15 @@ html.rt-age-locked #search-results {
 .rt-mod-page .rt-bdsm-bay-head {
   display: flex;
   align-items: center;
-  gap: 8px;
+  gap: 10px;
   width: 100%;
   min-width: 0;
 }
 
 .rt-mod-page .rt-bdsm-bay-ico {
-  width: 34px;
-  height: 34px;
-  flex: 0 0 34px;
+  width: 36px;
+  height: 36px;
+  flex: 0 0 36px;
   background: #141920;
   border: 1px solid #3c4856;
   border-radius: 3px;
@@ -9935,20 +9938,37 @@ html.rt-age-locked #search-results {
   display: block;
 }
 
-.rt-mod-page .rt-bdsm-bay-head strong {
-  font-size: 13px;
-  font-weight: 700;
-  color: var(--rw-white);
-  line-height: 1.2;
+.rt-mod-page .rt-bdsm-bay-title {
+  display: flex;
+  flex-direction: column;
+  gap: 1px;
   flex: 1 1 auto;
   min-width: 0;
+}
+
+.rt-mod-page .rt-bdsm-bay-step {
+  font-size: 11px;
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 0.05em;
+  line-height: 1.15;
+  color: var(--bdsm-accent, #c892eb);
+  font-variant-numeric: tabular-nums;
+}
+
+.rt-mod-page .rt-bdsm-bay-head strong {
+  font-size: 13.5px;
+  font-weight: 700;
+  color: var(--rw-white);
+  line-height: 1.25;
 }
 
 .rt-mod-page .rt-bdsm-bay-go {
   font-size: 12px;
   color: var(--bdsm-accent, #c892eb);
-  opacity: 0.45;
+  opacity: 0.55;
   flex: 0 0 auto;
+  align-self: flex-start;
   transition: opacity 0.14s ease, transform 0.14s ease;
 }
 
@@ -9958,18 +9978,45 @@ html.rt-age-locked #search-results {
 }
 
 .rt-mod-page .rt-bdsm-bay-copy {
-  font-size: 12px;
-  color: var(--rw-muted);
-  line-height: 1.42;
+  font-size: 12.5px;
+  color: var(--rw-ink);
+  opacity: 0.88;
+  line-height: 1.48;
+}
+
+[data-bs-theme="light"] .rt-mod-page .rt-bdsm-bay-copy {
+  opacity: 0.92;
+}
+
+.rt-mod-page .rt-bdsm-bay-foot {
+  margin-top: auto;
+  padding-top: 4px;
+  width: 100%;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 8px;
+  flex-wrap: wrap;
+}
+
+.rt-mod-page .rt-bdsm-bay-link {
+  font-size: 11.5px;
+  font-weight: 600;
+  color: var(--bdsm-accent, #c892eb);
+  margin-left: auto;
+}
+
+.rt-mod-page button.rt-bdsm-bay:hover .rt-bdsm-bay-link {
+  text-decoration: underline;
+  text-underline-offset: 2px;
 }
 
 .rt-mod-page .rt-bdsm-bay-delta {
   display: inline-flex;
   align-items: center;
   gap: 5px;
-  font-size: 11px;
+  font-size: 11.5px;
   font-weight: 700;
-  margin-top: auto;
 }
 
 .rt-mod-page .rt-bdsm-bay-delta .is-pos {
@@ -9995,9 +10042,9 @@ html.rt-age-locked #search-results {
 
 .rt-mod-page .rt-bdsm-tier {
   display: grid;
-  grid-template-columns: minmax(215px, 0.92fr) minmax(0, 1.5fr) auto;
+  grid-template-columns: minmax(215px, 0.78fr) minmax(0, 1.9fr) auto;
   align-items: center;
-  gap: 14px 16px;
+  gap: 12px 14px;
   padding: 12px 14px;
   background: var(--rw-section);
   border: 1px solid var(--rw-card-border);
@@ -10077,9 +10124,10 @@ html.rt-age-locked #search-results {
   font-size: 11px;
   font-weight: 700;
   text-transform: uppercase;
-  letter-spacing: 0.04em;
+  letter-spacing: 0.03em;
   line-height: 1.2;
   color: #e2a26c;
+  white-space: nowrap;
 }
 
 .rt-mod-page .rt-bdsm-tier.is-med .rt-bdsm-tier-k {
@@ -10118,50 +10166,76 @@ html.rt-age-locked #search-results {
   line-height: 1.3;
 }
 
-.rt-mod-page .rt-bdsm-unlocks {
-  display: grid;
-  grid-template-columns: repeat(2, minmax(0, 1fr));
-  gap: 6px;
-  min-width: 0;
-}
-
-.rt-mod-page .rt-bdsm-chip {
-  display: flex;
-  align-items: center;
-  gap: 7px;
-  padding: 4px 8px 4px 4px;
+.rt-mod-page .rt-bdsm-synth {
+  margin: 0;
   background: var(--rw-inset);
   border: 1px solid var(--rw-row-line);
-  border-radius: 2px;
-  font-size: 12px;
-  font-weight: 500;
-  color: var(--rw-ink);
-  line-height: 1.2;
+  border-radius: 3px;
+  overflow: hidden;
   min-width: 0;
 }
 
-[data-bs-theme="light"] .rt-mod-page .rt-bdsm-chip {
+[data-bs-theme="light"] .rt-mod-page .rt-bdsm-synth {
   background: #ffffff;
   border-color: #cbd5df;
 }
 
-.rt-mod-page .rt-bdsm-chip-ico {
-  width: 24px;
-  height: 24px;
-  flex: 0 0 24px;
-  background: #141920;
-  border-radius: 2px;
-  padding: 2px;
-  display: flex;
-  align-items: center;
-  justify-content: center;
+.rt-mod-page .rt-bdsm-synth-row {
+  display: grid;
+  grid-template-columns: 112px minmax(0, 1fr);
+  gap: 8px;
+  padding: 6px 10px;
+  border-bottom: 1px solid var(--rw-row-line);
+  align-items: baseline;
+  min-width: 0;
 }
 
-.rt-mod-page .rt-bdsm-chip-ico img {
-  width: 100%;
-  height: 100%;
-  object-fit: contain;
-  display: block;
+.rt-mod-page .rt-bdsm-synth-row:last-child {
+  border-bottom: 0;
+}
+
+.rt-mod-page .rt-bdsm-synth-row dt {
+  margin: 0;
+  font-size: 11px;
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 0.03em;
+  color: var(--rw-muted);
+  display: flex;
+  align-items: center;
+  gap: 5px;
+  white-space: nowrap;
+}
+
+.rt-mod-page .rt-bdsm-synth-n {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  min-width: 17px;
+  height: 16px;
+  padding: 0 4px;
+  border-radius: 2px;
+  background: rgba(255, 255, 255, 0.07);
+  border: 1px solid var(--rw-row-line);
+  color: var(--rw-ink);
+  font-size: 11px;
+  font-weight: 700;
+  line-height: 1;
+  font-variant-numeric: tabular-nums;
+}
+
+[data-bs-theme="light"] .rt-mod-page .rt-bdsm-synth-n {
+  background: #eef2f6;
+  border-color: #cbd5df;
+  color: #1e262e;
+}
+
+.rt-mod-page .rt-bdsm-synth-row dd {
+  margin: 0;
+  font-size: 12px;
+  color: var(--rw-ink);
+  line-height: 1.42;
+  min-width: 0;
 }
 
 .rt-mod-page .rt-bdsm-filter-btn {
@@ -10210,20 +10284,131 @@ html.rt-age-locked #search-results {
   font-weight: 600;
 }
 
-.rt-mod-page .rt-rw-tech-note {
+/* Framed Compatibility & Supported Mods Box */
+.rt-mod-page .rt-bdsm-inline-link {
   margin: 0;
-  max-width: none;
-  padding: 9px 12px;
-  background: var(--rw-inset);
-  border-left: 2px solid #5ca2d6;
+  padding: 2px 0;
+  border: 0;
+  background: transparent;
+  color: var(--bdsm-accent, #c892eb);
+  font: inherit;
   font-size: 12px;
-  color: var(--rw-muted);
-  line-height: 1.45;
+  font-weight: 600;
+  white-space: nowrap;
+  cursor: pointer;
 }
 
-[data-bs-theme="light"] .rt-mod-page .rt-rw-tech-note {
-  background: #f4f7fa;
-  border-left-color: #195682;
+.rt-mod-page .rt-bdsm-inline-link:hover {
+  text-decoration: underline;
+  text-underline-offset: 2px;
+}
+
+.rt-mod-page .rt-bdsm-compat-box {
+  background: var(--rw-inset);
+  border: 1px solid var(--rw-card-border);
+  border-radius: 3px;
+  overflow: hidden;
+  min-width: 0;
+}
+
+[data-bs-theme="light"] .rt-mod-page .rt-bdsm-compat-box {
+  background: #f5f7fa;
+  border-color: var(--rw-card-border);
+}
+
+.rt-mod-page .rt-bdsm-compat-row {
+  display: grid;
+  grid-template-columns: 128px minmax(0, 1fr);
+  gap: 10px 14px;
+  padding: 10px 14px;
+  border-bottom: 1px solid var(--rw-row-line);
+  align-items: start;
+  min-width: 0;
+}
+
+.rt-mod-page .rt-bdsm-compat-row:last-child {
+  border-bottom: 0;
+}
+
+.rt-mod-page .rt-bdsm-compat-tag {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  justify-self: start;
+  padding: 3px 8px;
+  border-radius: 2px;
+  font-size: 11px;
+  font-weight: 700;
+  letter-spacing: 0.02em;
+  line-height: 1.25;
+  white-space: nowrap;
+  border: 1px solid transparent;
+}
+
+.rt-mod-page .rt-bdsm-compat-tag.is-dlc {
+  color: #8ec8f0;
+  background: rgba(92, 162, 214, 0.14);
+  border-color: rgba(92, 162, 214, 0.34);
+}
+
+.rt-mod-page .rt-bdsm-compat-tag.is-mod {
+  color: #ecc875;
+  background: rgba(209, 169, 78, 0.14);
+  border-color: rgba(209, 169, 78, 0.34);
+}
+
+.rt-mod-page .rt-bdsm-compat-tag.is-rt {
+  color: #d6a6f2;
+  background: rgba(200, 146, 235, 0.14);
+  border-color: rgba(200, 146, 235, 0.36);
+}
+
+[data-bs-theme="light"] .rt-mod-page .rt-bdsm-compat-tag.is-dlc {
+  color: #154c73;
+  background: #e6f1fa;
+  border-color: #b1cee5;
+}
+
+[data-bs-theme="light"] .rt-mod-page .rt-bdsm-compat-tag.is-mod {
+  color: #66490b;
+  background: #f8f1df;
+  border-color: #dcc794;
+}
+
+[data-bs-theme="light"] .rt-mod-page .rt-bdsm-compat-tag.is-rt {
+  color: #5d2b7e;
+  background: #f2e8f8;
+  border-color: #ceb2e3;
+}
+
+.rt-mod-page .rt-bdsm-compat-entries {
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+  font-size: 12.5px;
+  line-height: 1.45;
+  color: var(--rw-muted);
+  min-width: 0;
+}
+
+.rt-mod-page .rt-bdsm-compat-entries strong {
+  color: var(--rw-white);
+  font-weight: 600;
+}
+
+[data-bs-theme="light"] .rt-mod-page .rt-bdsm-compat-entries strong {
+  color: #10161d;
+}
+
+.rt-mod-page .rt-bdsm-compat-entries a {
+  color: var(--bdsm-accent, #c892eb);
+  font-weight: 600;
+  text-decoration: none;
+}
+
+.rt-mod-page .rt-bdsm-compat-entries a:hover {
+  text-decoration: underline;
+  text-underline-offset: 2px;
 }
 
 /* Overview 4-step gameplay loop */
@@ -10726,6 +10911,50 @@ html.rt-age-locked #search-results {
   width: 13px;
   height: 13px;
   color: var(--bdsm-accent, var(--ve-ideo-gold));
+}
+
+.rt-mod-page .rt-rw-insp-note.is-bio {
+  display: flex;
+  align-items: flex-start;
+  gap: 9px;
+  margin-top: 12px;
+  padding: 9px 12px;
+  max-width: none;
+  background: rgba(92, 162, 214, 0.08);
+  border: 1px solid rgba(92, 162, 214, 0.28);
+  border-left: 3px solid #5ca2d6;
+  border-radius: 2px;
+  font-size: 12px;
+  line-height: 1.45;
+  color: var(--rw-ink);
+}
+
+.rt-mod-page .rt-rw-insp-note.is-bio svg {
+  width: 15px;
+  height: 15px;
+  flex: 0 0 15px;
+  margin-top: 1px;
+  color: #7ebde8;
+}
+
+.rt-mod-page .rt-rw-insp-note.is-bio strong {
+  color: var(--rw-white);
+  font-weight: 600;
+}
+
+[data-bs-theme="light"] .rt-mod-page .rt-rw-insp-note.is-bio {
+  background: #eef5fb;
+  border-color: #bdd6ea;
+  border-left-color: #195682;
+  color: #1a2430;
+}
+
+[data-bs-theme="light"] .rt-mod-page .rt-rw-insp-note.is-bio svg {
+  color: #195682;
+}
+
+[data-bs-theme="light"] .rt-mod-page .rt-rw-insp-note.is-bio strong {
+  color: #10161d;
 }
 
 /* Compact Dungeon Room Role bar */
@@ -11509,17 +11738,9 @@ html.rt-age-locked #search-results {
   .rt-mod-page .rt-rw-panel {
     padding: 20px;
   }
-  .rt-mod-page .rt-rw-loop,
-  .rt-mod-page .rt-bdsm-loop {
+  .rt-mod-page .rt-rw-loop {
     grid-template-columns: repeat(2, minmax(0, 1fr));
   }
-  .rt-mod-page button.rt-bdsm-bay:nth-child(2n) {
-    border-right: 0;
-  }
-  .rt-mod-page button.rt-bdsm-bay:nth-child(-n+2) {
-    border-bottom: 1px solid var(--rw-row-line);
-  }
-  .rt-mod-page button.rt-bdsm-bay:not(:last-child)::after,
   .rt-mod-page .rt-rw-loop-step:not(:last-child)::after {
     display: none;
   }
@@ -11628,14 +11849,19 @@ html.rt-age-locked #search-results {
     border-right: 0;
     border-bottom: 1px solid var(--rw-row-line);
   }
-  .rt-mod-page button.rt-bdsm-bay:not(:last-child)::after {
+  .rt-mod-page button.rt-bdsm-bay:nth-child(odd) {
+    border-right: 0;
+  }
+  .rt-mod-page button.rt-bdsm-bay:nth-child(odd)::after {
     display: none;
   }
   .rt-mod-page button.rt-bdsm-bay:last-child {
     border-bottom: 0;
   }
-  .rt-mod-page .rt-bdsm-unlocks {
+  .rt-mod-page .rt-bdsm-synth-row,
+  .rt-mod-page .rt-bdsm-compat-row {
     grid-template-columns: 1fr;
+    gap: 4px;
   }
   .rt-mod-page .rt-rw-window .ve-carousel-nav {
     width: 28px;

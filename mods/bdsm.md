@@ -91,24 +91,27 @@ _disableBreadcrumb: true
 </div>
 
 <div class="rt-rw-section">
-<div class="rt-rw-head"><h2>How it plays</h2></div>
+<div class="rt-rw-head"><h2>How it plays</h2><span class="rt-rw-head-note">Colony gameplay loop</span></div>
 <div class="rt-bdsm-loop">
 <button type="button" class="rt-bdsm-bay" data-rt-jump-tab="traits">
-<div class="rt-bdsm-bay-head"><span class="rt-bdsm-bay-ico"><img src="../images/bdsm-icons/mech-safeword.webp" width="256" height="256" alt="" loading="lazy"></span><strong>Consent &amp; Traits</strong><span class="rt-bdsm-bay-go" aria-hidden="true">↗</span></div>
-<span class="rt-bdsm-bay-copy">Dom / Sub / Switch traits, ≥&nbsp;+40 opinion &amp; per-Dom Safeword stance.</span>
+<div class="rt-bdsm-bay-head"><span class="rt-bdsm-bay-ico"><img src="../images/bdsm-icons/mech-safeword.webp" width="256" height="256" alt="" loading="lazy"></span><div class="rt-bdsm-bay-title"><span class="rt-bdsm-bay-step">Step 01</span><strong>Set a dynamic &amp; boundaries</strong></div><span class="rt-bdsm-bay-go" aria-hidden="true">↗</span></div>
+<span class="rt-bdsm-bay-copy">Colonists with Dominant, Submissive or Switch traits lead dynamics, while loving couples (≥&nbsp;+40 opinion) can join gently without changing traits. Each Dominant’s Safeword policy sets whether scenes always stop at a limit or risk pushing further.</span>
+<span class="rt-bdsm-bay-foot"><span class="rt-bdsm-bay-link">Traits &amp; Safeword →</span></span>
 </button>
 <button type="button" class="rt-bdsm-bay" data-rt-jump-tab="poses">
-<div class="rt-bdsm-bay-head"><span class="rt-bdsm-bay-ico"><img src="../images/bdsm-icons/act-bondage.webp" width="256" height="256" alt="" loading="lazy"></span><strong>Play &amp; Restraints</strong><span class="rt-bdsm-bay-go" aria-hidden="true">↗</span></div>
-<span class="rt-bdsm-bay-copy">Shibari, service, impact, teasing &amp; sensory scenes across 20 poses.</span>
+<div class="rt-bdsm-bay-head"><span class="rt-bdsm-bay-ico"><img src="../images/bdsm-icons/act-bondage.webp" width="256" height="256" alt="" loading="lazy"></span><div class="rt-bdsm-bay-title"><span class="rt-bdsm-bay-step">Step 02</span><strong>Play scenes &amp; furnish a Dungeon</strong></div><span class="rt-bdsm-bay-go" aria-hidden="true">↗</span></div>
+<span class="rt-bdsm-bay-copy">Start on Day 1 with floor ropework and over-the-knee play, then expand into a closed Dungeon room with restraint stations and 20 poses — blocking witness mood penalties while granting up to +8 room impressiveness.</span>
+<span class="rt-bdsm-bay-foot"><span class="rt-bdsm-bay-link">20 Poses &amp; Dungeon →</span></span>
 </button>
 <button type="button" class="rt-bdsm-bay" data-rt-jump-tab="dungeon">
-<div class="rt-bdsm-bay-head"><span class="rt-bdsm-bay-ico"><img src="../images/bdsm-icons/item-key-timer.webp" width="256" height="256" alt="" loading="lazy"></span><strong>Locks &amp; Keys</strong><span class="rt-bdsm-bay-go" aria-hidden="true">↗</span></div>
-<span class="rt-bdsm-bay-copy">Physical Keyholder custody, 6&nbsp;h–7&nbsp;d timers &amp; spare cabinet keys.</span>
+<div class="rt-bdsm-bay-head"><span class="rt-bdsm-bay-ico"><img src="../images/bdsm-icons/item-key-timer.webp" width="256" height="256" alt="" loading="lazy"></span><div class="rt-bdsm-bay-title"><span class="rt-bdsm-bay-step">Step 03</span><strong>Lock gear &amp; hold keys</strong></div><span class="rt-bdsm-bay-go" aria-hidden="true">↗</span></div>
+<span class="rt-bdsm-bay-copy">Fasten collars, cuffs, cages or chastity under a physical Keyholder key or a 6&nbsp;h–7&nbsp;d mechanical timer to build Denial zeal. Spare keys in the Dungeon Cabinet and emergency releases keep colonists safe during raids or fires.</span>
+<span class="rt-bdsm-bay-foot"><span class="rt-bdsm-bay-link">Dungeon &amp; Gear →</span></span>
 </button>
 <button type="button" class="rt-bdsm-bay" data-rt-jump-tab="traits" data-rt-jump-hash="#relations">
-<div class="rt-bdsm-bay-head"><span class="rt-bdsm-bay-ico"><img src="../images/bdsm-icons/mood-aftercare.webp" width="256" height="256" alt="" loading="lazy"></span><strong>Aftercare</strong><span class="rt-bdsm-bay-go" aria-hidden="true">↗</span></div>
-<span class="rt-bdsm-bay-copy">Stay for glow or skip recovery and take the crash.</span>
-<span class="rt-bdsm-bay-delta"><span class="is-pos">+15 glow</span><span class="is-sep">/</span><span class="is-neg">−8 drop</span></span>
+<div class="rt-bdsm-bay-head"><span class="rt-bdsm-bay-ico"><img src="../images/bdsm-icons/mood-aftercare.webp" width="256" height="256" alt="" loading="lazy"></span><div class="rt-bdsm-bay-title"><span class="rt-bdsm-bay-step">Step 04</span><strong>Deliver Aftercare &amp; seal bonds</strong></div><span class="rt-bdsm-bay-go" aria-hidden="true">↗</span></div>
+<span class="rt-bdsm-bay-copy">Staying after a scene grounds partners into lasting Aftercare Glow or Subspace; walking away triggers Sub-drop. Formalize relationships through four secular ceremonies — from Collar pledges to Aerial Shibari showcases.</span>
+<span class="rt-bdsm-bay-foot"><span class="rt-bdsm-bay-delta"><span class="is-pos">+10–15 glow</span><span class="is-sep">/</span><span class="is-neg">−8 drop</span></span><span class="rt-bdsm-bay-link">Relations &amp; Rituals →</span></span>
 </button>
 </div>
 </div>
@@ -121,44 +124,67 @@ _disableBreadcrumb: true
 <div class="rt-bdsm-era-well"><img class="rt-bdsm-era-plaque" src="../images/bdsm-icons/era-neolithic.webp" width="256" height="256" alt="Neolithic era emblem" loading="lazy"></div>
 <div class="rt-bdsm-tier-text"><span class="rt-bdsm-tier-k">Tier 0 · Neolithic</span><h4>Day 1</h4><small>No research required</small></div>
 </div>
-<div class="rt-bdsm-unlocks">
-<span class="rt-bdsm-chip"><span class="rt-bdsm-chip-ico"><img src="../images/bdsm-icons/gear-collar-leash.webp" width="256" height="256" alt="" loading="lazy"></span>Simple collar</span>
-<span class="rt-bdsm-chip"><span class="rt-bdsm-chip-ico"><img src="../images/bdsm-icons/struct-tying-post.webp" width="256" height="256" alt="" loading="lazy"></span>Tying Post</span>
-<span class="rt-bdsm-chip"><span class="rt-bdsm-chip-ico"><img src="../images/bdsm-icons/gear-impact-thermal.webp" width="256" height="256" alt="" loading="lazy"></span>Basic impact</span>
-<span class="rt-bdsm-chip"><span class="rt-bdsm-chip-ico"><img src="../images/bdsm-icons/pose-otk-spanking.webp" width="256" height="256" alt="" loading="lazy"></span>OTK &amp; Shibari</span>
-</div>
+<dl class="rt-bdsm-synth">
+<div class="rt-bdsm-synth-row"><dt>Buildings <span class="rt-bdsm-synth-n">1</span></dt><dd>Tying Post (1×1)</dd></div>
+<div class="rt-bdsm-synth-row"><dt>Gear</dt><dd>Simple Collar, Shibari Ropes, Blindfold, Cloth / Ball Gag, basic impact (Rod, Paddle, Crop)</dd></div>
+<div class="rt-bdsm-synth-row"><dt>Play &amp; rituals</dt><dd>5 Floor &amp; Early poses (OTK, Ground Shibari, Wrists Overhead, Wall Pin, 4-Point Bed) · Collar Ceremony</dd></div>
+</dl>
 <button type="button" class="rt-bdsm-filter-btn" data-rt-jump-tab="dungeon" data-rt-jump-era="day1">Filter ›</button>
 </article>
 <div class="rt-bdsm-req-link" aria-hidden="true"><span class="rt-bdsm-req-line"></span><span class="rt-bdsm-req-tag">↓ Requires: <strong>Smithing</strong></span><span class="rt-bdsm-req-line"></span></div>
 <article class="rt-bdsm-tier is-med">
 <div class="rt-bdsm-tier-id">
 <div class="rt-bdsm-era-well"><img class="rt-bdsm-era-plaque" src="../images/bdsm-icons/era-medieval.webp" width="256" height="256" alt="Medieval era emblem" loading="lazy"></div>
-<div class="rt-bdsm-tier-text"><span class="rt-bdsm-tier-k">Tier 1 · Medieval</span><h4>Restraints &amp; Locksmithing</h4><small>Locks, cages &amp; restraint furniture</small></div>
+<div class="rt-bdsm-tier-text"><span class="rt-bdsm-tier-k">Tier 1 · Medieval</span><h4>Restraints &amp; Locksmithing</h4><small>Locks, chastity &amp; stations</small></div>
 </div>
-<div class="rt-bdsm-unlocks">
-<span class="rt-bdsm-chip"><span class="rt-bdsm-chip-ico"><img src="../images/bdsm-icons/gear-restraints.webp" width="256" height="256" alt="" loading="lazy"></span>Locks &amp; cuffs</span>
-<span class="rt-bdsm-chip"><span class="rt-bdsm-chip-ico"><img src="../images/bdsm-icons/gear-chastity.webp" width="256" height="256" alt="" loading="lazy"></span>Chastity gear</span>
-<span class="rt-bdsm-chip"><span class="rt-bdsm-chip-ico"><img src="../images/bdsm-icons/struct-cross.webp" width="256" height="256" alt="" loading="lazy"></span>Cross &amp; Bench</span>
-<span class="rt-bdsm-chip"><span class="rt-bdsm-chip-ico"><img src="../images/bdsm-icons/struct-pillory.webp" width="256" height="256" alt="" loading="lazy"></span>Pillory &amp; Cage</span>
-</div>
+<dl class="rt-bdsm-synth">
+<div class="rt-bdsm-synth-row"><dt>Buildings <span class="rt-bdsm-synth-n">5</span></dt><dd>St. Andrew’s Cross, Spanking Bench, Pillory / Stocks, Submission Cage, Dim Sconce</dd></div>
+<div class="rt-bdsm-synth-row"><dt>Gear</dt><dd>Padlock Collar &amp; Leash, Cuffs &amp; Anklets, Ring Gag, Chastity Belt &amp; Cage, Keyholder Keys, Clamps / Weights, heavy impact (Flogger, Cane, Whips)</dd></div>
+<div class="rt-bdsm-synth-row"><dt>Play &amp; rituals</dt><dd>Station &amp; service poses (Cross, Bench, Pillory 2P/3P, Cage, Leash) · Discipline Session &amp; Key Handover</dd></div>
+</dl>
 <button type="button" class="rt-bdsm-filter-btn" data-rt-jump-tab="dungeon" data-rt-jump-era="med">Filter ›</button>
 </article>
 <div class="rt-bdsm-req-link" aria-hidden="true"><span class="rt-bdsm-req-line"></span><span class="rt-bdsm-req-tag">↓ Requires: <strong>ComplexFurniture + Machining</strong></span><span class="rt-bdsm-req-line"></span></div>
 <article class="rt-bdsm-tier is-ind">
 <div class="rt-bdsm-tier-id">
 <div class="rt-bdsm-era-well"><img class="rt-bdsm-era-plaque" src="../images/bdsm-icons/era-industrial.webp" width="256" height="256" alt="Industrial era emblem" loading="lazy"></div>
-<div class="rt-bdsm-tier-text"><span class="rt-bdsm-tier-k">Tier 2 · Industrial</span><h4>Dungeon Equipment</h4><small>Dual-use infirmary &amp; rigging</small></div>
+<div class="rt-bdsm-tier-text"><span class="rt-bdsm-tier-k">Tier 2 · Industrial</span><h4>Dungeon Equipment</h4><small>Infirmary, timers &amp; rigging</small></div>
 </div>
-<div class="rt-bdsm-unlocks">
-<span class="rt-bdsm-chip"><span class="rt-bdsm-chip-ico"><img src="../images/bdsm-icons/item-key-timer.webp" width="256" height="256" alt="" loading="lazy"></span>Timed locks</span>
-<span class="rt-bdsm-chip"><span class="rt-bdsm-chip-ico"><img src="../images/bdsm-icons/struct-bondage-bed.webp" width="256" height="256" alt="" loading="lazy"></span>Bondage Bed</span>
-<span class="rt-bdsm-chip"><span class="rt-bdsm-chip-ico"><img src="../images/bdsm-icons/struct-exam-chair.webp" width="256" height="256" alt="" loading="lazy"></span>Exam Chair</span>
-<span class="rt-bdsm-chip"><span class="rt-bdsm-chip-ico"><img src="../images/bdsm-icons/struct-suspension-frame.webp" width="256" height="256" alt="" loading="lazy"></span>Frame &amp; Cabinet</span>
-</div>
+<dl class="rt-bdsm-synth">
+<div class="rt-bdsm-synth-row"><dt>Buildings <span class="rt-bdsm-synth-n">4</span></dt><dd>Dual-use Bondage Bed, Exam / Gynecological Chair, Suspension Frame, Dungeon Cabinet</dd></div>
+<div class="rt-bdsm-synth-row"><dt>Gear</dt><dd>Mechanical Timers (6&nbsp;h–7&nbsp;d), Spreader Bar, Mittens / Harness, Sensory Hood, Strap-on / Harness, Thermal Kit (wax &amp; ice)</dd></div>
+<div class="rt-bdsm-synth-row"><dt>Play &amp; rituals</dt><dd>Aerial Shibari, Exam Stirrups &amp; Pegging poses · Shibari Showcase</dd></div>
+</dl>
 <button type="button" class="rt-bdsm-filter-btn" data-rt-jump-tab="dungeon" data-rt-jump-era="ind">Filter ›</button>
 </article>
 </div>
-<p class="rt-rw-tech-note">With <em>Biotech</em> active, the Exam Chair’s Clinical mode also unlocks from vanilla <strong>Fertility Procedures</strong>. Recipes integrate cleanly into <em>Vanilla Furniture Expanded — Production</em> Large Benches.</p>
+</div>
+
+<div class="rt-rw-section" id="compatibility">
+<div class="rt-rw-head"><h3>Compatibility</h3><button type="button" class="rt-bdsm-inline-link" data-rt-jump-tab="faq">Save safety &amp; FAQ ›</button></div>
+<div class="rt-bdsm-compat-box">
+<div class="rt-bdsm-compat-row">
+<span class="rt-bdsm-compat-tag is-dlc">Optional DLCs</span>
+<div class="rt-bdsm-compat-entries">
+<span><strong>Ideology</strong> — D/s Dynamic meme, 2 precepts, Keyholder role &amp; presets</span>
+<span><strong>Biotech</strong> — 2 instinct genes, Exam Chair clinical bonuses &amp; Fertility Procedures unlock</span>
+</div>
+</div>
+<div class="rt-bdsm-compat-row">
+<span class="rt-bdsm-compat-tag is-mod">Third-party mods</span>
+<div class="rt-bdsm-compat-entries">
+<span><strong>Vanilla Furniture Expanded — Production</strong> — Crafting recipes integrate into Large Benches</span>
+<span><strong>Vanilla Weapons Expanded — Non-Lethal</strong> — Non-lethal takedowns for Berserk containment</span>
+</div>
+</div>
+<div class="rt-bdsm-compat-row">
+<span class="rt-bdsm-compat-tag is-rt">RimTease</span>
+<div class="rt-bdsm-compat-entries">
+<span><strong>Required:</strong> <a href="body.md" data-mod-link>Body</a>, <a href="core.md" data-mod-link>RimTease</a>, <a href="positions.md" data-mod-link>Positions</a> (+ RimWeave)</span>
+<span><strong>Pairs with:</strong> <a href="lingerie.md" data-mod-link>Lingerie</a>, <a href="sins-precepts.md" data-mod-link>Sins &amp; Precepts</a>, <a href="lust-chemistry.md" data-mod-link>Lust &amp; Chemistry</a>, <a href="red-light.md" data-mod-link>Red Light</a> &amp; 6 optional add-ons</span>
+</div>
+</div>
+</div>
 </div>
 </section>
 
@@ -446,10 +472,11 @@ _disableBreadcrumb: true
 </div>
 <dl class="rt-rw-insp-meta">
 <div class="rt-rw-insp-row"><dt>Architect</dt><dd>Medical · 1×2 cells</dd></div>
-<div class="rt-rw-insp-row"><dt>Unlocked by</dt><dd>Dungeon Equipment (or Biotech Fertility Procedures)</dd></div>
+<div class="rt-rw-insp-row"><dt>Unlocked by</dt><dd>Dungeon Equipment</dd></div>
 <div class="rt-rw-insp-row"><dt>Materials</dt><dd>Steel + Leather + Components</dd></div>
 </dl>
 </div>
+<div class="rt-rw-insp-note is-bio"><svg aria-hidden="true"><use href="#i-info"/></svg><span><strong>Biotech unlock note:</strong> With <em>Biotech</em> active, the Exam Chair’s Clinical mode also unlocks directly from vanilla <strong>Fertility Procedures</strong> — no need to research <em>Dungeon Equipment</em> first.</span></div>
 </div>
 <div class="rt-rw-inspect-pane" data-rw-pane="tying-post" hidden>
 <div class="rt-rw-insp-head">
@@ -973,18 +1000,27 @@ _disableBreadcrumb: true
 <div class="rt-rw-section">
 <div class="rt-rw-head"><h2>Compatibility &amp; FAQ</h2><span class="rt-rw-head-note">Save safety · Load order · Q&amp;A</span></div>
 <div class="rt-rw-compat-warn"><svg aria-hidden="true"><use href="#i-alert"/></svg><span><strong>Save warning:</strong> Safe to add mid-save, but <strong>do not remove mid-save</strong> once custom structures, locks, relations or hediffs exist on a map.</span></div>
-<div class="rt-ve-compat-list">
-<div class="rt-ve-compat-row">
-<div class="rt-ve-compat-ico"><svg viewBox="0 0 32 32" aria-hidden="true"><path d="M16 5l9 6v10l-9 6-9-6V11z" fill="#6396b8" stroke="#11161b" stroke-width="1.8" stroke-linejoin="round"/><circle cx="16" cy="16" r="3.6" fill="#ece6da" stroke="#11161b" stroke-width="1.4"/></svg></div>
-<div class="rt-ve-compat-body"><strong>Ideology &amp; Biotech DLCs:</strong> Both optional — <em>Ideology</em> adds the D/s Dynamic layer; <em>Biotech</em> adds 2 instinct genes and Exam Chair fertility boosts.</div>
+<div class="rt-bdsm-compat-box">
+<div class="rt-bdsm-compat-row">
+<span class="rt-bdsm-compat-tag is-dlc">Optional DLCs</span>
+<div class="rt-bdsm-compat-entries">
+<span><strong>Ideology</strong> — D/s Dynamic meme, 2 precepts, Keyholder role &amp; presets</span>
+<span><strong>Biotech</strong> — 2 instinct genes, Exam Chair clinical bonuses &amp; Fertility Procedures unlock</span>
 </div>
-<div class="rt-ve-compat-row">
-<div class="rt-ve-compat-ico"><img src="../images/brand/icon-positions.svg" width="256" height="256" alt=""></div>
-<div class="rt-ve-compat-body"><strong>RimTease collection:</strong> extends <a href="positions.md" data-mod-link>Positions</a> and pairs naturally with <a href="lingerie.md" data-mod-link>Lingerie</a>, <a href="sins-precepts.md" data-mod-link>Sins &amp; Precepts</a>, <a href="lust-chemistry.md" data-mod-link>Lust &amp; Chemistry</a> and <a href="red-light.md" data-mod-link>Red Light</a>.</div>
 </div>
-<div class="rt-ve-compat-row">
-<div class="rt-ve-compat-ico"><svg viewBox="0 0 32 32" aria-hidden="true"><path d="M11 6l-5 5 15 15 5-5z" fill="#b9986b" stroke="#11161b" stroke-width="1.7" stroke-linejoin="round"/><path d="M21 6l5 5M6 21l5 5" stroke="#ece6da" stroke-width="2" stroke-linecap="round"/></svg></div>
-<div class="rt-ve-compat-body"><strong>Third-party mods:</strong> supports non-lethal weapon mods (e.g. <em>VWE - Non-Lethal</em>) for Berserk containment and injects recipes into <em>Vanilla Furniture Expanded — Production</em> Large Benches.</div>
+<div class="rt-bdsm-compat-row">
+<span class="rt-bdsm-compat-tag is-mod">Third-party mods</span>
+<div class="rt-bdsm-compat-entries">
+<span><strong>Vanilla Furniture Expanded — Production</strong> — Crafting recipes integrate into Large Benches</span>
+<span><strong>Vanilla Weapons Expanded — Non-Lethal</strong> — Non-lethal takedowns for Berserk containment</span>
+</div>
+</div>
+<div class="rt-bdsm-compat-row">
+<span class="rt-bdsm-compat-tag is-rt">RimTease</span>
+<div class="rt-bdsm-compat-entries">
+<span><strong>Required:</strong> <a href="body.md" data-mod-link>Body</a>, <a href="core.md" data-mod-link>RimTease</a>, <a href="positions.md" data-mod-link>Positions</a> (+ RimWeave)</span>
+<span><strong>Pairs with:</strong> <a href="lingerie.md" data-mod-link>Lingerie</a>, <a href="sins-precepts.md" data-mod-link>Sins &amp; Precepts</a>, <a href="lust-chemistry.md" data-mod-link>Lust &amp; Chemistry</a>, <a href="red-light.md" data-mod-link>Red Light</a> &amp; 6 optional add-ons</span>
+</div>
 </div>
 </div>
 <div class="rt-rw-list">
