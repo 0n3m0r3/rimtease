@@ -1,4 +1,5 @@
 import { initCatalog } from "./catalog.js";
+import { initCoverMode } from "./cover-mode.js";
 import { initPackBuilder } from "./pack-builder.js";
 
 const AGE_KEY = "rt-age-verified-v1";
@@ -330,6 +331,7 @@ export default {
     initAgeGate();
     initCatalog();
     initPackBuilder();
+    const coverMode = initCoverMode();
     initVePrecepts();
     initVeCarousels();
     initVePoseFilters();
@@ -342,6 +344,7 @@ export default {
     // DocFX renders and refreshes these controls after the start hook.
     const navbar = document.querySelector("#navbar");
     const labelControls = () => {
+      coverMode.mount(navbar);
       navbar.querySelectorAll(".icons a[title]").forEach(control => {
         control.setAttribute("aria-label", control.title);
       });

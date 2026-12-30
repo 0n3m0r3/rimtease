@@ -1,7 +1,13 @@
 import assert from "node:assert/strict";
+import { existsSync } from "node:fs";
 import { readFile } from "node:fs/promises";
 import test from "node:test";
 import { matchesMod } from "../templates/rimtease/public/catalog.js";
+import {
+  SOFT_COVER_SLUGS,
+  normalizeCoverMode,
+  resolveCoverSrc
+} from "../templates/rimtease/public/cover-mode.js";
 import {
   applyPreset,
   buildPackRecipe,
@@ -164,4 +170,38 @@ test("matchesMod filters by focus, tone, weight, rp pills and stays backwards-co
   // Combined query + category + pills
   assert.equal(matchesMod(bdsm, "restraints", "gameplay", "positions", { focus: "balanced", tone: "kink", weight: "heavy", rp: "1" }), true);
   assert.equal(matchesMod(redLight, "", "gameplay", "", { tone: "kink" }), false);
+});
+
+test("cover-mode defaults to explicit 18+, rewrites hashed and nested soft paths, and matches files on disk", () => {
+  assert.equal(normalizeCoverMode(null), "explicit");
+  assert.equal(normalizeCoverMode(""), "explicit");
+  assert.equal(normalizeCoverMode("18+"), "explicit");
+  assert.equal(normalizeCoverMode("unknown"), "explicit");
+  assert.equal(normalizeCoverMode("soft"), "soft");
+  assert.equal(normalizeCoverMode("SFW"), "soft");
+
+  assert.equal(resolveCoverSrc("images/cover-bdsm.png", "explicit"), "images/cover-bdsm.png");
+  assert.equal(resolveCoverSrc("images/cover-bdsm.png", "soft"), "images/soft/cover-bdsm-soft.png");
+  assert.equal(resolveCoverSrc("../images/cover-body.png", "soft"), "../images/soft/cover-body-soft.png");
+  assert.equal(
+    resolveCoverSrc("images-0123456789abcdef/cover-lust-chemistry.png", "soft"),
+    "images-0123456789abcdef/soft/cover-lust-chemistry-soft.png"
+  );
+  assert.equal(
+    resolveCoverSrc("../images-0123456789abcdef/cover-themes.png", "soft"),
+    "../images-0123456789abcdef/soft/cover-themes-soft.png"
+  );
+
+  // Already Steam-safe Tier B covers stay untouched in soft mode
+  assert.equal(resolveCoverSrc("images/colony-evening.png", "soft"), "images/colony-evening.png");
+  assert.equal(resolveCoverSrc("images/cover-lingerie.png", "soft"), "images/cover-lingerie.png");
+  assert.equal(resolveCoverSrc("images/cover-red-light.png", "soft"), "images/cover-red-light.png");
+  assert.equal(resolveCoverSrc("images/cover-forbidden-altars.png", "soft"), "images/cover-forbidden-altars.png");
+
+  // All 19 declared soft slugs have matching PNG files in images/soft/
+  assert.equal(SOFT_COVER_SLUGS.size, 19);
+  for (const slug of SOFT_COVER_SLUGS) {
+    const fileUrl = new URL(`../images/soft/cover-${slug}-soft.png`, import.meta.url);
+    assert.equal(existsSync(fileUrl), true, `Missing soft cover for ${slug}`);
+  }
 });

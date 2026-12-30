@@ -11,7 +11,7 @@ _disableBreadcrumb: true
 <nav class="rt-mod-breadcrumb" aria-label="Breadcrumb"><a href="../index.md#the-mods" data-catalog-back>← All mods</a><span aria-hidden="true">/</span><span>Forbidden Altars</span></nav>
 <header class="rt-mod-masthead">
 <div class="rt-page-cover rt-illustrated-cover rt-cover-forbidden-altars">
-<img class="rt-cover-artwork" src="../images/cover-forbidden-altars.png" width="1248" height="832" alt="Kira holding a brass lantern inside a dark bioferrite containment chamber beside a rune-inlaid obsidian ritual altar, in inked cel-shaded style." fetchpriority="high">
+<img class="rt-cover-artwork" src="../images/cover-forbidden-altars.png" width="1248" height="832" alt="Kira reclining on a rune-carved obsidian altar clad in living void tendrils while a violet spectral siren leans down toward her, in inked cel-shaded style." fetchpriority="high">
 <span class="rt-cover-badges" aria-hidden="true"><span class="rt-cover-version">1.7</span><span class="rt-cover-dlc-req">Anomaly</span></span>
 <span class="rt-cover-ribbon rt-ribbon-planned" aria-hidden="true">Planned</span>
 <span class="rt-cover-dlc" aria-hidden="true"><img class="rt-cover-dlc-logo" src="../images/brand/logo-forbidden-altars.svg" width="1028" height="256" alt=""></span>

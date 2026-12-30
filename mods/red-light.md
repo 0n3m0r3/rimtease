@@ -11,7 +11,7 @@ _disableBreadcrumb: true
 <nav class="rt-mod-breadcrumb" aria-label="Breadcrumb"><a href="../index.md#the-mods" data-catalog-back>← All mods</a><span aria-hidden="true">/</span><span>Red Light</span></nav>
 <header class="rt-mod-masthead">
 <div class="rt-page-cover rt-illustrated-cover rt-cover-red-light">
-<img class="rt-cover-artwork" src="../images/cover-red-light.png" width="1248" height="832" alt="Roxy leaning beside a tufted velvet booth in a dim amber-lantern frontier parlor lounge wearing a burgundy and sapphire evening dress, in inked cel-shaded style." fetchpriority="high">
+<img class="rt-cover-artwork" src="../images/cover-red-light.png" width="1248" height="832" alt="Roxy in a crimson slit gown leaning playfully over Soren on a velvet sofa beside a fireplace, ruby lantern and silver coins, in inked cel-shaded style." fetchpriority="high">
 <span class="rt-cover-badges" aria-hidden="true"><span class="rt-cover-version">1.7</span></span>
 <span class="rt-cover-ribbon rt-ribbon-planned" aria-hidden="true">Planned</span>
 <span class="rt-cover-dlc" aria-hidden="true"><img class="rt-cover-dlc-logo" src="../images/brand/logo-red-light.svg" width="1028" height="256" alt=""></span>

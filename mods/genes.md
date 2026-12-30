@@ -11,7 +11,7 @@ _disableBreadcrumb: true
 <nav class="rt-mod-breadcrumb" aria-label="Breadcrumb"><a href="../index.md#the-mods" data-catalog-back>← All mods</a><span aria-hidden="true">/</span><span>Genes</span></nav>
 <header class="rt-mod-masthead">
 <div class="rt-page-cover rt-illustrated-cover rt-cover-genes">
-<img class="rt-cover-artwork" src="../images/cover-genes.png" width="1248" height="832" alt="An adult frontier xenotype woman with dark curved horns beside a glowing emerald Biotech gene-assembler tube in a dim steel-slate laboratory, in inked cel-shaded style." fetchpriority="high">
+<img class="rt-cover-artwork" src="../images/cover-genes.png" width="1248" height="832" alt="Dr. Mei operating an emerald lab console beside a floating horned xenotype woman suspended inside a glowing Biotech vat, in inked cel-shaded style." fetchpriority="high">
 <span class="rt-cover-badges" aria-hidden="true"><span class="rt-cover-version">1.7</span><span class="rt-cover-dlc-req">Biotech</span></span>
 <span class="rt-cover-ribbon rt-ribbon-soon" aria-hidden="true">Soon</span>
 <span class="rt-cover-dlc" aria-hidden="true"><img class="rt-cover-dlc-logo" src="../images/brand/logo-genes.svg" width="1028" height="256" alt=""></span>

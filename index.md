@@ -39,7 +39,7 @@ _disableBreadcrumb: true
 </article>
 <article class="rt-mod-card" data-mod-card="bdsm" data-category="gameplay" data-dependencies="positions core body rimweave" data-focus="3" data-kink="5" data-weight="4" data-rp="4" data-search="BDSM Activities &amp; equipment restraints locks keys timers attachments collars cuffs harness chastity Dominant Submissive Switch Aftercare Safeword Shibari dungeon bondage bed exam chair Biotech fertility Positions RimTease Body RimWeave P1">
 <a class="rt-card-cover rt-illustrated-cover rt-cover-bdsm" href="mods/bdsm.md" data-mod-link aria-label="Explore BDSM">
-<img class="rt-cover-artwork" src="images/cover-bdsm.png" width="1248" height="832" alt="Kira in a dim frontier lounge wearing a leather choker, cuffs and harness with a riding crop, in inked cel-shaded style." loading="lazy">
+<img class="rt-cover-artwork" src="images/cover-bdsm.png" width="1248" height="832" alt="Kira in a leather corset harness and thigh-high boots holding a riding crop beside Roxy bound in shibari on a wooden St. Andrew's cross in a stone dungeon, in inked cel-shaded style." loading="lazy">
 <span class="rt-cover-badges" aria-hidden="true"><span class="rt-cover-version">1.7</span></span>
 <span class="rt-cover-ribbon rt-ribbon-soon" aria-hidden="true">Soon</span>
 <span class="rt-cover-dlc" aria-hidden="true"><img class="rt-cover-dlc-logo" src="images/brand/logo-bdsm.svg" width="1028" height="256" alt=""></span>
@@ -48,7 +48,7 @@ _disableBreadcrumb: true
 </article>
 <article class="rt-mod-card" data-mod-card="lingerie" data-category="appearance" data-dependencies="body themes rimweave" data-focus="1" data-kink="2" data-weight="1" data-rp="2" data-search="Lingerie Appearance wardrobe underwear satin lace male female unisex real stats auto-swap stepped undress sheer crotchless corset third-party adapter Body Themes RimWeave P1">
 <a class="rt-card-cover rt-illustrated-cover rt-cover-lingerie" href="mods/lingerie.md" data-mod-link aria-label="Explore Lingerie">
-<img class="rt-cover-artwork" src="images/cover-lingerie.png" width="1248" height="832" alt="Roxy in a dim frontier dressing room beside a wooden wardrobe, wearing a deep-burgundy satin-and-lace bodice under an open robe, in inked cel-shaded style." loading="lazy">
+<img class="rt-cover-artwork" src="images/cover-lingerie.png" width="1248" height="832" alt="Roxy reclining on a bed in deep-burgundy lace lingerie and garter stockings while Jack smiles from the sunlit doorway, in inked cel-shaded style." loading="lazy">
 <span class="rt-cover-badges" aria-hidden="true"><span class="rt-cover-version">1.7</span></span>
 <span class="rt-cover-ribbon rt-ribbon-soon" aria-hidden="true">Soon</span>
 <span class="rt-cover-dlc" aria-hidden="true"><img class="rt-cover-dlc-logo" src="images/brand/logo-lingerie.svg" width="1028" height="256" alt=""></span>
@@ -57,7 +57,7 @@ _disableBreadcrumb: true
 </article>
 <article class="rt-mod-card" data-mod-card="sins-precepts" data-category="dlc" data-dependencies="core rimweave dlc-ideology" data-focus="5" data-kink="3" data-weight="4" data-rp="5" data-search="Sins &amp; Precepts Ideology DLC expansion Hedonism Puritanism Burden of Sin Court Harem Fertility Cult ten precepts modesty nudism abstinence virginity confessional ceremonial outfits RimTease RimWeave P1">
 <a class="rt-card-cover rt-illustrated-cover rt-cover-sins-precepts" href="mods/sins-precepts.md" data-mod-link aria-label="Explore Sins &amp; Precepts">
-<img class="rt-cover-artwork" src="images/cover-sins-precepts.png" width="1248" height="832" alt="Soren in a candlelit frontier temple hall wearing his high-collared charcoal and burgundy coat with ochre-gold ceremonial trim, in inked cel-shaded style." loading="lazy">
+<img class="rt-cover-artwork" src="images/cover-sins-precepts.png" width="1248" height="832" alt="Soren seated on a stone temple throne holding an engraved gold chalice to kneeling Roxy in an open ceremonial nun habit, in inked cel-shaded style." loading="lazy">
 <span class="rt-cover-badges" aria-hidden="true"><span class="rt-cover-version">1.7</span><span class="rt-cover-dlc-req">Ideology</span></span>
 <span class="rt-cover-ribbon rt-ribbon-soon" aria-hidden="true">Soon</span>
 <span class="rt-cover-dlc" aria-hidden="true"><img class="rt-cover-dlc-logo" src="images/brand/logo-sins-precepts.svg" width="1028" height="256" alt=""></span>
@@ -66,7 +66,7 @@ _disableBreadcrumb: true
 </article>
 <article class="rt-mod-card" data-mod-card="genes" data-category="dlc" data-dependencies="core body rimweave dlc-biotech" data-focus="4" data-kink="3" data-weight="4" data-rp="4" data-search="Genes DLC expansion Biotech modular genes breast cups penis vaginal anal anatomy pheromones stamina endurance heat rut fluids reproduction lactation VRE Alpha Genes Big Small RimTease Body RimWeave P1">
 <a class="rt-card-cover rt-illustrated-cover rt-cover-genes" href="mods/genes.md" data-mod-link aria-label="Explore Genes">
-<img class="rt-cover-artwork" src="images/cover-genes.png" width="1248" height="832" alt="An adult frontier xenotype woman with dark curved horns beside a glowing emerald Biotech gene-assembler tube in a dim steel-slate laboratory, in inked cel-shaded style." loading="lazy">
+<img class="rt-cover-artwork" src="images/cover-genes.png" width="1248" height="832" alt="Dr. Mei operating an emerald lab console beside a floating horned xenotype woman suspended inside a glowing Biotech vat, in inked cel-shaded style." loading="lazy">
 <span class="rt-cover-badges" aria-hidden="true"><span class="rt-cover-version">1.7</span><span class="rt-cover-dlc-req">Biotech</span></span>
 <span class="rt-cover-ribbon rt-ribbon-soon" aria-hidden="true">Soon</span>
 <span class="rt-cover-dlc" aria-hidden="true"><img class="rt-cover-dlc-logo" src="images/brand/logo-genes.svg" width="1028" height="256" alt=""></span>
@@ -77,7 +77,7 @@ _disableBreadcrumb: true
 <section class="rt-mod-group" data-mod-group aria-labelledby="priority-two-title"><div class="rt-group-heading"><h3 id="priority-two-title">Priority 2 · Colony systems</h3><p>Standalone economy, ritual and chemistry expansions planned after the first wave.</p></div><div class="rt-catalog-grid">
 <article class="rt-mod-card" data-mod-card="red-light" data-category="gameplay" data-dependencies="core rimweave" data-focus="5" data-kink="3" data-weight="4" data-rp="5" data-search="Red Light parlors courtesan Colony economy freelance work lounges cabaret pole-dance suites silver goodwill fervor escort caravans Royalty VIP Warden security Hospitality RimTease RimWeave P2">
 <a class="rt-card-cover rt-illustrated-cover rt-cover-red-light" href="mods/red-light.md" data-mod-link aria-label="Explore Red Light">
-<img class="rt-cover-artwork" src="images/cover-red-light.png" width="1248" height="832" alt="Roxy leaning beside a tufted velvet booth in a dim amber-lantern frontier parlor lounge wearing a burgundy and sapphire evening dress, in inked cel-shaded style." loading="lazy">
+<img class="rt-cover-artwork" src="images/cover-red-light.png" width="1248" height="832" alt="Roxy in a crimson slit gown leaning playfully over Soren on a velvet sofa beside a fireplace, ruby lantern and silver coins, in inked cel-shaded style." loading="lazy">
 <span class="rt-cover-badges" aria-hidden="true"><span class="rt-cover-version">1.7</span></span>
 <span class="rt-cover-ribbon rt-ribbon-planned" aria-hidden="true">Planned</span>
 <span class="rt-cover-dlc" aria-hidden="true"><img class="rt-cover-dlc-logo" src="images/brand/logo-red-light.svg" width="1028" height="256" alt=""></span>
@@ -86,7 +86,7 @@ _disableBreadcrumb: true
 </article>
 <article class="rt-mod-card" data-mod-card="forbidden-altars" data-category="dlc" data-dependencies="core body rimweave dlc-anomaly" data-focus="3" data-kink="5" data-weight="4" data-rp="4" data-search="Forbidden Altars Anomaly DLC expansion Void Corruption Inhumanization Void Siren Tendril Matrix bioferrite containment stations living garment symbiotes eldritch dark rituals Exorcism RimTease Body RimWeave P2">
 <a class="rt-card-cover rt-illustrated-cover rt-cover-forbidden-altars" href="mods/forbidden-altars.md" data-mod-link aria-label="Explore Forbidden Altars">
-<img class="rt-cover-artwork" src="images/cover-forbidden-altars.png" width="1248" height="832" alt="Kira holding a brass lantern inside a dark bioferrite containment chamber beside a rune-inlaid obsidian ritual altar, in inked cel-shaded style." loading="lazy">
+<img class="rt-cover-artwork" src="images/cover-forbidden-altars.png" width="1248" height="832" alt="Kira reclining on a rune-carved obsidian altar clad in living void tendrils while a violet spectral siren leans down toward her, in inked cel-shaded style." loading="lazy">
 <span class="rt-cover-badges" aria-hidden="true"><span class="rt-cover-version">1.7</span><span class="rt-cover-dlc-req">Anomaly</span></span>
 <span class="rt-cover-ribbon rt-ribbon-planned" aria-hidden="true">Planned</span>
 <span class="rt-cover-dlc" aria-hidden="true"><img class="rt-cover-dlc-logo" src="images/brand/logo-forbidden-altars.svg" width="1028" height="256" alt=""></span>
@@ -95,7 +95,7 @@ _disableBreadcrumb: true
 </article>
 <article class="rt-mod-card" data-mod-card="lust-chemistry" data-category="anatomy" data-dependencies="core body rimweave" data-focus="4" data-kink="3" data-weight="3" data-rp="3" data-search="Lust &amp; Chemistry Anatomy chemistry Velvet Mushroom contraceptive pill fertility lactation OrgasmLock Velvet Dust disinhibition docility temporary stabilized body serums futanari genderbend Reverser synthesis bench VFE Large bench RimTease Body RimWeave P2">
 <a class="rt-card-cover rt-illustrated-cover rt-cover-lust-chemistry" href="mods/lust-chemistry.md" data-mod-link aria-label="Explore Lust &amp; Chemistry">
-<img class="rt-cover-artwork" src="images/cover-lust-chemistry.png" width="1248" height="832" alt="Dr. Mei in a dim frontier apothecary lab holding up a glowing lime-citrine glass serum vial before shelves of amber flasks, in inked cel-shaded style." loading="lazy">
+<img class="rt-cover-artwork" src="images/cover-lust-chemistry.png" width="1248" height="832" alt="Dr. Mei pouring a glowing lime serum from a glass test tube into Roxy's mouth on a lab workbench beside a four-slot rack and simmering Erlenmeyer flask, in inked cel-shaded style." loading="lazy">
 <span class="rt-cover-badges" aria-hidden="true"><span class="rt-cover-version">1.7</span></span>
 <span class="rt-cover-ribbon rt-ribbon-planned" aria-hidden="true">Planned</span>
 <span class="rt-cover-dlc" aria-hidden="true"><img class="rt-cover-dlc-logo" src="images/brand/logo-lust-chemistry.svg" width="1028" height="256" alt=""></span>
@@ -225,7 +225,7 @@ _disableBreadcrumb: true
 </article>
 <article class="rt-mod-card" data-mod-card="body" data-category="anatomy" data-dependencies="rimweave" data-focus="4" data-kink="2" data-weight="3" data-rp="3" data-search="Body Anatomy &amp; medicine Individual anatomy and medical changes. RimWeave">
 <a class="rt-card-cover rt-illustrated-cover rt-cover-body" href="mods/body.md" data-mod-link aria-label="Explore Body">
-<img class="rt-cover-artwork" src="images/cover-body.png" width="1248" height="832" alt="Dr. Mei seated on an exam bench in a dim colony infirmary beside a glowing diagnostic screen, in inked cel-shaded style." loading="lazy">
+<img class="rt-cover-artwork" src="images/cover-body.png" width="1248" height="832" alt="Dr. Mei performing a glowing cyan ultrasound check on Roxy seated in a colony infirmary exam chair before an ultrasound monitor, in inked cel-shaded style." loading="lazy">
 <span class="rt-cover-badges" aria-hidden="true"><span class="rt-cover-version">1.7</span></span>
 <span class="rt-cover-ribbon rt-ribbon-dev" aria-hidden="true">In dev</span>
 <span class="rt-cover-dlc" aria-hidden="true"><img class="rt-cover-dlc-logo" src="images/brand/logo-body.svg" width="916" height="256" alt=""></span>
@@ -234,7 +234,7 @@ _disableBreadcrumb: true
 </article>
 <article class="rt-mod-card" data-mod-card="themes" data-category="appearance" data-dependencies="rimweave body" data-focus="1" data-kink="1" data-weight="1" data-rp="2" data-search="Themes Appearance &amp; settings Body, clothing and appearance settings. RimWeave Body">
 <a class="rt-card-cover rt-illustrated-cover rt-cover-themes" href="mods/themes.md" data-mod-link aria-label="Explore Themes">
-<img class="rt-cover-artwork" src="images/cover-themes.png" width="1248" height="832" alt="Roxy trying on burgundy fabric beside a wooden wardrobe and vanity mirror, in inked cel-shaded style." loading="lazy">
+<img class="rt-cover-artwork" src="images/cover-themes.png" width="1248" height="832" alt="Roxy slipping off a burgundy drape in a dim colony locker room while Kira watches beside open wardrobes, in inked cel-shaded style." loading="lazy">
 <span class="rt-cover-badges" aria-hidden="true"><span class="rt-cover-version">1.7</span></span>
 <span class="rt-cover-ribbon rt-ribbon-dev" aria-hidden="true">In dev</span>
 <span class="rt-cover-dlc" aria-hidden="true"><img class="rt-cover-dlc-logo" src="images/brand/logo-themes.svg" width="988" height="256" alt=""></span>

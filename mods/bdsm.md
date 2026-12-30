@@ -43,7 +43,7 @@ _disableBreadcrumb: true
 </svg>
 <header class="rt-mod-masthead">
 <div class="rt-page-cover rt-illustrated-cover rt-cover-bdsm">
-<img class="rt-cover-artwork" src="../images/cover-bdsm.png" width="1248" height="832" alt="Kira in a dim frontier lounge wearing a leather choker, cuffs and harness with a riding crop, in inked cel-shaded style." fetchpriority="high">
+<img class="rt-cover-artwork" src="../images/cover-bdsm.png" width="1248" height="832" alt="Kira in a leather corset harness and thigh-high boots holding a riding crop beside Roxy bound in shibari on a wooden St. Andrew's cross in a stone dungeon, in inked cel-shaded style." fetchpriority="high">
 <span class="rt-cover-badges" aria-hidden="true"><span class="rt-cover-version">1.7</span></span>
 <span class="rt-cover-dlc" aria-hidden="true"><img class="rt-cover-dlc-logo" src="../images/brand/logo-bdsm.svg" width="1028" height="256" alt=""></span>
 </div>

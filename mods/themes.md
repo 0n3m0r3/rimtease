@@ -11,7 +11,7 @@ _disableBreadcrumb: true
 <nav class="rt-mod-breadcrumb" aria-label="Breadcrumb"><a href="../index.md#the-mods" data-catalog-back>← All mods</a><span aria-hidden="true">/</span><span>Themes</span></nav>
 <header class="rt-mod-masthead">
 <div class="rt-page-cover rt-illustrated-cover rt-cover-themes">
-<img class="rt-cover-artwork" src="../images/cover-themes.png" width="1248" height="832" alt="Roxy trying on burgundy fabric beside a wooden wardrobe and vanity mirror, in inked cel-shaded style." fetchpriority="high">
+<img class="rt-cover-artwork" src="../images/cover-themes.png" width="1248" height="832" alt="Roxy slipping off a burgundy drape in a dim colony locker room while Kira watches beside open wardrobes, in inked cel-shaded style." fetchpriority="high">
 <span class="rt-cover-badges" aria-hidden="true"><span class="rt-cover-version">1.7</span></span>
 <span class="rt-cover-ribbon rt-ribbon-dev" aria-hidden="true">In dev</span>
 <span class="rt-cover-dlc" aria-hidden="true"><img class="rt-cover-dlc-logo" src="../images/brand/logo-themes.svg" width="988" height="256" alt=""></span>
