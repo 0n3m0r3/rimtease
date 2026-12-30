@@ -364,7 +364,7 @@ _disableBreadcrumb: true
 </div>
 </details>
 </div>
-<div class="ve-card">
+<div class="ve-card" id="exam-chair">
 <div class="ve-req-banner is-dlc"><span class="ve-req-banner-l"><svg class="ve-mi" aria-hidden="true"><use href="#i-puzzle"/></svg>Optional synergy · Enhanced by <strong>Biotech DLC</strong></span><small>Unlocks Clinical mode alongside <em>Fertility Procedures</em></small></div>
 <div class="ve-inner">
 <div class="ve-icon-wrap"><span class="ve-vert">RT</span><div class="ve-brackets"><img src="../images/bdsm-icons/struct-exam-chair.webp" width="256" height="256" alt="" loading="lazy"></div></div>
@@ -921,7 +921,7 @@ _disableBreadcrumb: true
 </div>
 </div>
 </div>
-<div class="ve-card is-ideo" data-ve-precept="submissive-class">
+<div class="ve-card is-ideo" id="ideo-precepts" data-ve-precept="submissive-class">
 <div class="ve-req-banner is-dlc"><span class="ve-req-banner-l"><svg class="ve-mi" aria-hidden="true"><use href="#i-puzzle"/></svg>Requires <strong>Ideology DLC</strong></span><small>Select a level to inspect its rules</small></div>
 <div class="ve-inner">
 <div class="ve-ideo-crest sm"><img src="../images/bdsm-icons/ideo-precept-class.webp" width="256" height="256" alt="" loading="lazy"></div>
@@ -987,7 +987,7 @@ _disableBreadcrumb: true
 </div>
 </div>
 </div>
-<div class="ve-card is-ideo">
+<div class="ve-card is-ideo" id="ideo-role">
 <div class="ve-req-banner is-dlc"><span class="ve-req-banner-l"><svg class="ve-mi" aria-hidden="true"><use href="#i-puzzle"/></svg>Requires <strong>Ideology DLC</strong></span><small>Includes the <em>Dungeon Submissive</em> slave assignment</small></div>
 <div class="ve-ideo-head">
 <div class="ve-ideo-crest"><img src="../images/bdsm-icons/ideo-role-keyholder.webp" width="256" height="256" alt="" loading="lazy"></div>
@@ -1015,7 +1015,7 @@ _disableBreadcrumb: true
 </div>
 </div>
 </div>
-<div class="ve-card is-ideo">
+<div class="ve-card is-ideo" id="ideo-presets">
 <div class="ve-req-banner is-dlc"><span class="ve-req-banner-l"><svg class="ve-mi" aria-hidden="true"><use href="#i-puzzle"/></svg>Turnkey presets · Requires <strong>Ideology DLC</strong></span><small>Selectable during colony creation</small></div>
 <div class="ve-ideo-head">
 <div class="ve-ideo-crest"><img src="../images/bdsm-icons/ideo-presets.webp" width="256" height="256" alt="" loading="lazy"></div>
@@ -1128,13 +1128,10 @@ _disableBreadcrumb: true
 </div>
 </div>
 <div class="rt-sidebar-block">
-<h3>Required items</h3>
-<ul class="rt-req-list">
-<li><a class="rt-req-item" href="https://0n3m0r3.github.io/rimweave-docs/"><span class="rt-req-name">RimWeave <svg width="10" height="10" style="vertical-align:-1px" aria-hidden="true"><use href="#i-ext"/></svg></span><span class="rt-req-role">Framework</span></a></li>
-<li><a class="rt-req-item" href="body.md" data-mod-link><span class="rt-req-name">Body</span><span class="rt-req-role">Required</span></a></li>
-<li><a class="rt-req-item" href="core.md" data-mod-link><span class="rt-req-name">RimTease</span><span class="rt-req-role">Required</span></a></li>
-<li><a class="rt-req-item" href="positions.md" data-mod-link><span class="rt-req-name">Positions</span><span class="rt-req-role">Required</span></a></li>
-</ul>
+<div class="rt-spec-grid">
+<div class="rt-spec-row is-stack"><span class="rt-spec-k">Playstyle</span><div class="rt-card-spectrum rt-spec-spectrum" role="img" aria-label="Playstyle focus: Balanced, 3 out of 5 between Gooner and Gamer"><div class="rt-spectrum-head"><span class="rt-spectrum-pole">Gooner</span><span class="rt-spectrum-tag">Balanced</span><span class="rt-spectrum-pole">Gamer</span></div><div class="rt-spectrum-track"><span class="rt-spectrum-mid" aria-hidden="true"></span><span class="rt-spectrum-fill is-balanced" style="--fill-left:42%;--fill-w:16%" aria-hidden="true"></span><span class="rt-spectrum-pip" style="--pos:50%" aria-hidden="true"></span></div></div></div>
+<div class="rt-spec-row is-stack"><span class="rt-spec-k">Profile</span><span class="rt-spec-pills is-left"><span class="rt-spec-pill" data-metric="gameplay" data-score="4">Gameplay 4/5</span><span class="rt-spec-pill" data-metric="spice" data-score="5">Spice 5/5</span><span class="rt-spec-pill" data-metric="kink" data-score="5">Kink 5/5</span><span class="rt-spec-pill" data-metric="weight" data-score="4">Weight 4/5</span><span class="rt-spec-pill" data-metric="rp" data-score="4">RP 4/5</span></span></div>
+</div>
 </div>
 <div class="rt-sidebar-block">
 <h3>Technical specs</h3>
@@ -1153,18 +1150,20 @@ _disableBreadcrumb: true
 <a class="rt-scope-tile" href="#rituals" title="4 secular colony ceremonies (upgraded with Ideology)"><strong>4</strong><span>Rituals</span></a>
 <a class="rt-scope-tile" href="#progression" title="Restraints &amp; Locksmithing + Dungeon Equipment"><strong>2</strong><span>Techs</span></a>
 </div>
-<div class="rt-scope-dlc-list">
-<a class="rt-scope-dlc is-ideo" href="#ideology" title="Optional Ideology DLC layer + Dungeon Submissive slave slot">
-<span class="rt-scope-dlc-head"><span class="rt-scope-dlc-tag">Ideology · optional</span><svg class="rt-scope-dlc-arr" viewBox="0 0 24 24" aria-hidden="true"><use href="#i-chevron-right"/></svg></span>
-<span class="rt-scope-dlc-val">1 Meme · 2 Precepts · 1 Role · 2 Presets</span>
-</a>
-<a class="rt-scope-dlc is-bio" href="#biotech" title="Optional Biotech DLC instinct genes + Exam Chair fertility boosts">
-<span class="rt-scope-dlc-head"><span class="rt-scope-dlc-tag">Biotech · optional</span><svg class="rt-scope-dlc-arr" viewBox="0 0 24 24" aria-hidden="true"><use href="#i-chevron-right"/></svg></span>
-<span class="rt-scope-dlc-val">2 Genes · 6 Fertility boosts</span>
-</a>
+<span class="rt-scope-sublabel is-ideo">Ideology · optional</span>
+<div class="rt-scope-grid">
+<a class="rt-scope-tile is-ideo" href="#ideology" title="D/s Dynamic meme (Impact 2/3)"><strong>1</strong><span>Meme</span></a>
+<a class="rt-scope-tile is-ideo" href="#ideo-precepts" title="Submissive Class &amp; Mechanical Chastity precepts"><strong>2</strong><span>Precepts</span></a>
+<a class="rt-scope-tile is-ideo" href="#ideo-role" title="Keyholder / Matriarch specialist role"><strong>1</strong><span>Role</span></a>
+<a class="rt-scope-tile is-ideo" href="#ideo-role" title="Custody Decree, Soothe Sub-drop &amp; Rally Devotion command gizmos"><strong>3</strong><span>Abilities</span></a>
+<a class="rt-scope-tile is-ideo" href="#ideo-role" title="Dungeon Submissive slave assignment"><strong>1</strong><span>Slave role</span></a>
+<a class="rt-scope-tile is-ideo" href="#ideo-presets" title="Order of the Collar &amp; Matriarchy / Femdom presets"><strong>2</strong><span>Presets</span></a>
+</div>
+<span class="rt-scope-sublabel is-bio">Biotech · optional</span>
+<div class="rt-scope-grid is-2col">
+<a class="rt-scope-tile is-bio" href="#biotech" title="Dominant Instinct &amp; Submissive Instinct genes (0% random spawn)"><strong>2</strong><span>Genes</span></a>
+<a class="rt-scope-tile is-bio" href="#exam-chair" title="Boosts all 6 Biotech fertility procedures &amp; childbirth on the Exam Chair"><strong>6</strong><span>Fertility ops</span></a>
 </div></div>
-<div class="rt-spec-row is-stack"><span class="rt-spec-k">Playstyle</span><div class="rt-card-spectrum rt-spec-spectrum" role="img" aria-label="Playstyle focus: Balanced, 3 out of 5 between Gooner and Gamer"><div class="rt-spectrum-head"><span class="rt-spectrum-pole">Gooner</span><span class="rt-spectrum-tag">Balanced</span><span class="rt-spectrum-pole">Gamer</span></div><div class="rt-spectrum-track"><span class="rt-spectrum-mid" aria-hidden="true"></span><span class="rt-spectrum-fill is-balanced" style="--fill-left:42%;--fill-w:16%" aria-hidden="true"></span><span class="rt-spectrum-pip" style="--pos:50%" aria-hidden="true"></span></div></div></div>
-<div class="rt-spec-row is-stack"><span class="rt-spec-k">Profile</span><span class="rt-spec-pills is-left"><span class="rt-spec-pill" data-metric="gameplay" data-score="4">Gameplay 4/5</span><span class="rt-spec-pill" data-metric="spice" data-score="5">Spice 5/5</span><span class="rt-spec-pill" data-metric="kink" data-score="5">Kink 5/5</span><span class="rt-spec-pill" data-metric="weight" data-score="4">Weight 4/5</span><span class="rt-spec-pill" data-metric="rp" data-score="4">RP 4/5</span></span></div>
 </div>
 </div>
 <div class="rt-sidebar-block">
@@ -1197,6 +1196,15 @@ _disableBreadcrumb: true
 <button type="button" class="rt-copy-order-btn" data-copy-load-order="RimWorld 1.7&#10;RimWeave&#10;Body&#10;RimTease&#10;Positions&#10;BDSM"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="9" y="9" width="12" height="12" rx="2"/><path d="M5 15H4a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2h9a2 2 0 0 1 2 2v1"/></svg><span data-copy-label>Copy load order</span></button>
 </div>
 </details>
+</div>
+<div class="rt-sidebar-block rt-req-compact">
+<h3>Required items</h3>
+<ul class="rt-req-list is-compact">
+<li><a class="rt-req-item" href="https://0n3m0r3.github.io/rimweave-docs/" title="RimWeave Framework"><span class="rt-req-name">RimWeave</span><svg class="rt-req-ext" viewBox="0 0 24 24" aria-hidden="true"><use href="#i-ext"/></svg></a></li>
+<li><a class="rt-req-item" href="body.md" data-mod-link><span class="rt-req-name">Body</span></a></li>
+<li><a class="rt-req-item" href="core.md" data-mod-link><span class="rt-req-name">RimTease</span></a></li>
+<li><a class="rt-req-item" href="positions.md" data-mod-link><span class="rt-req-name">Positions</span></a></li>
+</ul>
 </div>
 </div>
 </aside>
