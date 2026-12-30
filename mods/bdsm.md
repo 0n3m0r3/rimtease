@@ -23,6 +23,8 @@ _disableBreadcrumb: true
 <symbol id="i-arrow-left" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M19 12H5m6-6-6 6 6 6"/></symbol>
 <symbol id="i-ext" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M14 5h5v5m0-5-9 9M19 14v5H5V5h5"/></symbol>
 <symbol id="i-copy" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="9" y="9" width="12" height="12" rx="2"/><path d="M5 15H4a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2h9a2 2 0 0 1 2 2v1"/></symbol>
+<symbol id="i-dlc-ideology" viewBox="0 0 32 32"><path d="M5.2 22.8Q16 26.4 26.8 22.8L26.3 27.3Q16 30.8 5.7 27.3Z" fill="#d65f5d" stroke="#11161b" stroke-width="2" stroke-linejoin="round"/><path d="M16 23.8C9.6 23.6 7.5 18.4 9.8 13.2C11.4 9.6 13.4 6.7 13.1 2.8C16.3 5.2 17.5 9.1 16.2 13C18.1 11.4 19.6 10.6 21 10.9C19.4 13.2 19.6 16.3 21.8 17.2C23.2 17.7 24.4 17 25.1 15.8C25.6 20.4 21.8 23.8 16 23.8Z" fill="#f76e6b" stroke="#11161b" stroke-width="2" stroke-linejoin="round"/><path d="M16.2 13C14 15.5 14.4 19.4 17.8 20.2C20.4 20.8 22.8 19.2 24.1 17" fill="none" stroke="#11161b" stroke-width="1.8" stroke-linecap="round"/></symbol>
+<symbol id="i-dlc-biotech" viewBox="0 0 32 32"><polygon points="9.2,4 22.8,4 29.6,16 22.8,28 9.2,28 2.4,16" fill="#6bb6bb" stroke="#11161b" stroke-width="2.2" stroke-linejoin="round"/><polygon points="12.2,9.4 19.8,9.4 23.6,16 19.8,22.6 12.2,22.6 8.4,16" fill="#5aa3a5" stroke="#11161b" stroke-width="2.1" stroke-linejoin="round"/><line x1="10.2" y1="13.6" x2="21.8" y2="13.6" stroke="#11161b" stroke-width="2.2"/><line x1="10.2" y1="18.4" x2="21.8" y2="18.4" stroke="#11161b" stroke-width="2.2"/></symbol>
 </svg>
 
 <header class="rt-mod-masthead">
@@ -31,7 +33,7 @@ _disableBreadcrumb: true
 <span class="rt-cover-badges" aria-hidden="true"><span class="rt-cover-version">1.7</span></span>
 <span class="rt-cover-dlc" aria-hidden="true"><img class="rt-cover-dlc-logo" src="../images/brand/logo-bdsm.svg" width="1028" height="256" alt=""></span>
 </div>
-<div class="rt-mod-heading" data-no-pack-summary><span class="rt-kicker">RimTease collection · Activities &amp; equipment</span><h1>BDSM</h1><p class="rt-mod-tagline">Leather, rope, keys and quiet trust.</p><p>Build a private Dungeon, lock collars and chastity with physical Keyholder keys, balance Denial against Aftercare, and run four secular ceremonies from camp to industrial infirmary.</p><div class="rt-page-badges"><span class="rt-badge-age">18+</span><span class="rt-badge-ok">No DLC required</span><span class="rt-badge-dlc">Ideology &amp; Biotech ready</span></div></div>
+<div class="rt-mod-heading" data-no-pack-summary><span class="rt-kicker">RimTease collection · Activities &amp; equipment</span><h1>BDSM</h1><p class="rt-mod-tagline">Leather, rope, keys and quiet trust.</p><p>Build a private Dungeon, lock collars and chastity with physical Keyholder keys, balance Denial against Aftercare, and run four secular ceremonies from camp to industrial infirmary.</p><div class="rt-page-badges"><span class="rt-badge-age">18+</span><span class="rt-badge-ok">No DLC required</span><span class="rt-dlc-inline is-ideo"><svg aria-hidden="true"><use href="#i-dlc-ideology"/></svg>Ideology ready</span><span class="rt-dlc-inline is-bio"><svg aria-hidden="true"><use href="#i-dlc-biotech"/></svg>Biotech ready</span></div></div>
 </header>
 
 <div class="rt-mod-layout">
@@ -118,6 +120,7 @@ _disableBreadcrumb: true
 
 <div class="rt-rw-section" id="progression">
 <div class="rt-rw-head"><h3>Progression by era</h3><span class="rt-rw-head-note">2 custom techs</span></div>
+<p class="rt-rw-lead">Play starts on Day 1 with camp rope and floor scenes; two custom research projects unlock metal locks, restraint furniture and late-game infirmary stations.</p>
 <div class="rt-bdsm-research">
 <article class="rt-bdsm-tier is-neo">
 <div class="rt-bdsm-tier-id">
@@ -166,8 +169,8 @@ _disableBreadcrumb: true
 <div class="rt-bdsm-compat-row">
 <span class="rt-bdsm-compat-tag is-dlc">Optional DLCs</span>
 <div class="rt-bdsm-compat-entries">
-<span><strong>Ideology</strong> — D/s Dynamic meme, 2 precepts, Keyholder role &amp; presets</span>
-<span><strong>Biotech</strong> — 2 instinct genes, Exam Chair clinical bonuses &amp; Fertility Procedures unlock</span>
+<span><span class="rt-dlc-inline is-ideo"><svg aria-hidden="true"><use href="#i-dlc-ideology"/></svg>Ideology</span> D/s Dynamic meme, 2 precepts, Keyholder role &amp; presets</span>
+<span><span class="rt-dlc-inline is-bio"><svg aria-hidden="true"><use href="#i-dlc-biotech"/></svg>Biotech</span> 2 instinct genes, Exam Chair clinical bonuses &amp; Fertility Procedures unlock</span>
 </div>
 </div>
 <div class="rt-bdsm-compat-row">
@@ -191,6 +194,7 @@ _disableBreadcrumb: true
 <section class="rt-rw-panel" role="tabpanel" data-rt-panel="traits" id="traits" aria-label="Traits and Consent" hidden>
 <div class="rt-rw-section" data-rw-inspector>
 <div class="rt-rw-head"><h2>New traits</h2><span class="rt-rw-insp-hint"><svg aria-hidden="true"><use href="#i-info"/></svg>Click a tile to inspect</span></div>
+<p class="rt-rw-lead">BDSM adds three mutually exclusive disposition traits that shape who leads, who yields and how intensely colonists react to scenes — without overwriting vanilla or RimTease Core personalities.</p>
 <div class="rt-rw-tile-grid c4">
 <button type="button" class="rt-tile is-selected" data-rw-trigger="dominant" aria-pressed="true">
 <span class="rt-tile-top"><span class="rt-tile-i" aria-hidden="true">i</span></span>
@@ -302,7 +306,7 @@ _disableBreadcrumb: true
 
 <div class="rt-rw-section" data-rw-policy-group>
 <div class="rt-rw-head"><h3>Initiation &amp; Safeword simulator</h3><span class="rt-rw-head-note">Per-Dom policy · Non-lethal</span></div>
-<p class="rt-rw-lead">One inclined colonist can start a dynamic; loving partners (<span class="ve-mod-val is-pos">≥ +40 opinion</span>) join gently without changing traits. Select a Safeword policy to inspect its outcomes:</p>
+<p class="rt-rw-lead">One inclined colonist can start a dynamic, while loving partners (<span class="ve-mod-val is-pos">≥ +40 opinion</span>) join gently without changing traits. Each Dominant’s Safeword policy controls whether scenes always stop at a limit or can push further — select a stance to compare outcomes:</p>
 <div class="rt-rw-policy-tabs" role="group" aria-label="Safeword policy simulator">
 <button type="button" class="rt-rw-policy-btn is-safe on" data-rw-policy-btn="respect" aria-pressed="true"><strong><svg class="ve-mi" aria-hidden="true"><use href="#i-check"/></svg>Respect</strong><small>Default · Always halts on limit</small></button>
 <button type="button" class="rt-rw-policy-btn is-risk" data-rw-policy-btn="risk" aria-pressed="false"><strong><svg class="ve-mi" aria-hidden="true"><use href="#i-alert"/></svg>Autonomous Risk</strong><small>Harsh traits may push past limits</small></button>
@@ -326,6 +330,7 @@ _disableBreadcrumb: true
 
 <div class="rt-rw-section" id="relations">
 <div class="rt-rw-head"><h3>Relations, moods &amp; physical keys</h3><span class="rt-rw-head-note">2 bonds · 2 thoughts · 3 lock modes</span></div>
+<p class="rt-rw-lead">Repeated play and ceremonies forge lasting relationship bonds, while every scene resolves into either an Aftercare mood boost or a Sub-drop crash if partners walk away. Restraints and chastity rely on physical key custody or mechanical timers.</p>
 <div class="rt-rw-shelf c2">
 <div class="rt-rw-row-item">
 <div class="ve-thumb sm is-sil"><img src="../images/bdsm-icons/rel-master-sub.webp" width="256" height="256" alt="" loading="lazy"></div>
@@ -372,7 +377,7 @@ _disableBreadcrumb: true
 <div class="ve-brackets sm"><img src="../images/bdsm-icons/room-dungeon.webp" width="256" height="256" alt="" loading="lazy"></div>
 <div class="rt-rw-room-body">
 <div class="rt-rw-room-top"><h3>Dungeon Room Role</h3><span class="rt-rw-head-note">Bed-safe · Blocks witness penalties</span></div>
-<p>Closed chamber with restraint fixtures, spare keys and dim light. Scores <strong>0</strong> if any normal, medical or prisoner bed is inside.</p>
+<p>Closed room with restraint fixtures, spare keys and dim light. Keeps scenes private so passing colonists never suffer witness penalties, while granting an impressiveness mood buff up to +8 — scores <strong>0</strong> if any normal, medical or prisoner bed is placed inside.</p>
 <div class="rt-rw-room-tiers">
 <span class="rt-rw-tier">Decent <strong>+2</strong></span>
 <span class="rt-rw-tier">Impressive <strong>+4</strong></span>
@@ -384,6 +389,7 @@ _disableBreadcrumb: true
 
 <div class="rt-rw-section" data-rw-inspector>
 <div class="rt-rw-head"><h2>Buildings</h2><span class="rt-rw-insp-hint"><svg aria-hidden="true"><use href="#i-info"/></svg>Click a station to inspect</span></div>
+<p class="rt-rw-lead">Ten placeable fixtures spanning early camp posts, medieval restraint stations and dual-use industrial medical furniture. Click any station below to inspect its role, unlock tier and materials.</p>
 <div class="rt-rw-tile-grid c4">
 <button type="button" class="rt-tile is-featured is-selected" data-rw-trigger="bondage-bed" data-rw-era="ind" aria-pressed="true">
 <span class="rt-tile-top"><span class="rt-era-tag is-ind">Ind</span><span class="rt-tile-i" aria-hidden="true">i</span></span>
@@ -391,7 +397,7 @@ _disableBreadcrumb: true
 <span class="rt-tile-body"><span class="rt-tile-title">Bondage Bed</span><span class="rt-tile-sub">2 styles · 3 modes (Bed, Play, Containment)</span></span>
 </button>
 <button type="button" class="rt-tile is-featured" id="exam-chair" data-rw-trigger="exam-chair" data-rw-era="ind" aria-pressed="false">
-<span class="rt-tile-top"><span class="rt-era-tag is-ind">Ind</span><span class="rt-tile-i" aria-hidden="true">i</span></span>
+<span class="rt-tile-top"><span class="rt-era-tag is-ind">Ind</span><span class="rt-dlc-mini is-bio" title="Enhanced with Biotech DLC"><svg aria-hidden="true"><use href="#i-dlc-biotech"/></svg></span><span class="rt-tile-i" aria-hidden="true">i</span></span>
 <div class="ve-brackets sm"><img src="../images/bdsm-icons/struct-exam-chair.webp" width="256" height="256" alt="" loading="lazy"></div>
 <span class="rt-tile-body"><span class="rt-tile-title">Exam / Gynecological Chair</span><span class="rt-tile-sub">+10% Fertility · +15% Birth · Biotech ready</span></span>
 </button>
@@ -459,7 +465,7 @@ _disableBreadcrumb: true
 </div>
 <div class="rt-rw-inspect-pane" data-rw-pane="exam-chair" hidden>
 <div class="rt-rw-insp-head">
-<div class="rt-rw-insp-title-wrap"><div class="ve-brackets sm"><img src="../images/bdsm-icons/struct-exam-chair.webp" width="256" height="256" alt="" loading="lazy"></div><div><h4>Exam / Gynecological Chair</h4><div class="rt-rw-insp-badges"><span class="rt-rw-pill">Industrial</span><span class="rt-rw-pill is-bio">Enhanced by Biotech DLC</span></div></div></div>
+<div class="rt-rw-insp-title-wrap"><div class="ve-brackets sm"><img src="../images/bdsm-icons/struct-exam-chair.webp" width="256" height="256" alt="" loading="lazy"></div><div><h4>Exam / Gynecological Chair</h4><div class="rt-rw-insp-badges"><span class="rt-rw-pill">Industrial</span><span class="rt-rw-pill is-bio"><svg class="rt-dlc-ico" aria-hidden="true"><use href="#i-dlc-biotech"/></svg>Enhanced with Biotech DLC</span></div></div></div>
 <span class="rt-rw-insp-mark"><svg aria-hidden="true"><use href="#i-info"/></svg>Inspector</span>
 </div>
 <div class="rt-rw-insp-grid">
@@ -476,7 +482,7 @@ _disableBreadcrumb: true
 <div class="rt-rw-insp-row"><dt>Materials</dt><dd>Steel + Leather + Components</dd></div>
 </dl>
 </div>
-<div class="rt-rw-insp-note is-bio"><svg aria-hidden="true"><use href="#i-info"/></svg><span><strong>Biotech unlock note:</strong> With <em>Biotech</em> active, the Exam Chair’s Clinical mode also unlocks directly from vanilla <strong>Fertility Procedures</strong> — no need to research <em>Dungeon Equipment</em> first.</span></div>
+<div class="rt-rw-insp-note is-bio"><svg aria-hidden="true"><use href="#i-dlc-biotech"/></svg><span><strong>Biotech unlock note:</strong> With <em>Biotech</em> active, the Exam Chair’s Clinical mode also unlocks directly from vanilla <strong>Fertility Procedures</strong> — no need to research <em>Dungeon Equipment</em> first.</span></div>
 </div>
 <div class="rt-rw-inspect-pane" data-rw-pane="tying-post" hidden>
 <div class="rt-rw-insp-head">
@@ -595,6 +601,7 @@ _disableBreadcrumb: true
 
 <div class="rt-rw-section" id="gear" data-rw-inspector>
 <div class="rt-rw-head"><h3>Portable gear &amp; impact tools</h3><span class="rt-rw-insp-hint"><svg aria-hidden="true"><use href="#i-info"/></svg>6 families · 27+ items</span></div>
+<p class="rt-rw-lead">Equippable collars, restraints, sensory gear and non-lethal impact tools grouped into six families. Light cloth and leather items craft from Day 1, while lockable steel gear and timers unlock through research.</p>
 <div class="rt-rw-tile-grid c3">
 <button type="button" class="rt-tile is-row is-selected" data-rw-trigger="neck" data-rw-era="day1 med" aria-pressed="true">
 <span class="rt-tile-top"><span class="rt-tile-i" aria-hidden="true">i</span></span>
@@ -740,6 +747,7 @@ _disableBreadcrumb: true
 <section class="rt-rw-panel" role="tabpanel" data-rt-panel="poses" id="poses" aria-label="20 BDSM Poses" hidden>
 <div class="rt-rw-section" data-ve-pose-section data-rw-inspector>
 <div class="rt-rw-head"><h2>20 BDSM poses</h2><span class="rt-rw-head-note">Extends <a href="positions.md" data-mod-link>Positions</a></span></div>
+<p class="rt-rw-lead">Extends <a href="positions.md" data-mod-link>RimTease Positions</a> with twenty dedicated animations — five playable on any floor or bed from Day 1, plus fifteen unlocked by Dungeon stations, ropes, leashes and accessories.</p>
 <div class="rt-rw-filterbar">
 <div class="ve-lvl-tabs" role="group" aria-label="Filter poses by category">
 <button type="button" class="ve-lvl-btn on" data-ve-pose-tab="floor" aria-pressed="true">Floor &amp; Early (5)</button>
@@ -800,6 +808,7 @@ _disableBreadcrumb: true
 <section class="rt-rw-panel" role="tabpanel" data-rt-panel="rituals" id="rituals" aria-label="Rituals and DLC" hidden>
 <div class="rt-rw-section" data-rw-inspector>
 <div class="rt-rw-head"><h2>Secular colony ceremonies</h2><span class="rt-rw-insp-hint"><svg aria-hidden="true"><use href="#i-info"/></svg>4 rituals · No DLC required</span></div>
+<p class="rt-rw-lead">Organized colony gatherings that work in base RimWorld without the Ideology DLC. Schedule them from a Dungeon spot, altar or station to seal bonds, run structured sessions and boost mood; when Ideology is active, all four automatically upgrade into full Ideoligion rituals.</p>
 <div class="rt-rw-tile-grid c4">
 <button type="button" class="rt-tile is-selected" data-rw-trigger="collar" aria-pressed="true"><span class="rt-tile-top"><span class="rt-tile-i" aria-hidden="true">i</span></span><div class="ve-thumb sm is-sil"><img src="../images/bdsm-icons/ritual-collar.webp" width="256" height="256" alt="" loading="lazy"></div><span class="rt-tile-body"><span class="rt-tile-title">Collar Ceremony</span><span class="rt-tile-sub">2 h · 15 d · Day 1</span></span></button>
 <button type="button" class="rt-tile" data-rw-trigger="discipline" aria-pressed="false"><span class="rt-tile-top"><span class="rt-tile-i" aria-hidden="true">i</span></span><div class="ve-thumb sm is-sil"><img src="../images/bdsm-icons/ritual-discipline.webp" width="256" height="256" alt="" loading="lazy"></div><span class="rt-tile-body"><span class="rt-tile-title">Discipline Session</span><span class="rt-tile-sub">1.5 h · 10 d · Med</span></span></button>
@@ -869,7 +878,15 @@ _disableBreadcrumb: true
 </div>
 
 <div class="rt-rw-dlc-block is-ideo" id="ideology">
-<div class="rt-rw-head"><h3>Added with Ideology DLC</h3><span class="rt-rw-pill is-gold">Optional · Pairs with <a href="sins-precepts.md" data-mod-link>Sins &amp; Precepts</a> &amp; <a href="chastity-tech.md" data-mod-link>Chastity Tech</a></span></div>
+<div class="rt-dlc-banner is-ideo">
+<div class="rt-dlc-banner-id">
+<span class="rt-dlc-emblem"><svg aria-hidden="true"><use href="#i-dlc-ideology"/></svg></span>
+<div class="rt-dlc-banner-text"><span class="rt-dlc-kicker">Optional RimWorld DLC · Active when installed</span><h3>Added with Ideology DLC</h3></div>
+</div>
+<span class="rt-rw-pill is-ideo">Pairs with <a href="sins-precepts.md" data-mod-link>Sins &amp; Precepts</a> &amp; <a href="chastity-tech.md" data-mod-link>Chastity Tech</a></span>
+</div>
+<div class="rt-dlc-body">
+<p class="rt-rw-lead">With RimWorld’s <strong>Ideology</strong> expansion enabled, BDSM unlocks a colony-wide cultural layer: the D/s Dynamic meme, two configurable precepts, a dedicated Keyholder specialist role with active abilities, and two ready-to-play Ideoligion presets.</p>
 
 <div class="rt-rw-spotlight">
 <div class="rt-rw-spot-row">
@@ -888,6 +905,7 @@ _disableBreadcrumb: true
 
 <div class="rt-rw-section" id="ideo-precepts">
 <div class="rt-rw-head"><h3>Precepts</h3><span class="rt-rw-head-note">Click a level to inspect</span></div>
+<p class="rt-rw-lead">Two colony rules unlocked by the D/s Dynamic meme — click any level below to inspect its mood and social effects.</p>
 <div class="rt-rw-shelf c2">
 <div class="rt-rw-precept" data-ve-precept="submissive-class">
 <div class="rt-rw-precept-head">
@@ -969,6 +987,7 @@ _disableBreadcrumb: true
 
 <div class="rt-rw-section" id="ideo-presets">
 <div class="rt-rw-head"><h3>Ideoligion presets</h3><span class="rt-rw-head-note">Colony creation</span></div>
+<p class="rt-rw-lead">Two ready-made cultural templates available directly on the colony creation screen.</p>
 <div class="rt-rw-spot-row">
 <div class="ve-ideo-crest sm"><img src="../images/bdsm-icons/ideo-presets.webp" width="256" height="256" alt="" loading="lazy"></div>
 <div class="rt-rw-spot-body">
@@ -980,9 +999,18 @@ _disableBreadcrumb: true
 </div>
 </div>
 </div>
+</div>
 
 <div class="rt-rw-dlc-block is-bio" id="biotech">
-<div class="rt-rw-head"><h3>Added with Biotech DLC</h3><span class="rt-rw-pill is-bio">0% random spawn · Standalone from <a href="genes.md" data-mod-link>Genes</a></span></div>
+<div class="rt-dlc-banner is-bio">
+<div class="rt-dlc-banner-id">
+<span class="rt-dlc-emblem"><svg aria-hidden="true"><use href="#i-dlc-biotech"/></svg></span>
+<div class="rt-dlc-banner-text"><span class="rt-dlc-kicker">Optional RimWorld DLC · Active when installed</span><h3>Added with Biotech DLC</h3></div>
+</div>
+<span class="rt-rw-pill is-bio">0% random spawn · Standalone from <a href="genes.md" data-mod-link>Genes</a></span>
+</div>
+<div class="rt-dlc-body">
+<p class="rt-rw-lead">With RimWorld’s <strong>Biotech</strong> expansion enabled, BDSM adds two genetic instinct genes for custom xenotypes (zero random worldgen spawns, fully standalone from <a href="genes.md" data-mod-link>RimTease Genes</a>) and enables fertility surgery and childbirth bonuses on the Exam Chair.</p>
 <div class="rt-rw-shelf c2">
 <div class="rt-rw-row-item">
 <div class="ve-vpe-ico hex"><div><img src="../images/bdsm-icons/gene-dominant.webp" width="256" height="256" alt="" loading="lazy"></div></div>
@@ -991,6 +1019,7 @@ _disableBreadcrumb: true
 <div class="rt-rw-row-item">
 <div class="ve-vpe-ico hex"><div><img src="../images/bdsm-icons/gene-submissive.webp" width="256" height="256" alt="" loading="lazy"></div></div>
 <div class="rt-rw-row-body"><h4 class="ve-vpe-title">Submissive Instinct <span><span class="ve-gene-cpx"><svg class="ve-mi" aria-hidden="true"><use href="#i-bolt"/></svg>1</span> <span class="ve-gene-met"><svg class="ve-mi" aria-hidden="true"><use href="#i-food"/></svg>0</span></span></h4><p>Grants the <em>Submissive</em> trait genetically. Never spawns on random factions.</p></div>
+</div>
 </div>
 </div>
 </div>
@@ -1004,8 +1033,8 @@ _disableBreadcrumb: true
 <div class="rt-bdsm-compat-row">
 <span class="rt-bdsm-compat-tag is-dlc">Optional DLCs</span>
 <div class="rt-bdsm-compat-entries">
-<span><strong>Ideology</strong> — D/s Dynamic meme, 2 precepts, Keyholder role &amp; presets</span>
-<span><strong>Biotech</strong> — 2 instinct genes, Exam Chair clinical bonuses &amp; Fertility Procedures unlock</span>
+<span><span class="rt-dlc-inline is-ideo"><svg aria-hidden="true"><use href="#i-dlc-ideology"/></svg>Ideology</span> D/s Dynamic meme, 2 precepts, Keyholder role &amp; presets</span>
+<span><span class="rt-dlc-inline is-bio"><svg aria-hidden="true"><use href="#i-dlc-biotech"/></svg>Biotech</span> 2 instinct genes, Exam Chair clinical bonuses &amp; Fertility Procedures unlock</span>
 </div>
 </div>
 <div class="rt-bdsm-compat-row">
@@ -1033,6 +1062,7 @@ _disableBreadcrumb: true
 
 <div class="rt-rw-section">
 <div class="rt-rw-head"><h3>RimTease Add-ons</h3><span class="rt-rw-head-note">Optional companion modules</span></div>
+<p class="rt-rw-lead">Optional companion modules that extend specific niches — smart locks, petplay, coercion, wireless toys, latex or footwear — while keeping core BDSM focused and bloat-free.</p>
 <div class="rt-rw-series-grid">
 <a class="rt-rw-series-card" href="chastity-tech.md" data-mod-link><strong>Chastity Tech</strong><span>Smart locks, remote release &amp; spacer cages</span></a>
 <a class="rt-rw-series-card" href="good-pets.md" data-mod-link><strong>Good Pets</strong><span>Dedicated petplay roles, beds &amp; leashes</span></a>

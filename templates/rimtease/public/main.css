@@ -9164,6 +9164,32 @@ html.rt-age-locked #search-results {
   align-items: start;
 }
 
+.rt-mod-page {
+  --dlc-ideo-accent: #e86764;
+  --dlc-ideo-ink: #ff9491;
+  --dlc-ideo-bg: rgba(247, 110, 107, 0.06);
+  --dlc-ideo-head: rgba(247, 110, 107, 0.13);
+  --dlc-ideo-border: rgba(247, 110, 107, 0.34);
+  --dlc-bio-accent: #6bb6bb;
+  --dlc-bio-ink: #8cd3d8;
+  --dlc-bio-bg: rgba(107, 182, 187, 0.06);
+  --dlc-bio-head: rgba(107, 182, 187, 0.14);
+  --dlc-bio-border: rgba(107, 182, 187, 0.36);
+}
+
+[data-bs-theme="light"] .rt-mod-page {
+  --dlc-ideo-accent: #c94644;
+  --dlc-ideo-ink: #a32422;
+  --dlc-ideo-bg: #fef7f7;
+  --dlc-ideo-head: #fbeaea;
+  --dlc-ideo-border: #e5b2b1;
+  --dlc-bio-accent: #2b7d82;
+  --dlc-bio-ink: #165a5f;
+  --dlc-bio-bg: #f4fafb;
+  --dlc-bio-head: #e5f3f5;
+  --dlc-bio-border: #a7d1d4;
+}
+
 .rt-mod-page[data-mod="bdsm"] {
   --bdsm-accent: #c892eb;
   --bdsm-accent-strong: #9d5ec4;
@@ -9345,10 +9371,32 @@ html.rt-age-locked #search-results {
   background: rgba(201, 167, 78, 0.10);
 }
 
+.rt-mod-page .rt-rw-pill.is-ideo {
+  color: var(--dlc-ideo-ink);
+  border-color: var(--dlc-ideo-border);
+  background: var(--dlc-ideo-head);
+}
+
 .rt-mod-page .rt-rw-pill.is-bio {
-  color: #8ee293;
-  border-color: rgba(108, 224, 114, 0.32);
-  background: rgba(108, 224, 114, 0.09);
+  color: var(--dlc-bio-ink);
+  border-color: var(--dlc-bio-border);
+  background: var(--dlc-bio-head);
+}
+
+.rt-mod-page .rt-rw-pill.is-ideo a,
+.rt-mod-page .rt-rw-pill.is-bio a {
+  color: inherit;
+  font-weight: 700;
+  text-decoration: underline;
+  text-decoration-color: currentColor;
+  text-underline-offset: 2px;
+}
+
+.rt-mod-page .rt-rw-pill .rt-dlc-ico {
+  width: 14px;
+  height: 14px;
+  flex: 0 0 14px;
+  display: block;
 }
 
 [data-bs-theme="light"] .rt-mod-page .rt-rw-pill {
@@ -9362,31 +9410,122 @@ html.rt-age-locked #search-results {
   background: rgba(168, 131, 44, 0.10);
 }
 
+[data-bs-theme="light"] .rt-mod-page .rt-rw-pill.is-ideo {
+  color: var(--dlc-ideo-ink);
+  border-color: var(--dlc-ideo-border);
+  background: var(--dlc-ideo-head);
+}
+
 [data-bs-theme="light"] .rt-mod-page .rt-rw-pill.is-bio {
-  color: #186b24;
-  border-color: rgba(24, 117, 38, 0.30);
-  background: rgba(24, 117, 38, 0.09);
+  color: var(--dlc-bio-ink);
+  border-color: var(--dlc-bio-border);
+  background: var(--dlc-bio-head);
+}
+
+/* Official RimWorld DLC inline chips & mini icon badges */
+.rt-mod-page .rt-dlc-inline {
+  display: inline-flex;
+  align-items: center;
+  gap: 5px;
+  padding: 2px 7px 2px 5px;
+  border-radius: 3px;
+  font-size: 11.5px;
+  font-weight: 700;
+  line-height: 1.3;
+  letter-spacing: 0.01em;
+  vertical-align: -1px;
+  border: 1px solid transparent;
+  white-space: nowrap;
+}
+
+.rt-mod-page .rt-dlc-inline svg {
+  width: 14px;
+  height: 14px;
+  flex: 0 0 14px;
+  display: block;
+}
+
+.rt-mod-page .rt-dlc-inline.is-ideo {
+  color: var(--dlc-ideo-ink);
+  background: var(--dlc-ideo-head);
+  border-color: var(--dlc-ideo-border);
+}
+
+.rt-mod-page .rt-dlc-inline.is-bio {
+  color: var(--dlc-bio-ink);
+  background: var(--dlc-bio-head);
+  border-color: var(--dlc-bio-border);
+}
+
+.rt-mod-page .rt-page-badges .rt-dlc-inline {
+  margin: 0;
+  font-size: 11.5px;
+  padding: 3px 8px 3px 6px;
+}
+
+.rt-mod-page .rt-bdsm-compat-entries .rt-dlc-inline {
+  margin-right: 4px;
+}
+
+.rt-mod-page .rt-dlc-mini {
+  width: 20px;
+  height: 18px;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  border-radius: 2px;
+  border: 1px solid transparent;
+}
+
+.rt-mod-page .rt-dlc-mini svg {
+  width: 13px;
+  height: 13px;
+  display: block;
+}
+
+.rt-mod-page .rt-dlc-mini.is-bio {
+  background: var(--dlc-bio-head);
+  border-color: var(--dlc-bio-border);
 }
 
 .rt-mod-page .rt-rw-lead {
-  margin: -6px 0 0;
+  margin: -4px 0 0;
+  max-width: none;
   font-size: 13px;
-  color: var(--ve-muted);
-  line-height: 1.5;
+  color: var(--rw-muted);
+  line-height: 1.52;
 }
 
 .rt-mod-page .rt-rw-lead a,
 .rt-mod-page .rt-rw-ext-note a,
 .rt-mod-page .rt-rw-head-note a {
-  color: var(--ve-ideo-gold);
+  color: var(--bdsm-accent, #c892eb);
   font-weight: 600;
   text-decoration: none;
+}
+
+.rt-mod-page .rt-rw-lead strong {
+  color: var(--rw-white);
+  font-weight: 600;
+}
+
+[data-bs-theme="light"] .rt-mod-page .rt-rw-lead strong {
+  color: #10161d;
+}
+
+.rt-mod-page .rt-rw-dlc-block.is-ideo .rt-rw-lead a {
+  color: var(--dlc-ideo-ink);
+}
+
+.rt-mod-page .rt-rw-dlc-block.is-bio .rt-rw-lead a {
+  color: var(--dlc-bio-ink);
 }
 
 .rt-mod-page .rt-rw-lead a:hover,
 .rt-mod-page .rt-rw-ext-note a:hover,
 .rt-mod-page .rt-rw-head-note a:hover {
   text-decoration: underline;
+  text-underline-offset: 2px;
 }
 
 /* Spotlights (major mechanics & flagship buildings — open, no outer box) */
@@ -10916,25 +11055,25 @@ html.rt-age-locked #search-results {
 .rt-mod-page .rt-rw-insp-note.is-bio {
   display: flex;
   align-items: flex-start;
-  gap: 9px;
-  margin-top: 12px;
-  padding: 9px 12px;
+  gap: 10px;
+  margin-top: 0;
+  padding: 10px 12px;
   max-width: none;
-  background: rgba(92, 162, 214, 0.08);
-  border: 1px solid rgba(92, 162, 214, 0.28);
-  border-left: 3px solid #5ca2d6;
+  background: var(--dlc-bio-bg);
+  border: 1px solid var(--dlc-bio-border);
+  border-left: 3px solid var(--dlc-bio-accent);
   border-radius: 2px;
   font-size: 12px;
-  line-height: 1.45;
+  line-height: 1.48;
   color: var(--rw-ink);
 }
 
 .rt-mod-page .rt-rw-insp-note.is-bio svg {
-  width: 15px;
-  height: 15px;
-  flex: 0 0 15px;
+  width: 18px;
+  height: 18px;
+  flex: 0 0 18px;
   margin-top: 1px;
-  color: #7ebde8;
+  display: block;
 }
 
 .rt-mod-page .rt-rw-insp-note.is-bio strong {
@@ -10943,14 +11082,10 @@ html.rt-age-locked #search-results {
 }
 
 [data-bs-theme="light"] .rt-mod-page .rt-rw-insp-note.is-bio {
-  background: #eef5fb;
-  border-color: #bdd6ea;
-  border-left-color: #195682;
+  background: var(--dlc-bio-bg);
+  border-color: var(--dlc-bio-border);
+  border-left-color: var(--dlc-bio-accent);
   color: #1a2430;
-}
-
-[data-bs-theme="light"] .rt-mod-page .rt-rw-insp-note.is-bio svg {
-  color: #195682;
 }
 
 [data-bs-theme="light"] .rt-mod-page .rt-rw-insp-note.is-bio strong {
@@ -11422,30 +11557,188 @@ html.rt-age-locked #search-results {
   margin-top: 2px;
 }
 
-/* Open DLC section dividers */
+/* Framed DLC expansion blocks in official RimWorld DLC colors */
 .rt-mod-page .rt-rw-dlc-block {
-  padding-top: 18px;
-  border-top: 1px solid var(--ve-line);
+  padding: 0;
+  border: 1px solid var(--ve-line);
+  border-top: 3px solid var(--ve-line);
+  border-radius: 3px;
+  overflow: hidden;
   display: flex;
   flex-direction: column;
-  gap: 14px;
+  gap: 0;
   scroll-margin-top: 76px;
 }
 
 .rt-mod-page .rt-rw-dlc-block.is-ideo {
-  border-top: 2px solid rgba(201, 167, 78, 0.48);
+  background: var(--dlc-ideo-bg);
+  border-color: var(--dlc-ideo-border);
+  border-top-color: var(--dlc-ideo-accent);
 }
 
 .rt-mod-page .rt-rw-dlc-block.is-bio {
-  border-top: 2px solid rgba(108, 224, 114, 0.36);
+  background: var(--dlc-bio-bg);
+  border-color: var(--dlc-bio-border);
+  border-top-color: var(--dlc-bio-accent);
 }
 
-[data-bs-theme="light"] .rt-mod-page .rt-rw-dlc-block.is-ideo {
-  border-top-color: rgba(133, 99, 20, 0.42);
+.rt-mod-page .rt-dlc-banner {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 10px 14px;
+  flex-wrap: wrap;
+  padding: 12px 16px;
+  border-bottom: 1px solid var(--ve-line);
 }
 
-[data-bs-theme="light"] .rt-mod-page .rt-rw-dlc-block.is-bio {
-  border-top-color: rgba(24, 117, 38, 0.36);
+.rt-mod-page .rt-dlc-banner.is-ideo {
+  background: var(--dlc-ideo-head);
+  border-bottom-color: var(--dlc-ideo-border);
+}
+
+.rt-mod-page .rt-dlc-banner.is-bio {
+  background: var(--dlc-bio-head);
+  border-bottom-color: var(--dlc-bio-border);
+}
+
+.rt-mod-page .rt-dlc-banner-id {
+  display: flex;
+  align-items: center;
+  gap: 11px;
+  min-width: 0;
+}
+
+.rt-mod-page .rt-dlc-emblem {
+  width: 34px;
+  height: 34px;
+  flex: 0 0 34px;
+  border-radius: 4px;
+  background: #141920;
+  border: 1px solid var(--ve-line);
+  padding: 4px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.rt-mod-page .rt-dlc-banner.is-ideo .rt-dlc-emblem {
+  border-color: var(--dlc-ideo-border);
+}
+
+.rt-mod-page .rt-dlc-banner.is-bio .rt-dlc-emblem {
+  border-color: var(--dlc-bio-border);
+}
+
+[data-bs-theme="light"] .rt-mod-page .rt-dlc-emblem {
+  background: #ffffff;
+}
+
+.rt-mod-page .rt-dlc-emblem svg {
+  width: 100%;
+  height: 100%;
+  display: block;
+}
+
+.rt-mod-page .rt-dlc-banner-text {
+  display: flex;
+  flex-direction: column;
+  gap: 1px;
+  min-width: 0;
+}
+
+.rt-mod-page .rt-dlc-kicker {
+  font-size: 11px;
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 0.04em;
+  line-height: 1.2;
+}
+
+.rt-mod-page .rt-dlc-banner.is-ideo .rt-dlc-kicker {
+  color: var(--dlc-ideo-ink);
+}
+
+.rt-mod-page .rt-dlc-banner.is-bio .rt-dlc-kicker {
+  color: var(--dlc-bio-ink);
+}
+
+.rt-mod-page .rt-dlc-banner-text h3 {
+  margin: 0;
+  padding: 0;
+  border: 0;
+  font-size: 16px;
+  font-weight: 700;
+  color: var(--rw-white);
+  line-height: 1.25;
+}
+
+[data-bs-theme="light"] .rt-mod-page .rt-dlc-banner-text h3 {
+  color: #10161d;
+}
+
+.rt-mod-page .rt-dlc-banner .rt-rw-pill.is-ideo,
+.rt-mod-page .rt-dlc-banner .rt-rw-pill.is-bio {
+  background: rgba(16, 20, 25, 0.56);
+}
+
+[data-bs-theme="light"] .rt-mod-page .rt-dlc-banner .rt-rw-pill.is-ideo,
+[data-bs-theme="light"] .rt-mod-page .rt-dlc-banner .rt-rw-pill.is-bio {
+  background: #ffffff;
+}
+
+.rt-mod-page .rt-dlc-body {
+  padding: 16px;
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+  min-width: 0;
+}
+
+/* Re-harmonize Ideology internal accents to official Coral-Crimson */
+.rt-mod-page .rt-rw-dlc-block.is-ideo .ve-ideo-crest {
+  background: radial-gradient(circle, rgba(247, 110, 107, 0.20) 0%, rgba(20, 13, 14, 0.88) 78%);
+  border-color: var(--dlc-ideo-border);
+  box-shadow: inset 0 0 12px rgba(247, 110, 107, 0.14);
+}
+
+[data-bs-theme="light"] .rt-mod-page .rt-rw-dlc-block.is-ideo .ve-ideo-crest {
+  background: radial-gradient(circle, rgba(201, 70, 68, 0.18) 0%, #f7e4e4 78%);
+}
+
+.rt-mod-page .rt-rw-dlc-block.is-ideo .ve-impact-pips {
+  color: var(--dlc-ideo-ink);
+}
+
+.rt-mod-page .rt-rw-dlc-block.is-ideo .ve-pip {
+  border-color: var(--dlc-ideo-accent);
+}
+
+.rt-mod-page .rt-rw-dlc-block.is-ideo .ve-pip.on {
+  background: var(--dlc-ideo-accent);
+}
+
+.rt-mod-page .rt-rw-dlc-block.is-ideo .rt-rw-gizmo svg {
+  color: var(--dlc-ideo-ink);
+}
+
+.rt-mod-page .rt-rw-dlc-block.is-ideo .rt-rw-preset {
+  border-left-color: var(--dlc-ideo-accent);
+}
+
+.rt-mod-page .rt-rw-dlc-block.is-ideo .ve-lvl-btn.on {
+  background: var(--dlc-ideo-head);
+  border-color: var(--dlc-ideo-accent);
+  color: var(--dlc-ideo-ink);
+}
+
+/* Re-harmonize Biotech internal accents to official Teal-Cyan */
+.rt-mod-page .rt-rw-dlc-block.is-bio .ve-vpe-ico.hex {
+  background: #5faeb3;
+}
+
+[data-bs-theme="light"] .rt-mod-page .rt-rw-dlc-block.is-bio .ve-vpe-ico.hex {
+  background: #358388;
 }
 
 /* Open tech column (top hairline only, zero box) */
@@ -11862,6 +12155,10 @@ html.rt-age-locked #search-results {
   .rt-mod-page .rt-bdsm-compat-row {
     grid-template-columns: 1fr;
     gap: 4px;
+  }
+  .rt-mod-page .rt-dlc-banner,
+  .rt-mod-page .rt-dlc-body {
+    padding: 12px;
   }
   .rt-mod-page .rt-rw-window .ve-carousel-nav {
     width: 28px;
