@@ -182,6 +182,8 @@ test("cover-mode defaults to explicit 18+, rewrites hashed and nested soft paths
 
   assert.equal(resolveCoverSrc("images/cover-bdsm.png", "explicit"), "images/cover-bdsm.png");
   assert.equal(resolveCoverSrc("images/cover-bdsm.png", "soft"), "images/soft/cover-bdsm-soft.png");
+  assert.equal(resolveCoverSrc("images/cover-lingerie.png", "soft"), "images/soft/cover-lingerie-soft.png");
+  assert.equal(resolveCoverSrc("images/cover-red-light.png", "soft"), "images/soft/cover-red-light-soft.png");
   assert.equal(resolveCoverSrc("../images/cover-body.png", "soft"), "../images/soft/cover-body-soft.png");
   assert.equal(
     resolveCoverSrc("images-0123456789abcdef/cover-lust-chemistry.png", "soft"),
@@ -194,12 +196,10 @@ test("cover-mode defaults to explicit 18+, rewrites hashed and nested soft paths
 
   // Already Steam-safe Tier B covers stay untouched in soft mode
   assert.equal(resolveCoverSrc("images/colony-evening.png", "soft"), "images/colony-evening.png");
-  assert.equal(resolveCoverSrc("images/cover-lingerie.png", "soft"), "images/cover-lingerie.png");
-  assert.equal(resolveCoverSrc("images/cover-red-light.png", "soft"), "images/cover-red-light.png");
   assert.equal(resolveCoverSrc("images/cover-forbidden-altars.png", "soft"), "images/cover-forbidden-altars.png");
 
-  // All 19 declared soft slugs have matching PNG files in images/soft/
-  assert.equal(SOFT_COVER_SLUGS.size, 19);
+  // All 21 declared soft slugs have matching PNG files in images/soft/
+  assert.equal(SOFT_COVER_SLUGS.size, 21);
   for (const slug of SOFT_COVER_SLUGS) {
     const fileUrl = new URL(`../images/soft/cover-${slug}-soft.png`, import.meta.url);
     assert.equal(existsSync(fileUrl), true, `Missing soft cover for ${slug}`);

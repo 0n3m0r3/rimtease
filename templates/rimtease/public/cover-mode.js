@@ -3,10 +3,12 @@ export const COVER_MODE_KEY = "rt-cover-mode-v1";
 export const SOFT_COVER_SLUGS = new Set([
   "body",
   "themes",
+  "lingerie",
   "bdsm",
   "positions",
   "sins-precepts",
   "genes",
+  "red-light",
   "lust-chemistry",
   "lewd-warcrimes",
   "remote-sextoys",
