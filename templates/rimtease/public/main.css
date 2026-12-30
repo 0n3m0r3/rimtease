@@ -9164,19 +9164,33 @@ html.rt-age-locked #search-results {
   align-items: start;
 }
 
+.rt-mod-page[data-mod="bdsm"] {
+  --bdsm-accent: #c892eb;
+  --bdsm-accent-strong: #9d5ec4;
+  --bdsm-accent-bg: rgba(200, 146, 235, 0.11);
+  --bdsm-accent-rim: rgba(200, 146, 235, 0.56);
+}
+
+[data-bs-theme="light"] .rt-mod-page[data-mod="bdsm"] {
+  --bdsm-accent: #6f3694;
+  --bdsm-accent-strong: #582877;
+  --bdsm-accent-bg: rgba(111, 54, 148, 0.09);
+  --bdsm-accent-rim: rgba(111, 54, 148, 0.48);
+}
+
 .rt-mod-page .rt-rw-window {
   min-width: 0;
-  background: rgba(20, 25, 32, 0.96);
-  border: 1px solid #3c4856;
-  border-radius: 3px;
-  box-shadow: inset 0 1px 0 rgba(255, 255, 255, 0.06), 0 14px 34px rgba(0, 0, 0, 0.48);
+  background: var(--rw-window-bg);
+  border: 2px solid var(--rw-border);
+  border-radius: var(--rw-radius);
+  box-shadow: inset 0 0 0 1px rgba(0, 0, 0, 0.42), 0 12px 30px rgba(0, 0, 0, 0.42);
   overflow: hidden;
 }
 
 [data-bs-theme="light"] .rt-mod-page .rt-rw-window {
-  background: #ffffff;
-  border-color: #b8c5d2;
-  box-shadow: 0 8px 22px rgba(16, 22, 28, 0.08);
+  background: var(--rw-window-bg);
+  border-color: var(--rw-border);
+  box-shadow: 0 8px 24px rgba(16, 22, 28, 0.10);
 }
 
 .rt-mod-page .rt-rw-tabbar {
@@ -9238,21 +9252,21 @@ html.rt-age-locked #search-results {
 }
 
 .rt-mod-page .rt-rw-tab.on {
-  background: rgba(20, 25, 32, 0.96);
+  background: var(--rw-window-bg);
   color: var(--ve-white);
-  border-top-color: var(--ve-ideo-gold);
-  border-bottom-color: rgba(20, 25, 32, 0.96);
+  border-top-color: var(--bdsm-accent, var(--ve-ideo-gold));
+  border-bottom-color: var(--rw-window-bg);
 }
 
 [data-bs-theme="light"] .rt-mod-page .rt-rw-tab.on {
-  background: #ffffff;
+  background: var(--rw-window-bg);
   color: #0f141a;
-  border-top-color: #856314;
-  border-bottom-color: #ffffff;
+  border-top-color: var(--bdsm-accent, #856314);
+  border-bottom-color: var(--rw-window-bg);
 }
 
 .rt-mod-page .rt-rw-tab:focus-visible {
-  outline: 2px solid var(--ve-ideo-gold);
+  outline: 2px solid var(--bdsm-accent, var(--ve-ideo-gold));
   outline-offset: -2px;
 }
 
@@ -9590,6 +9604,628 @@ html.rt-age-locked #search-results {
   margin-right: 4px;
 }
 
+/* =====================================================================
+   RimTease BDSM Overview: Colony Monitor, 4-Bay Dossier & Research Tree
+   Signature Orchid Violet (#c892eb / #6f3694) on native RimWorld chrome.
+   ===================================================================== */
+.rt-mod-page .rt-rw-window .ve-carousel {
+  gap: 8px;
+}
+
+.rt-mod-page .rt-rw-window .ve-carousel-shell {
+  background: var(--rw-inset);
+  padding: 0;
+  clip-path: none;
+  filter: none;
+  border-radius: 3px;
+  overflow: hidden;
+  border: 1px solid var(--rw-card-border);
+  box-shadow: inset 0 0 0 1px rgba(0, 0, 0, 0.35);
+}
+
+[data-bs-theme="light"] .rt-mod-page .rt-rw-window .ve-carousel-shell {
+  background: var(--rw-inset);
+  border-color: var(--rw-card-border);
+  box-shadow: 0 4px 12px rgba(16, 22, 28, 0.08);
+}
+
+.rt-mod-page .rt-rw-window .ve-carousel-stage {
+  background: var(--rw-inset);
+  padding: 0;
+  clip-path: none;
+}
+
+.rt-mod-page .rt-rw-window .ve-carousel-viewport {
+  border: 0;
+  width: 100%;
+  aspect-ratio: 16 / 9;
+  max-height: 480px;
+  background: #0b0f14;
+  overflow: hidden;
+  touch-action: pan-y;
+  cursor: grab;
+}
+
+.rt-mod-page .rt-rw-window .ve-carousel-viewport:active {
+  cursor: grabbing;
+}
+
+.rt-mod-page .rt-rw-window .ve-carousel-track {
+  display: flex;
+  width: 100%;
+  height: 100%;
+  transition: transform 0.42s cubic-bezier(0.22, 1, 0.36, 1);
+  will-change: transform;
+}
+
+.rt-mod-page .rt-rw-window .ve-carousel-track.is-dragging {
+  transition: none;
+}
+
+.rt-mod-page .rt-rw-window .ve-carousel-slide {
+  position: relative;
+  inset: auto;
+  flex: 0 0 100%;
+  width: 100%;
+  height: 100%;
+  margin: 0;
+  user-select: none;
+}
+
+.rt-mod-page .rt-rw-window .ve-carousel-slide img {
+  display: block;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  pointer-events: none;
+  -webkit-user-drag: none;
+}
+
+/* Beveled RimWorld side blades */
+.rt-mod-page .rt-rw-window .ve-carousel-nav {
+  width: 34px;
+  height: 64px;
+  background: linear-gradient(180deg, rgba(45, 56, 64, 0.90) 0%, rgba(22, 32, 38, 0.94) 100%);
+  border: 1px solid var(--rw-slate-rim);
+  color: #f0f3f5;
+  box-shadow: inset 0 1px 0 var(--rw-slate-hi), 0 4px 12px rgba(0, 0, 0, 0.38);
+  transition: background 0.14s ease, border-color 0.14s ease, color 0.14s ease;
+}
+
+.rt-mod-page .rt-rw-window .ve-carousel-nav.is-prev {
+  left: 0;
+  border-left: 0;
+  border-radius: 0 3px 3px 0;
+}
+
+.rt-mod-page .rt-rw-window .ve-carousel-nav.is-next {
+  right: 0;
+  border-right: 0;
+  border-radius: 3px 0 0 3px;
+}
+
+.rt-mod-page .rt-rw-window .ve-carousel-nav:hover {
+  background: linear-gradient(180deg, #4b3859 0%, #2d2038 100%);
+  border-color: var(--bdsm-accent, #c892eb);
+  color: #ffffff;
+}
+
+/* Sliding progress rail + integrated telemetry bar */
+.rt-mod-page .rt-rw-window .ve-carousel-progress {
+  position: relative;
+  width: 100%;
+  height: 3px;
+  background: var(--rw-row-line);
+  overflow: hidden;
+}
+
+.rt-mod-page .rt-rw-window .ve-carousel-progress-fill {
+  display: block;
+  height: 100%;
+  width: 25%;
+  background: linear-gradient(90deg, var(--bdsm-accent-strong, #9d5ec4), var(--bdsm-accent, #c892eb));
+  transition: transform 0.42s cubic-bezier(0.22, 1, 0.36, 1);
+  will-change: transform;
+}
+
+.rt-mod-page .rt-rw-window .ve-carousel-progress-fill.is-dragging {
+  transition: none;
+}
+
+.rt-mod-page .rt-rw-window .ve-carousel-bar {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 14px;
+  padding: 9px 12px;
+  background: var(--rw-section);
+  border-top: 1px solid var(--rw-row-line);
+}
+
+.rt-mod-page .rt-rw-window .ve-carousel-cap {
+  color: var(--rw-ink);
+  font-size: 12px;
+  font-weight: 500;
+  line-height: 1.35;
+  flex: 1 1 auto;
+}
+
+.rt-mod-page .rt-rw-window .ve-carousel-cap svg {
+  color: var(--bdsm-accent, #c892eb);
+}
+
+.rt-mod-page .rt-rw-window .ve-carousel-ctrl {
+  display: inline-flex;
+  align-items: center;
+  gap: 10px;
+  flex: 0 0 auto;
+}
+
+.rt-mod-page .rt-rw-window .ve-carousel-dots {
+  display: inline-flex;
+  align-items: center;
+  gap: 4px;
+}
+
+.rt-mod-page .rt-rw-window .ve-carousel-dot {
+  width: 14px;
+  height: 4px;
+  padding: 0;
+  margin: 0;
+  border: 0;
+  border-radius: 1px;
+  background: var(--rw-card-border);
+  cursor: pointer;
+  transition: background 0.16s ease, width 0.2s ease;
+}
+
+.rt-mod-page .rt-rw-window .ve-carousel-dot:hover {
+  background: var(--rw-border);
+}
+
+.rt-mod-page .rt-rw-window .ve-carousel-dot.on {
+  width: 22px;
+  background: var(--bdsm-accent, #c892eb);
+}
+
+.rt-mod-page .rt-rw-window .ve-carousel-counter {
+  font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace;
+  font-size: 11px;
+  font-weight: 700;
+  letter-spacing: 0.04em;
+  color: var(--rw-muted);
+  background: var(--rw-inset);
+  border: 1px solid var(--rw-card-border);
+  border-radius: 2px;
+  padding: 2px 7px;
+}
+
+.rt-mod-page .rt-rw-window .ve-carousel-thumbs {
+  gap: 6px;
+}
+
+.rt-mod-page .rt-rw-window .ve-carousel-thumb {
+  border-radius: 2px;
+  border: 1px solid var(--rw-card-border);
+  border-top: 2px solid transparent;
+  opacity: 0.62;
+  transition: opacity 0.14s ease, border-color 0.14s ease;
+}
+
+.rt-mod-page .rt-rw-window .ve-carousel-thumb:hover {
+  opacity: 0.92;
+  border-color: var(--rw-border);
+}
+
+.rt-mod-page .rt-rw-window .ve-carousel-thumb.on {
+  opacity: 1;
+  border-color: var(--bdsm-accent-rim, #c892eb);
+  border-top-color: var(--bdsm-accent, #c892eb);
+}
+
+/* Unified 4-bay RimWorld dossier strip ("How it plays") */
+.rt-mod-page .rt-bdsm-loop {
+  display: grid;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  background: var(--rw-inset);
+  border: 1px solid var(--rw-card-border);
+  border-top: 2px solid transparent;
+  border-radius: 3px;
+  overflow: hidden;
+  position: relative;
+}
+
+.rt-mod-page .rt-bdsm-loop::before {
+  content: "";
+  position: absolute;
+  top: 0;
+  left: 0;
+  right: 0;
+  height: 2px;
+  background: linear-gradient(90deg, #733c94 0%, #c892eb 36%, #b8607b 70%, #47a855 100%);
+  pointer-events: none;
+  z-index: 2;
+}
+
+[data-bs-theme="light"] .rt-mod-page .rt-bdsm-loop {
+  background: #f5f7fa;
+  border-color: var(--rw-card-border);
+}
+
+.rt-mod-page button.rt-bdsm-bay {
+  position: relative;
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  text-align: left;
+  gap: 7px;
+  margin: 0;
+  padding: 14px 13px 13px;
+  background: transparent;
+  border: 0;
+  border-right: 1px solid var(--rw-row-line);
+  color: var(--rw-ink);
+  font: inherit;
+  cursor: pointer;
+  min-width: 0;
+  transition: background 0.14s ease;
+}
+
+.rt-mod-page button.rt-bdsm-bay:last-child {
+  border-right: 0;
+}
+
+.rt-mod-page button.rt-bdsm-bay:not(:last-child)::after {
+  content: "›";
+  position: absolute;
+  top: 29px;
+  right: -6px;
+  transform: translateY(-50%);
+  width: 12px;
+  height: 16px;
+  background: var(--rw-inset);
+  color: var(--bdsm-accent, #c892eb);
+  font-size: 13px;
+  font-weight: 700;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  z-index: 1;
+  pointer-events: none;
+}
+
+[data-bs-theme="light"] .rt-mod-page button.rt-bdsm-bay:not(:last-child)::after {
+  background: #f5f7fa;
+}
+
+.rt-mod-page button.rt-bdsm-bay:hover {
+  background: var(--bdsm-accent-bg, rgba(200, 146, 235, 0.10));
+}
+
+.rt-mod-page button.rt-bdsm-bay:focus-visible {
+  outline: 2px solid var(--bdsm-accent, #c892eb);
+  outline-offset: -2px;
+}
+
+.rt-mod-page .rt-bdsm-bay-head {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  width: 100%;
+  min-width: 0;
+}
+
+.rt-mod-page .rt-bdsm-bay-ico {
+  width: 34px;
+  height: 34px;
+  flex: 0 0 34px;
+  background: #141920;
+  border: 1px solid #3c4856;
+  border-radius: 3px;
+  padding: 4px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.rt-mod-page .rt-bdsm-bay-ico img {
+  width: 100%;
+  height: 100%;
+  object-fit: contain;
+  display: block;
+}
+
+.rt-mod-page .rt-bdsm-bay-head strong {
+  font-size: 13px;
+  font-weight: 700;
+  color: var(--rw-white);
+  line-height: 1.2;
+  flex: 1 1 auto;
+  min-width: 0;
+}
+
+.rt-mod-page .rt-bdsm-bay-go {
+  font-size: 12px;
+  color: var(--bdsm-accent, #c892eb);
+  opacity: 0.45;
+  flex: 0 0 auto;
+  transition: opacity 0.14s ease, transform 0.14s ease;
+}
+
+.rt-mod-page button.rt-bdsm-bay:hover .rt-bdsm-bay-go {
+  opacity: 1;
+  transform: translate(1px, -1px);
+}
+
+.rt-mod-page .rt-bdsm-bay-copy {
+  font-size: 12px;
+  color: var(--rw-muted);
+  line-height: 1.42;
+}
+
+.rt-mod-page .rt-bdsm-bay-delta {
+  display: inline-flex;
+  align-items: center;
+  gap: 5px;
+  font-size: 11px;
+  font-weight: 700;
+  margin-top: auto;
+}
+
+.rt-mod-page .rt-bdsm-bay-delta .is-pos {
+  color: var(--rw-green);
+}
+
+.rt-mod-page .rt-bdsm-bay-delta .is-neg {
+  color: var(--rw-red);
+}
+
+.rt-mod-page .rt-bdsm-bay-delta .is-sep {
+  color: var(--rw-muted);
+  font-weight: 400;
+}
+
+/* Horizontal RimWorld Research-Tree Progression Bands */
+.rt-mod-page .rt-bdsm-research {
+  display: flex;
+  flex-direction: column;
+  gap: 0;
+  min-width: 0;
+}
+
+.rt-mod-page .rt-bdsm-tier {
+  display: grid;
+  grid-template-columns: minmax(215px, 0.92fr) minmax(0, 1.5fr) auto;
+  align-items: center;
+  gap: 14px 16px;
+  padding: 12px 14px;
+  background: var(--rw-section);
+  border: 1px solid var(--rw-card-border);
+  border-left: 3px solid #8a97a6;
+  border-radius: 3px;
+  min-width: 0;
+}
+
+.rt-mod-page .rt-bdsm-tier.is-neo {
+  border-left-color: #d68a4d;
+}
+
+.rt-mod-page .rt-bdsm-tier.is-med {
+  border-left-color: #d1a94e;
+}
+
+.rt-mod-page .rt-bdsm-tier.is-ind {
+  border-left-color: #5ca2d6;
+}
+
+[data-bs-theme="light"] .rt-mod-page .rt-bdsm-tier {
+  background: #f4f7fa;
+  border-color: var(--rw-card-border);
+}
+
+.rt-mod-page .rt-bdsm-tier-id {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  min-width: 0;
+}
+
+.rt-mod-page .rt-bdsm-era-well {
+  width: 52px;
+  height: 52px;
+  flex: 0 0 52px;
+  border-radius: 4px;
+  background: #141920;
+  border: 1px solid #3c4856;
+  padding: 5px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.rt-mod-page .rt-bdsm-tier.is-neo .rt-bdsm-era-well {
+  border-color: rgba(214, 138, 77, 0.48);
+}
+
+.rt-mod-page .rt-bdsm-tier.is-med .rt-bdsm-era-well {
+  border-color: rgba(209, 169, 78, 0.48);
+}
+
+.rt-mod-page .rt-bdsm-tier.is-ind .rt-bdsm-era-well {
+  border-color: rgba(92, 162, 214, 0.48);
+}
+
+[data-bs-theme="light"] .rt-mod-page .rt-bdsm-era-well {
+  background: #eef2f6;
+}
+
+.rt-mod-page .rt-bdsm-era-plaque {
+  width: 100%;
+  height: 100%;
+  object-fit: contain;
+  display: block;
+}
+
+.rt-mod-page .rt-bdsm-tier-text {
+  display: flex;
+  flex-direction: column;
+  gap: 1px;
+  min-width: 0;
+}
+
+.rt-mod-page .rt-bdsm-tier-k {
+  font-size: 11px;
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 0.04em;
+  line-height: 1.2;
+  color: #e2a26c;
+}
+
+.rt-mod-page .rt-bdsm-tier.is-med .rt-bdsm-tier-k {
+  color: #e6c574;
+}
+
+.rt-mod-page .rt-bdsm-tier.is-ind .rt-bdsm-tier-k {
+  color: #7ebde8;
+}
+
+[data-bs-theme="light"] .rt-mod-page .rt-bdsm-tier-k {
+  color: #8f4812;
+}
+
+[data-bs-theme="light"] .rt-mod-page .rt-bdsm-tier.is-med .rt-bdsm-tier-k {
+  color: #705411;
+}
+
+[data-bs-theme="light"] .rt-mod-page .rt-bdsm-tier.is-ind .rt-bdsm-tier-k {
+  color: #195682;
+}
+
+.rt-mod-page .rt-bdsm-tier-text h4 {
+  margin: 0;
+  padding: 0;
+  border: 0;
+  font-size: 14px;
+  font-weight: 700;
+  color: var(--rw-white);
+  line-height: 1.25;
+}
+
+.rt-mod-page .rt-bdsm-tier-text small {
+  font-size: 11px;
+  color: var(--rw-muted);
+  line-height: 1.3;
+}
+
+.rt-mod-page .rt-bdsm-unlocks {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 6px;
+  min-width: 0;
+}
+
+.rt-mod-page .rt-bdsm-chip {
+  display: flex;
+  align-items: center;
+  gap: 7px;
+  padding: 4px 8px 4px 4px;
+  background: var(--rw-inset);
+  border: 1px solid var(--rw-row-line);
+  border-radius: 2px;
+  font-size: 12px;
+  font-weight: 500;
+  color: var(--rw-ink);
+  line-height: 1.2;
+  min-width: 0;
+}
+
+[data-bs-theme="light"] .rt-mod-page .rt-bdsm-chip {
+  background: #ffffff;
+  border-color: #cbd5df;
+}
+
+.rt-mod-page .rt-bdsm-chip-ico {
+  width: 24px;
+  height: 24px;
+  flex: 0 0 24px;
+  background: #141920;
+  border-radius: 2px;
+  padding: 2px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.rt-mod-page .rt-bdsm-chip-ico img {
+  width: 100%;
+  height: 100%;
+  object-fit: contain;
+  display: block;
+}
+
+.rt-mod-page .rt-bdsm-filter-btn {
+  padding: 6px 12px;
+  margin: 0;
+  background: var(--rw-btn-bg);
+  border: 1px solid var(--rw-btn-border);
+  box-shadow: inset 0 1px 0 var(--rw-btn-hi);
+  border-radius: 2px;
+  color: var(--rw-btn-ink);
+  font: inherit;
+  font-size: 12px;
+  font-weight: 600;
+  white-space: nowrap;
+  cursor: pointer;
+  transition: border-color 0.14s ease, background 0.14s ease, color 0.14s ease;
+}
+
+.rt-mod-page .rt-bdsm-filter-btn:hover {
+  background: var(--rw-btn-bg-hover);
+  border-color: var(--bdsm-accent, #c892eb);
+  color: var(--rw-white);
+}
+
+.rt-mod-page .rt-bdsm-req-link {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  padding: 4px 18px;
+}
+
+.rt-mod-page .rt-bdsm-req-line {
+  flex: 1 1 auto;
+  height: 1px;
+  background: var(--rw-row-line);
+}
+
+.rt-mod-page .rt-bdsm-req-tag {
+  font-size: 11px;
+  color: var(--rw-muted);
+  white-space: nowrap;
+}
+
+.rt-mod-page .rt-bdsm-req-tag strong {
+  color: var(--rw-ink);
+  font-weight: 600;
+}
+
+.rt-mod-page .rt-rw-tech-note {
+  margin: 0;
+  max-width: none;
+  padding: 9px 12px;
+  background: var(--rw-inset);
+  border-left: 2px solid #5ca2d6;
+  font-size: 12px;
+  color: var(--rw-muted);
+  line-height: 1.45;
+}
+
+[data-bs-theme="light"] .rt-mod-page .rt-rw-tech-note {
+  background: #f4f7fa;
+  border-left-color: #195682;
+}
+
 /* Overview 4-step gameplay loop */
 .rt-mod-page .rt-rw-loop {
   display: grid;
@@ -9718,21 +10354,21 @@ html.rt-age-locked #search-results {
 }
 
 .rt-mod-page button.rt-tile:focus-visible {
-  outline: 2px solid var(--ve-ideo-gold);
+  outline: 2px solid var(--bdsm-accent, var(--ve-ideo-gold));
   outline-offset: -2px;
 }
 
 .rt-mod-page button.rt-tile.is-selected {
-  background: rgba(201, 167, 78, 0.10);
-  border-color: rgba(201, 167, 78, 0.62);
-  border-top-color: var(--ve-ideo-gold);
-  box-shadow: inset 0 1px 0 rgba(201, 167, 78, 0.25);
+  background: var(--bdsm-accent-bg, rgba(201, 167, 78, 0.10));
+  border-color: var(--bdsm-accent-rim, rgba(201, 167, 78, 0.62));
+  border-top-color: var(--bdsm-accent, var(--ve-ideo-gold));
+  box-shadow: inset 0 1px 0 rgba(200, 146, 235, 0.22);
 }
 
 [data-bs-theme="light"] .rt-mod-page button.rt-tile.is-selected {
-  background: rgba(168, 131, 44, 0.10);
-  border-color: rgba(133, 99, 20, 0.55);
-  border-top-color: #856314;
+  background: var(--bdsm-accent-bg);
+  border-color: var(--bdsm-accent-rim);
+  border-top-color: var(--bdsm-accent);
 }
 
 .rt-mod-page button.rt-tile.is-featured {
@@ -9824,14 +10460,14 @@ html.rt-age-locked #search-results {
 }
 
 .rt-mod-page button.rt-tile.is-selected .rt-tile-i {
-  border-color: var(--ve-ideo-gold);
-  background: var(--ve-ideo-gold);
+  border-color: var(--bdsm-accent, var(--ve-ideo-gold));
+  background: var(--bdsm-accent, var(--ve-ideo-gold));
   color: #11151a;
 }
 
 [data-bs-theme="light"] .rt-mod-page button.rt-tile.is-selected .rt-tile-i {
-  border-color: #856314;
-  background: #856314;
+  border-color: var(--bdsm-accent, #856314);
+  background: var(--bdsm-accent, #856314);
   color: #ffffff;
 }
 
@@ -9891,9 +10527,9 @@ html.rt-age-locked #search-results {
 
 /* Integrated RimWorld (i) Inspector panel */
 .rt-mod-page .rt-rw-inspector {
-  background: #10151c;
-  border: 1px solid #35414f;
-  border-top: 2px solid var(--ve-ideo-gold);
+  background: var(--rw-inset);
+  border: 1px solid var(--rw-card-border);
+  border-top: 2px solid var(--bdsm-accent, var(--ve-ideo-gold));
   border-radius: 2px;
   padding: 16px 18px;
   min-width: 0;
@@ -9901,8 +10537,8 @@ html.rt-age-locked #search-results {
 
 [data-bs-theme="light"] .rt-mod-page .rt-rw-inspector {
   background: #f4f7fa;
-  border-color: #c2cdd8;
-  border-top-color: #856314;
+  border-color: var(--rw-card-border);
+  border-top-color: var(--bdsm-accent, #856314);
 }
 
 .rt-mod-page .rt-rw-inspect-pane {
@@ -9958,12 +10594,12 @@ html.rt-age-locked #search-results {
   font-weight: 700;
   letter-spacing: 0.05em;
   text-transform: uppercase;
-  color: var(--ve-ideo-gold);
+  color: var(--bdsm-accent, var(--ve-ideo-gold));
   white-space: nowrap;
 }
 
 [data-bs-theme="light"] .rt-mod-page .rt-rw-insp-mark {
-  color: #705411;
+  color: var(--bdsm-accent, #705411);
 }
 
 .rt-mod-page .rt-rw-insp-mark svg {
@@ -10089,7 +10725,7 @@ html.rt-age-locked #search-results {
 .rt-mod-page .rt-rw-insp-hint svg {
   width: 13px;
   height: 13px;
-  color: var(--ve-ideo-gold);
+  color: var(--bdsm-accent, var(--ve-ideo-gold));
 }
 
 /* Compact Dungeon Room Role bar */
@@ -10099,14 +10735,14 @@ html.rt-age-locked #search-results {
   gap: 16px;
   padding: 12px 16px;
   background: rgba(255, 255, 255, 0.025);
-  border-left: 3px solid var(--ve-ideo-gold);
+  border-left: 3px solid var(--bdsm-accent, var(--ve-ideo-gold));
   border-radius: 0 2px 2px 0;
   min-width: 0;
 }
 
 [data-bs-theme="light"] .rt-mod-page .rt-rw-room-bar {
   background: #f4f7fa;
-  border-left-color: #856314;
+  border-left-color: var(--bdsm-accent, #856314);
 }
 
 .rt-mod-page .rt-rw-room-body {
@@ -10342,13 +10978,13 @@ html.rt-age-locked #search-results {
 }
 
 .rt-mod-page .rt-rw-series-card:hover {
-  border-color: var(--ve-ideo-gold);
-  background: rgba(201, 167, 78, 0.08);
+  border-color: var(--bdsm-accent, var(--ve-ideo-gold));
+  background: var(--bdsm-accent-bg, rgba(201, 167, 78, 0.08));
 }
 
 [data-bs-theme="light"] .rt-mod-page .rt-rw-series-card:hover {
-  border-color: #856314;
-  background: rgba(168, 131, 44, 0.09);
+  border-color: var(--bdsm-accent, #856314);
+  background: var(--bdsm-accent-bg);
 }
 
 .rt-mod-page .rt-rw-series-card strong {
@@ -10712,15 +11348,15 @@ html.rt-age-locked #search-results {
   position: static;
   max-height: none;
   overflow: visible;
-  background: rgba(20, 25, 32, 0.96);
-  border: 1px solid #3c4856;
-  border-radius: 3px;
-  box-shadow: inset 0 1px 0 rgba(255, 255, 255, 0.06), 0 10px 26px rgba(0, 0, 0, 0.42);
+  background: var(--rw-window-bg);
+  border: 2px solid var(--rw-border);
+  border-radius: var(--rw-radius);
+  box-shadow: inset 0 0 0 1px rgba(0, 0, 0, 0.42), 0 10px 26px rgba(0, 0, 0, 0.40);
 }
 
 [data-bs-theme="light"] .rt-mod-page .rt-mod-rail.is-steam {
-  background: #ffffff;
-  border-color: #b8c5d2;
+  background: var(--rw-window-bg);
+  border-color: var(--rw-border);
   box-shadow: 0 8px 22px rgba(16, 22, 28, 0.08);
 }
 
@@ -10873,9 +11509,17 @@ html.rt-age-locked #search-results {
   .rt-mod-page .rt-rw-panel {
     padding: 20px;
   }
-  .rt-mod-page .rt-rw-loop {
+  .rt-mod-page .rt-rw-loop,
+  .rt-mod-page .rt-bdsm-loop {
     grid-template-columns: repeat(2, minmax(0, 1fr));
   }
+  .rt-mod-page button.rt-bdsm-bay:nth-child(2n) {
+    border-right: 0;
+  }
+  .rt-mod-page button.rt-bdsm-bay:nth-child(-n+2) {
+    border-bottom: 1px solid var(--rw-row-line);
+  }
+  .rt-mod-page button.rt-bdsm-bay:not(:last-child)::after,
   .rt-mod-page .rt-rw-loop-step:not(:last-child)::after {
     display: none;
   }
@@ -10914,6 +11558,12 @@ html.rt-age-locked #search-results {
     padding-left: 0;
     padding-top: 12px;
   }
+  .rt-mod-page .rt-bdsm-tier {
+    grid-template-columns: 1fr;
+  }
+  .rt-mod-page .rt-bdsm-filter-btn {
+    width: 100%;
+  }
 }
 
 @media (max-width: 767px) {
@@ -10926,6 +11576,7 @@ html.rt-age-locked #search-results {
     font-size: 12px;
   }
   .rt-mod-page .rt-rw-loop,
+  .rt-mod-page .rt-bdsm-loop,
   .rt-mod-page .rt-rw-shelf.c4,
   .rt-mod-page .rt-rw-shelf.c3,
   .rt-mod-page .rt-rw-shelf.c2,
@@ -10968,6 +11619,28 @@ html.rt-age-locked #search-results {
   .rt-mod-page .rt-rw-outcome-row.is-head {
     display: none;
   }
+  .rt-mod-page .rt-rw-window .ve-carousel-bar {
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 8px;
+  }
+  .rt-mod-page button.rt-bdsm-bay {
+    border-right: 0;
+    border-bottom: 1px solid var(--rw-row-line);
+  }
+  .rt-mod-page button.rt-bdsm-bay:not(:last-child)::after {
+    display: none;
+  }
+  .rt-mod-page button.rt-bdsm-bay:last-child {
+    border-bottom: 0;
+  }
+  .rt-mod-page .rt-bdsm-unlocks {
+    grid-template-columns: 1fr;
+  }
+  .rt-mod-page .rt-rw-window .ve-carousel-nav {
+    width: 28px;
+    height: 48px;
+  }
 }
 
 @media (prefers-reduced-motion: reduce) {
@@ -10993,6 +11666,9 @@ html.rt-age-locked #search-results {
   .rt-pack-primary-btn,
   .rt-pack-sec-btn,
   .rt-subnav-link,
+  .ve-carousel-track,
+  .ve-carousel-progress-fill,
+  .ve-carousel-dot,
   #navbar .navbar-nav .nav-link,
   #toc a {
     transition: none !important;

@@ -50,24 +50,35 @@ _disableBreadcrumb: true
 <div class="ve-carousel-shell">
 <div class="ve-carousel-stage">
 <div class="ve-carousel-viewport">
-<figure class="ve-carousel-slide" data-ve-slide data-ve-caption="A dedicated Dungeon room with restraint stations, impact gear and a spare-key cabinet">
+<div class="ve-carousel-track" data-ve-track>
+<figure class="ve-carousel-slide is-active" data-ve-slide data-ve-caption="A dedicated Dungeon room with restraint stations, impact gear and a spare-key cabinet" aria-hidden="false">
 <img src="../images/bdsm-gameplay.png" width="1536" height="1024" alt="Top-down colony Dungeon room with rope, leather cuffs and a riding crop on a shelf, a padded bench and a wooden support frame." loading="lazy">
 </figure>
-<figure class="ve-carousel-slide" data-ve-slide data-ve-caption="Collar Ceremony &amp; Key Handover — placeholder screenshot" hidden>
+<figure class="ve-carousel-slide" data-ve-slide data-ve-caption="Collar Ceremony &amp; Key Handover — placeholder screenshot" aria-hidden="true">
 <img src="../images/bdsm-placeholder-2.svg" width="1536" height="1024" alt="Placeholder slide for Collar Ceremony and Key Handover." loading="lazy">
 </figure>
-<figure class="ve-carousel-slide" data-ve-slide data-ve-caption="Dual-Use Infirmary: Bondage Bed &amp; Exam Chair — placeholder screenshot" hidden>
+<figure class="ve-carousel-slide" data-ve-slide data-ve-caption="Dual-Use Infirmary: Bondage Bed &amp; Exam Chair — placeholder screenshot" aria-hidden="true">
 <img src="../images/bdsm-placeholder-3.svg" width="1536" height="1024" alt="Placeholder slide for Dual-Use Infirmary with Bondage Bed and Exam Chair." loading="lazy">
 </figure>
-<figure class="ve-carousel-slide" data-ve-slide data-ve-caption="Aerial Shibari &amp; Restraint Stations — placeholder screenshot" hidden>
+<figure class="ve-carousel-slide" data-ve-slide data-ve-caption="Aerial Shibari &amp; Restraint Stations — placeholder screenshot" aria-hidden="true">
 <img src="../images/bdsm-placeholder-4.svg" width="1536" height="1024" alt="Placeholder slide for Aerial Shibari and Restraint Stations." loading="lazy">
 </figure>
+</div>
 <button type="button" class="ve-carousel-nav is-prev" data-ve-prev aria-label="Previous screenshot"><svg aria-hidden="true"><use href="#i-chevron-left"/></svg></button>
 <button type="button" class="ve-carousel-nav is-next" data-ve-next aria-label="Next screenshot"><svg aria-hidden="true"><use href="#i-chevron-right"/></svg></button>
 </div>
-<div class="ve-carousel-meta">
+<div class="ve-carousel-progress" aria-hidden="true"><span class="ve-carousel-progress-fill" data-ve-progress style="width:25%;transform:translate3d(0,0,0)"></span></div>
+<div class="ve-carousel-bar">
 <span class="ve-carousel-cap"><svg aria-hidden="true"><use href="#i-image"/></svg><span data-ve-caption-out>A dedicated Dungeon room with restraint stations, impact gear and a spare-key cabinet</span></span>
-<span class="ve-carousel-counter" data-ve-counter>1 / 4</span>
+<div class="ve-carousel-ctrl">
+<div class="ve-carousel-dots" role="tablist" aria-label="Slide indicators">
+<button type="button" class="ve-carousel-dot on" role="tab" aria-selected="true" data-ve-dot aria-label="Go to slide 1"></button>
+<button type="button" class="ve-carousel-dot" role="tab" aria-selected="false" data-ve-dot aria-label="Go to slide 2"></button>
+<button type="button" class="ve-carousel-dot" role="tab" aria-selected="false" data-ve-dot aria-label="Go to slide 3"></button>
+<button type="button" class="ve-carousel-dot" role="tab" aria-selected="false" data-ve-dot aria-label="Go to slide 4"></button>
+</div>
+<span class="ve-carousel-counter" data-ve-counter>01 / 04</span>
+</div>
 </div>
 </div>
 </div>
@@ -80,46 +91,74 @@ _disableBreadcrumb: true
 </div>
 
 <div class="rt-rw-section">
-<div class="rt-rw-head"><h2>How it plays</h2><span class="rt-rw-head-note">Non-lethal · Zero softlocks</span></div>
-<div class="rt-rw-loop">
-<div class="rt-rw-loop-step"><span class="rt-rw-loop-n">01</span><strong>Traits &amp; Consent</strong><span>Dom / Sub / Switch traits, loving partners (≥ +40 opinion) and per-Dom Safeword rules.</span></div>
-<div class="rt-rw-loop-step"><span class="rt-rw-loop-n">02</span><strong>Play &amp; Restraints</strong><span>Bondage, shibari, service, discipline, teasing, impact &amp; sensory scenes across 20 poses.</span></div>
-<div class="rt-rw-loop-step"><span class="rt-rw-loop-n">03</span><strong>Locks &amp; Keys</strong><span>Physical Keyholder custody, 6 h–7 d timers and spare keys stored in the Dungeon Cabinet.</span></div>
-<div class="rt-rw-loop-step"><span class="rt-rw-loop-n">04</span><strong>Aftercare &amp; Recovery</strong><span>Comforting partners grants +10–15 mood; skipping recovery triggers −8 Sub-drop.</span></div>
+<div class="rt-rw-head"><h2>How it plays</h2></div>
+<div class="rt-bdsm-loop">
+<button type="button" class="rt-bdsm-bay" data-rt-jump-tab="traits">
+<div class="rt-bdsm-bay-head"><span class="rt-bdsm-bay-ico"><img src="../images/bdsm-icons/mech-safeword.webp" width="256" height="256" alt="" loading="lazy"></span><strong>Consent &amp; Traits</strong><span class="rt-bdsm-bay-go" aria-hidden="true">↗</span></div>
+<span class="rt-bdsm-bay-copy">Dom / Sub / Switch traits, ≥&nbsp;+40 opinion &amp; per-Dom Safeword stance.</span>
+</button>
+<button type="button" class="rt-bdsm-bay" data-rt-jump-tab="poses">
+<div class="rt-bdsm-bay-head"><span class="rt-bdsm-bay-ico"><img src="../images/bdsm-icons/act-bondage.webp" width="256" height="256" alt="" loading="lazy"></span><strong>Play &amp; Restraints</strong><span class="rt-bdsm-bay-go" aria-hidden="true">↗</span></div>
+<span class="rt-bdsm-bay-copy">Shibari, service, impact, teasing &amp; sensory scenes across 20 poses.</span>
+</button>
+<button type="button" class="rt-bdsm-bay" data-rt-jump-tab="dungeon">
+<div class="rt-bdsm-bay-head"><span class="rt-bdsm-bay-ico"><img src="../images/bdsm-icons/item-key-timer.webp" width="256" height="256" alt="" loading="lazy"></span><strong>Locks &amp; Keys</strong><span class="rt-bdsm-bay-go" aria-hidden="true">↗</span></div>
+<span class="rt-bdsm-bay-copy">Physical Keyholder custody, 6&nbsp;h–7&nbsp;d timers &amp; spare cabinet keys.</span>
+</button>
+<button type="button" class="rt-bdsm-bay" data-rt-jump-tab="traits" data-rt-jump-hash="#relations">
+<div class="rt-bdsm-bay-head"><span class="rt-bdsm-bay-ico"><img src="../images/bdsm-icons/mood-aftercare.webp" width="256" height="256" alt="" loading="lazy"></span><strong>Aftercare</strong><span class="rt-bdsm-bay-go" aria-hidden="true">↗</span></div>
+<span class="rt-bdsm-bay-copy">Stay for glow or skip recovery and take the crash.</span>
+<span class="rt-bdsm-bay-delta"><span class="is-pos">+15 glow</span><span class="is-sep">/</span><span class="is-neg">−8 drop</span></span>
+</button>
 </div>
 </div>
 
 <div class="rt-rw-section" id="progression">
 <div class="rt-rw-head"><h3>Progression by era</h3><span class="rt-rw-head-note">2 custom techs</span></div>
-<div class="rt-rw-shelf c3">
-<div class="rt-rw-era">
-<span class="rt-rw-era-k">Tier 0 · Neolithic</span>
-<h4>Day 1</h4>
-<small>No research required</small>
-<ul><li>Simple collar &amp; Shibari ropes</li><li>Tying Post &amp; basic impact tools</li><li>OTK spanking &amp; ground Shibari</li></ul>
+<div class="rt-bdsm-research">
+<article class="rt-bdsm-tier is-neo">
+<div class="rt-bdsm-tier-id">
+<div class="rt-bdsm-era-well"><img class="rt-bdsm-era-plaque" src="../images/bdsm-icons/era-neolithic.webp" width="256" height="256" alt="Neolithic era emblem" loading="lazy"></div>
+<div class="rt-bdsm-tier-text"><span class="rt-bdsm-tier-k">Tier 0 · Neolithic</span><h4>Day 1</h4><small>No research required</small></div>
 </div>
-<div class="rt-rw-era is-med">
-<span class="rt-rw-era-k">Tier 1 · Medieval</span>
-<h4>Restraints &amp; Locksmithing</h4>
-<small>Requires: Smithing</small>
-<ul><li>Padlock collar, cuffs, anklets &amp; keys</li><li>Chastity belt &amp; cage</li><li>Cross, Bench, Pillory, Cage &amp; Sconce</li></ul>
+<div class="rt-bdsm-unlocks">
+<span class="rt-bdsm-chip"><span class="rt-bdsm-chip-ico"><img src="../images/bdsm-icons/gear-collar-leash.webp" width="256" height="256" alt="" loading="lazy"></span>Simple collar</span>
+<span class="rt-bdsm-chip"><span class="rt-bdsm-chip-ico"><img src="../images/bdsm-icons/struct-tying-post.webp" width="256" height="256" alt="" loading="lazy"></span>Tying Post</span>
+<span class="rt-bdsm-chip"><span class="rt-bdsm-chip-ico"><img src="../images/bdsm-icons/gear-impact-thermal.webp" width="256" height="256" alt="" loading="lazy"></span>Basic impact</span>
+<span class="rt-bdsm-chip"><span class="rt-bdsm-chip-ico"><img src="../images/bdsm-icons/pose-otk-spanking.webp" width="256" height="256" alt="" loading="lazy"></span>OTK &amp; Shibari</span>
 </div>
-<div class="rt-rw-era is-ind">
-<span class="rt-rw-era-k">Tier 2 · Industrial</span>
-<h4>Dungeon Equipment</h4>
-<small>Requires: ComplexFurniture + Machining</small>
-<ul><li>Mechanical timers &amp; mittens</li><li>Dual-use Bondage Bed &amp; Exam Chair</li><li>Suspension Frame &amp; Cabinet</li></ul>
+<button type="button" class="rt-bdsm-filter-btn" data-rt-jump-tab="dungeon" data-rt-jump-era="day1">Filter ›</button>
+</article>
+<div class="rt-bdsm-req-link" aria-hidden="true"><span class="rt-bdsm-req-line"></span><span class="rt-bdsm-req-tag">↓ Requires: <strong>Smithing</strong></span><span class="rt-bdsm-req-line"></span></div>
+<article class="rt-bdsm-tier is-med">
+<div class="rt-bdsm-tier-id">
+<div class="rt-bdsm-era-well"><img class="rt-bdsm-era-plaque" src="../images/bdsm-icons/era-medieval.webp" width="256" height="256" alt="Medieval era emblem" loading="lazy"></div>
+<div class="rt-bdsm-tier-text"><span class="rt-bdsm-tier-k">Tier 1 · Medieval</span><h4>Restraints &amp; Locksmithing</h4><small>Locks, cages &amp; restraint furniture</small></div>
 </div>
+<div class="rt-bdsm-unlocks">
+<span class="rt-bdsm-chip"><span class="rt-bdsm-chip-ico"><img src="../images/bdsm-icons/gear-restraints.webp" width="256" height="256" alt="" loading="lazy"></span>Locks &amp; cuffs</span>
+<span class="rt-bdsm-chip"><span class="rt-bdsm-chip-ico"><img src="../images/bdsm-icons/gear-chastity.webp" width="256" height="256" alt="" loading="lazy"></span>Chastity gear</span>
+<span class="rt-bdsm-chip"><span class="rt-bdsm-chip-ico"><img src="../images/bdsm-icons/struct-cross.webp" width="256" height="256" alt="" loading="lazy"></span>Cross &amp; Bench</span>
+<span class="rt-bdsm-chip"><span class="rt-bdsm-chip-ico"><img src="../images/bdsm-icons/struct-pillory.webp" width="256" height="256" alt="" loading="lazy"></span>Pillory &amp; Cage</span>
 </div>
-<p class="rt-rw-lead">With <em>Biotech</em> active, the Exam Chair’s Clinical mode also unlocks from vanilla <strong>Fertility Procedures</strong>. Recipes integrate cleanly into <em>Vanilla Furniture Expanded — Production</em> Large Benches.</p>
+<button type="button" class="rt-bdsm-filter-btn" data-rt-jump-tab="dungeon" data-rt-jump-era="med">Filter ›</button>
+</article>
+<div class="rt-bdsm-req-link" aria-hidden="true"><span class="rt-bdsm-req-line"></span><span class="rt-bdsm-req-tag">↓ Requires: <strong>ComplexFurniture + Machining</strong></span><span class="rt-bdsm-req-line"></span></div>
+<article class="rt-bdsm-tier is-ind">
+<div class="rt-bdsm-tier-id">
+<div class="rt-bdsm-era-well"><img class="rt-bdsm-era-plaque" src="../images/bdsm-icons/era-industrial.webp" width="256" height="256" alt="Industrial era emblem" loading="lazy"></div>
+<div class="rt-bdsm-tier-text"><span class="rt-bdsm-tier-k">Tier 2 · Industrial</span><h4>Dungeon Equipment</h4><small>Dual-use infirmary &amp; rigging</small></div>
 </div>
-
-<div class="rt-rw-jumps">
-<span class="rt-rw-jumps-label">Explore</span>
-<button type="button" class="rt-rw-jump-btn" data-rt-jump-tab="traits">Traits &amp; Consent →</button>
-<button type="button" class="rt-rw-jump-btn" data-rt-jump-tab="dungeon">Dungeon &amp; Gear (10+6) →</button>
-<button type="button" class="rt-rw-jump-btn" data-rt-jump-tab="poses">Poses (20) →</button>
-<button type="button" class="rt-rw-jump-btn" data-rt-jump-tab="rituals">Rituals &amp; DLC →</button>
+<div class="rt-bdsm-unlocks">
+<span class="rt-bdsm-chip"><span class="rt-bdsm-chip-ico"><img src="../images/bdsm-icons/item-key-timer.webp" width="256" height="256" alt="" loading="lazy"></span>Timed locks</span>
+<span class="rt-bdsm-chip"><span class="rt-bdsm-chip-ico"><img src="../images/bdsm-icons/struct-bondage-bed.webp" width="256" height="256" alt="" loading="lazy"></span>Bondage Bed</span>
+<span class="rt-bdsm-chip"><span class="rt-bdsm-chip-ico"><img src="../images/bdsm-icons/struct-exam-chair.webp" width="256" height="256" alt="" loading="lazy"></span>Exam Chair</span>
+<span class="rt-bdsm-chip"><span class="rt-bdsm-chip-ico"><img src="../images/bdsm-icons/struct-suspension-frame.webp" width="256" height="256" alt="" loading="lazy"></span>Frame &amp; Cabinet</span>
+</div>
+<button type="button" class="rt-bdsm-filter-btn" data-rt-jump-tab="dungeon" data-rt-jump-era="ind">Filter ›</button>
+</article>
+</div>
+<p class="rt-rw-tech-note">With <em>Biotech</em> active, the Exam Chair’s Clinical mode also unlocks from vanilla <strong>Fertility Procedures</strong>. Recipes integrate cleanly into <em>Vanilla Furniture Expanded — Production</em> Large Benches.</p>
 </div>
 </section>
 

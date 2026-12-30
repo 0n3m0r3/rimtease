@@ -147,26 +147,49 @@ function initVePrecepts() {
 
 function initVeCarousels() {
   document.querySelectorAll("[data-ve-carousel]").forEach(root => {
+    const track = root.querySelector("[data-ve-track]");
+    const viewport = root.querySelector(".ve-carousel-viewport");
     const slides = [...root.querySelectorAll("[data-ve-slide]")];
     const thumbs = [...root.querySelectorAll("[data-ve-thumb]")];
+    const dots = [...root.querySelectorAll("[data-ve-dot]")];
+    const progressFill = root.querySelector("[data-ve-progress]");
     const prevBtn = root.querySelector("[data-ve-prev]");
     const nextBtn = root.querySelector("[data-ve-next]");
     const counter = root.querySelector("[data-ve-counter]");
     const caption = root.querySelector("[data-ve-caption-out], .ve-carousel-cap [data-ve-caption]");
     if (!slides.length) return;
-    let index = Math.max(0, slides.findIndex(s => !s.hidden));
+    let index = Math.max(0, slides.findIndex(s => s.classList.contains("is-active") || !s.hidden));
 
     const show = nextIndex => {
       index = ((nextIndex % slides.length) + slides.length) % slides.length;
-      slides.forEach((slide, i) => {
-        slide.hidden = i !== index;
-      });
+      if (track) {
+        track.style.transform = `translate3d(${-index * 100}%, 0, 0)`;
+        slides.forEach((slide, i) => {
+          const active = i === index;
+          slide.hidden = false;
+          slide.classList.toggle("is-active", active);
+          slide.setAttribute("aria-hidden", active ? "false" : "true");
+        });
+      } else {
+        slides.forEach((slide, i) => {
+          slide.hidden = i !== index;
+        });
+      }
       thumbs.forEach((thumb, i) => {
         const active = i === index;
         thumb.classList.toggle("on", active);
         thumb.setAttribute("aria-selected", active ? "true" : "false");
       });
-      if (counter) counter.textContent = `${index + 1} / ${slides.length}`;
+      dots.forEach((dot, i) => {
+        const active = i === index;
+        dot.classList.toggle("on", active);
+        dot.setAttribute("aria-selected", active ? "true" : "false");
+      });
+      if (progressFill) {
+        progressFill.style.width = `${100 / slides.length}%`;
+        progressFill.style.transform = `translate3d(${index * 100}%, 0, 0)`;
+      }
+      if (counter) counter.textContent = `${String(index + 1).padStart(2, "0")} / ${String(slides.length).padStart(2, "0")}`;
       if (caption) caption.textContent = slides[index].dataset.veCaption || "";
     };
 
@@ -174,6 +197,9 @@ function initVeCarousels() {
     nextBtn?.addEventListener("click", () => show(index + 1));
     thumbs.forEach((thumb, i) => {
       thumb.addEventListener("click", () => show(i));
+    });
+    dots.forEach((dot, i) => {
+      dot.addEventListener("click", () => show(i));
     });
     root.addEventListener("keydown", event => {
       if (event.key === "ArrowLeft") {
@@ -184,6 +210,73 @@ function initVeCarousels() {
         show(index + 1);
       }
     });
+
+    if (track && viewport && slides.length > 1) {
+      let dragging = false;
+      let startX = 0;
+      let startY = 0;
+      let dx = 0;
+      let lockedHoriz = false;
+      let pointerId = null;
+
+      viewport.addEventListener("pointerdown", event => {
+        if (event.target.closest("button, a")) return;
+        if (event.pointerType === "mouse" && event.button !== 0) return;
+        dragging = true;
+        lockedHoriz = false;
+        pointerId = event.pointerId;
+        startX = event.clientX;
+        startY = event.clientY;
+        dx = 0;
+        viewport.setPointerCapture?.(pointerId);
+      });
+
+      viewport.addEventListener("pointermove", event => {
+        if (!dragging || event.pointerId !== pointerId) return;
+        const moveX = event.clientX - startX;
+        const moveY = event.clientY - startY;
+        if (!lockedHoriz) {
+          if (Math.abs(moveX) < 6 && Math.abs(moveY) < 6) return;
+          if (Math.abs(moveY) > Math.abs(moveX)) {
+            dragging = false;
+            return;
+          }
+          lockedHoriz = true;
+          track.classList.add("is-dragging");
+        }
+        dx = moveX;
+        event.preventDefault();
+        const width = viewport.clientWidth || 1;
+        const basePct = -index * 100;
+        const offsetPct = (dx / width) * 100;
+        track.style.transform = `translate3d(${basePct + offsetPct}%, 0, 0)`;
+        if (progressFill) {
+          progressFill.classList.add("is-dragging");
+          progressFill.style.transform = `translate3d(${(index - dx / width) * 100}%, 0, 0)`;
+        }
+      });
+
+      const endDrag = event => {
+        if (!dragging || (pointerId !== null && event.pointerId !== pointerId)) return;
+        dragging = false;
+        track.classList.remove("is-dragging");
+        progressFill?.classList.remove("is-dragging");
+        const width = viewport.clientWidth || 1;
+        const threshold = Math.max(42, width * 0.14);
+        if (lockedHoriz && Math.abs(dx) > threshold) {
+          show(dx < 0 ? index + 1 : index - 1);
+        } else {
+          show(index);
+        }
+        dx = 0;
+        lockedHoriz = false;
+        pointerId = null;
+      };
+
+      viewport.addEventListener("pointerup", endDrag);
+      viewport.addEventListener("pointercancel", endDrag);
+    }
+
     show(index);
   });
 }
@@ -251,7 +344,20 @@ function initModTabs() {
 
     root.closest(".rt-mod-page")?.querySelectorAll("[data-rt-jump-tab]").forEach(btn => {
       btn.addEventListener("click", () => {
-        activate(btn.dataset.rtJumpTab, { scroll: true });
+        const tabId = btn.dataset.rtJumpTab;
+        const era = btn.dataset.rtJumpEra;
+        const hashTarget = btn.dataset.rtJumpHash;
+        activate(tabId, { scroll: !hashTarget });
+        if (era) {
+          const panel = root.querySelector(`[data-rt-panel="${tabId}"]`);
+          const eraBtn = panel?.querySelector(`[data-rw-era-btn="${era}"]`);
+          eraBtn?.click();
+        }
+        if (hashTarget) {
+          window.requestAnimationFrame(() => {
+            activateForHash(hashTarget, { scroll: true });
+          });
+        }
       });
     });
 
