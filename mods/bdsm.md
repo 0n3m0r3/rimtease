@@ -785,7 +785,7 @@ _disableBreadcrumb: true
 <div class="ve-grid-2">
 <div class="ve-card">
 <div class="ve-inner">
-<div class="ve-ideo-crest sm"><img src="../images/bdsm-icons/ritual-collar.webp" width="256" height="256" alt="" loading="lazy"></div>
+<div class="ve-thumb sm"><img src="../images/bdsm-icons/ritual-collar.webp" width="256" height="256" alt="" loading="lazy"></div>
 <div class="ve-content">
 <h3 class="ve-title sm">Collar Ceremony</h3>
 <p class="ve-flavor">A kneeling pledge fastening a lasting collar around a willing submissive before invited colonists.</p>
@@ -860,44 +860,14 @@ _disableBreadcrumb: true
 <li><span class="ve-fx-mark ve-fx-pos">+</span><span>Upgrades all 4 ceremonies into full Ideology rituals and unlocks clean slave Suppression loops.</span></li>
 <li><span class="ve-fx-mark ve-fx-neg">−</span><span>Believers expect an active Keyholder / Matriarch and react poorly when Aftercare is neglected.</span></li>
 </ul>
-</div>
-</div>
-<div class="ve-ideo-matrix">
-<div class="ve-ideo-cell">
-<div class="ve-ideo-cell-h"><svg class="ve-mi" aria-hidden="true"><use href="#i-book"/></svg>Unlocked precepts</div>
-<div class="ve-ideo-chips">
-<span class="ve-chip is-gold">Mechanical Chastity</span>
-<span class="ve-chip is-gold">Submissive Class</span>
-</div>
-</div>
-<div class="ve-ideo-cell">
-<div class="ve-ideo-cell-h"><svg class="ve-mi" aria-hidden="true"><use href="#i-crown"/></svg>Role, rituals &amp; slave slot</div>
-<div class="ve-ideo-chips">
-<span class="ve-chip is-gold">Keyholder / Matriarch</span>
-<span class="ve-chip">4 Ideology Rituals</span>
-<span class="ve-chip">Dungeon Submissive</span>
-</div>
-</div>
-<div class="ve-ideo-cell">
-<div class="ve-ideo-cell-h"><svg class="ve-mi" aria-hidden="true"><use href="#i-star"/></svg>Turnkey presets</div>
-<div class="ve-ideo-chips">
-<span class="ve-chip is-gold">Order of the Collar</span>
-<span class="ve-chip is-gold">Matriarchy / Femdom</span>
-</div>
-</div>
-<div class="ve-ideo-cell">
-<div class="ve-ideo-cell-h"><svg class="ve-mi" aria-hidden="true"><use href="#i-ban"/></svg>Conflicts</div>
-<div class="ve-ideo-chips">
-<span class="ve-chip is-conflict">Guilty</span>
-<span class="ve-chip">Pairs w/ Sins &amp; Precepts</span>
-</div>
+<div class="ve-meta-line"><span><svg class="ve-mi" aria-hidden="true"><use href="#i-book"/></svg>Unlocks 2 Precepts, Role &amp; 2 Presets</span><span><svg class="ve-mi" aria-hidden="true"><use href="#i-ban"/></svg>Conflicts: <strong>Guilty</strong></span></div>
 </div>
 </div>
 </div>
 <div class="ve-grid-2" id="ideo-precepts">
 <div class="ve-card is-ideo" data-ve-precept="submissive-class">
 <div class="ve-ideo-head">
-<div class="ve-ideo-crest sm"><img src="../images/bdsm-icons/ideo-precept-class.webp" width="256" height="256" alt="" loading="lazy"></div>
+<div class="ve-ideo-crest"><img src="../images/bdsm-icons/ideo-precept-class.webp" width="256" height="256" alt="" loading="lazy"></div>
 <div class="ve-content">
 <div class="ve-head"><h3 class="ve-title sm">Submissive Class</h3><span class="ve-right">Precept</span></div>
 <p class="ve-flavor">Sets whether authority follows disposition or colony-wide gender roles.</p>
@@ -906,7 +876,7 @@ _disableBreadcrumb: true
 <div class="ve-inner col">
 <div class="ve-lvl-tabs" role="group" aria-label="Submissive Class levels">
 <button type="button" class="ve-lvl-btn on" data-ve-lvl="disposition" aria-pressed="true">By Disposition</button>
-<button type="button" class="ve-lvl-btn" data-ve-lvl="matriarchy" aria-pressed="false">Matriarchy / Femdom</button>
+<button type="button" class="ve-lvl-btn" data-ve-lvl="matriarchy" aria-pressed="false">Matriarchy</button>
 <button type="button" class="ve-lvl-btn" data-ve-lvl="patriarchy" aria-pressed="false">Patriarchy</button>
 </div>
 <div class="ve-lvl-readout" data-ve-panel="disposition">
@@ -931,7 +901,7 @@ _disableBreadcrumb: true
 </div>
 <div class="ve-card is-ideo" data-ve-precept="chastity">
 <div class="ve-ideo-head">
-<div class="ve-ideo-crest sm"><img src="../images/bdsm-icons/ideo-precept-chastity.webp" width="256" height="256" alt="" loading="lazy"></div>
+<div class="ve-ideo-crest"><img src="../images/bdsm-icons/ideo-precept-chastity.webp" width="256" height="256" alt="" loading="lazy"></div>
 <div class="ve-content">
 <div class="ve-head"><h3 class="ve-title sm">Mechanical Chastity</h3><span class="ve-right">Precept</span></div>
 <p class="ve-flavor">Sets how strongly the colony expects locked belts or cages.</p>
@@ -941,7 +911,7 @@ _disableBreadcrumb: true
 <div class="ve-lvl-tabs" role="group" aria-label="Mechanical Chastity levels">
 <button type="button" class="ve-lvl-btn on" data-ve-lvl="optional" aria-pressed="true">Optional</button>
 <button type="button" class="ve-lvl-btn" data-ve-lvl="respected" aria-pressed="false">Respected</button>
-<button type="button" class="ve-lvl-btn" data-ve-lvl="required" aria-pressed="false">Required (Belt / Cage)</button>
+<button type="button" class="ve-lvl-btn" data-ve-lvl="required" aria-pressed="false">Required</button>
 </div>
 <div class="ve-lvl-readout" data-ve-panel="optional">
 <ul class="ve-effects">
@@ -968,7 +938,7 @@ _disableBreadcrumb: true
 <div class="ve-ideo-head">
 <div class="ve-ideo-crest"><img src="../images/bdsm-icons/ideo-role-keyholder.webp" width="256" height="256" alt="" loading="lazy"></div>
 <div class="ve-content">
-<div class="ve-head"><h3 class="ve-title">Keyholder / Matriarch</h3><span class="ve-right">Specialist Role · + Dungeon Submissive</span></div>
+<div class="ve-head"><h3 class="ve-title">Keyholder / Matriarch</h3><span class="ve-right">Specialist Role</span></div>
 <p class="ve-flavor">Ceremonial keeper of the colony’s keys and presiding arbiter of pledged collars and Dungeon discipline.</p>
 <ul class="ve-effects">
 <li><span class="ve-fx-mark ve-fx-pos">+</span><span>Presides over all 4 Ideology ceremonies (+20% ritual quality).</span></li>
@@ -979,11 +949,11 @@ _disableBreadcrumb: true
 <div class="ve-inner col">
 <div class="ve-sheet-sub" style="margin:0">Command gizmos</div>
 <div class="ve-gizmo-row">
-<div class="ve-gizmo"><div class="ve-gizmo-ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><circle cx="8" cy="12" r="4"/><path d="M12 12h9m-3 0v4m3-4v3" stroke-linecap="round"/></svg></div><div class="ve-gizmo-body"><strong>Custody Decree</strong><small>CD 3d · Extend or release any lock remotely</small></div></div>
-<div class="ve-gizmo"><div class="ve-gizmo-ico"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 21s-8-5.2-8-10.6A4.7 4.7 0 0 1 12 7.2a4.7 4.7 0 0 1 8 3.2C20 15.8 12 21 12 21z"/></svg></div><div class="ve-gizmo-body"><strong>Soothe Sub-drop</strong><small>CD 2d · Clears Sub-drop &amp; grants +8 mood</small></div></div>
-<div class="ve-gizmo"><div class="ve-gizmo-ico"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M4 18L2 7l5.5 4.5L12 4l4.5 7.5L22 7l-2 11z"/></svg></div><div class="ve-gizmo-body"><strong>Rally Devotion</strong><small>CD 6d · +15% work speed aura (24h)</small></div></div>
+<div class="ve-gizmo"><div class="ve-gizmo-ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="8" cy="12" r="4"/><path d="M12 12h9m-3 0v4m3-4v3"/></svg></div><div class="ve-gizmo-body"><strong>Custody Decree</strong><small>CD 3d · Extend or release any lock remotely</small></div></div>
+<div class="ve-gizmo"><div class="ve-gizmo-ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 20.5S4.5 15.6 4.5 10.3a4.2 4.2 0 0 1 7.5-2.6 4.2 4.2 0 0 1 7.5 2.6c0 5.3-7.5 10.2-7.5 10.2z"/></svg></div><div class="ve-gizmo-body"><strong>Soothe Sub-drop</strong><small>CD 2d · Clears Sub-drop &amp; grants +8 mood</small></div></div>
+<div class="ve-gizmo"><div class="ve-gizmo-ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 18L2.5 7.5l5 4L12 4.5l4.5 7 5-4L20 18z"/></svg></div><div class="ve-gizmo-body"><strong>Rally Devotion</strong><small>CD 6d · +15% work speed aura (24h)</small></div></div>
 </div>
-<div class="ve-meta-line"><span><svg class="ve-mi" aria-hidden="true"><use href="#i-book"/></svg>D/s Dynamic Meme</span><span><svg class="ve-mi" aria-hidden="true"><use href="#i-star"/></svg><strong>Social 6+ · Dom / Switch</strong></span><span><svg class="ve-mi" aria-hidden="true"><use href="#i-shirt"/></svg>Ceremonial collar / sash</span><span><svg class="ve-mi" aria-hidden="true"><use href="#i-ban"/></svg>No disabled work</span></div>
+<div class="ve-meta-line"><span><svg class="ve-mi" aria-hidden="true"><use href="#i-book"/></svg>D/s Dynamic Meme</span><span><svg class="ve-mi" aria-hidden="true"><use href="#i-star"/></svg><strong>Social 6+ · Dom / Switch</strong></span><span><svg class="ve-mi" aria-hidden="true"><use href="#i-shirt"/></svg>Ceremonial collar / sash</span><span><svg class="ve-mi" aria-hidden="true"><use href="#i-people"/></svg>+ <strong>Dungeon Submissive</strong> slave slot</span><span><svg class="ve-mi" aria-hidden="true"><use href="#i-ban"/></svg>No disabled work</span></div>
 </div>
 </div>
 <div class="ve-card is-ideo" id="ideo-presets">
@@ -991,11 +961,13 @@ _disableBreadcrumb: true
 <div class="ve-ideo-crest"><img src="../images/bdsm-icons/ideo-presets.webp" width="256" height="256" alt="" loading="lazy"></div>
 <div class="ve-content">
 <div class="ve-head"><h3 class="ve-title">Order of the Collar &amp; Matriarchy / Femdom</h3><span class="ve-right">2 Ideoligion Presets</span></div>
-<p class="ve-flavor">Playable out of the box during colony creation: a gender-agnostic order of pledged collars, or a female-led matriarchal society with chastity precepts.</p>
-<div class="ve-ideo-chips">
-<span class="ve-chip is-gold">Order of the Collar</span>
-<span class="ve-chip is-gold">Matriarchy / Femdom</span>
+<p class="ve-flavor">Ready-to-play ideoligions selectable directly during colony creation.</p>
 </div>
+</div>
+<div class="ve-inner col">
+<div class="ve-preset-grid">
+<div class="ve-preset-box"><strong>Order of the Collar</strong><span>Gender-agnostic · Submissive Class: By Disposition · Mechanical Chastity: Optional</span></div>
+<div class="ve-preset-box"><strong>Matriarchy / Femdom</strong><span>Female-led hierarchy · Submissive Class: Matriarchy · Mechanical Chastity: Respected</span></div>
 </div>
 </div>
 </div>
