@@ -322,6 +322,47 @@ function initCopyLoadOrder() {
   });
 }
 
+function initCopyTextButtons() {
+  document.querySelectorAll("[data-copy-text]").forEach(btn => {
+    const labelEl = btn.querySelector("[data-copy-label]") || btn;
+    const defaultLabel = labelEl.textContent;
+    let timer = null;
+
+    btn.addEventListener("click", async () => {
+      const text = (btn.dataset.copyText || "").trim();
+      if (!text) return;
+
+      let copied = false;
+      try {
+        await navigator.clipboard.writeText(text);
+        copied = true;
+      } catch {
+        try {
+          const ta = document.createElement("textarea");
+          ta.value = text;
+          ta.setAttribute("readonly", "");
+          ta.style.position = "fixed";
+          ta.style.opacity = "0";
+          document.body.append(ta);
+          ta.select();
+          copied = document.execCommand("copy");
+          ta.remove();
+        } catch {
+          copied = false;
+        }
+      }
+
+      if (timer) clearTimeout(timer);
+      labelEl.textContent = copied ? "Copied ✓" : "Copy failed";
+      btn.classList.toggle("is-copied", copied);
+      timer = setTimeout(() => {
+        labelEl.textContent = defaultLabel;
+        btn.classList.remove("is-copied");
+      }, 1800);
+    });
+  });
+}
+
 export default {
   defaultTheme: "dark",
   showLightbox(image) {
@@ -337,6 +378,7 @@ export default {
     initVePoseFilters();
     initModScrollspy();
     initCopyLoadOrder();
+    initCopyTextButtons();
     document.querySelector(".navbar-brand")?.insertAdjacentHTML(
       "beforeend", '<span class="rt-nav-status">In development</span>');
     document.querySelector("#logo")?.setAttribute("alt", "");

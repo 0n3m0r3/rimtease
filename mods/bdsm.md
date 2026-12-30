@@ -40,6 +40,7 @@ _disableBreadcrumb: true
 <symbol id="i-arrow-down" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M12 5v14m-6-6 6 6 6-6"/></symbol>
 <symbol id="i-arrow-left" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M19 12H5m6-6-6 6 6 6"/></symbol>
 <symbol id="i-ext" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M14 5h5v5m0-5-9 9M19 14v5H5V5h5"/></symbol>
+<symbol id="i-copy" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="9" y="9" width="12" height="12" rx="2"/><path d="M5 15H4a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2h9a2 2 0 0 1 2 2v1"/></symbol>
 </svg>
 <header class="rt-mod-masthead">
 <div class="rt-page-cover rt-illustrated-cover rt-cover-bdsm">
@@ -286,6 +287,7 @@ _disableBreadcrumb: true
 </div>
 </div>
 </details>
+<div class="ve-addon-strip"><span class="ve-addon-tag">Companion</span><span class="ve-addon-txt"><a href="remote-sextoys.md" data-mod-link>Remote Sextoys</a> — Wireless wearable toys, Dom consoles &amp; Tease / Edging routines.</span></div>
 </div>
 <div class="ve-letter-row">
 <div class="ve-env red"><svg aria-hidden="true"><use href="#i-shield"/></svg><span>Safety</span></div>
@@ -489,6 +491,7 @@ _disableBreadcrumb: true
 </div>
 </div>
 <details class="ve-all-stats"><summary><span class="ve-sum-l"><svg class="ve-mi" aria-hidden="true"><use href="#i-sliders"/></svg>Build stats</span><span class="ve-toggle-pill" aria-hidden="true"><span class="ve-t-open">Stats</span><span class="ve-t-close">Hide</span><svg class="ve-chevron"><use href="#i-chevron"/></svg></span></summary><div class="ve-stat-sheet"><div class="ve-stat-cells c2"><div class="ve-stat-cell"><span class="ve-stat-k">Cost</span><span class="ve-stat-v">60–90 Steel</span></div><div class="ve-stat-cell"><span class="ve-stat-k">Work</span><span class="ve-stat-v">1 600 ticks</span></div><div class="ve-stat-cell"><span class="ve-stat-k">Max HP</span><span class="ve-stat-v">240 HP</span></div><div class="ve-stat-cell"><span class="ve-stat-k">Custody</span><span class="ve-stat-v">Keyholder lock &amp; feed</span></div></div></div></details>
+<div class="ve-addon-strip is-addon"><span class="ve-addon-tag">BDSM Add-on</span><span class="ve-addon-txt"><a href="lewd-warcrimes.md" data-mod-link>Lewd Warcrimes</a> — Prisoner interrogations, detention cells &amp; breaking gauges.</span></div>
 </div>
 <div class="ve-card">
 <div class="ve-inner">
@@ -559,6 +562,7 @@ _disableBreadcrumb: true
 </div>
 </div>
 <details class="ve-all-stats"><summary><span class="ve-sum-l"><svg class="ve-mi" aria-hidden="true"><use href="#i-sliders"/></svg>Item recipes</span><span class="ve-toggle-pill" aria-hidden="true"><span class="ve-t-open">Stats</span><span class="ve-t-close">Hide</span><svg class="ve-chevron"><use href="#i-chevron"/></svg></span></summary><div class="ve-stat-sheet"><div class="ve-stat-cells c2"><div class="ve-stat-cell"><span class="ve-stat-k">Simple Collar</span><span class="ve-stat-v">15 Leather/Cloth · Day 1</span></div><div class="ve-stat-cell"><span class="ve-stat-k">Ring &amp; Padlock</span><span class="ve-stat-v">15 Leather + 10 Steel</span></div><div class="ve-stat-cell"><span class="ve-stat-k">Leash</span><span class="ve-stat-v">10 Leather/Rope</span></div><div class="ve-stat-cell"><span class="ve-stat-k">Quality</span><span class="ve-stat-v">Normal to Legendary</span></div></div></div></details>
+<div class="ve-addon-strip is-addon"><span class="ve-addon-tag">BDSM Add-on</span><span class="ve-addon-txt"><a href="good-pets.md" data-mod-link>Good Pets</a> — Petplay training, kennels, bowls &amp; tail-plugs.</span></div>
 </div>
 <div class="ve-card">
 <div class="ve-inner">
@@ -589,6 +593,7 @@ _disableBreadcrumb: true
 </div>
 </div>
 <details class="ve-all-stats"><summary><span class="ve-sum-l"><svg class="ve-mi" aria-hidden="true"><use href="#i-sliders"/></svg>Item recipes</span><span class="ve-toggle-pill" aria-hidden="true"><span class="ve-t-open">Stats</span><span class="ve-t-close">Hide</span><svg class="ve-chevron"><use href="#i-chevron"/></svg></span></summary><div class="ve-stat-sheet"><div class="ve-stat-cells c2"><div class="ve-stat-cell"><span class="ve-stat-k">Blindfold</span><span class="ve-stat-v">10 Fabric · Sight 0%</span></div><div class="ve-stat-cell"><span class="ve-stat-k">Cloth / Ball Gag</span><span class="ve-stat-v">10–15 Material</span></div><div class="ve-stat-cell"><span class="ve-stat-k">Ring Gag</span><span class="ve-stat-v">15 Leather + 5 Steel</span></div><div class="ve-stat-cell"><span class="ve-stat-k">Sensory Hood</span><span class="ve-stat-v">25 Leather · 3 variants</span></div></div></div></details>
+<div class="ve-addon-strip"><span class="ve-addon-tag">Companion</span><span class="ve-addon-txt"><a href="remote-sextoys.md" data-mod-link>Remote Sextoys</a> — Adds remote-triggered vibration &amp; wireless edging programs.</span></div>
 </div>
 <div class="ve-card">
 <div class="ve-inner">
@@ -604,6 +609,7 @@ _disableBreadcrumb: true
 </div>
 </div>
 <details class="ve-all-stats"><summary><span class="ve-sum-l"><svg class="ve-mi" aria-hidden="true"><use href="#i-sliders"/></svg>Item recipes</span><span class="ve-toggle-pill" aria-hidden="true"><span class="ve-t-open">Stats</span><span class="ve-t-close">Hide</span><svg class="ve-chevron"><use href="#i-chevron"/></svg></span></summary><div class="ve-stat-sheet"><div class="ve-stat-cells c2"><div class="ve-stat-cell"><span class="ve-stat-k">Chastity Belt</span><span class="ve-stat-v">35 Steel · 0.8 kg</span></div><div class="ve-stat-cell"><span class="ve-stat-k">Chastity Cage</span><span class="ve-stat-v">20 Steel · 0.2 kg</span></div><div class="ve-stat-cell"><span class="ve-stat-k">Work / Skill</span><span class="ve-stat-v">1 400 ticks · Craft 5</span></div><div class="ve-stat-cell"><span class="ve-stat-k">Custody</span><span class="ve-stat-v">Keyholder or timer</span></div></div></div></details>
+<div class="ve-addon-strip is-addon"><span class="ve-addon-tag">BDSM Add-on</span><span class="ve-addon-txt"><a href="chastity-tech.md" data-mod-link>Chastity Tech</a> — Remote-locked smart chastity, OrgasmLock &amp; Keyholder schedules.</span></div>
 </div>
 <div class="ve-card">
 <div class="ve-inner">
@@ -619,6 +625,7 @@ _disableBreadcrumb: true
 </div>
 </div>
 <details class="ve-all-stats"><summary><span class="ve-sum-l"><svg class="ve-mi" aria-hidden="true"><use href="#i-sliders"/></svg>Item recipes</span><span class="ve-toggle-pill" aria-hidden="true"><span class="ve-t-open">Stats</span><span class="ve-t-close">Hide</span><svg class="ve-chevron"><use href="#i-chevron"/></svg></span></summary><div class="ve-stat-sheet"><div class="ve-stat-cells c2"><div class="ve-stat-cell"><span class="ve-stat-k">Clamps / Weights</span><span class="ve-stat-v">10 Steel / Gold</span></div><div class="ve-stat-cell"><span class="ve-stat-k">Strap-on / Harness</span><span class="ve-stat-v">25 Leather + 10 Wood</span></div><div class="ve-stat-cell"><span class="ve-stat-k">Work / Mass</span><span class="ve-stat-v">900 ticks · 0.3 kg</span></div><div class="ve-stat-cell"><span class="ve-stat-k">Role play</span><span class="ve-stat-v">Pegging &amp; role swap</span></div></div></div></details>
+<div class="ve-addon-strip"><span class="ve-addon-tag">Companion</span><span class="ve-addon-txt"><a href="sealed-in-latex.md" data-mod-link>Sealed in Latex</a> — Glossy latex catsuits, full hoods &amp; vacbed enclosures.</span></div>
 </div>
 <div class="ve-card">
 <div class="ve-inner">
@@ -750,11 +757,11 @@ _disableBreadcrumb: true
 </div>
 <div class="ve-pose-card" data-pose-cat="service">
 <div class="ve-brackets sm"><img src="../images/bdsm-icons/pose-leash-kneel.webp" width="256" height="256" alt="" loading="lazy"></div>
-<div class="ve-pose-card-body"><h4>Kneeling on Leash</h4><p>Collared kneeling wait, oral devotion and taut-leash guidance.</p><div class="ve-pose-chips"><span class="ve-pose-chip"><svg aria-hidden="true"><use href="#i-people"/></svg>2P · Oral &amp; Service</span><span class="ve-pose-chip"><svg aria-hidden="true"><use href="#i-grid"/></svg>Collar + Leash</span></div></div>
+<div class="ve-pose-card-body"><h4>Kneeling on Leash</h4><p>Collared kneeling wait, oral devotion and taut-leash guidance.</p><div class="ve-pose-chips"><span class="ve-pose-chip"><svg aria-hidden="true"><use href="#i-people"/></svg>2P · Oral &amp; Service</span><span class="ve-pose-chip"><svg aria-hidden="true"><use href="#i-grid"/></svg>Collar + Leash</span></div><div class="ve-pose-addon is-addon"><svg class="ve-mi" aria-hidden="true"><use href="#i-puzzle"/></svg><span>Add-on: <a href="good-pets.md" data-mod-link>Good Pets</a> · petplay training, bowls &amp; kennels</span></div></div>
 </div>
 <div class="ve-pose-card" data-pose-cat="service">
 <div class="ve-brackets sm"><img src="../images/bdsm-icons/pose-foot-worship.webp" width="256" height="256" alt="" loading="lazy"></div>
-<div class="ve-pose-card-body"><h4>Foot &amp; Boot Worship</h4><p>Kneeling service focused on polished heels, boots and humble devotion.</p><div class="ve-pose-chips"><span class="ve-pose-chip"><svg aria-hidden="true"><use href="#i-people"/></svg>2P · Devotion</span><span class="ve-pose-chip"><svg aria-hidden="true"><use href="#i-grid"/></svg>Chair / Floor</span></div></div>
+<div class="ve-pose-card-body"><h4>Foot &amp; Boot Worship</h4><p>Kneeling service focused on polished heels, boots and humble devotion.</p><div class="ve-pose-chips"><span class="ve-pose-chip"><svg aria-hidden="true"><use href="#i-people"/></svg>2P · Devotion</span><span class="ve-pose-chip"><svg aria-hidden="true"><use href="#i-grid"/></svg>Chair / Floor</span></div><div class="ve-pose-addon"><svg class="ve-mi" aria-hidden="true"><use href="#i-puzzle"/></svg><span>Pairs with <a href="boots-heels.md" data-mod-link>Boots &amp; Heels</a> · dedicated heels, thigh-highs &amp; boots</span></div></div>
 </div>
 <div class="ve-pose-card" data-pose-cat="service">
 <div class="ve-brackets sm"><img src="../images/bdsm-icons/pose-facesitting.webp" width="256" height="256" alt="" loading="lazy"></div>
@@ -824,6 +831,7 @@ _disableBreadcrumb: true
 </div>
 </div>
 </div>
+<div class="ve-addon-strip is-addon"><span class="ve-addon-tag">BDSM Add-on</span><span class="ve-addon-txt"><a href="lewd-warcrimes.md" data-mod-link>Lewd Warcrimes</a> — Extends discipline into prisoner coercion &amp; public spectacle.</span></div>
 </div>
 <div class="ve-card">
 <div class="ve-inner">
@@ -932,7 +940,7 @@ _disableBreadcrumb: true
 </div>
 </div>
 <div class="ve-card is-ideo" data-ve-precept="chastity">
-<div class="ve-req-banner is-dlc"><span class="ve-req-banner-l"><svg class="ve-mi" aria-hidden="true"><use href="#i-puzzle"/></svg>Requires <strong>Ideology DLC</strong></span><small>Select a level to inspect its rules</small></div>
+<div class="ve-req-banner is-dlc"><span class="ve-req-banner-l"><svg class="ve-mi" aria-hidden="true"><use href="#i-puzzle"/></svg>Requires <strong>Ideology DLC</strong></span><small>Pairs with <a href="chastity-tech.md" data-mod-link>Chastity Tech</a></small></div>
 <div class="ve-inner">
 <div class="ve-ideo-crest sm"><img src="../images/bdsm-icons/ideo-precept-chastity.webp" width="256" height="256" alt="" loading="lazy"></div>
 <div class="ve-content">
@@ -1105,13 +1113,23 @@ _disableBreadcrumb: true
 </div>
 </div>
 <div class="rt-sidebar-block">
+<h3>Required items</h3>
+<ul class="rt-req-list">
+<li><a class="rt-req-item" href="https://0n3m0r3.github.io/rimweave-docs/"><span class="rt-req-name">RimWeave <svg width="10" height="10" style="vertical-align:-1px" aria-hidden="true"><use href="#i-ext"/></svg></span><span class="rt-req-role">Framework</span></a></li>
+<li><a class="rt-req-item" href="body.md" data-mod-link><span class="rt-req-name">Body</span><span class="rt-req-role">Required</span></a></li>
+<li><a class="rt-req-item" href="core.md" data-mod-link><span class="rt-req-name">RimTease</span><span class="rt-req-role">Required</span></a></li>
+<li><a class="rt-req-item" href="positions.md" data-mod-link><span class="rt-req-name">Positions</span><span class="rt-req-role">Required</span></a></li>
+</ul>
+</div>
+<div class="rt-sidebar-block">
 <h3>Technical specs</h3>
 <div class="rt-spec-grid">
 <div class="rt-spec-row"><span class="rt-spec-k">Version</span><span class="rt-spec-v"><span class="rt-version-tag" title="RimWorld 1.7">1.7</span></span></div>
+<div class="rt-spec-row"><span class="rt-spec-k">Package ID</span><span class="rt-pkg-id-wrap"><code class="rt-pkg-code">rimtease.bdsm</code><button type="button" class="rt-pkg-copy-btn" data-copy-text="rimtease.bdsm" aria-label="Copy package ID rimtease.bdsm"><svg viewBox="0 0 24 24" aria-hidden="true"><use href="#i-copy"/></svg><span data-copy-label>Copy</span></button></span></div>
 <div class="rt-spec-row"><span class="rt-spec-k">Required DLC</span><span class="rt-spec-v">None<small>Ideology &amp; Biotech bonus layers</small></span></div>
 <div class="rt-spec-row"><span class="rt-spec-k">Mid-save</span><span class="rt-spec-pills"><span class="rt-spec-pill is-good">Add safe ✓</span><span class="rt-spec-pill is-warn">No removal ✕</span></span></div>
 <div class="rt-spec-row"><span class="rt-spec-k">Scope</span><span class="rt-spec-v">3 traits · 11 structures · 6 gear sets<small>20 poses · 4 rituals · 2 techs</small></span></div>
-<div class="rt-spec-row"><span class="rt-spec-k">Rules</span><span class="rt-spec-v">18+ · Non-lethal</span></div>
+<div class="rt-spec-row is-stack"><span class="rt-spec-k">Playstyle</span><div class="rt-card-spectrum rt-spec-spectrum" role="img" aria-label="Playstyle focus: Balanced, 3 out of 5 between Gooner and Gamer"><div class="rt-spectrum-head"><span class="rt-spectrum-pole">Gooner</span><span class="rt-spectrum-tag">Balanced</span><span class="rt-spectrum-pole">Gamer</span></div><div class="rt-spectrum-track"><span class="rt-spectrum-mid" aria-hidden="true"></span><span class="rt-spectrum-fill is-balanced" style="--fill-left:42%;--fill-w:16%" aria-hidden="true"></span><span class="rt-spectrum-pip" style="--pos:50%" aria-hidden="true"></span></div></div></div>
 <div class="rt-spec-row"><span class="rt-spec-k">Profile</span><span class="rt-spec-pills"><span class="rt-spec-pill" data-metric="gameplay" data-score="4">Gameplay 4/5</span><span class="rt-spec-pill" data-metric="spice" data-score="5">Spice 5/5</span><span class="rt-spec-pill" data-metric="kink" data-score="5">Kink 5/5</span><span class="rt-spec-pill" data-metric="weight" data-score="4">Weight 4/5</span><span class="rt-spec-pill" data-metric="rp" data-score="4">RP 4/5</span></span></div>
 </div>
 </div>
@@ -1145,17 +1163,6 @@ _disableBreadcrumb: true
 <button type="button" class="rt-copy-order-btn" data-copy-load-order="RimWorld 1.7&#10;RimWeave&#10;Body&#10;RimTease&#10;Positions&#10;BDSM"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="9" y="9" width="12" height="12" rx="2"/><path d="M5 15H4a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2h9a2 2 0 0 1 2 2v1"/></svg><span data-copy-label>Copy load order</span></button>
 </div>
 </details>
-</div>
-<div class="rt-sidebar-block">
-<h3>Collection synergies</h3>
-<ul class="rt-synergy-list">
-<li class="rt-synergy-item"><a href="positions.md" data-mod-link>Positions</a><span>Unlocks all 20 BDSM poses &amp; anchors</span></li>
-<li class="rt-synergy-item"><a href="lingerie.md" data-mod-link>Lingerie</a><span>Dungeon &amp; ceremonial outfits</span></li>
-<li class="rt-synergy-item"><a href="sins-precepts.md" data-mod-link>Sins &amp; Precepts</a><span>Complementary adult ideology precepts</span></li>
-<li class="rt-synergy-item"><a href="lust-chemistry.md" data-mod-link>Lust &amp; Chemistry</a><span>Arousal &amp; denial serum synergies</span></li>
-<li class="rt-synergy-item"><a href="red-light.md" data-mod-link>Red Light</a><span>Brothel &amp; dungeon venue pairing</span></li>
-<li class="rt-synergy-item is-dlc"><strong>Ideology &amp; Biotech DLCs</strong><span>Optional meme, precepts, role &amp; 2 instinct genes</span></li>
-</ul>
 </div>
 </div>
 </aside>
