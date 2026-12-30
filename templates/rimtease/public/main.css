@@ -3351,6 +3351,45 @@ a.rt-pack-item-name:hover {
   line-height: 1.25;
 }
 
+.rt-page-badges .rt-badge-age {
+  background: rgba(209, 77, 94, 0.16);
+  border-color: rgba(209, 77, 94, 0.45);
+  color: #f3a1ab;
+  font-weight: 700;
+}
+
+.rt-page-badges .rt-badge-ok {
+  background: rgba(108, 224, 114, 0.13);
+  border-color: rgba(108, 224, 114, 0.38);
+  color: #8ee293;
+  font-weight: 600;
+}
+
+.rt-page-badges .rt-badge-dlc {
+  background: rgba(201, 167, 78, 0.14);
+  border-color: rgba(201, 167, 78, 0.42);
+  color: #ecd082;
+  font-weight: 600;
+}
+
+[data-bs-theme="light"] .rt-page-badges .rt-badge-age {
+  background: rgba(166, 36, 54, 0.10);
+  border-color: rgba(166, 36, 54, 0.34);
+  color: #8f1d2d;
+}
+
+[data-bs-theme="light"] .rt-page-badges .rt-badge-ok {
+  background: rgba(24, 117, 38, 0.10);
+  border-color: rgba(24, 117, 38, 0.32);
+  color: #186b24;
+}
+
+[data-bs-theme="light"] .rt-page-badges .rt-badge-dlc {
+  background: rgba(168, 131, 44, 0.12);
+  border-color: rgba(168, 131, 44, 0.38);
+  color: #705411;
+}
+
 .rt-download-button {
   display: inline-flex;
   gap: 10px;
@@ -3736,6 +3775,90 @@ a.rt-pack-item-name:hover {
 
 .rt-ve-prose strong {
   color: var(--rw-white);
+}
+
+/* Structured Overview lead & 2x2 visual pillar cards */
+.rt-mod-page .rt-ve-lead {
+  margin: 0;
+  padding: 14px 16px;
+  background: var(--ve-bg-panel);
+  border: 1px solid var(--ve-line);
+  border-left: 3px solid var(--ve-ideo-gold);
+  border-radius: 2px;
+  font-size: 14.5px;
+  line-height: 1.6;
+  color: var(--ve-text);
+}
+
+.rt-mod-page .rt-ve-pillars {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 10px;
+}
+
+.rt-mod-page .rt-ve-pillar {
+  display: flex;
+  align-items: flex-start;
+  gap: 12px;
+  padding: 13px 14px;
+  background: var(--ve-bg-panel);
+  border: 1px solid var(--ve-line);
+  border-radius: 2px;
+  min-width: 0;
+}
+
+.rt-mod-page .rt-ve-pillar-ico {
+  width: 34px;
+  height: 34px;
+  flex: 0 0 34px;
+  display: grid;
+  place-items: center;
+  border-radius: 2px;
+  background: var(--ve-bg-recess);
+  border: 1px solid var(--ve-border);
+  color: var(--ve-ideo-gold);
+}
+
+.rt-mod-page .rt-ve-pillar-ico.is-blue {
+  color: var(--ve-blue);
+  border-color: rgba(100, 184, 235, 0.42);
+  background: rgba(100, 184, 235, 0.10);
+}
+
+.rt-mod-page .rt-ve-pillar-ico.is-gold {
+  color: var(--ve-ideo-gold);
+  border-color: rgba(201, 167, 78, 0.44);
+  background: rgba(201, 167, 78, 0.10);
+}
+
+.rt-mod-page .rt-ve-pillar-ico svg {
+  width: 17px;
+  height: 17px;
+}
+
+.rt-mod-page .rt-ve-pillar-body {
+  min-width: 0;
+}
+
+.rt-mod-page .rt-ve-pillar-body h3 {
+  margin: 0 0 3px;
+  font-size: 13.5px;
+  font-weight: 700;
+  line-height: 1.25;
+  color: var(--ve-white);
+}
+
+.rt-mod-page .rt-ve-pillar-body p {
+  margin: 0;
+  font-size: 12.5px;
+  line-height: 1.45;
+  color: var(--ve-muted);
+}
+
+@media (max-width: 720px) {
+  .rt-mod-page .rt-ve-pillars {
+    grid-template-columns: 1fr;
+  }
 }
 
 /* Chamfered gameplay screenshot showcase */
@@ -7608,7 +7731,71 @@ html.rt-age-locked #search-results {
 .rt-mod-page .rt-spec-row.is-stack {
   flex-direction: column;
   align-items: stretch;
-  gap: 5px;
+  gap: 6px;
+}
+
+.rt-mod-page .rt-mod-rail .rt-sidebar-block h3 {
+  font-size: 11px;
+  font-weight: 700;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  color: var(--rw-muted);
+  margin: 0 0 8px;
+}
+
+.rt-mod-page .rt-scope-grid {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 6px;
+}
+
+.rt-mod-page .rt-scope-tile {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 1px;
+  padding: 7px 6px 6px;
+  background: var(--rw-inset);
+  border: 1px solid var(--rw-row-line);
+  border-radius: 2px;
+  text-decoration: none;
+  transition: background 0.14s ease, border-color 0.14s ease, transform 0.14s ease;
+}
+
+.rt-mod-page .rt-scope-tile strong {
+  font-size: 16px;
+  font-weight: 700;
+  line-height: 1.15;
+  color: var(--rw-white);
+  transition: color 0.14s ease;
+}
+
+.rt-mod-page .rt-scope-tile span {
+  font-size: 10px;
+  font-weight: 600;
+  letter-spacing: 0.04em;
+  text-transform: uppercase;
+  color: var(--rw-muted);
+  white-space: nowrap;
+}
+
+.rt-mod-page .rt-scope-tile:hover {
+  background: rgba(201, 167, 78, 0.10);
+  border-color: var(--ve-ideo-gold);
+  text-decoration: none;
+}
+
+.rt-mod-page .rt-scope-tile:hover strong {
+  color: var(--ve-ideo-gold);
+}
+
+[data-bs-theme="light"] .rt-mod-page .rt-scope-tile:hover {
+  background: rgba(168, 131, 44, 0.12);
+}
+
+.rt-mod-page .rt-spec-pills.is-left {
+  justify-content: flex-start;
 }
 
 .rt-mod-page .rt-spec-spectrum {

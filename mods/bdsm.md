@@ -48,7 +48,7 @@ _disableBreadcrumb: true
 <span class="rt-cover-badges" aria-hidden="true"><span class="rt-cover-version">1.7</span></span>
 <span class="rt-cover-dlc" aria-hidden="true"><img class="rt-cover-dlc-logo" src="../images/brand/logo-bdsm.svg" width="1028" height="256" alt=""></span>
 </div>
-<div class="rt-mod-heading" data-no-pack-summary><span class="rt-kicker">RimTease collection · Activities &amp; equipment</span><h1>BDSM</h1><p class="rt-mod-tagline">Leather, rope, keys and quiet trust.</p><p>Turn power exchange into a living colony system: carve out a private Dungeon, forge padlocks and Keyholder keys, balance Denial and Aftercare, and run four secular ceremonies from tribal camp to industrial infirmary.</p><div class="rt-page-badges"><span class="rt-version-tag" title="RimWorld 1.7">1.7</span><span>18+</span><span>No DLC required</span><span>Ideology &amp; Biotech ready</span></div></div>
+<div class="rt-mod-heading" data-no-pack-summary><span class="rt-kicker">RimTease collection · Activities &amp; equipment</span><h1>BDSM</h1><p class="rt-mod-tagline">Leather, rope, keys and quiet trust.</p><p>Build a private Dungeon, lock collars and chastity with physical Keyholder keys, balance Denial against Aftercare, and run four secular ceremonies from camp to industrial infirmary.</p><div class="rt-page-badges"><span class="rt-version-tag" title="RimWorld 1.7">1.7</span><span class="rt-badge-age">18+</span><span class="rt-badge-ok">No DLC required</span><span class="rt-badge-dlc">Ideology &amp; Biotech ready</span></div></div>
 </header>
 <div class="rt-mod-layout">
 <div class="rt-ve-flow">
@@ -59,9 +59,24 @@ _disableBreadcrumb: true
 <span class="rt-ve-banner-rule" aria-hidden="true"></span>
 <span class="rt-ve-banner-tag">RimTease · BDSM</span>
 </div>
-<div class="rt-ve-prose">
-<p>Every restraint, collar and ceremony in <strong>BDSM</strong> plugs straight into RimWorld’s everyday loop. Build a secluded Dungeon behind a shut door to dampen sound and raise mood, bind lovers with physical Keyholder keys or mechanical timers, and keep high-stress colonists steady through structured play and attentive Aftercare.</p>
-<p>It begins on day one with hemp rope, a wooden tying post and over-the-knee discipline, then scales through medieval locksmithing to industrial dual-use stations that serve both your Dungeon and your colony infirmary. Everything is strictly <strong>non-lethal</strong> with zero mutilation, built-in rescue paths against softlocks, and full native material and dye support.</p>
+<p class="rt-ve-lead">Every restraint, collar and ceremony plugs directly into RimWorld’s daily loop: bind lovers behind a closed Dungeon door to dampen sound and lift mood, manage Keyholder custody or timers, and keep high-stress colonists steady through attentive Aftercare.</p>
+<div class="rt-ve-pillars">
+<div class="rt-ve-pillar">
+<span class="rt-ve-pillar-ico is-gold" aria-hidden="true"><svg viewBox="0 0 24 24"><use href="#i-shield"/></svg></span>
+<div class="rt-ve-pillar-body"><h3>Power Exchange &amp; Safewords</h3><p>Dominant, Submissive &amp; Switch traits, physical Keyholder keys, mechanical timers, Aftercare vs Sub-drop and raid/fire auto-release.</p></div>
+</div>
+<div class="rt-ve-pillar">
+<span class="rt-ve-pillar-ico is-blue" aria-hidden="true"><svg viewBox="0 0 24 24"><use href="#i-room"/></svg></span>
+<div class="rt-ve-pillar-body"><h3>Dungeon &amp; Dual-Use Infirmary</h3><p>Private Dungeon room role plus industrial Bondage Bed &amp; Exam Chair serving both play scenes and Biotech fertility or surgery.</p></div>
+</div>
+<div class="rt-ve-pillar">
+<span class="rt-ve-pillar-ico is-gold" aria-hidden="true"><svg viewBox="0 0 24 24"><use href="#i-craft"/></svg></span>
+<div class="rt-ve-pillar-body"><h3>Day-1 Rope to Industrial Gear</h3><p>Hemp ties and a tying post on day one, scaling through medieval locksmithing, chastity locks and 20 integrated Positions poses.</p></div>
+</div>
+<div class="rt-ve-pillar">
+<span class="rt-ve-pillar-ico is-blue" aria-hidden="true"><svg viewBox="0 0 24 24"><use href="#i-star"/></svg></span>
+<div class="rt-ve-pillar-body"><h3>Non-Lethal · Optional DLCs</h3><p>Zero mutilation and built-in anti-softlock rescues; runs vanilla-only with optional Ideology rituals/precepts and Biotech genes.</p></div>
+</div>
 </div>
 <div class="ve-carousel" data-ve-carousel tabindex="0" aria-label="BDSM gallery">
 <div class="ve-carousel-shell">
@@ -1124,13 +1139,19 @@ _disableBreadcrumb: true
 <div class="rt-sidebar-block">
 <h3>Technical specs</h3>
 <div class="rt-spec-grid">
-<div class="rt-spec-row"><span class="rt-spec-k">Version</span><span class="rt-spec-v"><span class="rt-version-tag" title="RimWorld 1.7">1.7</span></span></div>
 <div class="rt-spec-row"><span class="rt-spec-k">Package ID</span><span class="rt-pkg-id-wrap"><code class="rt-pkg-code">rimtease.bdsm</code><button type="button" class="rt-pkg-copy-btn" data-copy-text="rimtease.bdsm" aria-label="Copy package ID rimtease.bdsm"><svg viewBox="0 0 24 24" aria-hidden="true"><use href="#i-copy"/></svg><span data-copy-label>Copy</span></button></span></div>
 <div class="rt-spec-row"><span class="rt-spec-k">Required DLC</span><span class="rt-spec-v">None<small>Ideology &amp; Biotech bonus layers</small></span></div>
 <div class="rt-spec-row"><span class="rt-spec-k">Mid-save</span><span class="rt-spec-pills"><span class="rt-spec-pill is-good">Add safe ✓</span><span class="rt-spec-pill is-warn">No removal ✕</span></span></div>
-<div class="rt-spec-row"><span class="rt-spec-k">Scope</span><span class="rt-spec-v">3 traits · 11 structures · 6 gear sets<small>20 poses · 4 rituals · 2 techs</small></span></div>
+<div class="rt-spec-row is-stack"><span class="rt-spec-k">Scope</span><div class="rt-scope-grid">
+<a class="rt-scope-tile" href="#traits"><strong>3</strong><span>Traits</span></a>
+<a class="rt-scope-tile" href="#structures"><strong>11</strong><span>Structures</span></a>
+<a class="rt-scope-tile" href="#gear"><strong>6</strong><span>Gear sets</span></a>
+<a class="rt-scope-tile" href="#activities"><strong>20</strong><span>Poses</span></a>
+<a class="rt-scope-tile" href="#rituals"><strong>4</strong><span>Rituals</span></a>
+<a class="rt-scope-tile" href="#progression"><strong>2</strong><span>Techs</span></a>
+</div></div>
 <div class="rt-spec-row is-stack"><span class="rt-spec-k">Playstyle</span><div class="rt-card-spectrum rt-spec-spectrum" role="img" aria-label="Playstyle focus: Balanced, 3 out of 5 between Gooner and Gamer"><div class="rt-spectrum-head"><span class="rt-spectrum-pole">Gooner</span><span class="rt-spectrum-tag">Balanced</span><span class="rt-spectrum-pole">Gamer</span></div><div class="rt-spectrum-track"><span class="rt-spectrum-mid" aria-hidden="true"></span><span class="rt-spectrum-fill is-balanced" style="--fill-left:42%;--fill-w:16%" aria-hidden="true"></span><span class="rt-spectrum-pip" style="--pos:50%" aria-hidden="true"></span></div></div></div>
-<div class="rt-spec-row"><span class="rt-spec-k">Profile</span><span class="rt-spec-pills"><span class="rt-spec-pill" data-metric="gameplay" data-score="4">Gameplay 4/5</span><span class="rt-spec-pill" data-metric="spice" data-score="5">Spice 5/5</span><span class="rt-spec-pill" data-metric="kink" data-score="5">Kink 5/5</span><span class="rt-spec-pill" data-metric="weight" data-score="4">Weight 4/5</span><span class="rt-spec-pill" data-metric="rp" data-score="4">RP 4/5</span></span></div>
+<div class="rt-spec-row is-stack"><span class="rt-spec-k">Profile</span><span class="rt-spec-pills is-left"><span class="rt-spec-pill" data-metric="gameplay" data-score="4">Gameplay 4/5</span><span class="rt-spec-pill" data-metric="spice" data-score="5">Spice 5/5</span><span class="rt-spec-pill" data-metric="kink" data-score="5">Kink 5/5</span><span class="rt-spec-pill" data-metric="weight" data-score="4">Weight 4/5</span><span class="rt-spec-pill" data-metric="rp" data-score="4">RP 4/5</span></span></div>
 </div>
 </div>
 <div class="rt-sidebar-block">
