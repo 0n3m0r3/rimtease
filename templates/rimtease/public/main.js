@@ -193,6 +193,14 @@ function initVePoseFilters() {
     const tabs = [...section.querySelectorAll("[data-ve-pose-tab]")];
     const cards = [...section.querySelectorAll("[data-pose-cat]")];
     if (!tabs.length || !cards.length) return;
+    const syncOddSpan = () => {
+      cards.forEach(card => card.classList.remove("is-wide"));
+      const visible = cards.filter(card => !card.hidden);
+      if (visible.length > 1 && visible.length % 2 === 1) {
+        visible[visible.length - 1].classList.add("is-wide");
+      }
+    };
+    syncOddSpan();
     tabs.forEach(tab => {
       tab.addEventListener("click", () => {
         const target = tab.dataset.vePoseTab;
@@ -204,6 +212,7 @@ function initVePoseFilters() {
         cards.forEach(card => {
           card.hidden = target !== "all" && card.dataset.poseCat !== target;
         });
+        syncOddSpan();
       });
     });
   });
@@ -379,8 +388,6 @@ export default {
     initModScrollspy();
     initCopyLoadOrder();
     initCopyTextButtons();
-    document.querySelector(".navbar-brand")?.insertAdjacentHTML(
-      "beforeend", '<span class="rt-nav-status">In development</span>');
     document.querySelector("#logo")?.setAttribute("alt", "");
 
     // DocFX renders and refreshes these controls after the start hook.

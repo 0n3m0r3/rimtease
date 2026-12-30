@@ -277,21 +277,26 @@ function setupModPageControls(modPage, onToggle) {
   const downloadBtn = heading?.querySelector(".rt-download-button");
   if (!heading) return null;
 
-  let ctaRow = heading.querySelector(".rt-mod-cta-row");
-  if (!ctaRow) {
-    ctaRow = el("div", { className: "rt-mod-cta-row" });
-    if (downloadBtn) downloadBtn.replaceWith(ctaRow);
-    else heading.append(ctaRow);
+  const hideMastheadToggle = heading.hasAttribute("data-no-masthead-pack")
+    && !!modPage.querySelector("[data-sidebar-pack-slot]");
+  let toggleBtn = null;
+  if (!hideMastheadToggle) {
+    let ctaRow = heading.querySelector(".rt-mod-cta-row");
+    if (!ctaRow) {
+      ctaRow = el("div", { className: "rt-mod-cta-row" });
+      if (downloadBtn) downloadBtn.replaceWith(ctaRow);
+      else heading.append(ctaRow);
+    }
+    toggleBtn = el("button", {
+      type: "button",
+      className: "rt-pack-toggle rt-pack-toggle-lg",
+      "data-pack-toggle": modId,
+      text: "Add to pack"
+    });
+    toggleBtn.addEventListener("click", () => onToggle(modId));
+    ctaRow.append(toggleBtn);
+    if (downloadBtn) ctaRow.append(downloadBtn);
   }
-  const toggleBtn = el("button", {
-    type: "button",
-    className: "rt-pack-toggle rt-pack-toggle-lg",
-    "data-pack-toggle": modId,
-    text: "Add to pack"
-  });
-  toggleBtn.addEventListener("click", () => onToggle(modId));
-  ctaRow.append(toggleBtn);
-  if (downloadBtn) ctaRow.append(downloadBtn);
 
   const existingBack = modPage.querySelector("[data-catalog-back]");
   const hideMastheadSummary = heading.hasAttribute("data-no-pack-summary");
@@ -326,7 +331,7 @@ function setupModPageControls(modPage, onToggle) {
 
   return {
     modId,
-    toggleBtns: [toggleBtn, ...(sidebarToggleBtn ? [sidebarToggleBtn] : [])],
+    toggleBtns: [toggleBtn, sidebarToggleBtn].filter(Boolean),
     summaryLinks: [summaryLink, sidebarSummaryLink].filter(Boolean)
   };
 }

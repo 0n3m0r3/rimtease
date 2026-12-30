@@ -13,15 +13,14 @@
   <rect width="1536" height="1024" fill="url(#grid2)"/>
   <rect x="64" y="64" width="1408" height="896" fill="none" stroke="#c9a74e" stroke-opacity="0.32" stroke-width="3" stroke-dasharray="14 10"/>
   <path d="M64 118V64h54M1418 64h54v54M1472 906v54h-54M118 960H64v-54" fill="none" stroke="#c9a74e" stroke-width="5"/>
-  <g transform="translate(768 415)">
+  <g transform="translate(768 380) scale(1.38)">
     <circle r="118" fill="#181512" stroke="#c9a74e" stroke-width="4" stroke-opacity="0.65"/>
     <ellipse cy="-6" rx="64" ry="38" fill="none" stroke="#e2be6c" stroke-width="14"/>
     <circle cy="38" r="18" fill="#f5e3b0" stroke="#0b0e12" stroke-width="4"/>
     <path d="M-98 -68l22-14M98 -68l-22-14M0 -144v24" stroke="#e2be6c" stroke-opacity="0.5" stroke-width="4" stroke-linecap="round"/>
   </g>
   <g text-anchor="middle" font-family="Arial, Helvetica, sans-serif">
-    <text x="768" y="610" fill="#c9a74e" font-size="20" font-weight="700" letter-spacing="4">SCREENSHOT PLACEHOLDER · 02 / 04</text>
-    <text x="768" y="668" fill="#f5f1e6" font-size="44" font-weight="700">Collar Ceremony &amp; Key Handover</text>
-    <text x="768" y="718" fill="#9aa3ae" font-size="24">Dedicated Dungeon lighting, gathered witnesses and pledged Keyholder custody</text>
+    <text x="768" y="665" fill="#f5f1e6" font-size="58" font-weight="700">Collar Ceremony &amp; Key Handover</text>
+    <text x="768" y="730" fill="#c9a74e" font-size="28" font-weight="700" letter-spacing="5">SLIDE 02 / 04 · PLACEHOLDER</text>
   </g>
 </svg>
