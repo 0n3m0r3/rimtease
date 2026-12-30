@@ -33,7 +33,7 @@ _disableBreadcrumb: true
 <span class="rt-cover-badges" aria-hidden="true"><span class="rt-cover-version">1.7</span></span>
 <span class="rt-cover-dlc" aria-hidden="true"><img class="rt-cover-dlc-logo" src="../images/brand/logo-bdsm.svg" width="1028" height="256" alt=""></span>
 </div>
-<div class="rt-mod-heading" data-no-pack-summary><span class="rt-kicker">RimTease collection · Activities &amp; equipment</span><h1>BDSM</h1><p class="rt-mod-tagline">Leather, rope, keys and quiet trust.</p><p>Build a private Dungeon, lock collars and chastity with physical Keyholder keys, balance Denial against Aftercare, and run four secular ceremonies from camp to industrial infirmary.</p><div class="rt-page-badges"><span class="rt-badge-age">18+</span><span class="rt-badge-ok">No DLC required</span><span class="rt-dlc-inline is-ideo"><svg aria-hidden="true"><use href="#i-dlc-ideology"/></svg>Ideology ready</span><span class="rt-dlc-inline is-bio"><svg aria-hidden="true"><use href="#i-dlc-biotech"/></svg>Biotech ready</span></div></div>
+<div class="rt-mod-heading" data-no-pack-summary><span class="rt-kicker">RimTease collection · Activities &amp; equipment</span><h1>BDSM</h1><p class="rt-mod-tagline">Leather, rope, keys and quiet trust.</p><p>Build a private Dungeon, lock collars and chastity with physical Keyholder keys, balance Denial against Aftercare, and run four secular ceremonies from camp to industrial infirmary.</p><div class="rt-page-badges"><span class="rt-badge-age">18+</span><span class="rt-badge-ok">No DLC required</span><span class="rt-dlc-inline is-ideo"><svg aria-hidden="true"><use href="#i-dlc-ideology"/></svg>Enhances Ideology</span><span class="rt-dlc-inline is-bio"><svg aria-hidden="true"><use href="#i-dlc-biotech"/></svg>Enhances Biotech</span></div></div>
 </header>
 
 <div class="rt-mod-layout">
@@ -96,22 +96,22 @@ _disableBreadcrumb: true
 <div class="rt-rw-head"><h2>How it plays</h2><span class="rt-rw-head-note">Colony gameplay loop</span></div>
 <div class="rt-bdsm-loop">
 <button type="button" class="rt-bdsm-bay" data-rt-jump-tab="traits">
-<div class="rt-bdsm-bay-head"><span class="rt-bdsm-bay-ico"><img src="../images/bdsm-icons/mech-safeword.webp" width="256" height="256" alt="" loading="lazy"></span><div class="rt-bdsm-bay-title"><span class="rt-bdsm-bay-step">Step 01</span><strong>Set a dynamic &amp; boundaries</strong></div><span class="rt-bdsm-bay-go" aria-hidden="true">↗</span></div>
+<div class="rt-bdsm-bay-head"><span class="rt-bdsm-bay-ico"><img src="../images/bdsm-icons/mech-safeword.webp" width="256" height="256" alt="" loading="lazy"></span><div class="rt-bdsm-bay-title"><span class="rt-bdsm-bay-step">Step 01</span><strong>Set a dynamic &amp; boundaries</strong></div></div>
 <span class="rt-bdsm-bay-copy">Colonists with Dominant, Submissive or Switch traits lead dynamics, while loving couples (≥&nbsp;+40 opinion) can join gently without changing traits. Each Dominant’s Safeword policy sets whether scenes always stop at a limit or risk pushing further.</span>
 <span class="rt-bdsm-bay-foot"><span class="rt-bdsm-bay-link">Traits &amp; Safeword →</span></span>
 </button>
 <button type="button" class="rt-bdsm-bay" data-rt-jump-tab="poses">
-<div class="rt-bdsm-bay-head"><span class="rt-bdsm-bay-ico"><img src="../images/bdsm-icons/act-bondage.webp" width="256" height="256" alt="" loading="lazy"></span><div class="rt-bdsm-bay-title"><span class="rt-bdsm-bay-step">Step 02</span><strong>Play scenes &amp; furnish a Dungeon</strong></div><span class="rt-bdsm-bay-go" aria-hidden="true">↗</span></div>
+<div class="rt-bdsm-bay-head"><span class="rt-bdsm-bay-ico"><img src="../images/bdsm-icons/act-bondage.webp" width="256" height="256" alt="" loading="lazy"></span><div class="rt-bdsm-bay-title"><span class="rt-bdsm-bay-step">Step 02</span><strong>Play scenes &amp; furnish a Dungeon</strong></div></div>
 <span class="rt-bdsm-bay-copy">Start on Day 1 with floor ropework and over-the-knee play, then expand into a closed Dungeon room with restraint stations and 20 poses — blocking witness mood penalties while granting up to +8 room impressiveness.</span>
 <span class="rt-bdsm-bay-foot"><span class="rt-bdsm-bay-link">20 Poses &amp; Dungeon →</span></span>
 </button>
 <button type="button" class="rt-bdsm-bay" data-rt-jump-tab="dungeon">
-<div class="rt-bdsm-bay-head"><span class="rt-bdsm-bay-ico"><img src="../images/bdsm-icons/item-key-timer.webp" width="256" height="256" alt="" loading="lazy"></span><div class="rt-bdsm-bay-title"><span class="rt-bdsm-bay-step">Step 03</span><strong>Lock gear &amp; hold keys</strong></div><span class="rt-bdsm-bay-go" aria-hidden="true">↗</span></div>
+<div class="rt-bdsm-bay-head"><span class="rt-bdsm-bay-ico"><img src="../images/bdsm-icons/item-key-timer.webp" width="256" height="256" alt="" loading="lazy"></span><div class="rt-bdsm-bay-title"><span class="rt-bdsm-bay-step">Step 03</span><strong>Lock gear &amp; hold keys</strong></div></div>
 <span class="rt-bdsm-bay-copy">Fasten collars, cuffs, cages or chastity under a physical Keyholder key or a 6&nbsp;h–7&nbsp;d mechanical timer to build Denial zeal. Spare keys in the Dungeon Cabinet and emergency releases keep colonists safe during raids or fires.</span>
 <span class="rt-bdsm-bay-foot"><span class="rt-bdsm-bay-link">Dungeon &amp; Gear →</span></span>
 </button>
 <button type="button" class="rt-bdsm-bay" data-rt-jump-tab="traits" data-rt-jump-hash="#relations">
-<div class="rt-bdsm-bay-head"><span class="rt-bdsm-bay-ico"><img src="../images/bdsm-icons/mood-aftercare.webp" width="256" height="256" alt="" loading="lazy"></span><div class="rt-bdsm-bay-title"><span class="rt-bdsm-bay-step">Step 04</span><strong>Deliver Aftercare &amp; seal bonds</strong></div><span class="rt-bdsm-bay-go" aria-hidden="true">↗</span></div>
+<div class="rt-bdsm-bay-head"><span class="rt-bdsm-bay-ico"><img src="../images/bdsm-icons/mood-aftercare.webp" width="256" height="256" alt="" loading="lazy"></span><div class="rt-bdsm-bay-title"><span class="rt-bdsm-bay-step">Step 04</span><strong>Deliver Aftercare &amp; seal bonds</strong></div></div>
 <span class="rt-bdsm-bay-copy">Staying after a scene grounds partners into lasting Aftercare Glow or Subspace; walking away triggers Sub-drop. Formalize relationships through four secular ceremonies — from Collar pledges to Aerial Shibari showcases.</span>
 <span class="rt-bdsm-bay-foot"><span class="rt-bdsm-bay-delta"><span class="is-pos">+10–15 glow</span><span class="is-sep">/</span><span class="is-neg">−8 drop</span></span><span class="rt-bdsm-bay-link">Relations &amp; Rituals →</span></span>
 </button>
@@ -193,7 +193,7 @@ _disableBreadcrumb: true
 
 <section class="rt-rw-panel" role="tabpanel" data-rt-panel="traits" id="traits" aria-label="Traits and Consent" hidden>
 <div class="rt-rw-section" data-rw-inspector>
-<div class="rt-rw-head"><h2>New traits</h2></div>
+<div class="rt-rw-head"><h2>New traits</h2><span class="rt-rw-head-note">3 mutually exclusive traits</span></div>
 <p class="rt-rw-lead">BDSM adds three mutually exclusive disposition traits that shape who leads, who yields and how intensely colonists react to scenes — without overwriting vanilla or RimTease Core personalities.</p>
 <div class="rt-codex">
 <div class="rt-codex-list">
@@ -211,10 +211,6 @@ _disableBreadcrumb: true
 
 <div class="ve-thumb sm is-sil"><img src="../images/bdsm-icons/trait-switch.webp" width="256" height="256" alt="" loading="lazy"></div>
 <span class="rt-tile-body"><span class="rt-tile-title">Switch</span><span class="rt-tile-sub">Either role by partner</span></span>
-</button>
-<button type="button" class="rt-tile is-text-tile" data-rw-trigger="synergies" aria-pressed="false">
-<div class="ve-thumb sm is-sil is-sym"><svg aria-hidden="true"><use href="#i-arrows-h"/></svg></div>
-<span class="rt-tile-body"><span class="rt-tile-title">Vanilla &amp; Core synergies</span><span class="rt-tile-sub">8 vanilla traits · 3 Core axes</span></span>
 </button>
 </div>
 <div class="rt-rw-inspector">
@@ -277,32 +273,29 @@ _disableBreadcrumb: true
 </dl>
 </div>
 </div>
-<div class="rt-rw-inspect-pane" data-rw-pane="synergies" hidden>
-<div class="rt-rw-insp-head">
-<div class="rt-rw-insp-title-wrap"><div><h4>Vanilla &amp; Core synergies (not added by BDSM)</h4><div class="rt-rw-insp-badges"><span class="rt-rw-pill">8 vanilla traits</span><span class="rt-rw-pill">3 Core axes</span></div></div></div>
+</div>
+</div>
+</div>
 
+<div class="rt-rw-section" id="trait-synergies">
+<div class="rt-rw-head"><h3>Vanilla &amp; RimTease Core synergies</h3><span class="rt-rw-head-note">Not added by BDSM · 8 vanilla traits · 3 Core axes</span></div>
+<p class="rt-rw-lead">Existing vanilla RimWorld traits and <a href="core.md" data-mod-link>RimTease Core</a> personality axes react dynamically to BDSM scenes, locks and Aftercare — without adding or replacing any trait definitions.</p>
+<span class="rt-rw-subkicker">Vanilla RimWorld traits</span>
+<div class="rt-synergy-grid">
+<div class="rt-synergy-row"><strong>Kind / Empathic</strong><span>+50% Aftercare quality</span></div>
+<div class="rt-synergy-row"><strong>Wimp</strong><span>Gentler consent, capped at Gentle</span></div>
+<div class="rt-synergy-row"><strong>Neurotic</strong><span><em>Reassuring Frame</em> offsets break risk</span></div>
+<div class="rt-synergy-row"><strong>Masochist</strong><span>Zero penalty from impact marks</span></div>
+<div class="rt-synergy-row"><strong>Iron-willed</strong><span>Steadier under Denial &amp; locks</span></div>
+<div class="rt-synergy-row"><strong>Ascetic</strong><span>Ignores Dungeon luxury, calm in chastity</span></div>
+<div class="rt-synergy-row"><strong>Jealous / Greedy</strong><span>Reacts to outside play or nicer rooms</span></div>
+<div class="rt-synergy-row"><strong>Abrasive / Bloodlust / Psychopath</strong><span>Higher limit-crossing risk</span></div>
 </div>
-<div class="rt-rw-insp-grid is-stack">
-<div class="rt-rw-insp-main">
-<ul class="rt-rw-insp-list">
-<li><strong>Kind / Empathic:</strong> +50% Aftercare quality</li>
-<li><strong>Wimp:</strong> gentler consent, capped at Gentle</li>
-<li><strong>Neurotic:</strong> <em>Reassuring Frame</em> offsets break risk</li>
-<li><strong>Masochist:</strong> zero penalty from impact marks</li>
-<li><strong>Iron-willed:</strong> steadier under Denial &amp; locks</li>
-<li><strong>Ascetic:</strong> ignores Dungeon luxury, calm in chastity</li>
-<li><strong>Jealous / Greedy:</strong> reacts to outside play or nicer rooms</li>
-<li><strong>Abrasive / Bloodlust / Psychopath:</strong> higher limit-crossing risk</li>
-</ul>
-</div>
-<div class="ve-axes-grid" style="margin-top:0">
+<span class="rt-rw-subkicker">RimTease Core personality axes</span>
+<div class="ve-axes-grid rt-synergy-axes">
 <div class="ve-axis-card"><div class="ve-axis-head"><span><span class="ve-source-tag is-core">Core</span>Initiation rate</span></div><div class="ve-axis-poles"><div class="ve-pole is-neg"><strong>Shy</strong><span>×0.5 rate</span></div><svg class="ve-axis-vs" aria-hidden="true"><use href="#i-arrows-h"/></svg><div class="ve-pole is-pos"><strong>Bold</strong><span>×1.5 rate</span></div></div></div>
 <div class="ve-axis-card"><div class="ve-axis-head"><span><span class="ve-source-tag is-core">Core</span>Seen in public</span></div><div class="ve-axis-poles"><div class="ve-pole is-neg"><strong>Discreet</strong><span>Lower mood</span></div><svg class="ve-axis-vs" aria-hidden="true"><use href="#i-arrows-h"/></svg><div class="ve-pole is-pos"><strong>Exhibitionist</strong><span>+4 / +6 mood</span></div></div></div>
 <div class="ve-axis-card"><div class="ve-axis-head"><span><span class="ve-source-tag is-core">Core</span>Witnessing play</span></div><div class="ve-axis-poles"><div class="ve-pole is-neg"><strong>Prude</strong><span>−5 mood</span></div><svg class="ve-axis-vs" aria-hidden="true"><use href="#i-arrows-h"/></svg><div class="ve-pole is-pos"><strong>Voyeur</strong><span>+5 mood</span></div></div></div>
-</div>
-</div>
-</div>
-</div>
 </div>
 </div>
 
@@ -402,12 +395,12 @@ _disableBreadcrumb: true
 <button type="button" class="rt-tile is-featured is-selected" data-rw-trigger="bondage-bed" data-rw-era="ind" aria-pressed="true">
 <span class="rt-tile-top"><span class="rt-era-tag is-ind">Ind</span></span>
 <div class="ve-brackets sm"><img src="../images/bdsm-icons/struct-bondage-bed.webp" width="256" height="256" alt="" loading="lazy"></div>
-<span class="rt-tile-body"><span class="rt-tile-title">Bondage Bed</span><span class="rt-tile-sub">2 styles · 3 modes (Bed, Play, Containment)</span></span>
+<span class="rt-tile-body"><span class="rt-tile-title">Bondage Bed</span><span class="rt-tile-sub">Bed · Play · Containment</span></span>
 </button>
 <button type="button" class="rt-tile is-featured" id="exam-chair" data-rw-trigger="exam-chair" data-rw-era="ind" aria-pressed="false">
 <span class="rt-tile-top"><span class="rt-era-tag is-ind">Ind</span><span class="rt-dlc-mini is-bio" title="Enhanced with Biotech DLC"><svg aria-hidden="true"><use href="#i-dlc-biotech"/></svg></span></span>
 <div class="ve-brackets sm"><img src="../images/bdsm-icons/struct-exam-chair.webp" width="256" height="256" alt="" loading="lazy"></div>
-<span class="rt-tile-body"><span class="rt-tile-title">Exam / Gynecological Chair</span><span class="rt-tile-sub">+10% Fertility · +15% Birth · Biotech ready</span></span>
+<span class="rt-tile-body"><span class="rt-tile-title">Exam / Gynecological Chair</span><span class="rt-tile-sub">Infirmary · Biotech fertility</span></span>
 </button>
 <button type="button" class="rt-tile" data-rw-trigger="tying-post" data-rw-era="day1" aria-pressed="false">
 <span class="rt-tile-top"><span class="rt-era-tag">Day 1</span></span>
@@ -1144,5 +1137,4 @@ _disableBreadcrumb: true
 </aside>
 </div>
 
-<nav class="rt-page-footer" aria-label="Mod navigation"><a href="../index.md#the-mods" data-catalog-back><svg width="15" height="15" aria-hidden="true"><use href="#i-arrow-left"/></svg><span>Back to the collection</span></a></nav>
 </div>
