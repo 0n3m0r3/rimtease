@@ -850,6 +850,7 @@ _disableBreadcrumb: true
 </details>
 <h3 class="rt-ve-subhead" id="ideology">Added with Ideology DLC</h3>
 <div class="ve-req-banner is-dlc is-standalone"><span class="ve-req-banner-l"><svg class="ve-mi" aria-hidden="true"><use href="#i-puzzle"/></svg>Requires <strong>Ideology DLC</strong></span><small>Pairs with <a href="sins-precepts.md" data-mod-link>Sins &amp; Precepts</a> &amp; <a href="chastity-tech.md" data-mod-link>Chastity Tech</a> · includes <em>Dungeon Submissive</em> slave slot</small></div>
+<h4 class="ve-ideo-kicker"><svg class="ve-mi" aria-hidden="true"><use href="#i-flame"/></svg><span>Meme</span><small>1</small></h4>
 <div class="ve-card is-ideo">
 <div class="ve-ideo-head">
 <div class="ve-ideo-crest"><img src="../images/bdsm-icons/ideo-meme-ds.webp" width="256" height="256" alt="" loading="lazy"></div>
@@ -864,7 +865,8 @@ _disableBreadcrumb: true
 </div>
 </div>
 </div>
-<div class="ve-grid-2" id="ideo-precepts">
+<h4 class="ve-ideo-kicker" id="ideo-precepts"><svg class="ve-mi" aria-hidden="true"><use href="#i-book"/></svg><span>Precepts</span><small>2 · click a level to inspect</small></h4>
+<div class="ve-grid-2">
 <div class="ve-card is-ideo" data-ve-precept="submissive-class">
 <div class="ve-ideo-head">
 <div class="ve-ideo-crest"><img src="../images/bdsm-icons/ideo-precept-class.webp" width="256" height="256" alt="" loading="lazy"></div>
@@ -934,7 +936,8 @@ _disableBreadcrumb: true
 </div>
 </div>
 </div>
-<div class="ve-card is-ideo" id="ideo-role">
+<h4 class="ve-ideo-kicker" id="ideo-role"><svg class="ve-mi" aria-hidden="true"><use href="#i-crown"/></svg><span>Specialist Role &amp; Slave Slot</span><small>1 role · 3 abilities · 1 slave slot</small></h4>
+<div class="ve-card is-ideo">
 <div class="ve-ideo-head">
 <div class="ve-ideo-crest"><img src="../images/bdsm-icons/ideo-role-keyholder.webp" width="256" height="256" alt="" loading="lazy"></div>
 <div class="ve-content">
@@ -956,7 +959,8 @@ _disableBreadcrumb: true
 <div class="ve-meta-line"><span><svg class="ve-mi" aria-hidden="true"><use href="#i-book"/></svg>D/s Dynamic Meme</span><span><svg class="ve-mi" aria-hidden="true"><use href="#i-star"/></svg><strong>Social 6+ · Dom / Switch</strong></span><span><svg class="ve-mi" aria-hidden="true"><use href="#i-shirt"/></svg>Ceremonial collar / sash</span><span><svg class="ve-mi" aria-hidden="true"><use href="#i-people"/></svg>+ <strong>Dungeon Submissive</strong> slave slot</span><span><svg class="ve-mi" aria-hidden="true"><use href="#i-ban"/></svg>No disabled work</span></div>
 </div>
 </div>
-<div class="ve-card is-ideo" id="ideo-presets">
+<h4 class="ve-ideo-kicker" id="ideo-presets"><svg class="ve-mi" aria-hidden="true"><use href="#i-star"/></svg><span>Turnkey Ideoligion Presets</span><small>2</small></h4>
+<div class="ve-card is-ideo">
 <div class="ve-ideo-head">
 <div class="ve-ideo-crest"><img src="../images/bdsm-icons/ideo-presets.webp" width="256" height="256" alt="" loading="lazy"></div>
 <div class="ve-content">

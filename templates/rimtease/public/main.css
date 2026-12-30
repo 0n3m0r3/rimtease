@@ -5678,7 +5678,7 @@ html.rt-age-locked #search-results {
   --ve-bar-fill: #4b525c;
   --ve-banner-bg: linear-gradient(180deg, #876f49 0%, #6d5838 55%, #5b482d 100%);
   --ve-banner-border: #a88d62;
-  --ve-ideo-bg: linear-gradient(180deg, #322a1f 0%, #1e1b17 100%);
+  --ve-ideo-bg: linear-gradient(180deg, rgba(201, 167, 78, 0.09) 0%, rgba(201, 167, 78, 0.02) 100%);
   --ve-ideo-gold: #c9a74e;
   --ve-gold-ink: #16140e;
   --ve-req-bg: rgba(74, 148, 196, 0.14);
@@ -5708,7 +5708,7 @@ html.rt-age-locked #search-results {
   --ve-brk: #2c3742;
   --ve-bar-track: #d6dfe8;
   --ve-bar-fill: #9aaab9;
-  --ve-ideo-bg: linear-gradient(180deg, #f8f3e6 0%, #f1ead8 100%);
+  --ve-ideo-bg: linear-gradient(180deg, rgba(168, 131, 44, 0.09) 0%, rgba(168, 131, 44, 0.02) 100%);
   --ve-ideo-gold: #a8832c;
   --ve-req-bg: #e5f3fc;
   --ve-req-border: #559ac2;
@@ -5770,7 +5770,13 @@ html.rt-age-locked #search-results {
 }
 
 .rt-mod-page .ve-card.is-ideo {
-  border-color: var(--ve-ideo-gold);
+  border-color: rgba(201, 167, 78, 0.36);
+  border-top: 2px solid var(--ve-ideo-gold);
+}
+
+[data-bs-theme="light"] .rt-mod-page .ve-card.is-ideo {
+  border-color: rgba(168, 131, 44, 0.36);
+  border-top-color: var(--ve-ideo-gold);
 }
 
 .rt-mod-page .ve-req-banner {
@@ -5825,6 +5831,7 @@ html.rt-age-locked #search-results {
 
 .rt-mod-page .ve-inner.col {
   flex-direction: column;
+  align-items: stretch;
   gap: 12px;
 }
 
@@ -6159,20 +6166,25 @@ html.rt-age-locked #search-results {
 }
 
 /* Collapsible RimWorld Inspector Drawer */
-.rt-mod-page .ve-all-stats {
+.rt-mod-page details.ve-all-stats {
+  margin: 0;
+  padding: 0;
+  border: 0;
   border-top: 1px solid var(--ve-line);
+  border-radius: 0;
   background: transparent;
+  font-size: inherit;
 }
 
-.rt-mod-page .ve-all-stats.is-standalone {
+.rt-mod-page details.ve-all-stats.is-standalone {
   border: 1px solid var(--ve-line);
   border-radius: 3px;
   background: var(--ve-bg-panel);
   transition: border-color 0.14s ease;
 }
 
-.rt-mod-page .ve-all-stats.is-standalone:hover,
-.rt-mod-page .ve-all-stats.is-standalone[open] {
+.rt-mod-page details.ve-all-stats.is-standalone:hover,
+.rt-mod-page details.ve-all-stats.is-standalone[open] {
   border-color: var(--ve-border);
 }
 
@@ -6262,13 +6274,14 @@ html.rt-age-locked #search-results {
   transform: rotate(180deg);
 }
 
-.rt-mod-page .ve-all-stats[open] summary {
+.rt-mod-page details.ve-all-stats[open] > summary {
+  margin-bottom: 0;
   color: var(--ve-white);
   background: rgba(255, 255, 255, 0.035);
   border-bottom: 1px solid var(--ve-line);
 }
 
-[data-bs-theme="light"] .rt-mod-page .ve-all-stats[open] summary {
+[data-bs-theme="light"] .rt-mod-page details.ve-all-stats[open] > summary {
   background: rgba(16, 24, 34, 0.04);
 }
 
@@ -6550,7 +6563,11 @@ html.rt-age-locked #search-results {
   gap: 18px;
   padding: 16px 18px;
   background: var(--ve-ideo-bg);
-  border-bottom: 1px solid var(--ve-ideo-gold);
+  border-bottom: 1px solid rgba(201, 167, 78, 0.22);
+}
+
+[data-bs-theme="light"] .rt-mod-page .ve-ideo-head {
+  border-bottom-color: rgba(168, 131, 44, 0.22);
 }
 
 .rt-mod-page .ve-ideo-head:last-child {
@@ -6563,9 +6580,10 @@ html.rt-age-locked #search-results {
   flex: 0 0 104px;
   display: grid;
   place-items: center;
-  background: radial-gradient(circle, rgba(201, 167, 78, 0.22) 0%, rgba(16, 14, 10, 0.88) 76%);
-  border: 2px solid var(--ve-ideo-gold);
-  box-shadow: inset 0 0 16px rgba(201, 167, 78, 0.22);
+  background: radial-gradient(circle, rgba(201, 167, 78, 0.18) 0%, rgba(16, 14, 10, 0.85) 78%);
+  border: 1px solid rgba(201, 167, 78, 0.50);
+  border-radius: 2px;
+  box-shadow: inset 0 0 12px rgba(201, 167, 78, 0.14);
 }
 
 [data-bs-theme="light"] .rt-mod-page .ve-ideo-crest {
@@ -6684,10 +6702,13 @@ html.rt-age-locked #search-results {
   font-size: 12px;
   font-weight: 600;
   line-height: 1.25;
+  text-align: center;
+  border-radius: 2px;
   cursor: pointer;
   background: var(--ve-bg-recess);
   border: 1px solid var(--ve-line);
   color: var(--ve-muted);
+  transition: background 0.14s ease, border-color 0.14s ease, color 0.14s ease;
 }
 
 .rt-mod-page .ve-lvl-btn:hover {
@@ -6696,9 +6717,14 @@ html.rt-age-locked #search-results {
 }
 
 .rt-mod-page .ve-lvl-btn.on {
-  background: var(--ve-banner-bg);
+  background: rgba(201, 167, 78, 0.16);
   border-color: var(--ve-ideo-gold);
-  color: #ffffff;
+  color: var(--ve-white);
+}
+
+[data-bs-theme="light"] .rt-mod-page .ve-lvl-btn.on {
+  background: rgba(168, 131, 44, 0.16);
+  color: var(--ve-white);
 }
 
 .rt-mod-page .ve-lvl-readout {
@@ -6722,9 +6748,11 @@ html.rt-age-locked #search-results {
   align-items: center;
   gap: 10px;
   padding: 9px 11px;
-  background: var(--ve-gizmo-bg);
-  border: 1px solid var(--ve-border);
-  box-shadow: inset 0 1px 0 rgba(255, 255, 255, 0.12);
+  background: var(--ve-bg-recess);
+  border: 1px solid var(--ve-line);
+  border-left: 2px solid var(--ve-ideo-gold);
+  border-radius: 2px;
+  box-shadow: none;
   min-width: 0;
 }
 
@@ -6734,8 +6762,9 @@ html.rt-age-locked #search-results {
   flex: 0 0 42px;
   display: grid;
   place-items: center;
-  background: var(--ve-bg-recess);
-  border: 1px solid var(--ve-ideo-gold);
+  background: rgba(201, 167, 78, 0.07);
+  border: 1px solid rgba(201, 167, 78, 0.38);
+  border-radius: 2px;
   color: var(--ve-ideo-gold);
 }
 
@@ -7720,8 +7749,17 @@ html.rt-age-locked #search-results {
   gap: 15px;
 }
 
-.rt-mod-page .rt-rail-details {
+.rt-mod-page details.rt-rail-details {
   margin: 0;
+  padding: 0;
+  border: 0;
+  border-radius: 0;
+  background: transparent;
+  font-size: inherit;
+}
+
+.rt-mod-page details.rt-rail-details[open] > summary.rt-rail-summary {
+  margin-bottom: 0;
 }
 
 .rt-mod-page .rt-rail-summary {
@@ -7730,7 +7768,7 @@ html.rt-age-locked #search-results {
   align-items: center;
   gap: 8px;
   padding: 6px 8px;
-  margin: -6px -8px;
+  margin: 0;
   border-radius: 2px;
   cursor: pointer;
   user-select: none;
@@ -7919,8 +7957,53 @@ html.rt-age-locked #search-results {
   flex: 1;
 }
 
+.rt-mod-page .ve-grid-2 .ve-card.is-ideo .ve-lvl-tabs {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 6px;
+}
+
 .rt-mod-page .ve-grid-2 .ve-card.is-ideo .ve-lvl-readout {
   flex: 1;
+}
+
+.rt-mod-page .ve-ideo-kicker {
+  display: flex;
+  align-items: center;
+  gap: 7px;
+  margin: 6px 0 -4px;
+  scroll-margin-top: 76px;
+  font-size: 11px;
+  font-weight: 700;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  color: var(--ve-ideo-gold);
+}
+
+.rt-mod-page .ve-ideo-kicker .ve-mi {
+  width: 13px;
+  height: 13px;
+  flex: 0 0 13px;
+  vertical-align: 0;
+}
+
+.rt-mod-page .ve-ideo-kicker small {
+  font-size: 10.5px;
+  font-weight: 500;
+  letter-spacing: 0.02em;
+  text-transform: none;
+  color: var(--ve-muted);
+}
+
+.rt-mod-page .ve-ideo-kicker::after {
+  content: "";
+  flex: 1;
+  height: 1px;
+  background: rgba(201, 167, 78, 0.24);
+}
+
+[data-bs-theme="light"] .rt-mod-page .ve-ideo-kicker::after {
+  background: rgba(168, 131, 44, 0.24);
 }
 
 .rt-mod-page .ve-preset-grid {
