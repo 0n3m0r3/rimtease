@@ -198,10 +198,29 @@ test("cover-mode defaults to explicit 18+, rewrites hashed and nested soft paths
   assert.equal(resolveCoverSrc("images/colony-evening.png", "soft"), "images/colony-evening.png");
   assert.equal(resolveCoverSrc("images/cover-forbidden-altars.png", "soft"), "images/cover-forbidden-altars.png");
 
+  // Empty placeholder covers stay untouched in soft mode
+  assert.equal(resolveCoverSrc("images/placeholder-cover.svg", "soft"), "images/placeholder-cover.svg");
+  assert.equal(resolveCoverSrc("../images/placeholder-cover.svg", "soft"), "../images/placeholder-cover.svg");
+
   // All 21 declared soft slugs have matching PNG files in images/soft/
   assert.equal(SOFT_COVER_SLUGS.size, 21);
   for (const slug of SOFT_COVER_SLUGS) {
     const fileUrl = new URL(`../images/soft/cover-${slug}-soft.png`, import.meta.url);
     assert.equal(existsSync(fileUrl), true, `Missing soft cover for ${slug}`);
   }
+});
+
+test("new P3, Races and P4 mods resolve transitive dependencies and DLCs cleanly", () => {
+  const horseys = resolvePack(catalog, ["races-horseys"]);
+  assert.deepEqual(horseys.loadOrder, ["rimweave", "body", "themes", "core", "genes", "races-horseys"]);
+  assert.deepEqual(horseys.requiredDlcs, ["biotech"]);
+
+  const lustmancy = resolvePack(catalog, ["lustmancy"]);
+  assert.deepEqual(lustmancy.requiredDlcs, ["royalty"]);
+
+  const cruiser = resolvePack(catalog, ["pleasure-cruiser"]);
+  assert.deepEqual(cruiser.requiredDlcs, ["odyssey"]);
+
+  const stations = resolvePack(catalog, ["kink-stations"]);
+  assert.deepEqual(stations.loadOrder, ["rimweave", "body", "core", "positions", "bdsm", "kink-stations"]);
 });

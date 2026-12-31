@@ -62,11 +62,15 @@
       "status": "development",
       "page": "mods/body.html",
       "externalUrl": null,
-      "requires": ["rimweave"],
+      "requires": [
+        "rimweave"
+      ],
       "requiresDlc": [],
       "optional": [],
       "conflicts": [],
-      "loadAfter": ["rimweave"],
+      "loadAfter": [
+        "rimweave"
+      ],
       "release": null,
       "profile": {
         "focus": 4,
@@ -87,11 +91,17 @@
       "status": "development",
       "page": "mods/themes.html",
       "externalUrl": null,
-      "requires": ["rimweave", "body"],
+      "requires": [
+        "rimweave",
+        "body"
+      ],
       "requiresDlc": [],
       "optional": [],
       "conflicts": [],
-      "loadAfter": ["rimweave", "body"],
+      "loadAfter": [
+        "rimweave",
+        "body"
+      ],
       "release": null,
       "profile": {
         "focus": 1,
@@ -112,11 +122,20 @@
       "status": "development",
       "page": "mods/core.html",
       "externalUrl": null,
-      "requires": ["rimweave"],
+      "requires": [
+        "rimweave"
+      ],
       "requiresDlc": [],
-      "optional": ["body", "themes"],
+      "optional": [
+        "body",
+        "themes"
+      ],
       "conflicts": [],
-      "loadAfter": ["rimweave", "body", "themes"],
+      "loadAfter": [
+        "rimweave",
+        "body",
+        "themes"
+      ],
       "release": null,
       "profile": {
         "focus": 4,
@@ -137,11 +156,20 @@
       "status": "concept",
       "page": "mods/positions.html",
       "externalUrl": null,
-      "requires": ["core", "body"],
+      "requires": [
+        "core",
+        "body"
+      ],
       "requiresDlc": [],
-      "optional": ["themes"],
+      "optional": [
+        "themes"
+      ],
       "conflicts": [],
-      "loadAfter": ["core", "body", "themes"],
+      "loadAfter": [
+        "core",
+        "body",
+        "themes"
+      ],
       "release": null,
       "profile": {
         "focus": 2,
@@ -162,11 +190,22 @@
       "status": "concept",
       "page": "mods/bdsm.html",
       "externalUrl": null,
-      "requires": ["positions"],
+      "requires": [
+        "positions"
+      ],
       "requiresDlc": [],
-      "optional": ["themes", "lingerie", "sins-precepts"],
+      "optional": [
+        "themes",
+        "lingerie",
+        "sins-precepts"
+      ],
       "conflicts": [],
-      "loadAfter": ["positions", "core", "body", "themes"],
+      "loadAfter": [
+        "positions",
+        "core",
+        "body",
+        "themes"
+      ],
       "release": null,
       "profile": {
         "focus": 3,
@@ -187,11 +226,21 @@
       "status": "concept",
       "page": "mods/lingerie.html",
       "externalUrl": null,
-      "requires": ["body", "themes"],
+      "requires": [
+        "body",
+        "themes"
+      ],
       "requiresDlc": [],
-      "optional": ["core", "positions"],
+      "optional": [
+        "core",
+        "positions"
+      ],
       "conflicts": [],
-      "loadAfter": ["body", "themes", "core"],
+      "loadAfter": [
+        "body",
+        "themes",
+        "core"
+      ],
       "release": null,
       "profile": {
         "focus": 1,
@@ -212,11 +261,25 @@
       "status": "concept",
       "page": "mods/sins-precepts.html",
       "externalUrl": null,
-      "requires": ["core"],
-      "requiresDlc": ["ideology"],
-      "optional": ["body", "themes", "positions", "lingerie"],
+      "requires": [
+        "core"
+      ],
+      "requiresDlc": [
+        "ideology"
+      ],
+      "optional": [
+        "body",
+        "themes",
+        "positions",
+        "lingerie"
+      ],
       "conflicts": [],
-      "loadAfter": ["core", "body", "themes", "positions"],
+      "loadAfter": [
+        "core",
+        "body",
+        "themes",
+        "positions"
+      ],
       "release": null,
       "profile": {
         "focus": 5,
@@ -237,11 +300,24 @@
       "status": "concept",
       "page": "mods/genes.html",
       "externalUrl": null,
-      "requires": ["core", "body"],
-      "requiresDlc": ["biotech"],
-      "optional": ["themes", "positions", "sins-precepts"],
+      "requires": [
+        "core",
+        "body"
+      ],
+      "requiresDlc": [
+        "biotech"
+      ],
+      "optional": [
+        "themes",
+        "positions",
+        "sins-precepts"
+      ],
       "conflicts": [],
-      "loadAfter": ["core", "body", "themes"],
+      "loadAfter": [
+        "core",
+        "body",
+        "themes"
+      ],
       "release": null,
       "profile": {
         "focus": 4,
@@ -262,11 +338,24 @@
       "status": "concept",
       "page": "mods/red-light.html",
       "externalUrl": null,
-      "requires": ["core"],
+      "requires": [
+        "core"
+      ],
       "requiresDlc": [],
-      "optional": ["body", "themes", "positions", "lingerie", "bdsm", "lust-chemistry"],
+      "optional": [
+        "body",
+        "themes",
+        "positions",
+        "lingerie",
+        "bdsm",
+        "lust-chemistry"
+      ],
       "conflicts": [],
-      "loadAfter": ["core", "body", "themes"],
+      "loadAfter": [
+        "core",
+        "body",
+        "themes"
+      ],
       "release": null,
       "profile": {
         "focus": 5,
@@ -287,11 +376,25 @@
       "status": "concept",
       "page": "mods/forbidden-altars.html",
       "externalUrl": null,
-      "requires": ["core", "body"],
-      "requiresDlc": ["anomaly"],
-      "optional": ["themes", "positions", "lingerie", "lust-chemistry"],
+      "requires": [
+        "core",
+        "body"
+      ],
+      "requiresDlc": [
+        "anomaly"
+      ],
+      "optional": [
+        "themes",
+        "positions",
+        "lingerie",
+        "lust-chemistry"
+      ],
       "conflicts": [],
-      "loadAfter": ["core", "body", "themes"],
+      "loadAfter": [
+        "core",
+        "body",
+        "themes"
+      ],
       "release": null,
       "profile": {
         "focus": 3,
@@ -312,11 +415,24 @@
       "status": "concept",
       "page": "mods/lust-chemistry.html",
       "externalUrl": null,
-      "requires": ["core", "body"],
+      "requires": [
+        "core",
+        "body"
+      ],
       "requiresDlc": [],
-      "optional": ["themes", "positions", "bdsm", "red-light", "forbidden-altars"],
+      "optional": [
+        "themes",
+        "positions",
+        "bdsm",
+        "red-light",
+        "forbidden-altars"
+      ],
       "conflicts": [],
-      "loadAfter": ["core", "body", "themes"],
+      "loadAfter": [
+        "core",
+        "body",
+        "themes"
+      ],
       "release": null,
       "profile": {
         "focus": 4,
@@ -337,11 +453,22 @@
       "status": "concept",
       "page": "mods/lewd-warcrimes.html",
       "externalUrl": null,
-      "requires": ["bdsm"],
+      "requires": [
+        "bdsm"
+      ],
       "requiresDlc": [],
-      "optional": ["sins-precepts", "lust-chemistry", "chastity-tech"],
+      "optional": [
+        "sins-precepts",
+        "lust-chemistry",
+        "chastity-tech"
+      ],
       "conflicts": [],
-      "loadAfter": ["bdsm", "positions", "core", "body"],
+      "loadAfter": [
+        "bdsm",
+        "positions",
+        "core",
+        "body"
+      ],
       "release": null,
       "profile": {
         "focus": 4,
@@ -362,11 +489,24 @@
       "status": "concept",
       "page": "mods/remote-sextoys.html",
       "externalUrl": null,
-      "requires": ["core", "body"],
+      "requires": [
+        "core",
+        "body"
+      ],
       "requiresDlc": [],
-      "optional": ["bdsm", "positions", "chastity-tech", "themes"],
+      "optional": [
+        "bdsm",
+        "positions",
+        "chastity-tech",
+        "themes"
+      ],
       "conflicts": [],
-      "loadAfter": ["core", "body", "bdsm", "themes"],
+      "loadAfter": [
+        "core",
+        "body",
+        "bdsm",
+        "themes"
+      ],
       "release": null,
       "profile": {
         "focus": 3,
@@ -387,11 +527,23 @@
       "status": "concept",
       "page": "mods/chastity-tech.html",
       "externalUrl": null,
-      "requires": ["bdsm"],
+      "requires": [
+        "bdsm"
+      ],
       "requiresDlc": [],
-      "optional": ["remote-sextoys", "lust-chemistry", "themes"],
+      "optional": [
+        "remote-sextoys",
+        "lust-chemistry",
+        "themes"
+      ],
       "conflicts": [],
-      "loadAfter": ["bdsm", "positions", "core", "body", "remote-sextoys"],
+      "loadAfter": [
+        "bdsm",
+        "positions",
+        "core",
+        "body",
+        "remote-sextoys"
+      ],
       "release": null,
       "profile": {
         "focus": 3,
@@ -412,11 +564,23 @@
       "status": "concept",
       "page": "mods/fucktech.html",
       "externalUrl": null,
-      "requires": ["positions"],
+      "requires": [
+        "positions"
+      ],
       "requiresDlc": [],
-      "optional": ["bdsm", "remote-sextoys", "chastity-tech", "themes"],
+      "optional": [
+        "bdsm",
+        "remote-sextoys",
+        "chastity-tech",
+        "themes"
+      ],
       "conflicts": [],
-      "loadAfter": ["positions", "core", "body", "bdsm"],
+      "loadAfter": [
+        "positions",
+        "core",
+        "body",
+        "bdsm"
+      ],
       "release": null,
       "profile": {
         "focus": 2,
@@ -437,11 +601,24 @@
       "status": "concept",
       "page": "mods/good-pets.html",
       "externalUrl": null,
-      "requires": ["bdsm"],
+      "requires": [
+        "bdsm"
+      ],
       "requiresDlc": [],
-      "optional": ["themes", "lingerie", "human-dairy", "sins-precepts"],
+      "optional": [
+        "themes",
+        "lingerie",
+        "human-dairy",
+        "sins-precepts"
+      ],
       "conflicts": [],
-      "loadAfter": ["bdsm", "positions", "core", "body", "themes"],
+      "loadAfter": [
+        "bdsm",
+        "positions",
+        "core",
+        "body",
+        "themes"
+      ],
       "release": null,
       "profile": {
         "focus": 3,
@@ -462,11 +639,24 @@
       "status": "concept",
       "page": "mods/human-dairy.html",
       "externalUrl": null,
-      "requires": ["core", "body"],
+      "requires": [
+        "core",
+        "body"
+      ],
       "requiresDlc": [],
-      "optional": ["genes", "lust-chemistry", "good-pets", "sins-precepts"],
+      "optional": [
+        "genes",
+        "lust-chemistry",
+        "good-pets",
+        "sins-precepts"
+      ],
       "conflicts": [],
-      "loadAfter": ["core", "body", "genes", "lust-chemistry"],
+      "loadAfter": [
+        "core",
+        "body",
+        "genes",
+        "lust-chemistry"
+      ],
       "release": null,
       "profile": {
         "focus": 4,
@@ -487,11 +677,24 @@
       "status": "concept",
       "page": "mods/sealed-in-latex.html",
       "externalUrl": null,
-      "requires": ["body", "themes"],
+      "requires": [
+        "body",
+        "themes"
+      ],
       "requiresDlc": [],
-      "optional": ["bdsm", "lingerie", "chastity-tech", "core"],
+      "optional": [
+        "bdsm",
+        "lingerie",
+        "chastity-tech",
+        "core"
+      ],
       "conflicts": [],
-      "loadAfter": ["body", "themes", "core", "bdsm"],
+      "loadAfter": [
+        "body",
+        "themes",
+        "core",
+        "bdsm"
+      ],
       "release": null,
       "profile": {
         "focus": 2,
@@ -512,11 +715,22 @@
       "status": "concept",
       "page": "mods/boots-heels.html",
       "externalUrl": null,
-      "requires": ["body", "themes"],
+      "requires": [
+        "body",
+        "themes"
+      ],
       "requiresDlc": [],
-      "optional": ["lingerie", "red-light", "sealed-in-latex"],
+      "optional": [
+        "lingerie",
+        "red-light",
+        "sealed-in-latex"
+      ],
       "conflicts": [],
-      "loadAfter": ["body", "themes", "lingerie"],
+      "loadAfter": [
+        "body",
+        "themes",
+        "lingerie"
+      ],
       "release": null,
       "profile": {
         "focus": 1,
@@ -525,56 +739,6 @@
         "kink": 3,
         "weight": 1,
         "rp": 2
-      }
-    },
-    {
-      "order": 210,
-      "id": "races-kemonomimi",
-      "name": "Races: Kemonomimi",
-      "packageId": "rimtease.races.kemonomimi",
-      "folder": "RimTease-RacesKemonomimi",
-      "tier": "p3",
-      "status": "concept",
-      "page": "mods/races-kemonomimi.html",
-      "externalUrl": null,
-      "requires": ["genes"],
-      "requiresDlc": ["biotech"],
-      "optional": ["themes", "good-pets", "sins-precepts"],
-      "conflicts": [],
-      "loadAfter": ["genes", "core", "body", "themes"],
-      "release": null,
-      "profile": {
-        "focus": 3,
-        "gameplay": 4,
-        "spice": 4,
-        "kink": 3,
-        "weight": 3,
-        "rp": 4
-      }
-    },
-    {
-      "order": 220,
-      "id": "races-succubi",
-      "name": "Races: Succubi",
-      "packageId": "rimtease.races.succubi",
-      "folder": "RimTease-RacesSuccubi",
-      "tier": "p3",
-      "status": "concept",
-      "page": "mods/races-succubi.html",
-      "externalUrl": null,
-      "requires": ["genes"],
-      "requiresDlc": ["biotech"],
-      "optional": ["themes", "sins-precepts", "forbidden-altars", "lust-chemistry"],
-      "conflicts": [],
-      "loadAfter": ["genes", "core", "body", "themes"],
-      "release": null,
-      "profile": {
-        "focus": 4,
-        "gameplay": 4,
-        "spice": 5,
-        "kink": 4,
-        "weight": 3,
-        "rp": 5
       }
     },
     {
@@ -587,11 +751,25 @@
       "status": "concept",
       "page": "mods/too-big-for-the-rim.html",
       "externalUrl": null,
-      "requires": ["core", "body"],
+      "requires": [
+        "core",
+        "body"
+      ],
       "requiresDlc": [],
-      "optional": ["genes", "lust-chemistry", "human-dairy", "themes"],
+      "optional": [
+        "genes",
+        "lust-chemistry",
+        "human-dairy",
+        "themes"
+      ],
       "conflicts": [],
-      "loadAfter": ["core", "body", "genes", "lust-chemistry", "themes"],
+      "loadAfter": [
+        "core",
+        "body",
+        "genes",
+        "lust-chemistry",
+        "themes"
+      ],
       "release": null,
       "profile": {
         "focus": 1,
@@ -612,11 +790,24 @@
       "status": "concept",
       "page": "mods/void-brood.html",
       "externalUrl": null,
-      "requires": ["core", "body"],
-      "requiresDlc": ["anomaly"],
-      "optional": ["forbidden-altars", "genes", "lust-chemistry"],
+      "requires": [
+        "core",
+        "body"
+      ],
+      "requiresDlc": [
+        "anomaly"
+      ],
+      "optional": [
+        "forbidden-altars",
+        "genes",
+        "lust-chemistry"
+      ],
       "conflicts": [],
-      "loadAfter": ["core", "body", "forbidden-altars"],
+      "loadAfter": [
+        "core",
+        "body",
+        "forbidden-altars"
+      ],
       "release": null,
       "profile": {
         "focus": 3,
@@ -626,6 +817,1594 @@
         "weight": 4,
         "rp": 4
       }
+    },
+    {
+      "order": 250,
+      "id": "spoils-of-war",
+      "name": "Spoils of War",
+      "packageId": "rimtease.spoilsofwar",
+      "folder": "RimTease-SpoilsOfWar",
+      "tier": "p3",
+      "status": "concept",
+      "page": "mods/spoils-of-war.html",
+      "externalUrl": null,
+      "requires": [
+        "core"
+      ],
+      "requiresDlc": [],
+      "optional": [
+        "bdsm",
+        "lewd-warcrimes",
+        "red-light",
+        "sins-precepts"
+      ],
+      "conflicts": [],
+      "loadAfter": [
+        "core",
+        "bdsm",
+        "lewd-warcrimes"
+      ],
+      "release": null,
+      "profile": {
+        "focus": 5,
+        "gameplay": 5,
+        "spice": 3,
+        "kink": 4,
+        "weight": 4,
+        "rp": 5
+      }
+    },
+    {
+      "order": 260,
+      "id": "kink-stations",
+      "name": "Kink Stations",
+      "packageId": "rimtease.kinkstations",
+      "folder": "RimTease-KinkStations",
+      "tier": "p3",
+      "status": "concept",
+      "page": "mods/kink-stations.html",
+      "externalUrl": null,
+      "requires": [
+        "bdsm"
+      ],
+      "requiresDlc": [],
+      "optional": [
+        "fucktech",
+        "remote-sextoys",
+        "human-dairy",
+        "red-light",
+        "lust-chemistry"
+      ],
+      "conflicts": [],
+      "loadAfter": [
+        "bdsm",
+        "positions",
+        "core",
+        "body"
+      ],
+      "release": null,
+      "profile": {
+        "focus": 4,
+        "gameplay": 5,
+        "spice": 4,
+        "kink": 5,
+        "weight": 4,
+        "rp": 4
+      }
+    },
+    {
+      "order": 270,
+      "id": "living-furniture",
+      "name": "Living Furniture",
+      "packageId": "rimtease.livingfurniture",
+      "folder": "RimTease-LivingFurniture",
+      "tier": "p3",
+      "status": "concept",
+      "page": "mods/living-furniture.html",
+      "externalUrl": null,
+      "requires": [
+        "bdsm"
+      ],
+      "requiresDlc": [],
+      "optional": [
+        "red-light",
+        "spoils-of-war",
+        "sins-precepts",
+        "themes"
+      ],
+      "conflicts": [],
+      "loadAfter": [
+        "bdsm",
+        "positions",
+        "core",
+        "body"
+      ],
+      "release": null,
+      "profile": {
+        "focus": 3,
+        "gameplay": 3,
+        "spice": 4,
+        "kink": 5,
+        "weight": 2,
+        "rp": 4
+      }
+    },
+    {
+      "order": 280,
+      "id": "public-use",
+      "name": "Public Use",
+      "packageId": "rimtease.publicuse",
+      "folder": "RimTease-PublicUse",
+      "tier": "p3",
+      "status": "concept",
+      "page": "mods/public-use.html",
+      "externalUrl": null,
+      "requires": [
+        "positions"
+      ],
+      "requiresDlc": [],
+      "optional": [
+        "sins-precepts",
+        "bdsm",
+        "red-light",
+        "themes"
+      ],
+      "conflicts": [],
+      "loadAfter": [
+        "positions",
+        "core",
+        "body"
+      ],
+      "release": null,
+      "profile": {
+        "focus": 2,
+        "gameplay": 3,
+        "spice": 5,
+        "kink": 5,
+        "weight": 2,
+        "rp": 4
+      }
+    },
+    {
+      "order": 290,
+      "id": "inked-pierced",
+      "name": "Inked & Pierced",
+      "packageId": "rimtease.inkedpierced",
+      "folder": "RimTease-InkedPierced",
+      "tier": "p3",
+      "status": "concept",
+      "page": "mods/inked-pierced.html",
+      "externalUrl": null,
+      "requires": [
+        "core",
+        "body"
+      ],
+      "requiresDlc": [],
+      "optional": [
+        "themes",
+        "bdsm",
+        "positions",
+        "red-light",
+        "sealed-in-latex",
+        "races-bovines"
+      ],
+      "conflicts": [],
+      "loadAfter": [
+        "core",
+        "body",
+        "themes"
+      ],
+      "release": null,
+      "profile": {
+        "focus": 2,
+        "gameplay": 2,
+        "spice": 4,
+        "kink": 3,
+        "weight": 2,
+        "rp": 4
+      }
+    },
+    {
+      "order": 300,
+      "id": "factions-amazons",
+      "name": "Factions: Amazons",
+      "packageId": "rimtease.factions.amazons",
+      "folder": "RimTease-FactionsAmazons",
+      "tier": "p3",
+      "status": "concept",
+      "page": "mods/factions-amazons.html",
+      "externalUrl": null,
+      "requires": [
+        "core"
+      ],
+      "requiresDlc": [],
+      "optional": [
+        "bdsm",
+        "chastity-tech",
+        "spoils-of-war",
+        "sins-precepts"
+      ],
+      "conflicts": [],
+      "loadAfter": [
+        "core",
+        "bdsm",
+        "spoils-of-war"
+      ],
+      "release": null,
+      "profile": {
+        "focus": 5,
+        "gameplay": 5,
+        "spice": 3,
+        "kink": 4,
+        "weight": 4,
+        "rp": 5
+      }
+    },
+    {
+      "order": 310,
+      "id": "races-horseys",
+      "name": "Races: Horseys",
+      "packageId": "rimtease.races.horseys",
+      "folder": "RimTease-RacesHorseys",
+      "tier": "races",
+      "status": "concept",
+      "page": "mods/races-horseys.html",
+      "externalUrl": null,
+      "requires": [
+        "genes",
+        "themes"
+      ],
+      "requiresDlc": [
+        "biotech"
+      ],
+      "optional": [
+        "boots-heels",
+        "good-pets",
+        "human-dairy",
+        "red-light",
+        "sins-precepts"
+      ],
+      "conflicts": [],
+      "loadAfter": [
+        "genes",
+        "core",
+        "body",
+        "themes"
+      ],
+      "release": null,
+      "profile": {
+        "focus": 4,
+        "gameplay": 4,
+        "spice": 4,
+        "kink": 3,
+        "weight": 3,
+        "rp": 5
+      }
+    },
+    {
+      "order": 320,
+      "id": "races-felines",
+      "name": "Races: Felines",
+      "packageId": "rimtease.races.felines",
+      "folder": "RimTease-RacesFelines",
+      "tier": "races",
+      "status": "concept",
+      "page": "mods/races-felines.html",
+      "externalUrl": null,
+      "requires": [
+        "genes",
+        "themes"
+      ],
+      "requiresDlc": [
+        "biotech"
+      ],
+      "optional": [
+        "good-pets",
+        "lust-chemistry",
+        "lingerie",
+        "red-light",
+        "sins-precepts"
+      ],
+      "conflicts": [],
+      "loadAfter": [
+        "genes",
+        "core",
+        "body",
+        "themes"
+      ],
+      "release": null,
+      "profile": {
+        "focus": 4,
+        "gameplay": 4,
+        "spice": 4,
+        "kink": 3,
+        "weight": 3,
+        "rp": 5
+      }
+    },
+    {
+      "order": 330,
+      "id": "races-vulpes",
+      "name": "Races: Vulpes",
+      "packageId": "rimtease.races.vulpes",
+      "folder": "RimTease-RacesVulpes",
+      "tier": "races",
+      "status": "concept",
+      "page": "mods/races-vulpes.html",
+      "externalUrl": null,
+      "requires": [
+        "genes",
+        "themes"
+      ],
+      "requiresDlc": [
+        "biotech"
+      ],
+      "optional": [
+        "red-light",
+        "forbidden-altars",
+        "spoils-of-war",
+        "lustmancy",
+        "sins-precepts"
+      ],
+      "conflicts": [],
+      "loadAfter": [
+        "genes",
+        "core",
+        "body",
+        "themes"
+      ],
+      "release": null,
+      "profile": {
+        "focus": 4,
+        "gameplay": 5,
+        "spice": 4,
+        "kink": 3,
+        "weight": 3,
+        "rp": 5
+      }
+    },
+    {
+      "order": 340,
+      "id": "races-bunnies",
+      "name": "Races: Bunnies",
+      "packageId": "rimtease.races.bunnies",
+      "folder": "RimTease-RacesBunnies",
+      "tier": "races",
+      "status": "concept",
+      "page": "mods/races-bunnies.html",
+      "externalUrl": null,
+      "requires": [
+        "genes",
+        "themes"
+      ],
+      "requiresDlc": [
+        "biotech"
+      ],
+      "optional": [
+        "good-pets",
+        "lingerie",
+        "red-light",
+        "sins-precepts",
+        "bun-in-the-oven"
+      ],
+      "conflicts": [],
+      "loadAfter": [
+        "genes",
+        "core",
+        "body",
+        "themes"
+      ],
+      "release": null,
+      "profile": {
+        "focus": 4,
+        "gameplay": 4,
+        "spice": 4,
+        "kink": 3,
+        "weight": 3,
+        "rp": 5
+      }
+    },
+    {
+      "order": 350,
+      "id": "races-bovines",
+      "name": "Races: Bovines",
+      "packageId": "rimtease.races.bovines",
+      "folder": "RimTease-RacesBovines",
+      "tier": "races",
+      "status": "concept",
+      "page": "mods/races-bovines.html",
+      "externalUrl": null,
+      "requires": [
+        "genes",
+        "themes"
+      ],
+      "requiresDlc": [
+        "biotech"
+      ],
+      "optional": [
+        "human-dairy",
+        "good-pets",
+        "bdsm",
+        "inked-pierced",
+        "boots-heels"
+      ],
+      "conflicts": [],
+      "loadAfter": [
+        "genes",
+        "core",
+        "body",
+        "themes",
+        "human-dairy",
+        "inked-pierced"
+      ],
+      "release": null,
+      "profile": {
+        "focus": 4,
+        "gameplay": 4,
+        "spice": 4,
+        "kink": 4,
+        "weight": 3,
+        "rp": 4
+      }
+    },
+    {
+      "order": 360,
+      "id": "races-canines",
+      "name": "Races: Canines",
+      "packageId": "rimtease.races.canines",
+      "folder": "RimTease-RacesCanines",
+      "tier": "races",
+      "status": "concept",
+      "page": "mods/races-canines.html",
+      "externalUrl": null,
+      "requires": [
+        "genes",
+        "themes"
+      ],
+      "requiresDlc": [
+        "biotech"
+      ],
+      "optional": [
+        "good-pets",
+        "bdsm",
+        "spoils-of-war",
+        "boots-heels",
+        "sins-precepts"
+      ],
+      "conflicts": [],
+      "loadAfter": [
+        "genes",
+        "core",
+        "body",
+        "themes",
+        "spoils-of-war"
+      ],
+      "release": null,
+      "profile": {
+        "focus": 4,
+        "gameplay": 4,
+        "spice": 4,
+        "kink": 3,
+        "weight": 3,
+        "rp": 5
+      }
+    },
+    {
+      "order": 370,
+      "id": "races-succubi",
+      "name": "Races: Succubi",
+      "packageId": "rimtease.races.succubi",
+      "folder": "RimTease-RacesSuccubi",
+      "tier": "races",
+      "status": "concept",
+      "page": "mods/races-succubi.html",
+      "externalUrl": null,
+      "requires": [
+        "genes"
+      ],
+      "requiresDlc": [
+        "biotech"
+      ],
+      "optional": [
+        "themes",
+        "sins-precepts",
+        "forbidden-altars",
+        "lust-chemistry"
+      ],
+      "conflicts": [],
+      "loadAfter": [
+        "genes",
+        "core",
+        "body",
+        "themes"
+      ],
+      "release": null,
+      "profile": {
+        "focus": 4,
+        "gameplay": 4,
+        "spice": 5,
+        "kink": 4,
+        "weight": 3,
+        "rp": 5
+      }
+    },
+    {
+      "order": 380,
+      "id": "races-seraphim",
+      "name": "Races: Seraphim",
+      "packageId": "rimtease.races.seraphim",
+      "folder": "RimTease-RacesSeraphim",
+      "tier": "races",
+      "status": "concept",
+      "page": "mods/races-seraphim.html",
+      "externalUrl": null,
+      "requires": [
+        "genes"
+      ],
+      "requiresDlc": [
+        "biotech"
+      ],
+      "optional": [
+        "themes",
+        "sins-precepts",
+        "races-succubi",
+        "forbidden-altars"
+      ],
+      "conflicts": [],
+      "loadAfter": [
+        "genes",
+        "core",
+        "body",
+        "themes"
+      ],
+      "release": null,
+      "profile": {
+        "focus": 4,
+        "gameplay": 4,
+        "spice": 4,
+        "kink": 3,
+        "weight": 3,
+        "rp": 5
+      }
+    },
+    {
+      "order": 410,
+      "id": "lovers-craft",
+      "name": "Lover's Craft",
+      "packageId": "rimtease.loverscraft",
+      "folder": "RimTease-LoversCraft",
+      "tier": "p4",
+      "status": "concept",
+      "page": "mods/lovers-craft.html",
+      "externalUrl": null,
+      "requires": [
+        "core"
+      ],
+      "requiresDlc": [],
+      "optional": [
+        "positions",
+        "bdsm",
+        "kinklist"
+      ],
+      "conflicts": [],
+      "loadAfter": [
+        "core",
+        "positions",
+        "bdsm"
+      ],
+      "release": null,
+      "profile": {
+        "focus": 4,
+        "gameplay": 4,
+        "spice": 3,
+        "kink": 3,
+        "weight": 3,
+        "rp": 5
+      }
+    },
+    {
+      "order": 420,
+      "id": "kinklist",
+      "name": "Kinklist",
+      "packageId": "rimtease.kinklist",
+      "folder": "RimTease-Kinklist",
+      "tier": "p4",
+      "status": "concept",
+      "page": "mods/kinklist.html",
+      "externalUrl": null,
+      "requires": [
+        "core"
+      ],
+      "requiresDlc": [],
+      "optional": [
+        "positions",
+        "bdsm",
+        "lovers-craft",
+        "sins-precepts"
+      ],
+      "conflicts": [],
+      "loadAfter": [
+        "core",
+        "positions",
+        "bdsm",
+        "sins-precepts",
+        "lovers-craft"
+      ],
+      "release": null,
+      "profile": {
+        "focus": 4,
+        "gameplay": 4,
+        "spice": 3,
+        "kink": 4,
+        "weight": 3,
+        "rp": 5
+      }
+    },
+    {
+      "order": 430,
+      "id": "rim-of-sin",
+      "name": "Rim of Sin",
+      "packageId": "rimtease.rimofsin",
+      "folder": "RimTease-RimOfSin",
+      "tier": "p4",
+      "status": "concept",
+      "page": "mods/rim-of-sin.html",
+      "externalUrl": null,
+      "requires": [
+        "core"
+      ],
+      "requiresDlc": [],
+      "optional": [
+        "red-light",
+        "spoils-of-war",
+        "sins-precepts",
+        "factions-amazons"
+      ],
+      "conflicts": [],
+      "loadAfter": [
+        "core",
+        "sins-precepts",
+        "red-light",
+        "spoils-of-war",
+        "factions-amazons"
+      ],
+      "release": null,
+      "profile": {
+        "focus": 5,
+        "gameplay": 5,
+        "spice": 3,
+        "kink": 3,
+        "weight": 3,
+        "rp": 5
+      }
+    },
+    {
+      "order": 440,
+      "id": "lustmancy",
+      "name": "Lustmancy",
+      "packageId": "rimtease.lustmancy",
+      "folder": "RimTease-Lustmancy",
+      "tier": "p4",
+      "status": "concept",
+      "page": "mods/lustmancy.html",
+      "externalUrl": null,
+      "requires": [
+        "core"
+      ],
+      "requiresDlc": [
+        "royalty"
+      ],
+      "optional": [
+        "positions",
+        "races-vulpes",
+        "sins-precepts",
+        "mind-melt"
+      ],
+      "conflicts": [],
+      "loadAfter": [
+        "core",
+        "positions",
+        "sins-precepts",
+        "races-vulpes"
+      ],
+      "release": null,
+      "profile": {
+        "focus": 4,
+        "gameplay": 5,
+        "spice": 4,
+        "kink": 4,
+        "weight": 3,
+        "rp": 4
+      }
+    },
+    {
+      "order": 450,
+      "id": "messy-business",
+      "name": "Messy Business",
+      "packageId": "rimtease.messybusiness",
+      "folder": "RimTease-MessyBusiness",
+      "tier": "p4",
+      "status": "concept",
+      "page": "mods/messy-business.html",
+      "externalUrl": null,
+      "requires": [
+        "core",
+        "body"
+      ],
+      "requiresDlc": [],
+      "optional": [
+        "positions",
+        "lust-chemistry",
+        "secret-sauce",
+        "themes"
+      ],
+      "conflicts": [],
+      "loadAfter": [
+        "core",
+        "body",
+        "themes",
+        "positions",
+        "lust-chemistry"
+      ],
+      "release": null,
+      "profile": {
+        "focus": 3,
+        "gameplay": 3,
+        "spice": 4,
+        "kink": 4,
+        "weight": 2,
+        "rp": 2
+      }
+    },
+    {
+      "order": 460,
+      "id": "lustroot",
+      "name": "Lustroot",
+      "packageId": "rimtease.lustroot",
+      "folder": "RimTease-Lustroot",
+      "tier": "p4",
+      "status": "concept",
+      "page": "mods/lustroot.html",
+      "externalUrl": null,
+      "requires": [
+        "core",
+        "body"
+      ],
+      "requiresDlc": [
+        "ideology"
+      ],
+      "optional": [
+        "lust-chemistry",
+        "sins-precepts",
+        "forbidden-altars"
+      ],
+      "conflicts": [],
+      "loadAfter": [
+        "core",
+        "body",
+        "sins-precepts",
+        "forbidden-altars",
+        "lust-chemistry"
+      ],
+      "release": null,
+      "profile": {
+        "focus": 4,
+        "gameplay": 4,
+        "spice": 4,
+        "kink": 4,
+        "weight": 3,
+        "rp": 4
+      }
+    },
+    {
+      "order": 470,
+      "id": "sinful-games",
+      "name": "Sinful Games",
+      "packageId": "rimtease.sinfulgames",
+      "folder": "RimTease-SinfulGames",
+      "tier": "p4",
+      "status": "concept",
+      "page": "mods/sinful-games.html",
+      "externalUrl": null,
+      "requires": [
+        "core"
+      ],
+      "requiresDlc": [],
+      "optional": [
+        "lingerie",
+        "red-light",
+        "positions",
+        "hot-dates"
+      ],
+      "conflicts": [],
+      "loadAfter": [
+        "core",
+        "positions",
+        "lingerie",
+        "red-light"
+      ],
+      "release": null,
+      "profile": {
+        "focus": 3,
+        "gameplay": 3,
+        "spice": 4,
+        "kink": 3,
+        "weight": 2,
+        "rp": 4
+      }
+    },
+    {
+      "order": 480,
+      "id": "hot-dates",
+      "name": "Hot Dates",
+      "packageId": "rimtease.hotdates",
+      "folder": "RimTease-HotDates",
+      "tier": "p4",
+      "status": "concept",
+      "page": "mods/hot-dates.html",
+      "externalUrl": null,
+      "requires": [
+        "core"
+      ],
+      "requiresDlc": [],
+      "optional": [
+        "positions",
+        "lingerie",
+        "red-light",
+        "sinful-games"
+      ],
+      "conflicts": [],
+      "loadAfter": [
+        "core",
+        "positions",
+        "lingerie",
+        "red-light",
+        "sinful-games"
+      ],
+      "release": null,
+      "profile": {
+        "focus": 3,
+        "gameplay": 3,
+        "spice": 3,
+        "kink": 2,
+        "weight": 2,
+        "rp": 5
+      }
+    },
+    {
+      "order": 490,
+      "id": "lewd-library",
+      "name": "Lewd Library",
+      "packageId": "rimtease.lewdlibrary",
+      "folder": "RimTease-LewdLibrary",
+      "tier": "p4",
+      "status": "concept",
+      "page": "mods/lewd-library.html",
+      "externalUrl": null,
+      "requires": [
+        "core"
+      ],
+      "requiresDlc": [],
+      "optional": [
+        "sins-precepts",
+        "red-light",
+        "lovers-craft",
+        "onlyrim"
+      ],
+      "conflicts": [],
+      "loadAfter": [
+        "core",
+        "sins-precepts",
+        "red-light",
+        "lovers-craft"
+      ],
+      "release": null,
+      "profile": {
+        "focus": 4,
+        "gameplay": 4,
+        "spice": 3,
+        "kink": 3,
+        "weight": 2,
+        "rp": 4
+      }
+    },
+    {
+      "order": 500,
+      "id": "honey-trap",
+      "name": "Honey Trap",
+      "packageId": "rimtease.honeytrap",
+      "folder": "RimTease-HoneyTrap",
+      "tier": "p4",
+      "status": "concept",
+      "page": "mods/honey-trap.html",
+      "externalUrl": null,
+      "requires": [
+        "core"
+      ],
+      "requiresDlc": [],
+      "optional": [
+        "red-light",
+        "dirty-laundry",
+        "spoils-of-war",
+        "sins-precepts"
+      ],
+      "conflicts": [],
+      "loadAfter": [
+        "core",
+        "sins-precepts",
+        "red-light",
+        "spoils-of-war"
+      ],
+      "release": null,
+      "profile": {
+        "focus": 5,
+        "gameplay": 5,
+        "spice": 3,
+        "kink": 3,
+        "weight": 3,
+        "rp": 5
+      }
+    },
+    {
+      "order": 510,
+      "id": "pleasure-cruiser",
+      "name": "Pleasure Cruiser",
+      "packageId": "rimtease.pleasurecruiser",
+      "folder": "RimTease-PleasureCruiser",
+      "tier": "p4",
+      "status": "concept",
+      "page": "mods/pleasure-cruiser.html",
+      "externalUrl": null,
+      "requires": [
+        "core"
+      ],
+      "requiresDlc": [
+        "odyssey"
+      ],
+      "optional": [
+        "red-light",
+        "lingerie",
+        "hot-springs",
+        "sins-precepts"
+      ],
+      "conflicts": [],
+      "loadAfter": [
+        "core",
+        "lingerie",
+        "sins-precepts",
+        "red-light"
+      ],
+      "release": null,
+      "profile": {
+        "focus": 4,
+        "gameplay": 5,
+        "spice": 4,
+        "kink": 3,
+        "weight": 4,
+        "rp": 5
+      }
+    },
+    {
+      "order": 520,
+      "id": "onlyrim",
+      "name": "OnlyRim",
+      "packageId": "rimtease.onlyrim",
+      "folder": "RimTease-OnlyRim",
+      "tier": "p4",
+      "status": "concept",
+      "page": "mods/onlyrim.html",
+      "externalUrl": null,
+      "requires": [
+        "core"
+      ],
+      "requiresDlc": [],
+      "optional": [
+        "positions",
+        "lingerie",
+        "red-light",
+        "remote-sextoys"
+      ],
+      "conflicts": [],
+      "loadAfter": [
+        "core",
+        "positions",
+        "lingerie",
+        "red-light",
+        "remote-sextoys"
+      ],
+      "release": null,
+      "profile": {
+        "focus": 4,
+        "gameplay": 4,
+        "spice": 5,
+        "kink": 4,
+        "weight": 3,
+        "rp": 4
+      }
+    },
+    {
+      "order": 530,
+      "id": "mind-melt",
+      "name": "Mind Melt",
+      "packageId": "rimtease.mindmelt",
+      "folder": "RimTease-MindMelt",
+      "tier": "p4",
+      "status": "concept",
+      "page": "mods/mind-melt.html",
+      "externalUrl": null,
+      "requires": [
+        "core"
+      ],
+      "requiresDlc": [],
+      "optional": [
+        "bdsm",
+        "lustmancy",
+        "lust-chemistry",
+        "dollhouse"
+      ],
+      "conflicts": [],
+      "loadAfter": [
+        "core",
+        "bdsm",
+        "lust-chemistry",
+        "lustmancy"
+      ],
+      "release": null,
+      "profile": {
+        "focus": 3,
+        "gameplay": 4,
+        "spice": 4,
+        "kink": 5,
+        "weight": 3,
+        "rp": 4
+      }
+    },
+    {
+      "order": 540,
+      "id": "dollhouse",
+      "name": "Dollhouse",
+      "packageId": "rimtease.dollhouse",
+      "folder": "RimTease-Dollhouse",
+      "tier": "p4",
+      "status": "concept",
+      "page": "mods/dollhouse.html",
+      "externalUrl": null,
+      "requires": [
+        "core",
+        "body",
+        "themes"
+      ],
+      "requiresDlc": [],
+      "optional": [
+        "sealed-in-latex",
+        "bdsm",
+        "living-furniture",
+        "mind-melt"
+      ],
+      "conflicts": [],
+      "loadAfter": [
+        "core",
+        "body",
+        "themes",
+        "bdsm",
+        "sealed-in-latex",
+        "living-furniture",
+        "mind-melt"
+      ],
+      "release": null,
+      "profile": {
+        "focus": 2,
+        "gameplay": 3,
+        "spice": 5,
+        "kink": 5,
+        "weight": 2,
+        "rp": 4
+      }
+    },
+    {
+      "order": 550,
+      "id": "bun-in-the-oven",
+      "name": "Bun in the Oven",
+      "packageId": "rimtease.bunintheoven",
+      "folder": "RimTease-BunInTheOven",
+      "tier": "p4",
+      "status": "concept",
+      "page": "mods/bun-in-the-oven.html",
+      "externalUrl": null,
+      "requires": [
+        "core",
+        "body"
+      ],
+      "requiresDlc": [
+        "biotech"
+      ],
+      "optional": [
+        "genes",
+        "human-dairy",
+        "red-tide",
+        "races-bunnies"
+      ],
+      "conflicts": [],
+      "loadAfter": [
+        "core",
+        "body",
+        "genes",
+        "human-dairy",
+        "races-bunnies"
+      ],
+      "release": null,
+      "profile": {
+        "focus": 4,
+        "gameplay": 4,
+        "spice": 4,
+        "kink": 3,
+        "weight": 3,
+        "rp": 5
+      }
+    },
+    {
+      "order": 560,
+      "id": "red-tide",
+      "name": "Red Tide",
+      "packageId": "rimtease.redtide",
+      "folder": "RimTease-RedTide",
+      "tier": "p4",
+      "status": "concept",
+      "page": "mods/red-tide.html",
+      "externalUrl": null,
+      "requires": [
+        "core",
+        "body"
+      ],
+      "requiresDlc": [],
+      "optional": [
+        "lust-chemistry",
+        "genes",
+        "bun-in-the-oven"
+      ],
+      "conflicts": [],
+      "loadAfter": [
+        "core",
+        "body",
+        "genes",
+        "lust-chemistry",
+        "bun-in-the-oven"
+      ],
+      "release": null,
+      "profile": {
+        "focus": 4,
+        "gameplay": 4,
+        "spice": 2,
+        "kink": 3,
+        "weight": 3,
+        "rp": 3
+      }
+    },
+    {
+      "order": 570,
+      "id": "step-on-me",
+      "name": "Step On Me",
+      "packageId": "rimtease.steponme",
+      "folder": "RimTease-StepOnMe",
+      "tier": "p4",
+      "status": "concept",
+      "page": "mods/step-on-me.html",
+      "externalUrl": null,
+      "requires": [
+        "positions"
+      ],
+      "requiresDlc": [],
+      "optional": [
+        "bdsm",
+        "boots-heels",
+        "themes",
+        "hot-springs"
+      ],
+      "conflicts": [],
+      "loadAfter": [
+        "positions",
+        "core",
+        "body",
+        "themes",
+        "bdsm",
+        "boots-heels"
+      ],
+      "release": null,
+      "profile": {
+        "focus": 2,
+        "gameplay": 2,
+        "spice": 4,
+        "kink": 4,
+        "weight": 1,
+        "rp": 3
+      }
+    },
+    {
+      "order": 580,
+      "id": "hot-springs",
+      "name": "Hot Springs",
+      "packageId": "rimtease.hotsprings",
+      "folder": "RimTease-HotSprings",
+      "tier": "p4",
+      "status": "concept",
+      "page": "mods/hot-springs.html",
+      "externalUrl": null,
+      "requires": [
+        "core"
+      ],
+      "requiresDlc": [],
+      "optional": [
+        "red-light",
+        "positions",
+        "hot-dates",
+        "races-felines"
+      ],
+      "conflicts": [],
+      "loadAfter": [
+        "core",
+        "positions",
+        "red-light",
+        "races-felines",
+        "hot-dates"
+      ],
+      "release": null,
+      "profile": {
+        "focus": 4,
+        "gameplay": 4,
+        "spice": 4,
+        "kink": 2,
+        "weight": 3,
+        "rp": 4
+      }
+    },
+    {
+      "order": 590,
+      "id": "dirty-laundry",
+      "name": "Dirty Laundry",
+      "packageId": "rimtease.dirtylaundry",
+      "folder": "RimTease-DirtyLaundry",
+      "tier": "p4",
+      "status": "concept",
+      "page": "mods/dirty-laundry.html",
+      "externalUrl": null,
+      "requires": [
+        "core"
+      ],
+      "requiresDlc": [],
+      "optional": [
+        "honey-trap",
+        "red-light",
+        "sins-precepts",
+        "onlyrim"
+      ],
+      "conflicts": [],
+      "loadAfter": [
+        "core",
+        "sins-precepts",
+        "red-light",
+        "honey-trap",
+        "onlyrim"
+      ],
+      "release": null,
+      "profile": {
+        "focus": 5,
+        "gameplay": 4,
+        "spice": 2,
+        "kink": 3,
+        "weight": 3,
+        "rp": 5
+      }
+    },
+    {
+      "order": 600,
+      "id": "cyberlust",
+      "name": "Cyberlust",
+      "packageId": "rimtease.cyberlust",
+      "folder": "RimTease-Cyberlust",
+      "tier": "p4",
+      "status": "concept",
+      "page": "mods/cyberlust.html",
+      "externalUrl": null,
+      "requires": [
+        "core",
+        "body"
+      ],
+      "requiresDlc": [],
+      "optional": [
+        "remote-sextoys",
+        "chastity-tech",
+        "fucktech",
+        "too-big-for-the-rim"
+      ],
+      "conflicts": [],
+      "loadAfter": [
+        "core",
+        "body",
+        "remote-sextoys",
+        "chastity-tech",
+        "fucktech",
+        "too-big-for-the-rim"
+      ],
+      "release": null,
+      "profile": {
+        "focus": 4,
+        "gameplay": 4,
+        "spice": 4,
+        "kink": 4,
+        "weight": 3,
+        "rp": 3
+      }
+    },
+    {
+      "order": 610,
+      "id": "secret-sauce",
+      "name": "Secret Sauce",
+      "packageId": "rimtease.secretsauce",
+      "folder": "RimTease-SecretSauce",
+      "tier": "p4",
+      "status": "concept",
+      "page": "mods/secret-sauce.html",
+      "externalUrl": null,
+      "requires": [
+        "core"
+      ],
+      "requiresDlc": [],
+      "optional": [
+        "human-dairy",
+        "messy-business",
+        "lust-chemistry",
+        "red-light"
+      ],
+      "conflicts": [],
+      "loadAfter": [
+        "core",
+        "red-light",
+        "lust-chemistry",
+        "human-dairy",
+        "messy-business"
+      ],
+      "release": null,
+      "profile": {
+        "focus": 4,
+        "gameplay": 4,
+        "spice": 3,
+        "kink": 4,
+        "weight": 2,
+        "rp": 3
+      }
+    },
+    {
+      "order": 620,
+      "id": "battle-sluts",
+      "name": "Battle Sluts",
+      "packageId": "rimtease.battlesluts",
+      "folder": "RimTease-BattleSluts",
+      "tier": "p4",
+      "status": "concept",
+      "page": "mods/battle-sluts.html",
+      "externalUrl": null,
+      "requires": [
+        "body",
+        "themes"
+      ],
+      "requiresDlc": [],
+      "optional": [
+        "lingerie",
+        "boots-heels",
+        "slutty-uniforms",
+        "factions-amazons"
+      ],
+      "conflicts": [],
+      "loadAfter": [
+        "body",
+        "themes",
+        "lingerie",
+        "boots-heels",
+        "factions-amazons"
+      ],
+      "release": null,
+      "profile": {
+        "focus": 2,
+        "gameplay": 3,
+        "spice": 5,
+        "kink": 3,
+        "weight": 2,
+        "rp": 3
+      }
+    },
+    {
+      "order": 630,
+      "id": "breedbots",
+      "name": "Breedbots",
+      "packageId": "rimtease.breedbots",
+      "folder": "RimTease-Breedbots",
+      "tier": "p4",
+      "status": "concept",
+      "page": "mods/breedbots.html",
+      "externalUrl": null,
+      "requires": [
+        "positions"
+      ],
+      "requiresDlc": [
+        "biotech"
+      ],
+      "optional": [
+        "fucktech",
+        "genes",
+        "bun-in-the-oven",
+        "void-brood"
+      ],
+      "conflicts": [],
+      "loadAfter": [
+        "positions",
+        "core",
+        "body",
+        "genes",
+        "fucktech",
+        "void-brood",
+        "bun-in-the-oven"
+      ],
+      "release": null,
+      "profile": {
+        "focus": 3,
+        "gameplay": 4,
+        "spice": 5,
+        "kink": 5,
+        "weight": 3,
+        "rp": 3
+      }
+    },
+    {
+      "order": 640,
+      "id": "slutty-uniforms",
+      "name": "Slutty Uniforms",
+      "packageId": "rimtease.sluttyuniforms",
+      "folder": "RimTease-SluttyUniforms",
+      "tier": "p4",
+      "status": "concept",
+      "page": "mods/slutty-uniforms.html",
+      "externalUrl": null,
+      "requires": [
+        "body",
+        "themes"
+      ],
+      "requiresDlc": [],
+      "optional": [
+        "lingerie",
+        "boots-heels",
+        "red-light",
+        "races-horseys"
+      ],
+      "conflicts": [],
+      "loadAfter": [
+        "body",
+        "themes",
+        "lingerie",
+        "boots-heels",
+        "red-light",
+        "races-horseys"
+      ],
+      "release": null,
+      "profile": {
+        "focus": 1,
+        "gameplay": 1,
+        "spice": 5,
+        "kink": 3,
+        "weight": 1,
+        "rp": 4
+      }
+    },
+    {
+      "order": 650,
+      "id": "naughty-pasts",
+      "name": "Naughty Pasts",
+      "packageId": "rimtease.naughtypasts",
+      "folder": "RimTease-NaughtyPasts",
+      "tier": "p4",
+      "status": "concept",
+      "page": "mods/naughty-pasts.html",
+      "externalUrl": null,
+      "requires": [
+        "core"
+      ],
+      "requiresDlc": [],
+      "optional": [
+        "red-light",
+        "bdsm",
+        "sins-precepts",
+        "kinklist"
+      ],
+      "conflicts": [],
+      "loadAfter": [
+        "core",
+        "bdsm",
+        "sins-precepts",
+        "red-light",
+        "kinklist"
+      ],
+      "release": null,
+      "profile": {
+        "focus": 3,
+        "gameplay": 2,
+        "spice": 3,
+        "kink": 4,
+        "weight": 1,
+        "rp": 5
+      }
+    },
+    {
+      "order": 660,
+      "id": "backgrounds",
+      "name": "Backgrounds",
+      "packageId": "rimtease.backgrounds",
+      "folder": "RimTease-Backgrounds",
+      "tier": "p4",
+      "status": "concept",
+      "page": "mods/backgrounds.html",
+      "externalUrl": null,
+      "requires": [
+        "rimweave"
+      ],
+      "requiresDlc": [],
+      "optional": [
+        "core",
+        "themes"
+      ],
+      "conflicts": [],
+      "loadAfter": [
+        "rimweave",
+        "themes",
+        "core"
+      ],
+      "release": null,
+      "profile": {
+        "focus": 1,
+        "gameplay": 1,
+        "spice": 4,
+        "kink": 2,
+        "weight": 1,
+        "rp": 2
+      }
+    },
+    {
+      "order": 670,
+      "id": "runic-ink",
+      "name": "Runic Ink",
+      "packageId": "rimtease.runicink",
+      "folder": "RimTease-RunicInk",
+      "tier": "p4",
+      "status": "concept",
+      "page": "mods/runic-ink.html",
+      "externalUrl": null,
+      "requires": [
+        "core",
+        "body"
+      ],
+      "requiresDlc": [],
+      "optional": [
+        "inked-pierced",
+        "lust-chemistry",
+        "forbidden-altars",
+        "cyberlust"
+      ],
+      "conflicts": [],
+      "loadAfter": [
+        "core",
+        "body",
+        "forbidden-altars",
+        "lust-chemistry",
+        "inked-pierced",
+        "cyberlust"
+      ],
+      "release": null,
+      "profile": {
+        "focus": 4,
+        "gameplay": 5,
+        "spice": 4,
+        "kink": 3,
+        "weight": 3,
+        "rp": 4
+      }
     }
   ],
   "presets": [
@@ -633,19 +2412,41 @@
       "id": "foundations",
       "label": "Foundations",
       "description": "Core, Body and Themes.",
-      "mods": ["core", "body", "themes"]
+      "mods": [
+        "core",
+        "body",
+        "themes"
+      ]
     },
     {
       "id": "priority1",
       "label": "Priority 1",
       "description": "Foundations plus the first locked wave of expansions.",
-      "mods": ["core", "body", "themes", "positions", "bdsm", "lingerie", "sins-precepts", "genes"]
+      "mods": [
+        "core",
+        "body",
+        "themes",
+        "positions",
+        "bdsm",
+        "lingerie",
+        "sins-precepts",
+        "genes"
+      ]
     },
     {
       "id": "no-dlc",
       "label": "No DLC",
       "description": "Every mod that runs without RimWorld DLCs.",
-      "mods": ["core", "body", "themes", "positions", "bdsm", "lingerie", "red-light", "lust-chemistry"]
+      "mods": [
+        "core",
+        "body",
+        "themes",
+        "positions",
+        "bdsm",
+        "lingerie",
+        "red-light",
+        "lust-chemistry"
+      ]
     }
   ]
 }

@@ -1863,6 +1863,18 @@ body:has(.rt-catalog) #search {
   transform: scale(1.02);
 }
 
+.rt-cover-placeholder::after {
+  background: linear-gradient(0deg, rgba(11, 15, 19, 0.32) 0%, transparent 45%);
+}
+
+.rt-card-cover.rt-cover-placeholder:hover .rt-cover-artwork {
+  transform: none;
+}
+
+[data-bs-theme="light"] .rt-cover-placeholder {
+  background: #141920;
+}
+
 .rt-cover-dlc {
   position: absolute;
   left: 4.5%;
