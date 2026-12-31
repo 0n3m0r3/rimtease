@@ -13130,6 +13130,51 @@ html.rt-age-locked #search-results {
   gap: 12px 18px;
 }
 
+.rt-mod-page #poses .rt-codex .rt-rw-insp-meta {
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+}
+
+.rt-mod-page .rt-rw-insp-row dd.is-none {
+  color: var(--rw-muted);
+  font-style: italic;
+  font-weight: 400;
+}
+
+.rt-mod-page blockquote.rt-rw-insp-lore {
+  position: relative;
+  margin: 0;
+  padding: 11px 14px 11px 36px;
+  background: #0d1218;
+  border: 1px solid #2b3644;
+  border-left: 2px solid rgba(200, 146, 235, 0.55);
+  border-radius: 3px;
+  font-style: italic;
+  font-size: 12.5px;
+  line-height: 1.52;
+  color: #c7d1dc;
+}
+
+.rt-mod-page blockquote.rt-rw-insp-lore::before {
+  content: "“";
+  position: absolute;
+  top: 6px;
+  left: 12px;
+  font-family: Georgia, "Times New Roman", serif;
+  font-style: normal;
+  font-size: 26px;
+  line-height: 1;
+  color: var(--bdsm-accent, #c892eb);
+  opacity: 0.55;
+  pointer-events: none;
+}
+
+[data-bs-theme="light"] .rt-mod-page blockquote.rt-rw-insp-lore {
+  background: #f5f7fa;
+  border-color: #d0dae4;
+  border-left-color: rgba(116, 48, 160, 0.55);
+  color: #364554;
+}
+
 /* 4. Unified Safeword policy shell */
 .rt-mod-page .rt-rw-policy-shell {
   background: #13181f;
@@ -13330,6 +13375,9 @@ html.rt-age-locked #search-results {
   }
   .rt-mod-page .rt-axis-pair .ve-axis-vs {
     display: none;
+  }
+  .rt-mod-page #poses .rt-codex .rt-rw-insp-meta {
+    grid-template-columns: 1fr;
   }
 }
 
