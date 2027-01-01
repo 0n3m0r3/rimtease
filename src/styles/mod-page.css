@@ -2180,6 +2180,12 @@
     display: flex;
     flex-direction: column;
   }
+  .rt-pack-panel[data-drawer-open="true"] .rt-pack-header-title {
+    display: none;
+  }
+  .rt-pack-panel.is-empty[data-drawer-open="true"] .rt-pack-header {
+    display: none;
+  }
 }
 
 @media (max-width: 1180px) {

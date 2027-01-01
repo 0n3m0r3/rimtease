@@ -153,7 +153,7 @@ export default function PackBuilderRail() {
 
   const handleExportXml = () => {
     if (!resolved.loadOrder.length) return;
-    const xml = formatRimSortXml(catalog, resolved);
+    const xml = formatRimSortXml(resolved, catalog);
     const blob = new Blob([xml], { type: "application/xml" });
     const url = URL.createObjectURL(blob);
     const a = document.createElement("a");
@@ -168,7 +168,7 @@ export default function PackBuilderRail() {
 
   const handleCopyOrder = async () => {
     if (!resolved.loadOrder.length) return;
-    const ok = await copyTextToClipboard(formatLoadOrderText(catalog, resolved));
+    const ok = await copyTextToClipboard(formatLoadOrderText(resolved, catalog));
     showFeedback(ok ? "Load order copied" : "Copy failed", !ok);
   };
 

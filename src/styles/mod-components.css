@@ -3174,6 +3174,14 @@
   color: #b7f0bd;
 }
 
+.rt-mod-page .rt-mod-rail.is-steam .rt-side-pack-btn[data-pack-state="picked"]:hover:not(:disabled),
+[data-bs-theme="light"] .rt-mod-page .rt-mod-rail.is-steam .rt-side-pack-btn[data-pack-state="picked"]:hover:not(:disabled) {
+  background: linear-gradient(180deg, #962f2f 0%, #782222 55%, #5f1818 100%);
+  border-color: #d65e5e;
+  color: #ffffff;
+  text-shadow: 0 1px 1px rgba(0, 0, 0, 0.45);
+}
+
 [data-bs-theme="light"] .rt-mod-page .rt-mod-rail.is-steam .rt-side-pack-btn {
   background: #ffffff;
   border-color: #b9c5d1;
@@ -4150,6 +4158,18 @@
   }
   .rt-mod-page #poses .rt-codex .rt-rw-insp-meta {
     grid-template-columns: 1fr;
+  }
+}
+
+@media (max-width: 1180px) and (min-width: 768px) {
+  .rt-mod-page .rt-mod-layout:has(.rt-mod-rail.is-steam) {
+    grid-template-columns: minmax(0, 1fr) 268px;
+    gap: 18px;
+  }
+  .rt-mod-page .rt-rw-tab {
+    padding: 11px 9px;
+    font-size: 12px;
+    gap: 4px;
   }
 }
 

@@ -38,7 +38,7 @@ const fullTitle = `${title} | RimTease · Mods & documentation`;
     <script is:inline>
       (() => {
         try {
-          const theme = localStorage.getItem("theme") || "auto";
+          const theme = localStorage.getItem("theme") || "dark";
           const resolved = theme === "auto"
             ? (window.matchMedia("(prefers-color-scheme: dark)").matches ? "dark" : "light")
             : theme;

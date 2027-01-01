@@ -331,6 +331,7 @@ body:not([data-layout="landing"]) .actionbar > button {
 
 #toc .active > a,
 #toc a.active,
+#toc a.is-active,
 #toc .nav-link.active {
   background: linear-gradient(180deg, var(--rw-tan-top) 0%, var(--rw-tan-mid) 52%, var(--rw-tan-bot) 100%);
   border: 1px solid var(--rw-tan-rim);

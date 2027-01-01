@@ -126,6 +126,9 @@ function initThemeSwitcher(): void {
       ? (window.matchMedia("(prefers-color-scheme: dark)").matches ? "dark" : "light")
       : choice;
     document.documentElement.setAttribute("data-bs-theme", resolved);
+    toggle.querySelectorAll<SVGElement>("[data-theme-icon]").forEach(icon => {
+      icon.toggleAttribute("hidden", icon.dataset.themeIcon !== choice);
+    });
     menu.querySelectorAll<HTMLButtonElement>("[data-theme-value]").forEach(btn => {
       const active = btn.dataset.themeValue === choice;
       btn.classList.toggle("active", active);
@@ -133,8 +136,8 @@ function initThemeSwitcher(): void {
     });
   };
 
-  let saved = "auto";
-  try { saved = localStorage.getItem(THEME_KEY) || "auto"; } catch {}
+  let saved = "dark";
+  try { saved = localStorage.getItem(THEME_KEY) || "dark"; } catch {}
   applyTheme(saved);
 
   const closeMenu = () => {
@@ -175,20 +178,25 @@ function initPagefindSearch(): void {
 
   const relRoot = document.body.dataset.relRoot || "";
   let pagefind: any = null;
-  let loadAttempted = false;
+  let loadPromise: Promise<any> | null = null;
   let activeSeq = 0;
 
   const ensureLoaded = async () => {
-    if (pagefind || loadAttempted) return pagefind;
-    loadAttempted = true;
-    try {
-      const modUrl = new URL(`${relRoot}pagefind/pagefind.js`, location.href).href;
-      pagefind = await import(/* @vite-ignore */ modUrl);
-      await pagefind.init();
-    } catch {
-      pagefind = null;
+    if (pagefind) return pagefind;
+    if (!loadPromise) {
+      loadPromise = (async () => {
+        try {
+          const modUrl = new URL(`${relRoot}pagefind/pagefind.js`, location.href).href;
+          const mod = await import(/* @vite-ignore */ modUrl);
+          await mod.init();
+          pagefind = mod;
+          return mod;
+        } catch {
+          return null;
+        }
+      })();
     }
-    return pagefind;
+    return loadPromise;
   };
 
   const closeResults = () => {

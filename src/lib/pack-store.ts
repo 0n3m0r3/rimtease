@@ -83,32 +83,28 @@ export function emitPackChange(state: PackState): void {
   window.dispatchEvent(new CustomEvent("rt:pack-change", { detail: state }));
 }
 
-function createToggleSvg(stateKind: string): SVGSVGElement {
+function createToggleSvg(className: string, pathData: string, strokeWidth = 2.4, hasLockRect = false): SVGSVGElement {
   const ns = "http://www.w3.org/2000/svg";
   const svg = document.createElementNS(ns, "svg");
+  svg.setAttribute("class", className);
   svg.setAttribute("viewBox", "0 0 16 16");
   svg.setAttribute("aria-hidden", "true");
   svg.setAttribute("fill", "none");
   svg.setAttribute("stroke", "currentColor");
-  svg.setAttribute("stroke-width", "2.4");
+  svg.setAttribute("stroke-width", String(strokeWidth));
   svg.setAttribute("stroke-linecap", "round");
   svg.setAttribute("stroke-linejoin", "round");
   const path = document.createElementNS(ns, "path");
-  if (stateKind === "required") {
-    path.setAttribute("d", "M4.5 7V5a3.5 3.5 0 0 1 7 0v2");
+  path.setAttribute("d", pathData);
+  svg.append(path);
+  if (hasLockRect) {
     const rect = document.createElementNS(ns, "rect");
-    rect.setAttribute("x", "3");
+    rect.setAttribute("x", "3.5");
     rect.setAttribute("y", "7");
-    rect.setAttribute("width", "10");
-    rect.setAttribute("height", "7");
-    rect.setAttribute("rx", "1.5");
-    svg.append(path, rect);
-  } else if (stateKind === "picked") {
-    path.setAttribute("d", "M3.5 8.5l3 3 6-6.5");
-    svg.append(path);
-  } else {
-    path.setAttribute("d", "M8 3.2v9.6M3.2 8h9.6");
-    svg.append(path);
+    rect.setAttribute("width", "9");
+    rect.setAttribute("height", "6.5");
+    rect.setAttribute("rx", "1.2");
+    svg.append(rect);
   }
   return svg;
 }
@@ -118,7 +114,7 @@ export function formatToggleMeta(modId: string, resolved: any) {
   const isPicked = resolved.selected.includes(modId);
   if (requiredBy.length > 0) {
     return {
-      text: `Required by ${requiredBy.join(", ")}`,
+      text: `Required (${requiredBy.length})`,
       hoverText: "",
       title: isPicked
         ? `Picked, and required by ${requiredBy.join(", ")}. Remove dependent mods first.`
@@ -159,6 +155,7 @@ export function renderPackToggleButton(
   btn.type = "button";
   btn.className = `rt-pack-toggle is-${meta.state}${extraClass ? ` ${extraClass}` : ""}`;
   btn.dataset.packToggle = modId;
+  btn.dataset.packState = meta.state;
   btn.setAttribute("aria-pressed", String(meta.pressed));
   btn.title = meta.title;
   btn.disabled = meta.disabled;
@@ -166,10 +163,21 @@ export function renderPackToggleButton(
   const icon = document.createElement("span");
   icon.className = "rt-pack-icon";
   icon.setAttribute("aria-hidden", "true");
-  icon.append(createToggleSvg(meta.state));
+  if (meta.state === "picked") {
+    icon.append(
+      createToggleSvg("rt-pack-svg-check", "M3 8.5L6.4 11.8L13 4.5"),
+      createToggleSvg("rt-pack-svg-remove", "M4 4L12 12M12 4L4 12")
+    );
+  } else if (meta.state === "required") {
+    icon.append(createToggleSvg("rt-pack-svg-lock", "M5.2 7V5.3a2.8 2.8 0 0 1 5.6 0V7", 1.8, true));
+  } else {
+    icon.append(createToggleSvg("rt-pack-svg-plus", "M8 3.25V12.75M3.25 8H12.75"));
+  }
 
   const labelWrap = document.createElement("span");
-  labelWrap.className = "rt-pack-toggle-label";
+  labelWrap.className = meta.state === "picked"
+    ? "rt-pack-toggle-label rt-pack-toggle-label-swap"
+    : "rt-pack-toggle-label";
   const defLabel = document.createElement("span");
   defLabel.className = "rt-pack-toggle-label-default";
   defLabel.textContent = meta.text;

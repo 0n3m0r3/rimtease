@@ -14,7 +14,6 @@ _disableBreadcrumb: true
 <img class="rt-cover-artwork" src="../images/cover-races-felines.png" width="1248" height="832" alt="Two feline women — a black panther feline and a ginger calico feline — relaxing together at golden hour in a warm frontier canyon in inked cel-shaded style." fetchpriority="high">
 <span class="rt-cover-badges" aria-hidden="true"><span class="rt-cover-version">1.7</span><span class="rt-cover-dlc-req is-biotech">Biotech</span></span>
 <span class="rt-cover-ribbon rt-ribbon-concept" aria-hidden="true">Concept</span>
-<span class="rt-cover-dlc" aria-hidden="true"><img class="rt-cover-dlc-logo" src="../images/brand/logo-placeholder.svg" width="1028" height="256" alt=""></span>
 </div>
 <div class="rt-mod-heading"><span class="rt-kicker">RimTease Races · Xenotypes &amp; races</span><h1>Races: Felines</h1><p class="rt-mod-tagline">Purr, pounce, claim the warm spot.</p><p>Feline Kemonomimi xenotype with Hearthcat, Shadowcat and cold-hardy Frostlynx sub-castes, 10 Waylith genes, realistic Catnip crops and cozy feline furniture.</p><div class="rt-page-badges"><span>RimWorld 1.7</span><span>18+</span><span class="rt-badge-dlc is-biotech">Requires Biotech</span><span>Concept · Races</span><span>No release yet</span></div><a class="rt-download-button" href="#installation">Installation preview <span aria-hidden="true">↓</span></a></div>
 </header>

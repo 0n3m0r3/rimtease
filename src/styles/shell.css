@@ -189,6 +189,14 @@ button, input, select, textarea {
   overflow-y: auto;
   z-index: 1300;
   padding: 14px 16px;
+  background: var(--rw-window-bg);
+  border: 2px solid var(--rw-border);
+  border-radius: var(--rw-radius);
+  box-shadow: inset 0 0 0 1px rgba(0, 0, 0, 0.45), 0 14px 36px rgba(0, 0, 0, 0.55);
+}
+
+[data-bs-theme="light"] .search-results {
+  box-shadow: 0 12px 32px rgba(16, 22, 28, 0.18);
 }
 
 .rt-search-head {
@@ -356,14 +364,15 @@ body > header {
 
 .navbar {
   width: 100%;
-  min-height: 54px;
+  min-height: 52px;
+  height: 100%;
   padding: 0;
   background: transparent !important;
   border: 0;
 }
 
 .navbar > .container-xxl {
-  min-height: 54px;
+  min-height: 52px;
   height: 100%;
   align-items: stretch;
   padding-left: 12px;
@@ -613,6 +622,9 @@ body > header .btn:hover {
     padding: 0 0 0 14px;
     border-left: 1px solid var(--rw-slate-rim);
   }
+  .navbar #navbar form.search > .rt-search-svg {
+    left: calc(14px + 10px);
+  }
   .navbar #navbar form.search > i.bi {
     position: absolute;
     left: calc(14px + 0.72rem);
@@ -633,6 +645,9 @@ body > header .btn:hover {
     height: auto !important;
     min-height: 54px;
   }
+  .navbar {
+    height: auto;
+  }
   .navbar > .container-xxl.flex-nowrap {
     flex-wrap: wrap !important;
     align-items: center;
@@ -645,7 +660,7 @@ body > header .btn:hover {
   }
   #navpanel {
     flex-basis: 100%;
-    padding: 8px 0 14px;
+    padding: 10px 14px 14px;
     border-top: 1px solid rgba(154, 174, 188, 0.22);
   }
   .navbar #navbar {
@@ -662,6 +677,8 @@ body > header .btn:hover {
     margin: 0;
   }
   .navbar #navbar .navbar-nav .nav-link {
+    display: block;
+    width: 100%;
     color: #edf2f5;
     padding: 10px 12px;
     border-radius: 2px;
@@ -703,9 +720,16 @@ body > header .btn:hover {
   .navbar #navbar form.icons {
     order: 3;
     align-self: flex-start;
+    display: flex;
+    align-items: center;
+    flex-wrap: wrap;
     margin: 4px 0 0;
     padding: 0;
-    gap: 6px;
+    gap: 8px;
+  }
+  .navbar #navbar .dropdown-menu {
+    left: 0;
+    right: auto;
   }
 }
 

@@ -59,18 +59,20 @@ if (card.cover.placeholder) coverClasses.push("rt-cover-placeholder");
         {card.ribbon.label}
       </span>
     )}
-    <span
-      class:list={["rt-cover-dlc", { "rt-cover-dlc-flagship": card.logo.flagship }]}
-      aria-hidden="true"
-    >
-      <img
-        class="rt-cover-dlc-logo"
-        src={card.logo.src}
-        width={card.logo.width}
-        height={card.logo.height}
-        alt=""
-      />
-    </span>
+    {card.logo?.src && (card.cover.placeholder || !card.logo.src.endsWith("logo-placeholder.svg")) && (
+      <span
+        class:list={["rt-cover-dlc", { "rt-cover-dlc-flagship": card.logo.flagship }]}
+        aria-hidden="true"
+      >
+        <img
+          class="rt-cover-dlc-logo"
+          src={card.logo.src}
+          width={card.logo.width}
+          height={card.logo.height}
+          alt=""
+        />
+      </span>
+    )}
   </a>
   <div class="rt-card-copy">
     <div class="rt-card-labels">
