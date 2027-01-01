@@ -1,0 +1,44 @@
+---
+import { rewriteMdLinksToHtml } from "../../lib/mod-helpers.mjs";
+
+interface Props {
+  block: any;
+}
+
+const { block } = Astro.props;
+---
+
+<div class="rt-loop-grid">
+  {block.steps.map((step: any) => (
+    <article class="rt-loop-card">
+      <div class="rt-loop-head">
+        <span class="rt-loop-ico"><img src={step.icon} width="256" height="256" alt="" loading="lazy" /></span>
+        <div class="rt-loop-title">
+          <span class="rt-loop-step">{step.step}</span>
+          <strong>{step.title}</strong>
+        </div>
+      </div>
+      <p class="rt-loop-copy">
+        {step.copyHtml ? <Fragment set:html={rewriteMdLinksToHtml(step.copyHtml)} /> : step.copy}
+      </p>
+      <div class="rt-loop-foot">
+        {step.delta && (
+          <span class="rt-loop-delta">
+            {step.delta.map((d: any) => <span class={`is-${d.tone || "sep"}`}>{d.text}</span>)}
+          </span>
+        )}
+        {step.button && (
+          <button
+            type="button"
+            class="rt-loop-btn"
+            data-rt-jump-tab={step.button.jumpTab}
+            data-rt-jump-era={step.button.jumpEra}
+            data-rt-jump-hash={step.button.jumpHash}
+          >
+            {step.button.label} <span aria-hidden="true">›</span>
+          </button>
+        )}
+      </div>
+    </article>
+  ))}
+</div>

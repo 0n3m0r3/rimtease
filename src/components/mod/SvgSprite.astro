@@ -1,0 +1,19 @@
+---
+import { SVG_SYMBOLS, SVG_SYMBOL_ATTRS, collectUsedSymbols } from "../../lib/mod-helpers.mjs";
+
+interface Props {
+  spec: any;
+  modMeta: any;
+  catalog: any;
+}
+
+const { spec, modMeta, catalog } = Astro.props;
+const symbolIds = collectUsedSymbols(spec, modMeta, catalog);
+---
+
+<svg style="display:none" aria-hidden="true">
+  {symbolIds.map(id => {
+    const attrs = SVG_SYMBOL_ATTRS[id] || {};
+    return <symbol id={id} {...attrs} set:html={SVG_SYMBOLS[id]} />;
+  })}
+</svg>

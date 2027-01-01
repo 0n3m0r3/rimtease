@@ -1,0 +1,83 @@
+---
+interface Props {
+  block: any;
+  modName: string;
+}
+
+const { block, modName } = Astro.props;
+const slides = block.slides || [];
+const total = slides.length;
+const pct = total ? 100 / total : 100;
+---
+
+<div class="ve-carousel" data-ve-carousel tabindex="0" aria-label={block.ariaLabel || `${modName} gallery`}>
+  <div class="ve-carousel-shell">
+    <div class="ve-carousel-stage">
+      <div class="ve-carousel-viewport">
+        <div class="ve-carousel-track" data-ve-track>
+          {slides.map((slide: any, idx: number) => (
+            <figure
+              class:list={["ve-carousel-slide", { "is-active": idx === 0 }]}
+              data-ve-slide
+              data-ve-caption={slide.caption || ""}
+              aria-hidden={idx === 0 ? "false" : "true"}
+            >
+              <img
+                src={slide.src}
+                width={slide.width || 1536}
+                height={slide.height || 1024}
+                alt={slide.alt || ""}
+                loading="lazy"
+              />
+            </figure>
+          ))}
+        </div>
+        <button type="button" class="ve-carousel-nav is-prev" data-ve-prev aria-label="Previous screenshot">
+          <svg aria-hidden="true"><use href="#i-chevron-left" /></svg>
+        </button>
+        <button type="button" class="ve-carousel-nav is-next" data-ve-next aria-label="Next screenshot">
+          <svg aria-hidden="true"><use href="#i-chevron-right" /></svg>
+        </button>
+      </div>
+      <div class="ve-carousel-progress" aria-hidden="true">
+        <span class="ve-carousel-progress-fill" data-ve-progress style={`width:${pct}%;transform:translate3d(0,0,0)`}></span>
+      </div>
+      <div class="ve-carousel-bar">
+        <span class="ve-carousel-cap">
+          <svg aria-hidden="true"><use href="#i-image" /></svg>
+          <span data-ve-caption-out>{slides[0]?.caption || ""}</span>
+        </span>
+        <div class="ve-carousel-ctrl">
+          <div class="ve-carousel-dots" role="tablist" aria-label="Slide indicators">
+            {slides.map((_: any, idx: number) => (
+              <button
+                type="button"
+                class:list={["ve-carousel-dot", { on: idx === 0 }]}
+                role="tab"
+                aria-selected={idx === 0 ? "true" : "false"}
+                data-ve-dot
+                aria-label={`Go to slide ${idx + 1}`}
+              />
+            ))}
+          </div>
+          <span class="ve-carousel-counter" data-ve-counter>{`01 / ${String(total).padStart(2, "0")}`}</span>
+        </div>
+      </div>
+    </div>
+  </div>
+  <div class="ve-carousel-thumbs" role="tablist" aria-label="Gallery slides">
+    {slides.map((slide: any, idx: number) => (
+      <button
+        type="button"
+        class:list={["ve-carousel-thumb", { on: idx === 0 }]}
+        role="tab"
+        aria-selected={idx === 0 ? "true" : "false"}
+        data-ve-thumb
+        aria-label={slide.thumbLabel || `Slide ${idx + 1}`}
+      >
+        <img src={slide.thumbSrc || slide.src} width="384" height="256" alt="" loading="lazy" />
+        {slide.tag && <span class="ve-thumb-tag">{slide.tag}</span>}
+      </button>
+    ))}
+  </div>
+</div>

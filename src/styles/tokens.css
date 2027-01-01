@@ -1,0 +1,398 @@
+:root,
+[data-bs-theme="light"] {
+  --bs-primary: #5d4931;
+  --bs-link-color: #156594;
+  --bs-link-color-rgb: 21, 101, 148;
+  --bs-link-hover-color: #0e4a6e;
+  --bs-link-hover-color-rgb: 14, 74, 110;
+  --rw-font: Arial, "Helvetica Neue", "Liberation Sans", system-ui, -apple-system, sans-serif;
+  --bs-body-font-family: var(--rw-font);
+  --bs-body-color: #1e262e;
+  --bs-body-bg: #e6ebf0;
+  --bs-tertiary-bg: #dae1e8;
+
+  /* Core RimWorld layout & geometry */
+  --rw-radius: 5px;
+  --rw-space-unit: 22px;
+  --rw-veil: 0.72;
+
+  /* Light neutral slate-paper surface palette */
+  --rw-space: #e6ebf0;
+  --rw-window-bg: #f7f9fb;
+  --rw-section: #eef2f6;
+  --rw-inset: #ffffff;
+  --rw-border: #687582;
+  --rw-card-border: #a8b4c0;
+  --rw-row-line: #d3dbe3;
+  --rw-row-hover: #e5ecf2;
+  --rw-ink: #1e262e;
+  --rw-white: #10161c;
+  --rw-muted: #52606e;
+  --rw-link: #156594;
+  --rw-link-hover: #0e4a6e;
+
+  /* RimWorld top-bar dark blue-slate chrome (consistent across themes) */
+  --rw-slate-top: #2d3840;
+  --rw-slate-mid: #202a30;
+  --rw-slate-bot: #162026;
+  --rw-slate-rim: #546066;
+  --rw-slate-hi: rgba(165, 200, 220, 0.28);
+
+  /* Light secondary beveled button */
+  --rw-btn-bg: linear-gradient(180deg, #f3f6f9 0%, #e4eaf0 52%, #d7e0e8 100%);
+  --rw-btn-bg-hover: linear-gradient(180deg, #ffffff 0%, #edf2f7 52%, #e1e8ef 100%);
+  --rw-btn-border: #7f8e9c;
+  --rw-btn-border-hover: #4e5d6b;
+  --rw-btn-hi: rgba(255, 255, 255, 0.75);
+  --rw-btn-ink: #162026;
+
+  /* Warm brown-tan primary CTA & active tab bevel */
+  --rw-tan-top: #745d40;
+  --rw-tan-mid: #5d4931;
+  --rw-tan-bot: #4b3b27;
+  --rw-tan-rim: #947c5d;
+  --rw-tan-hi: rgba(255, 236, 204, 0.22);
+
+  /* Green active / included button bevel */
+  --rw-ok-btn-bg: linear-gradient(180deg, #2d6b34 0%, #235729 55%, #1c4721 100%);
+  --rw-ok-btn-border: #2c7a36;
+  --rw-ok-btn-ink: #ffffff;
+
+  /* Direct RimWorld semantic colours */
+  --rw-green: #1e7c2e;
+  --rw-yellow: #8a6912;
+  --rw-red: #b52424;
+  --rw-alert-bg: #a82020;
+  --rw-cyan-bar: #1a8f9b;
+  --rw-brand: #9e3f55;
+
+  /* Backward-compatible --rt-* aliases */
+  --rt-ink: var(--rw-white);
+  --rt-muted: var(--rw-muted);
+  --rt-line: var(--rw-card-border);
+  --rt-panel: var(--rw-section);
+  --rt-accent: #745d40;
+  --rt-badge: #e4eaf0;
+  --rt-ok-bg: #dcefe0;
+  --rt-ok-border: #3a8443;
+  --rt-ok-ink: #174b1e;
+  --rt-warn-bg: #a82020;
+  --rt-warn-border: #7f1414;
+  --rt-warn-ink: #ffffff;
+
+  /* Mod profile meter palette (light mode) */
+  --rw-meter-track: #d4dce4;
+  --rw-meter-border: #96a4b2;
+  --rw-meter-tick: rgba(255, 255, 255, 0.72);
+  --rw-meter-gameplay: #168794;
+  --rw-meter-spice: #b0435b;
+  --rw-meter-kink: #9d7516;
+  --rw-meter-weight: #2274a5;
+  --rw-meter-rp: #268236;
+  --rw-meter-balanced: #7c6445;
+}
+
+[data-bs-theme="dark"] {
+  --bs-primary: #6d583d;
+  --bs-link-color: #5fb6e5;
+  --bs-link-color-rgb: 95, 182, 229;
+  --bs-link-hover-color: #96d8ff;
+  --bs-link-hover-color-rgb: 150, 216, 255;
+  --bs-body-color: #dce3e8;
+  --bs-body-bg: #070a0e;
+  --bs-tertiary-bg: #1a2026;
+
+  /* Exact sampled RimWorld dark palette */
+  --rw-space: #070a0e;
+  --rw-window-bg: #15191d;
+  --rw-section: #1a2026;
+  --rw-inset: #0e1216;
+  --rw-border: #6b747e;
+  --rw-card-border: #49545e;
+  --rw-row-line: #293037;
+  --rw-row-hover: #212830;
+  --rw-ink: #dce3e8;
+  --rw-white: #ffffff;
+  --rw-muted: #8e9aa6;
+  --rw-link: #5fb6e5;
+  --rw-link-hover: #96d8ff;
+
+  /* Blue-slate secondary beveled button */
+  --rw-btn-bg: linear-gradient(180deg, var(--rw-slate-top) 0%, var(--rw-slate-mid) 50%, var(--rw-slate-bot) 100%);
+  --rw-btn-bg-hover: linear-gradient(180deg, #3b4a54 0%, #2a3740 50%, #232f37 100%);
+  --rw-btn-border: var(--rw-slate-rim);
+  --rw-btn-border-hover: #8ea1ae;
+  --rw-btn-hi: var(--rw-slate-hi);
+  --rw-btn-ink: #f0f3f5;
+
+  /* Warm brown-tan primary CTA & active tab bevel */
+  --rw-tan-top: #6d583d;
+  --rw-tan-mid: #57452f;
+  --rw-tan-bot: #473825;
+  --rw-tan-rim: #947c5d;
+  --rw-tan-hi: rgba(255, 236, 204, 0.22);
+
+  /* Green active / included button bevel */
+  --rw-ok-btn-bg: linear-gradient(180deg, #274129 0%, #1d311f 55%, #162618 100%);
+  --rw-ok-btn-border: #4d9e4d;
+  --rw-ok-btn-ink: #c8f5c8;
+
+  /* Direct RimWorld semantic colours */
+  --rw-green: #47d147;
+  --rw-yellow: #e0c34e;
+  --rw-red: #e04c4c;
+  --rw-alert-bg: #a82020;
+  --rw-cyan-bar: #35c8d6;
+  --rw-brand: #c95870;
+
+  /* Backward-compatible --rt-* aliases */
+  --rt-ink: #ffffff;
+  --rt-muted: #8e9aa6;
+  --rt-line: #49545e;
+  --rt-panel: #1a2026;
+  --rt-accent: #c2aa84;
+  --rt-badge: #1d242b;
+  --rt-ok-bg: #1d311f;
+  --rt-ok-border: #4d9e4d;
+  --rt-ok-ink: #c8f5c8;
+  --rt-warn-bg: #a82020;
+  --rt-warn-border: #d44d4d;
+  --rt-warn-ink: #ffffff;
+
+  /* Mod profile meter palette (dark mode) */
+  --rw-meter-track: #06080a;
+  --rw-meter-border: #2b3238;
+  --rw-meter-tick: rgba(6, 8, 10, 0.85);
+  --rw-meter-gameplay: #35c8d6;
+  --rw-meter-spice: #c95870;
+  --rw-meter-kink: #e0c34e;
+  --rw-meter-weight: #5fb6e5;
+  --rw-meter-rp: #47d147;
+  --rw-meter-balanced: #c2aa84;
+}
+
+.rt-mod-page {
+  --dlc-roy-accent: #e4b649;
+  --dlc-roy-ink: #fce4a1;
+  --dlc-roy-bg: rgba(228, 182, 73, 0.06);
+  --dlc-roy-head: rgba(228, 182, 73, 0.14);
+  --dlc-roy-border: rgba(228, 182, 73, 0.36);
+  --dlc-ideo-accent: #e86764;
+  --dlc-ideo-ink: #ff9491;
+  --dlc-ideo-bg: rgba(247, 110, 107, 0.06);
+  --dlc-ideo-head: rgba(247, 110, 107, 0.13);
+  --dlc-ideo-border: rgba(247, 110, 107, 0.34);
+  --dlc-bio-accent: #6bb6bb;
+  --dlc-bio-ink: #8cd3d8;
+  --dlc-bio-bg: rgba(107, 182, 187, 0.06);
+  --dlc-bio-head: rgba(107, 182, 187, 0.14);
+  --dlc-bio-border: rgba(107, 182, 187, 0.36);
+  --dlc-ano-accent: #d94c76;
+  --dlc-ano-ink: #ffb3c9;
+  --dlc-ano-bg: rgba(217, 76, 118, 0.06);
+  --dlc-ano-head: rgba(217, 76, 118, 0.14);
+  --dlc-ano-border: rgba(217, 76, 118, 0.36);
+  --dlc-ody-accent: #748ef8;
+  --dlc-ody-ink: #cad5ff;
+  --dlc-ody-bg: rgba(116, 142, 248, 0.06);
+  --dlc-ody-head: rgba(116, 142, 248, 0.14);
+  --dlc-ody-border: rgba(116, 142, 248, 0.36);
+  --mod-accent: #d4b25c;
+  --mod-accent-strong: #a8832c;
+  --mod-accent-bg: rgba(212, 178, 92, 0.11);
+  --mod-accent-rim: rgba(212, 178, 92, 0.52);
+  --mod-loop-bar: linear-gradient(90deg, var(--mod-accent-strong) 0%, var(--mod-accent) 55%, var(--rw-green) 100%);
+  --bdsm-accent: var(--mod-accent);
+  --bdsm-accent-strong: var(--mod-accent-strong);
+  --bdsm-accent-bg: var(--mod-accent-bg);
+  --bdsm-accent-rim: var(--mod-accent-rim);
+}
+
+[data-bs-theme="light"] .rt-mod-page {
+  --dlc-roy-accent: #b88416;
+  --dlc-roy-ink: #6f4c08;
+  --dlc-roy-bg: #fdf9ed;
+  --dlc-roy-head: #f7eed1;
+  --dlc-roy-border: #dfd09e;
+  --dlc-ideo-accent: #c94644;
+  --dlc-ideo-ink: #a32422;
+  --dlc-ideo-bg: #fef7f7;
+  --dlc-ideo-head: #fbeaea;
+  --dlc-ideo-border: #e5b2b1;
+  --dlc-bio-accent: #2b7d82;
+  --dlc-bio-ink: #165a5f;
+  --dlc-bio-bg: #f4fafb;
+  --dlc-bio-head: #e5f3f5;
+  --dlc-bio-border: #a7d1d4;
+  --dlc-ano-accent: #a8244e;
+  --dlc-ano-ink: #82173a;
+  --dlc-ano-bg: #fdf5f8;
+  --dlc-ano-head: #f8e5ec;
+  --dlc-ano-border: #e2b0c2;
+  --dlc-ody-accent: #4256bd;
+  --dlc-ody-ink: #27398a;
+  --dlc-ody-bg: #f5f7fe;
+  --dlc-ody-head: #e6ebfc;
+  --dlc-ody-border: #b6c2ec;
+  --mod-accent: #856314;
+  --mod-accent-strong: #694c0d;
+  --mod-accent-bg: rgba(133, 99, 20, 0.09);
+  --mod-accent-rim: rgba(133, 99, 20, 0.45);
+}
+
+/* Reusable per-mod accent palettes */
+.rt-mod-page[data-accent="orchid"],
+.rt-mod-page[data-mod="bdsm"] {
+  --mod-accent: #c892eb;
+  --mod-accent-strong: #9d5ec4;
+  --mod-accent-bg: rgba(200, 146, 235, 0.11);
+  --mod-accent-rim: rgba(200, 146, 235, 0.56);
+  --mod-loop-bar: linear-gradient(90deg, #733c94 0%, #c892eb 36%, #b8607b 70%, #47a855 100%);
+}
+
+[data-bs-theme="light"] .rt-mod-page[data-accent="orchid"],
+[data-bs-theme="light"] .rt-mod-page[data-mod="bdsm"] {
+  --mod-accent: #6f3694;
+  --mod-accent-strong: #582877;
+  --mod-accent-bg: rgba(111, 54, 148, 0.09);
+  --mod-accent-rim: rgba(111, 54, 148, 0.48);
+}
+
+.rt-mod-page[data-accent="crimson"] {
+  --mod-accent: #f07b7e;
+  --mod-accent-strong: #c24b4f;
+  --mod-accent-bg: rgba(240, 123, 126, 0.11);
+  --mod-accent-rim: rgba(240, 123, 126, 0.54);
+}
+
+[data-bs-theme="light"] .rt-mod-page[data-accent="crimson"] {
+  --mod-accent: #9e2d31;
+  --mod-accent-strong: #7b2023;
+  --mod-accent-bg: rgba(158, 45, 49, 0.09);
+  --mod-accent-rim: rgba(158, 45, 49, 0.45);
+}
+
+.rt-mod-page[data-accent="amber"] {
+  --mod-accent: #e6b85c;
+  --mod-accent-strong: #b8892b;
+  --mod-accent-bg: rgba(230, 184, 92, 0.11);
+  --mod-accent-rim: rgba(230, 184, 92, 0.54);
+}
+
+[data-bs-theme="light"] .rt-mod-page[data-accent="amber"] {
+  --mod-accent: #855e0d;
+  --mod-accent-strong: #674707;
+  --mod-accent-bg: rgba(133, 94, 13, 0.09);
+  --mod-accent-rim: rgba(133, 94, 13, 0.45);
+}
+
+.rt-mod-page[data-accent="teal"] {
+  --mod-accent: #68cbd1;
+  --mod-accent-strong: #37959b;
+  --mod-accent-bg: rgba(104, 203, 209, 0.11);
+  --mod-accent-rim: rgba(104, 203, 209, 0.54);
+}
+
+[data-bs-theme="light"] .rt-mod-page[data-accent="teal"] {
+  --mod-accent: #18686d;
+  --mod-accent-strong: #114f53;
+  --mod-accent-bg: rgba(24, 104, 109, 0.09);
+  --mod-accent-rim: rgba(24, 104, 109, 0.45);
+}
+
+.rt-mod-page[data-accent="cobalt"] {
+  --mod-accent: #7fa7f7;
+  --mod-accent-strong: #4e76cc;
+  --mod-accent-bg: rgba(127, 167, 247, 0.11);
+  --mod-accent-rim: rgba(127, 167, 247, 0.54);
+}
+
+[data-bs-theme="light"] .rt-mod-page[data-accent="cobalt"] {
+  --mod-accent: #2c4fa3;
+  --mod-accent-strong: #1f3b7d;
+  --mod-accent-bg: rgba(44, 79, 163, 0.09);
+  --mod-accent-rim: rgba(44, 79, 163, 0.45);
+}
+
+.rt-mod-page[data-accent="emerald"] {
+  --mod-accent: #6cd089;
+  --mod-accent-strong: #3b9958;
+  --mod-accent-bg: rgba(108, 208, 137, 0.11);
+  --mod-accent-rim: rgba(108, 208, 137, 0.54);
+}
+
+[data-bs-theme="light"] .rt-mod-page[data-accent="emerald"] {
+  --mod-accent: #1f6f39;
+  --mod-accent-strong: #15532a;
+  --mod-accent-bg: rgba(31, 111, 57, 0.09);
+  --mod-accent-rim: rgba(31, 111, 57, 0.45);
+}
+
+.rt-mod-page[data-accent="rose"] {
+  --mod-accent: #f284b6;
+  --mod-accent-strong: #bf4f83;
+  --mod-accent-bg: rgba(242, 132, 182, 0.11);
+  --mod-accent-rim: rgba(242, 132, 182, 0.54);
+}
+
+[data-bs-theme="light"] .rt-mod-page[data-accent="rose"] {
+  --mod-accent: #9b265c;
+  --mod-accent-strong: #781a46;
+  --mod-accent-bg: rgba(155, 38, 92, 0.09);
+  --mod-accent-rim: rgba(155, 38, 92, 0.45);
+}
+
+.rt-mod-page[data-accent="violet"] {
+  --mod-accent: #a896f9;
+  --mod-accent-strong: #745fd1;
+  --mod-accent-bg: rgba(168, 150, 249, 0.11);
+  --mod-accent-rim: rgba(168, 150, 249, 0.54);
+}
+
+[data-bs-theme="light"] .rt-mod-page[data-accent="violet"] {
+  --mod-accent: #4c36a3;
+  --mod-accent-strong: #392680;
+  --mod-accent-bg: rgba(76, 54, 163, 0.09);
+  --mod-accent-rim: rgba(76, 54, 163, 0.45);
+}
+
+/* Shared 5-DLC color mapping for reusable component modifiers */
+.rt-mod-page :is(.rt-rw-pill, .rt-dlc-inline, .rt-dlc-mini, .rt-rw-insp-note, .rt-rw-dlc-block, .rt-dlc-banner).is-roy {
+  --dlc-accent: var(--dlc-roy-accent);
+  --dlc-ink: var(--dlc-roy-ink);
+  --dlc-bg: var(--dlc-roy-bg);
+  --dlc-head: var(--dlc-roy-head);
+  --dlc-border: var(--dlc-roy-border);
+}
+
+.rt-mod-page :is(.rt-rw-pill, .rt-dlc-inline, .rt-dlc-mini, .rt-rw-insp-note, .rt-rw-dlc-block, .rt-dlc-banner).is-ideo {
+  --dlc-accent: var(--dlc-ideo-accent);
+  --dlc-ink: var(--dlc-ideo-ink);
+  --dlc-bg: var(--dlc-ideo-bg);
+  --dlc-head: var(--dlc-ideo-head);
+  --dlc-border: var(--dlc-ideo-border);
+}
+
+.rt-mod-page :is(.rt-rw-pill, .rt-dlc-inline, .rt-dlc-mini, .rt-rw-insp-note, .rt-rw-dlc-block, .rt-dlc-banner).is-bio {
+  --dlc-accent: var(--dlc-bio-accent);
+  --dlc-ink: var(--dlc-bio-ink);
+  --dlc-bg: var(--dlc-bio-bg);
+  --dlc-head: var(--dlc-bio-head);
+  --dlc-border: var(--dlc-bio-border);
+}
+
+.rt-mod-page :is(.rt-rw-pill, .rt-dlc-inline, .rt-dlc-mini, .rt-rw-insp-note, .rt-rw-dlc-block, .rt-dlc-banner).is-ano {
+  --dlc-accent: var(--dlc-ano-accent);
+  --dlc-ink: var(--dlc-ano-ink);
+  --dlc-bg: var(--dlc-ano-bg);
+  --dlc-head: var(--dlc-ano-head);
+  --dlc-border: var(--dlc-ano-border);
+}
+
+.rt-mod-page :is(.rt-rw-pill, .rt-dlc-inline, .rt-dlc-mini, .rt-rw-insp-note, .rt-rw-dlc-block, .rt-dlc-banner).is-ody {
+  --dlc-accent: var(--dlc-ody-accent);
+  --dlc-ink: var(--dlc-ody-ink);
+  --dlc-bg: var(--dlc-ody-bg);
+  --dlc-head: var(--dlc-ody-head);
+  --dlc-border: var(--dlc-ody-border);
+}

@@ -1,0 +1,12 @@
+{
+  "extends": "astro/tsconfigs/base",
+  "compilerOptions": {
+    "jsx": "react-jsx",
+    "jsxImportSource": "preact",
+    "resolveJsonModule": true,
+    "allowJs": true,
+    "strictNullChecks": true
+  },
+  "include": [".astro/types.d.ts", "src/**/*"],
+  "exclude": ["_site", "node_modules", "design", "visual-pass"]
+}

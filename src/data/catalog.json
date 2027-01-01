@@ -1,0 +1,1672 @@
+{
+  "groups": [
+    {
+      "id": "foundations-title",
+      "title": "Foundations",
+      "subtitle": "Shared systems behind the collection. Start here — every expansion lists what it builds on.",
+      "mods": [
+        {
+          "id": "core",
+          "category": "foundations",
+          "kind": "Relationships & rules",
+          "title": "RimTease",
+          "description": "Start with four policy profiles, customize activity rules, supplemental policies and closed groups, and inspect composed policies or pair previews. No DLC required.",
+          "search": "RimTease Relationships & rules Start with four policy profiles, customize activity rules, supplemental policies and closed groups, and inspect composed policies or pair previews. No DLC required. RimWeave",
+          "cover": {
+            "src": "images/colony-evening.png",
+            "width": 1774,
+            "height": 887,
+            "alt": "Two adult frontier colonists against a planet and a starfield.",
+            "placeholder": false,
+            "class": "rt-cover-core"
+          },
+          "logo": {
+            "src": "images/brand/logo-rimtease.svg",
+            "width": 930,
+            "height": 160,
+            "flagship": true
+          },
+          "ribbon": {
+            "class": "rt-ribbon-dev",
+            "label": "In dev"
+          }
+        },
+        {
+          "id": "body",
+          "category": "foundations",
+          "kind": "Anatomy & medicine",
+          "title": "Body",
+          "description": "Individual anatomy and medical changes.",
+          "search": "Body Anatomy & medicine Individual anatomy and medical changes. RimWeave",
+          "cover": {
+            "src": "images/cover-body.png",
+            "width": 1248,
+            "height": 832,
+            "alt": "Dr. Mei performing a glowing cyan ultrasound check on Roxy seated in a colony infirmary exam chair before an ultrasound monitor, in inked cel-shaded style.",
+            "placeholder": false,
+            "class": "rt-cover-body"
+          },
+          "logo": {
+            "src": "images/brand/logo-body.svg",
+            "width": 916,
+            "height": 256,
+            "flagship": false
+          },
+          "ribbon": {
+            "class": "rt-ribbon-dev",
+            "label": "In dev"
+          }
+        },
+        {
+          "id": "themes",
+          "category": "foundations",
+          "kind": "Appearance & settings",
+          "title": "Themes",
+          "description": "Body, clothing and appearance settings.",
+          "search": "Themes Appearance & settings Body, clothing and appearance settings. RimWeave Body",
+          "cover": {
+            "src": "images/cover-themes.png",
+            "width": 1248,
+            "height": 832,
+            "alt": "Roxy slipping off a burgundy drape in a dim colony locker room while Kira watches beside open wardrobes, in inked cel-shaded style.",
+            "placeholder": false,
+            "class": "rt-cover-themes"
+          },
+          "logo": {
+            "src": "images/brand/logo-themes.svg",
+            "width": 988,
+            "height": 256,
+            "flagship": false
+          },
+          "ribbon": {
+            "class": "rt-ribbon-dev",
+            "label": "In dev"
+          }
+        }
+      ]
+    },
+    {
+      "id": "social-title",
+      "title": "Intimacy, romance & social life",
+      "subtitle": "Activities, courtship, preferences, party games, hot springs, gossip and adult backstories.",
+      "mods": [
+        {
+          "id": "positions",
+          "category": "social",
+          "kind": "Activities",
+          "title": "Positions",
+          "description": "Orthogonal 1P–11P repertoire, multi-partner beds, live gizmo, finish modes and under-cover play.",
+          "search": "Positions Activities 1P 2P 3P 4P 6P 11P Multi-partner beds choreography rotations tempos gizmo finish mode condom under cover stamina tatami loveseat privacy screen toys RimTease Body RimWeave P1",
+          "cover": {
+            "src": "images/cover-positions.png",
+            "width": 1248,
+            "height": 832,
+            "alt": "Roxy and Jack sharing an intimate moment in a warmly lit frontier bedroom, in inked cel-shaded style.",
+            "placeholder": false,
+            "class": "rt-cover-positions"
+          },
+          "logo": {
+            "src": "images/brand/logo-positions.svg",
+            "width": 1057,
+            "height": 256,
+            "flagship": false
+          },
+          "ribbon": {
+            "class": "rt-ribbon-soon",
+            "label": "Soon"
+          }
+        },
+        {
+          "id": "lovers-craft",
+          "category": "social",
+          "kind": "Skills & progression",
+          "title": "Lover's Craft",
+          "description": "Intimacy mastery, learned partner preferences and persistent act histories across colony couples.",
+          "search": "Lovers Craft mastery intimacy skills learned preferences act history progression RimTease RimWeave P4",
+          "cover": {
+            "src": "images/placeholder-cover.svg",
+            "width": 1248,
+            "height": 832,
+            "alt": "Empty cover placeholder for Lover's Craft.",
+            "placeholder": true,
+            "class": "rt-cover-lovers-craft"
+          },
+          "logo": {
+            "src": "images/brand/logo-placeholder.svg",
+            "width": 1028,
+            "height": 256,
+            "flagship": false
+          },
+          "ribbon": {
+            "class": "rt-ribbon-concept",
+            "label": "Concept"
+          }
+        },
+        {
+          "id": "kinklist",
+          "category": "social",
+          "kind": "Traits & preferences",
+          "title": "Kinklist",
+          "description": "Cross-collection catalogue of colonist fetishes, dislikes, phobias and arousal triggers.",
+          "search": "Kinklist fetishes phobias dislikes triggers preferences catalogue RimTease RimWeave P4",
+          "cover": {
+            "src": "images/placeholder-cover.svg",
+            "width": 1248,
+            "height": 832,
+            "alt": "Empty cover placeholder for Kinklist.",
+            "placeholder": true,
+            "class": "rt-cover-kinklist"
+          },
+          "logo": {
+            "src": "images/brand/logo-placeholder.svg",
+            "width": 1028,
+            "height": 256,
+            "flagship": false
+          },
+          "ribbon": {
+            "class": "rt-ribbon-concept",
+            "label": "Concept"
+          }
+        },
+        {
+          "id": "hot-dates",
+          "category": "social",
+          "kind": "Romance & social",
+          "title": "Hot Dates",
+          "description": "Romantic and spicy dates, shared dinners and relationship-spark maintenance for colony couples.",
+          "search": "Hot Dates romance dinners courtship relationship spark RimTease RimWeave P4",
+          "cover": {
+            "src": "images/placeholder-cover.svg",
+            "width": 1248,
+            "height": 832,
+            "alt": "Empty cover placeholder for Hot Dates.",
+            "placeholder": true,
+            "class": "rt-cover-hot-dates"
+          },
+          "logo": {
+            "src": "images/brand/logo-placeholder.svg",
+            "width": 1028,
+            "height": 256,
+            "flagship": false
+          },
+          "ribbon": {
+            "class": "rt-ribbon-concept",
+            "label": "Concept"
+          }
+        },
+        {
+          "id": "sinful-games",
+          "category": "social",
+          "kind": "Recreation & social",
+          "title": "Sinful Games",
+          "description": "18+ tabletop and dare games including Strip Poker and Truth or Dare for colony rec rooms.",
+          "search": "Sinful Games Strip Poker Truth or Dare tabletop recreation social party RimTease RimWeave P4",
+          "cover": {
+            "src": "images/placeholder-cover.svg",
+            "width": 1248,
+            "height": 832,
+            "alt": "Empty cover placeholder for Sinful Games.",
+            "placeholder": true,
+            "class": "rt-cover-sinful-games"
+          },
+          "logo": {
+            "src": "images/brand/logo-placeholder.svg",
+            "width": 1028,
+            "height": 256,
+            "flagship": false
+          },
+          "ribbon": {
+            "class": "rt-ribbon-concept",
+            "label": "Concept"
+          }
+        },
+        {
+          "id": "hot-springs",
+          "category": "social",
+          "kind": "Recreation & wellness",
+          "title": "Hot Springs",
+          "description": "Colony onsen pools, steam saunas, thermal baths and restorative massages.",
+          "search": "Hot Springs onsen sauna thermal baths massage Dubs Bad Hygiene Red Light relaxation wellness RimTease RimWeave P4",
+          "cover": {
+            "src": "images/placeholder-cover.svg",
+            "width": 1248,
+            "height": 832,
+            "alt": "Empty cover placeholder for Hot Springs.",
+            "placeholder": true,
+            "class": "rt-cover-hot-springs"
+          },
+          "logo": {
+            "src": "images/brand/logo-placeholder.svg",
+            "width": 1028,
+            "height": 256,
+            "flagship": false
+          },
+          "ribbon": {
+            "class": "rt-ribbon-concept",
+            "label": "Concept"
+          }
+        },
+        {
+          "id": "public-use",
+          "category": "social",
+          "kind": "Colony policies",
+          "title": "Public Use",
+          "description": "Consensual daily free-use routines with contextual availability, role policies and optional Ideology rules.",
+          "search": "Public Use free use consensual daily routines Ideology contextual availability role policies visual badges Positions RimTease Body RimWeave P3",
+          "cover": {
+            "src": "images/placeholder-cover.svg",
+            "width": 1248,
+            "height": 832,
+            "alt": "Empty cover placeholder for Public Use.",
+            "placeholder": true,
+            "class": "rt-cover-public-use"
+          },
+          "logo": {
+            "src": "images/brand/logo-placeholder.svg",
+            "width": 1028,
+            "height": 256,
+            "flagship": false
+          },
+          "ribbon": {
+            "class": "rt-ribbon-concept",
+            "label": "Concept"
+          }
+        },
+        {
+          "id": "step-on-me",
+          "category": "social",
+          "kind": "Activities & fetish",
+          "title": "Step On Me",
+          "description": "Barefoot worship, foot massages, tickling play and devotion routines separate from Boots & Heels.",
+          "search": "Step On Me barefoot worship foot massage tickling devotion Positions BDSM Boots Heels RimTease RimWeave P4",
+          "cover": {
+            "src": "images/placeholder-cover.svg",
+            "width": 1248,
+            "height": 832,
+            "alt": "Empty cover placeholder for Step On Me.",
+            "placeholder": true,
+            "class": "rt-cover-step-on-me"
+          },
+          "logo": {
+            "src": "images/brand/logo-placeholder.svg",
+            "width": 1028,
+            "height": 256,
+            "flagship": false
+          },
+          "ribbon": {
+            "class": "rt-ribbon-concept",
+            "label": "Concept"
+          }
+        },
+        {
+          "id": "dirty-laundry",
+          "category": "social",
+          "kind": "Social & intrigue",
+          "title": "Dirty Laundry",
+          "description": "Colony gossip networks, rumors, social blackmail and shifting reputations.",
+          "search": "Dirty Laundry gossip rumors blackmail reputation secrets scandal social intrigue RimTease RimWeave P4",
+          "cover": {
+            "src": "images/placeholder-cover.svg",
+            "width": 1248,
+            "height": 832,
+            "alt": "Empty cover placeholder for Dirty Laundry.",
+            "placeholder": true,
+            "class": "rt-cover-dirty-laundry"
+          },
+          "logo": {
+            "src": "images/brand/logo-placeholder.svg",
+            "width": 1028,
+            "height": 256,
+            "flagship": false
+          },
+          "ribbon": {
+            "class": "rt-ribbon-concept",
+            "label": "Concept"
+          }
+        },
+        {
+          "id": "naughty-pasts",
+          "category": "social",
+          "kind": "Narrative & backstories",
+          "title": "Naughty Pasts",
+          "description": "Cross-collection pack of 18+ adulthood backstories expanding every RimTease extension.",
+          "search": "Naughty Pasts adulthood backstories narrative lore RimTease RimWeave P4",
+          "cover": {
+            "src": "images/placeholder-cover.svg",
+            "width": 1248,
+            "height": 832,
+            "alt": "Empty cover placeholder for Naughty Pasts.",
+            "placeholder": true,
+            "class": "rt-cover-naughty-pasts"
+          },
+          "logo": {
+            "src": "images/brand/logo-placeholder.svg",
+            "width": 1028,
+            "height": 256,
+            "flagship": false
+          },
+          "ribbon": {
+            "class": "rt-ribbon-concept",
+            "label": "Concept"
+          }
+        }
+      ]
+    },
+    {
+      "id": "bdsm-title",
+      "title": "BDSM, restraint & captives",
+      "subtitle": "Dominance, locks, modular stations, smart devices, petplay, mental control and raid captives.",
+      "mods": [
+        {
+          "id": "bdsm",
+          "category": "bdsm",
+          "kind": "Activities & equipment",
+          "title": "BDSM",
+          "description": "Classic non-lethal BDSM: D/s traits, locks, dungeon rooms, secular rituals and dual-use medical stations.",
+          "search": "BDSM Activities & equipment restraints locks keys timers attachments collars cuffs harness chastity Dominant Submissive Switch Aftercare Safeword Shibari dungeon bondage bed exam chair Biotech fertility Positions RimTease Body RimWeave P1",
+          "cover": {
+            "src": "images/cover-bdsm.png",
+            "width": 1248,
+            "height": 832,
+            "alt": "Kira in a leather corset harness and thigh-high boots holding a riding crop beside Roxy bound in shibari on a wooden St. Andrew's cross in a stone dungeon, in inked cel-shaded style.",
+            "placeholder": false,
+            "class": "rt-cover-bdsm"
+          },
+          "logo": {
+            "src": "images/brand/logo-bdsm.svg",
+            "width": 1028,
+            "height": 256,
+            "flagship": false
+          },
+          "ribbon": {
+            "class": "rt-ribbon-soon",
+            "label": "Soon"
+          }
+        },
+        {
+          "id": "kink-stations",
+          "category": "bdsm",
+          "kind": "Modular stations",
+          "title": "Kink Stations",
+          "description": "Era-tiered 2×2 modular frames, 20 plug-in modules, dynamic room vocations and BDSM furniture retrofits.",
+          "search": "Kink Stations modular chassis Neolithic Medieval Industrial Spacer 2x2 slot inspector retrofit BDSM furniture 20 modules dungeon lounge clinic VNE FuckTech Remote Sextoys Human Dairy Lust Chemistry BDSM Positions RimTease Body RimWeave P3",
+          "cover": {
+            "src": "images/placeholder-cover.svg",
+            "width": 1248,
+            "height": 832,
+            "alt": "Empty cover placeholder for Kink Stations.",
+            "placeholder": true,
+            "class": "rt-cover-kink-stations"
+          },
+          "logo": {
+            "src": "images/brand/logo-placeholder.svg",
+            "width": 1028,
+            "height": 256,
+            "flagship": false
+          },
+          "ribbon": {
+            "class": "rt-ribbon-concept",
+            "label": "Concept"
+          }
+        },
+        {
+          "id": "chastity-tech",
+          "category": "bdsm",
+          "kind": "Gadgets & control",
+          "title": "Chastity Tech",
+          "description": "Remote-locked smart chastity hardware, OrgasmLock enforcement and programmable Keyholder release schedules.",
+          "search": "Chastity Tech Gadgets control remote locked smart chastity OrgasmLock automated schedules biometric keyholder EMP BDSM Positions RimTease Body RimWeave P3",
+          "cover": {
+            "src": "images/cover-chastity-tech.png",
+            "width": 1248,
+            "height": 832,
+            "alt": "Kira tapping a cyan holographic wrist console beside Roxy wearing a sleek ventilated brushed-steel chastity belt in inked cel-shaded style.",
+            "placeholder": false,
+            "class": "rt-cover-chastity-tech"
+          },
+          "logo": {
+            "src": "images/brand/logo-chastity-tech.svg",
+            "width": 1028,
+            "height": 256,
+            "flagship": false
+          },
+          "ribbon": {
+            "class": "rt-ribbon-concept",
+            "label": "Concept"
+          }
+        },
+        {
+          "id": "remote-sextoys",
+          "category": "bdsm",
+          "kind": "Gadgets & control",
+          "title": "Remote Sextoys",
+          "description": "Wireless wearable toys, Dom remote consoles, Tease/Edging/Work Incentive programs, batteries and EMP rules.",
+          "search": "Remote Sextoys Gadgets control wireless toys console remote Tease Edging Work Incentive battery charging EMP RimTease Body RimWeave P3",
+          "cover": {
+            "src": "images/cover-remote-sextoys.png",
+            "width": 1248,
+            "height": 832,
+            "alt": "Jack grinning with a matte-black remote beside Roxy blushing with a concealed glowing wireless toy in inked cel-shaded style.",
+            "placeholder": false,
+            "class": "rt-cover-remote-sextoys"
+          },
+          "logo": {
+            "src": "images/brand/logo-remote-sextoys.svg",
+            "width": 1028,
+            "height": 256,
+            "flagship": false
+          },
+          "ribbon": {
+            "class": "rt-ribbon-concept",
+            "label": "Concept"
+          }
+        },
+        {
+          "id": "fucktech",
+          "category": "bdsm",
+          "kind": "Machines & stations",
+          "title": "FuckTech",
+          "description": "Autonomous Sybian seats, reciprocating piston rigs and modular attachment stations linked to Positions.",
+          "search": "FuckTech Machines stations Sybian piston modular attachment motorized electricity maintenance Positions RimTease Body RimWeave P3",
+          "cover": {
+            "src": "images/cover-fucktech.png",
+            "width": 1248,
+            "height": 832,
+            "alt": "Dr. Mei observing a rider atop a sleek single-pedestal motorized Sybian rig in a dim colony lab in inked cel-shaded style.",
+            "placeholder": false,
+            "class": "rt-cover-fucktech"
+          },
+          "logo": {
+            "src": "images/brand/logo-fucktech.svg",
+            "width": 1028,
+            "height": 256,
+            "flagship": false
+          },
+          "ribbon": {
+            "class": "rt-ribbon-concept",
+            "label": "Concept"
+          }
+        },
+        {
+          "id": "good-pets",
+          "category": "bdsm",
+          "kind": "Roleplay & training",
+          "title": "Good Pets",
+          "description": "Puppy, kitty, cow, pony, pig and doll training, kennels, bowls, collars, tail-plugs and Royalty quests.",
+          "search": "Good Pets Roleplay training petplay puppy kitty cow pony pig doll kennels bowls kibble collar tail plug Royalty BDSM Positions RimTease Body RimWeave P3",
+          "cover": {
+            "src": "images/cover-good-pets.png",
+            "width": 1248,
+            "height": 832,
+            "alt": "Roxy kneeling on all fours with ear headband, collared leash ring and metallic tail plug inside a timber-and-steel colony room in inked cel-shaded style.",
+            "placeholder": false,
+            "class": "rt-cover-good-pets"
+          },
+          "logo": {
+            "src": "images/brand/logo-good-pets.svg",
+            "width": 1028,
+            "height": 256,
+            "flagship": false
+          },
+          "ribbon": {
+            "class": "rt-ribbon-concept",
+            "label": "Concept"
+          }
+        },
+        {
+          "id": "living-furniture",
+          "category": "bdsm",
+          "kind": "Roleplay & decor",
+          "title": "Living Furniture",
+          "description": "Functional forniphilia furniture roles for lounges and throne rooms with real comfort, beauty and prestige.",
+          "search": "Living Furniture forniphilia throne room Royalty lounge comfort beauty prestige stamina posture training slave assignment BDSM Positions RimTease Body RimWeave P3",
+          "cover": {
+            "src": "images/placeholder-cover.svg",
+            "width": 1248,
+            "height": 832,
+            "alt": "Empty cover placeholder for Living Furniture.",
+            "placeholder": true,
+            "class": "rt-cover-living-furniture"
+          },
+          "logo": {
+            "src": "images/brand/logo-placeholder.svg",
+            "width": 1028,
+            "height": 256,
+            "flagship": false
+          },
+          "ribbon": {
+            "class": "rt-ribbon-concept",
+            "label": "Concept"
+          }
+        },
+        {
+          "id": "mind-melt",
+          "category": "bdsm",
+          "kind": "Mental & trance",
+          "title": "Mind Melt",
+          "description": "Hypnosis, trance sessions, conditioning and fully reversible bimbofication paths.",
+          "search": "Mind Melt hypnosis trance conditioning bimbofication reversible psychology RimTease RimWeave P4",
+          "cover": {
+            "src": "images/placeholder-cover.svg",
+            "width": 1248,
+            "height": 832,
+            "alt": "Empty cover placeholder for Mind Melt.",
+            "placeholder": true,
+            "class": "rt-cover-mind-melt"
+          },
+          "logo": {
+            "src": "images/brand/logo-placeholder.svg",
+            "width": 1028,
+            "height": 256,
+            "flagship": false
+          },
+          "ribbon": {
+            "class": "rt-ribbon-concept",
+            "label": "Concept"
+          }
+        },
+        {
+          "id": "dollhouse",
+          "category": "bdsm",
+          "kind": "Roleplay & wardrobe",
+          "title": "Dollhouse",
+          "description": "Full dollification routines, doll masks and display showcases separate from Sealed in Latex.",
+          "search": "Dollhouse dollification doll masks display showcase porcelain Themes Body RimTease RimWeave P4",
+          "cover": {
+            "src": "images/placeholder-cover.svg",
+            "width": 1248,
+            "height": 832,
+            "alt": "Empty cover placeholder for Dollhouse.",
+            "placeholder": true,
+            "class": "rt-cover-dollhouse"
+          },
+          "logo": {
+            "src": "images/brand/logo-placeholder.svg",
+            "width": 1028,
+            "height": 256,
+            "flagship": false
+          },
+          "ribbon": {
+            "class": "rt-ribbon-concept",
+            "label": "Concept"
+          }
+        },
+        {
+          "id": "lewd-warcrimes",
+          "category": "bdsm",
+          "kind": "Captives & coercion",
+          "title": "Lewd Warcrimes",
+          "description": "Prisoner interrogations, Conditioned gauges, era-tiered cells, Break Free escapes, implants and spectacle.",
+          "search": "Lewd Warcrimes Captives coercion prisoners interrogations Resistance Will Conditioned dungeon detention furniture Break Free implants public spectacle Ideology Depraved Scourge Bastion relic BDSM Positions RimTease Body RimWeave P3",
+          "cover": {
+            "src": "images/cover-lewd-warcrimes.png",
+            "width": 1248,
+            "height": 832,
+            "alt": "Kira holding a cordless electric stun-baton before a kneeling captive woman chained beneath a stone dungeon ceiling in inked cel-shaded style.",
+            "placeholder": false,
+            "class": "rt-cover-lewd-warcrimes"
+          },
+          "logo": {
+            "src": "images/brand/logo-lewd-warcrimes.svg",
+            "width": 1028,
+            "height": 256,
+            "flagship": false
+          },
+          "ribbon": {
+            "class": "rt-ribbon-concept",
+            "label": "Concept"
+          }
+        },
+        {
+          "id": "spoils-of-war",
+          "category": "bdsm",
+          "kind": "Captives & economy",
+          "title": "Spoils of War",
+          "description": "Field triage, multi-era ransom barter, rescue raids, 3-round captive auctions and playable captivity camps.",
+          "search": "Spoils of War captives raid triage binding non-lethal ransom barter messenger pigeon comms rescue raids captive auctions slave assignments VIP bounty hostage symmetrical defeat captivity camp Ideology RimTease RimWeave P3",
+          "cover": {
+            "src": "images/placeholder-cover.svg",
+            "width": 1248,
+            "height": 832,
+            "alt": "Empty cover placeholder for Spoils of War.",
+            "placeholder": true,
+            "class": "rt-cover-spoils-of-war"
+          },
+          "logo": {
+            "src": "images/brand/logo-placeholder.svg",
+            "width": 1028,
+            "height": 256,
+            "flagship": false
+          },
+          "ribbon": {
+            "class": "rt-ribbon-concept",
+            "label": "Concept"
+          }
+        }
+      ]
+    },
+    {
+      "id": "economy-title",
+      "title": "Economy, hospitality & factions",
+      "subtitle": "Lounges, streaming studios, luxury yachts, dairy farms, cooking, print, espionage, factions and Storyteller.",
+      "mods": [
+        {
+          "id": "red-light",
+          "category": "economy",
+          "kind": "Colony economy",
+          "title": "Red Light",
+          "description": "Freelance to cabaret lounges, private suites, escort caravans, Royalty VIP quests and Warden security.",
+          "search": "Red Light parlors courtesan Colony economy freelance work lounges cabaret pole-dance suites silver goodwill fervor escort caravans Royalty VIP Warden security Hospitality RimTease RimWeave P2",
+          "cover": {
+            "src": "images/cover-red-light.png",
+            "width": 1248,
+            "height": 832,
+            "alt": "Roxy in a crimson slit gown leaning playfully over Soren on a velvet sofa beside a fireplace, ruby lantern and silver coins, in inked cel-shaded style.",
+            "placeholder": false,
+            "class": "rt-cover-red-light"
+          },
+          "logo": {
+            "src": "images/brand/logo-red-light.svg",
+            "width": 1028,
+            "height": 256,
+            "flagship": false
+          },
+          "ribbon": {
+            "class": "rt-ribbon-planned",
+            "label": "Planned"
+          }
+        },
+        {
+          "id": "onlyrim",
+          "category": "economy",
+          "kind": "Colony economy",
+          "title": "OnlyRim",
+          "description": "Colony studio and orbital streaming economy with subscribers, VIP requests and two-way mirrors.",
+          "search": "OnlyRim streaming studio orbital subscribers VIP requests two-way mirror tripod camera economy RimTease RimWeave P4",
+          "cover": {
+            "src": "images/placeholder-cover.svg",
+            "width": 1248,
+            "height": 832,
+            "alt": "Empty cover placeholder for OnlyRim.",
+            "placeholder": true,
+            "class": "rt-cover-onlyrim"
+          },
+          "logo": {
+            "src": "images/brand/logo-placeholder.svg",
+            "width": 1028,
+            "height": 256,
+            "flagship": false
+          },
+          "ribbon": {
+            "class": "rt-ribbon-concept",
+            "label": "Concept"
+          }
+        },
+        {
+          "id": "pleasure-cruiser",
+          "category": "economy",
+          "kind": "DLC expansion",
+          "title": "Pleasure Cruiser",
+          "description": "Luxury orbital yacht and gravship suites tailored for RimWorld: Odyssey VIP voyages.",
+          "search": "Pleasure Cruiser Odyssey DLC orbital yacht gravship luxury suites VIP cruise tourism RimTease RimWeave P4",
+          "cover": {
+            "src": "images/placeholder-cover.svg",
+            "width": 1248,
+            "height": 832,
+            "alt": "Empty cover placeholder for Pleasure Cruiser.",
+            "placeholder": true,
+            "class": "rt-cover-pleasure-cruiser"
+          },
+          "logo": {
+            "src": "images/brand/logo-placeholder.svg",
+            "width": 1028,
+            "height": 256,
+            "flagship": false
+          },
+          "ribbon": {
+            "class": "rt-ribbon-concept",
+            "label": "Concept"
+          }
+        },
+        {
+          "id": "human-dairy",
+          "category": "economy",
+          "kind": "Colony economy",
+          "title": "Human Dairy",
+          "description": "Human dairy farming, open stalls, automated milking pumps, cheese chains and optional Hucow Ideology.",
+          "search": "Human Dairy Colony economy farm milking machines barn cheese cream Hucow Ideology RimTease Body RimWeave P3",
+          "cover": {
+            "src": "images/cover-human-dairy.png",
+            "width": 1248,
+            "height": 832,
+            "alt": "A smiling blonde woman wearing a leather cow-bell collar inside an open lantern-lit timber milking barn beside a brass vacuum pump and sealed glass milk canister, with a standing barnmate holding a metal pail behind her.",
+            "placeholder": false,
+            "class": "rt-cover-human-dairy"
+          },
+          "logo": {
+            "src": "images/brand/logo-human-dairy.svg",
+            "width": 1028,
+            "height": 256,
+            "flagship": false
+          },
+          "ribbon": {
+            "class": "rt-ribbon-concept",
+            "label": "Concept"
+          }
+        },
+        {
+          "id": "secret-sauce",
+          "category": "economy",
+          "kind": "Cooking & alchemy",
+          "title": "Secret Sauce",
+          "description": "Spicy frontier cooking and specialty recipes pairing with Human Dairy and Messy Business.",
+          "search": "Secret Sauce cooking recipes aphrodisiac cuisine Human Dairy Messy Business culinary RimTease RimWeave P4",
+          "cover": {
+            "src": "images/placeholder-cover.svg",
+            "width": 1248,
+            "height": 832,
+            "alt": "Empty cover placeholder for Secret Sauce.",
+            "placeholder": true,
+            "class": "rt-cover-secret-sauce"
+          },
+          "logo": {
+            "src": "images/brand/logo-placeholder.svg",
+            "width": 1028,
+            "height": 256,
+            "flagship": false
+          },
+          "ribbon": {
+            "class": "rt-ribbon-concept",
+            "label": "Concept"
+          }
+        },
+        {
+          "id": "lewd-library",
+          "category": "economy",
+          "kind": "Crafting & lore",
+          "title": "Lewd Library",
+          "description": "Colony printing press, pin-up magazines and spicy books built on RimWorld's native BookDef system.",
+          "search": "Lewd Library printing press pin-up magazines spicy books BookDef trade recreation RimTease RimWeave P4",
+          "cover": {
+            "src": "images/placeholder-cover.svg",
+            "width": 1248,
+            "height": 832,
+            "alt": "Empty cover placeholder for Lewd Library.",
+            "placeholder": true,
+            "class": "rt-cover-lewd-library"
+          },
+          "logo": {
+            "src": "images/brand/logo-placeholder.svg",
+            "width": 1028,
+            "height": 256,
+            "flagship": false
+          },
+          "ribbon": {
+            "class": "rt-ribbon-concept",
+            "label": "Concept"
+          }
+        },
+        {
+          "id": "honey-trap",
+          "category": "economy",
+          "kind": "Espionage & diplomacy",
+          "title": "Honey Trap",
+          "description": "Carnal espionage, diplomatic seduction missions and faction sabotage driven by charismatic agents.",
+          "search": "Honey Trap espionage seduction diplomacy sabotage covert agents factions RimTease RimWeave P4",
+          "cover": {
+            "src": "images/placeholder-cover.svg",
+            "width": 1248,
+            "height": 832,
+            "alt": "Empty cover placeholder for Honey Trap.",
+            "placeholder": true,
+            "class": "rt-cover-honey-trap"
+          },
+          "logo": {
+            "src": "images/brand/logo-placeholder.svg",
+            "width": 1028,
+            "height": 256,
+            "flagship": false
+          },
+          "ribbon": {
+            "class": "rt-ribbon-concept",
+            "label": "Concept"
+          }
+        },
+        {
+          "id": "factions-amazons",
+          "category": "economy",
+          "kind": "Faction expansion",
+          "title": "Factions: Amazons",
+          "description": "Matriarchal frontier tribes with dynamic gender-ratio goodwill, mancatchers, ranks and diplomacy.",
+          "search": "Factions Amazons matriarchal tribes diplomacy goodwill gender ratio mancatcher non-lethal capture ranks Female Supremacy BDSM Chastity Tech Spoils of War RimTease RimWeave P3",
+          "cover": {
+            "src": "images/placeholder-cover.svg",
+            "width": 1248,
+            "height": 832,
+            "alt": "Empty cover placeholder for Factions: Amazons.",
+            "placeholder": true,
+            "class": "rt-cover-factions-amazons"
+          },
+          "logo": {
+            "src": "images/brand/logo-placeholder.svg",
+            "width": 1028,
+            "height": 256,
+            "flagship": false
+          },
+          "ribbon": {
+            "class": "rt-ribbon-concept",
+            "label": "Concept"
+          }
+        },
+        {
+          "id": "rim-of-sin",
+          "category": "economy",
+          "kind": "Storyteller & events",
+          "title": "Rim of Sin",
+          "description": "Dedicated 18+ Storyteller with mature colony incidents, world-map encounters and quests.",
+          "search": "Rim of Sin storyteller 18+ events quests world map encounters pacing RimTease RimWeave P4",
+          "cover": {
+            "src": "images/placeholder-cover.svg",
+            "width": 1248,
+            "height": 832,
+            "alt": "Empty cover placeholder for Rim of Sin.",
+            "placeholder": true,
+            "class": "rt-cover-rim-of-sin"
+          },
+          "logo": {
+            "src": "images/brand/logo-placeholder.svg",
+            "width": 1028,
+            "height": 256,
+            "flagship": false
+          },
+          "ribbon": {
+            "class": "rt-ribbon-concept",
+            "label": "Concept"
+          }
+        }
+      ]
+    },
+    {
+      "id": "biology-title",
+      "title": "Anatomy, genetics & biology",
+      "subtitle": "Biotech genes, body serums, evolving pregnancy, cycles, fluids, extremes, bionics and mechanoids.",
+      "mods": [
+        {
+          "id": "genes",
+          "category": "biology",
+          "kind": "DLC expansion",
+          "title": "Genes",
+          "description": "Modular Biotech gene toolkit: body sizes, pheromones, endurance, heat cycles and advanced reproduction.",
+          "search": "Genes DLC expansion Biotech modular genes breast cups penis vaginal anal anatomy pheromones stamina endurance heat rut fluids reproduction lactation VRE Alpha Genes Big Small RimTease Body RimWeave P1",
+          "cover": {
+            "src": "images/cover-genes.png",
+            "width": 1248,
+            "height": 832,
+            "alt": "Dr. Mei operating an emerald lab console beside a floating horned xenotype woman suspended inside a glowing Biotech vat, in inked cel-shaded style.",
+            "placeholder": false,
+            "class": "rt-cover-genes"
+          },
+          "logo": {
+            "src": "images/brand/logo-genes.svg",
+            "width": 1028,
+            "height": 256,
+            "flagship": false
+          },
+          "ribbon": {
+            "class": "rt-ribbon-soon",
+            "label": "Soon"
+          }
+        },
+        {
+          "id": "lust-chemistry",
+          "category": "biology",
+          "kind": "Anatomy & chemistry",
+          "title": "Lust & Chemistry",
+          "description": "Botanical tonics, conditional pharmacy, stimulants and temporary-to-stabilized body serums via Body.",
+          "search": "Lust & Chemistry Anatomy chemistry Velvet Mushroom contraceptive pill fertility lactation OrgasmLock Velvet Dust disinhibition docility temporary stabilized body serums futanari genderbend Reverser synthesis bench VFE Large bench RimTease Body RimWeave P2",
+          "cover": {
+            "src": "images/cover-lust-chemistry.png",
+            "width": 1248,
+            "height": 832,
+            "alt": "Dr. Mei pouring a glowing lime serum from a glass test tube into Roxy's mouth on a lab workbench beside a four-slot rack and simmering Erlenmeyer flask, in inked cel-shaded style.",
+            "placeholder": false,
+            "class": "rt-cover-lust-chemistry"
+          },
+          "logo": {
+            "src": "images/brand/logo-lust-chemistry.svg",
+            "width": 1028,
+            "height": 256,
+            "flagship": false
+          },
+          "ribbon": {
+            "class": "rt-ribbon-planned",
+            "label": "Planned"
+          }
+        },
+        {
+          "id": "bun-in-the-oven",
+          "category": "biology",
+          "kind": "DLC expansion",
+          "title": "Bun in the Oven",
+          "description": "Evolving Biotech pregnancy progression with visible Body belly scaling, symptoms and prenatal care.",
+          "search": "Bun in the Oven Biotech pregnancy trimester belly scaling prenatal care cravings Body Genes RimTease RimWeave P4",
+          "cover": {
+            "src": "images/placeholder-cover.svg",
+            "width": 1248,
+            "height": 832,
+            "alt": "Empty cover placeholder for Bun in the Oven.",
+            "placeholder": true,
+            "class": "rt-cover-bun-in-the-oven"
+          },
+          "logo": {
+            "src": "images/brand/logo-placeholder.svg",
+            "width": 1028,
+            "height": 256,
+            "flagship": false
+          },
+          "ribbon": {
+            "class": "rt-ribbon-concept",
+            "label": "Concept"
+          }
+        },
+        {
+          "id": "red-tide",
+          "category": "biology",
+          "kind": "Anatomy & cycles",
+          "title": "Red Tide",
+          "description": "Menstrual cycles, ovulation windows, dynamic fertility rhythms and lightweight hygiene care.",
+          "search": "Red Tide menstrual cycle ovulation fertility hygiene Body Lust Chemistry RimTease RimWeave P4",
+          "cover": {
+            "src": "images/placeholder-cover.svg",
+            "width": 1248,
+            "height": 832,
+            "alt": "Empty cover placeholder for Red Tide.",
+            "placeholder": true,
+            "class": "rt-cover-red-tide"
+          },
+          "logo": {
+            "src": "images/brand/logo-placeholder.svg",
+            "width": 1028,
+            "height": 256,
+            "flagship": false
+          },
+          "ribbon": {
+            "class": "rt-ribbon-concept",
+            "label": "Concept"
+          }
+        },
+        {
+          "id": "messy-business",
+          "category": "biology",
+          "kind": "Anatomy & fluids",
+          "title": "Messy Business",
+          "description": "Non-milk intimate fluids, visible filth puddles, cleanup routines and alchemical harvesting.",
+          "search": "Messy Business fluids puddles cleanup hygiene alchemy harvesting Body RimTease RimWeave P4",
+          "cover": {
+            "src": "images/placeholder-cover.svg",
+            "width": 1248,
+            "height": 832,
+            "alt": "Empty cover placeholder for Messy Business.",
+            "placeholder": true,
+            "class": "rt-cover-messy-business"
+          },
+          "logo": {
+            "src": "images/brand/logo-placeholder.svg",
+            "width": 1028,
+            "height": 256,
+            "flagship": false
+          },
+          "ribbon": {
+            "class": "rt-ribbon-concept",
+            "label": "Concept"
+          }
+        },
+        {
+          "id": "too-big-for-the-rim",
+          "category": "biology",
+          "kind": "Anatomy & extremes",
+          "title": "Too Big for the Rim",
+          "description": "Configurable Evergrowth curves, Stretching adaptation and temporary Inflation mechanics atop Body.",
+          "search": "Too Big for the Rim Anatomy extremes Evergrowth Stretching Inflation hyper proportions growth serum RimTease Body RimWeave P3",
+          "cover": {
+            "src": "images/cover-too-big-for-the-rim.png",
+            "width": 1248,
+            "height": 832,
+            "alt": "Roxy grinning cheekily beside a glowing coral growth-serum bottle and yellow tailor measuring tape in front of a timber dressing mirror in inked cel-shaded style.",
+            "placeholder": false,
+            "class": "rt-cover-too-big-for-the-rim"
+          },
+          "logo": {
+            "src": "images/brand/logo-too-big-for-the-rim.svg",
+            "width": 1028,
+            "height": 256,
+            "flagship": false
+          },
+          "ribbon": {
+            "class": "rt-ribbon-concept",
+            "label": "Concept"
+          }
+        },
+        {
+          "id": "cyberlust",
+          "category": "biology",
+          "kind": "Bionics & implants",
+          "title": "Cyberlust",
+          "description": "Intimate bionic and Archotech implants, cybernetic augmentations and sensual prosthetics.",
+          "search": "Cyberlust bionics Archotech intimate implants prosthetics cybernetics Body Spacer RimTease RimWeave P4",
+          "cover": {
+            "src": "images/placeholder-cover.svg",
+            "width": 1248,
+            "height": 832,
+            "alt": "Empty cover placeholder for Cyberlust.",
+            "placeholder": true,
+            "class": "rt-cover-cyberlust"
+          },
+          "logo": {
+            "src": "images/brand/logo-placeholder.svg",
+            "width": 1028,
+            "height": 256,
+            "flagship": false
+          },
+          "ribbon": {
+            "class": "rt-ribbon-concept",
+            "label": "Concept"
+          }
+        },
+        {
+          "id": "breedbots",
+          "category": "biology",
+          "kind": "DLC expansion",
+          "title": "Breedbots",
+          "description": "Biotech breeding mechanoids overseen by mechanitors, separate from FuckTech rigs.",
+          "search": "Breedbots Biotech mechanoids mechanitor wastepacks breeding automation Positions Genes FuckTech RimTease RimWeave P4",
+          "cover": {
+            "src": "images/placeholder-cover.svg",
+            "width": 1248,
+            "height": 832,
+            "alt": "Empty cover placeholder for Breedbots.",
+            "placeholder": true,
+            "class": "rt-cover-breedbots"
+          },
+          "logo": {
+            "src": "images/brand/logo-placeholder.svg",
+            "width": 1028,
+            "height": 256,
+            "flagship": false
+          },
+          "ribbon": {
+            "class": "rt-ribbon-concept",
+            "label": "Concept"
+          }
+        }
+      ]
+    },
+    {
+      "id": "races-title",
+      "title": "RimTease Races",
+      "subtitle": "Eight standalone Biotech xenotypes built atop Genes — six Kemonomimi lineages plus Succubi and Seraphim.",
+      "mods": [
+        {
+          "id": "races-horseys",
+          "category": "races",
+          "kind": "Xenotypes & races",
+          "title": "Races: Horseys",
+          "description": "Equine xenotype with Thoroughbred, Draft and Mustang lines, 9 genes, Derby quests and Victory Encores.",
+          "search": "Races Horseys equine Kemonomimi Biotech Thoroughbred Draft Mustang derby race track trainer bond victory encore hooves Genes Themes RimTease Body RimWeave Races",
+          "cover": {
+            "src": "images/placeholder-cover.svg",
+            "width": 1248,
+            "height": 832,
+            "alt": "Empty cover placeholder for Races: Horseys.",
+            "placeholder": true,
+            "class": "rt-cover-races-horseys"
+          },
+          "logo": {
+            "src": "images/brand/logo-placeholder.svg",
+            "width": 1028,
+            "height": 256,
+            "flagship": false
+          },
+          "ribbon": {
+            "class": "rt-ribbon-concept",
+            "label": "Concept"
+          }
+        },
+        {
+          "id": "races-felines",
+          "category": "races",
+          "kind": "Xenotypes & races",
+          "title": "Races: Felines",
+          "description": "Feline xenotype with Calico, Panther and Frostlynx lines, 10 genes, Catnip and therapeutic purring.",
+          "search": "Races Felines cat Kemonomimi Biotech Calico Hearthcat Panther Shadowcat Frostlynx purr night vision catnip scratching post hammock box Genes Themes RimTease Body RimWeave Races",
+          "cover": {
+            "src": "images/cover-races-felines.png",
+            "width": 1248,
+            "height": 832,
+            "alt": "Two feline women — a black panther feline and a ginger calico feline — relaxing together at golden hour in a warm frontier canyon in inked cel-shaded style.",
+            "placeholder": false,
+            "class": "rt-cover-races-felines"
+          },
+          "logo": {
+            "src": "images/brand/logo-placeholder.svg",
+            "width": 1028,
+            "height": 256,
+            "flagship": false
+          },
+          "ribbon": {
+            "class": "rt-ribbon-concept",
+            "label": "Concept"
+          }
+        },
+        {
+          "id": "races-vulpes",
+          "category": "races",
+          "kind": "Xenotypes & races",
+          "title": "Races: Vulpes",
+          "description": "Vulpine xenotype with Redtail, Frostkitsune and Bloodfox lines, dynamic 1→9 tails, Foxfire and Torii shrines.",
+          "search": "Races Vulpes fox kitsune Kemonomimi Biotech Redtail Frostkitsune Bloodfox nine tails Foxfire Torii shrine Inari sake Genes Themes RimTease Body RimWeave Races",
+          "cover": {
+            "src": "images/placeholder-cover.svg",
+            "width": 1248,
+            "height": 832,
+            "alt": "Empty cover placeholder for Races: Vulpes.",
+            "placeholder": true,
+            "class": "rt-cover-races-vulpes"
+          },
+          "logo": {
+            "src": "images/brand/logo-placeholder.svg",
+            "width": 1028,
+            "height": 256,
+            "flagship": false
+          },
+          "ribbon": {
+            "class": "rt-ribbon-concept",
+            "label": "Concept"
+          }
+        },
+        {
+          "id": "races-bunnies",
+          "category": "races",
+          "kind": "Xenotypes & races",
+          "title": "Races: Bunnies",
+          "description": "Rabbit xenotype with Warren, Jackrabbit and Moonbunny lines, Spring Leap, Moonherb Tea and Warren Nests.",
+          "search": "Races Bunnies rabbit Kemonomimi Biotech Warren Jackrabbit Moonbunny Spring Leap Moonherb Moon Tea Tsukimi lop ears Genes Themes RimTease Body RimWeave Races",
+          "cover": {
+            "src": "images/placeholder-cover.svg",
+            "width": 1248,
+            "height": 832,
+            "alt": "Empty cover placeholder for Races: Bunnies.",
+            "placeholder": true,
+            "class": "rt-cover-races-bunnies"
+          },
+          "logo": {
+            "src": "images/brand/logo-placeholder.svg",
+            "width": 1028,
+            "height": 256,
+            "flagship": false
+          },
+          "ribbon": {
+            "class": "rt-ribbon-concept",
+            "label": "Concept"
+          }
+        },
+        {
+          "id": "races-bovines",
+          "category": "races",
+          "kind": "Xenotypes & races",
+          "title": "Races: Bovines",
+          "description": "Bovine xenotype with Holstein, Minotaur and Highland lines, Horned Charge, cold resilience and dairy synergy.",
+          "search": "Races Bovines cow bull Kemonomimi Biotech Holstein Minotaur Highland Horned Charge Ruminant Stomach Human Dairy neck bell nose ring Genes Themes RimTease Body RimWeave Races",
+          "cover": {
+            "src": "images/placeholder-cover.svg",
+            "width": 1248,
+            "height": 832,
+            "alt": "Empty cover placeholder for Races: Bovines.",
+            "placeholder": true,
+            "class": "rt-cover-races-bovines"
+          },
+          "logo": {
+            "src": "images/brand/logo-placeholder.svg",
+            "width": 1028,
+            "height": 256,
+            "flagship": false
+          },
+          "ribbon": {
+            "class": "rt-ribbon-concept",
+            "label": "Concept"
+          }
+        },
+        {
+          "id": "races-canines",
+          "category": "races",
+          "kind": "Xenotypes & races",
+          "title": "Races: Canines",
+          "description": "Canine xenotype with Pack Wolf, Shiba-Golden and Doberman lines, Pack Instinct, Inspiring Howl and guard buffs.",
+          "search": "Races Canines wolf dog Kemonomimi Biotech Pack Wolf Shiba Golden Doberman Pack Instinct Inspiring Howl Scent Tracking Bodyguard Reflex Pack Bed Genes Themes RimTease Body RimWeave Races",
+          "cover": {
+            "src": "images/placeholder-cover.svg",
+            "width": 1248,
+            "height": 832,
+            "alt": "Empty cover placeholder for Races: Canines.",
+            "placeholder": true,
+            "class": "rt-cover-races-canines"
+          },
+          "logo": {
+            "src": "images/brand/logo-placeholder.svg",
+            "width": 1028,
+            "height": 256,
+            "flagship": false
+          },
+          "ribbon": {
+            "class": "rt-ribbon-concept",
+            "label": "Concept"
+          }
+        },
+        {
+          "id": "races-succubi",
+          "category": "races",
+          "kind": "Xenotypes & races",
+          "title": "Races: Succubi",
+          "description": "Succubus and Incubus xenotype with wings, horns, spade tails and a balanced vital-essence drain loop.",
+          "search": "Races Succubi Incubus Biotech xenotypes races wings horns tail vital essence drain charm Genes RimTease Body RimWeave P3",
+          "cover": {
+            "src": "images/cover-races-succubi.png",
+            "width": 1248,
+            "height": 832,
+            "alt": "Soren seated in a candlelit gothic chamber with a horned, winged succubus straddling his lap in inked cel-shaded style.",
+            "placeholder": false,
+            "class": "rt-cover-races-succubi"
+          },
+          "logo": {
+            "src": "images/brand/logo-races-succubi.svg",
+            "width": 1028,
+            "height": 256,
+            "flagship": false
+          },
+          "ribbon": {
+            "class": "rt-ribbon-concept",
+            "label": "Concept"
+          }
+        },
+        {
+          "id": "races-seraphim",
+          "category": "races",
+          "kind": "Xenotypes & races",
+          "title": "Races: Seraphim",
+          "description": "Celestial xenotype with morale auras, restorative healing, flight and fallen-angel story arcs.",
+          "search": "Races Seraphim angel celestial Biotech xenotype wings morale aura healing flight fallen angel Sins Precepts Royalty Genes RimTease Body RimWeave Races",
+          "cover": {
+            "src": "images/placeholder-cover.svg",
+            "width": 1248,
+            "height": 832,
+            "alt": "Empty cover placeholder for Races: Seraphim.",
+            "placeholder": true,
+            "class": "rt-cover-races-seraphim"
+          },
+          "logo": {
+            "src": "images/brand/logo-placeholder.svg",
+            "width": 1028,
+            "height": 256,
+            "flagship": false
+          },
+          "ribbon": {
+            "class": "rt-ribbon-concept",
+            "label": "Concept"
+          }
+        }
+      ]
+    },
+    {
+      "id": "supernatural-title",
+      "title": "Faith, psycasts & the Void",
+      "subtitle": "Ideology doctrines and groves, Royalty sensual psycasts, and Anomaly eldritch cults and parasites.",
+      "mods": [
+        {
+          "id": "sins-precepts",
+          "category": "supernatural",
+          "kind": "DLC expansion",
+          "title": "Sins & Precepts",
+          "description": "Hybrid Ideology foundation: four quantified memes, ten precepts, burden of sin, rituals and court laws.",
+          "search": "Sins & Precepts Ideology DLC expansion Hedonism Puritanism Burden of Sin Court Harem Fertility Cult ten precepts modesty nudism abstinence virginity confessional ceremonial outfits RimTease RimWeave P1",
+          "cover": {
+            "src": "images/cover-sins-precepts.png",
+            "width": 1248,
+            "height": 832,
+            "alt": "Soren seated on a stone temple throne holding an engraved gold chalice to kneeling Roxy in an open ceremonial nun habit, in inked cel-shaded style.",
+            "placeholder": false,
+            "class": "rt-cover-sins-precepts"
+          },
+          "logo": {
+            "src": "images/brand/logo-sins-precepts.svg",
+            "width": 1028,
+            "height": 256,
+            "flagship": false
+          },
+          "ribbon": {
+            "class": "rt-ribbon-soon",
+            "label": "Soon"
+          }
+        },
+        {
+          "id": "lustroot",
+          "category": "supernatural",
+          "kind": "DLC expansion",
+          "title": "Lustroot",
+          "description": "Sensual Gauranlen dryad castes, intoxicating pollen and botanical symbiosis for Ideology.",
+          "search": "Lustroot Ideology Gauranlen dryad tree pollen botanical symbiosis RimTease Body RimWeave P4",
+          "cover": {
+            "src": "images/placeholder-cover.svg",
+            "width": 1248,
+            "height": 832,
+            "alt": "Empty cover placeholder for Lustroot.",
+            "placeholder": true,
+            "class": "rt-cover-lustroot"
+          },
+          "logo": {
+            "src": "images/brand/logo-placeholder.svg",
+            "width": 1028,
+            "height": 256,
+            "flagship": false
+          },
+          "ribbon": {
+            "class": "rt-ribbon-concept",
+            "label": "Concept"
+          }
+        },
+        {
+          "id": "lustmancy",
+          "category": "supernatural",
+          "kind": "DLC expansion",
+          "title": "Lustmancy",
+          "description": "Full sensual Psycast tree for Royalty psylinks with planned Vanilla Psycasts Expanded support.",
+          "search": "Lustmancy Royalty Psycast VPE Vanilla Psycasts Expanded psylink charm trance psychic pleasure RimTease RimWeave P4",
+          "cover": {
+            "src": "images/placeholder-cover.svg",
+            "width": 1248,
+            "height": 832,
+            "alt": "Empty cover placeholder for Lustmancy.",
+            "placeholder": true,
+            "class": "rt-cover-lustmancy"
+          },
+          "logo": {
+            "src": "images/brand/logo-placeholder.svg",
+            "width": 1028,
+            "height": 256,
+            "flagship": false
+          },
+          "ribbon": {
+            "class": "rt-ribbon-concept",
+            "label": "Concept"
+          }
+        },
+        {
+          "id": "forbidden-altars",
+          "category": "supernatural",
+          "kind": "DLC expansion",
+          "title": "Forbidden Altars",
+          "description": "Reversible Void Corruption, two new Anomaly entities, bioferrite altars, living symbiotes and dark rituals.",
+          "search": "Forbidden Altars Anomaly DLC expansion Void Corruption Inhumanization Void Siren Tendril Matrix bioferrite containment stations living garment symbiotes eldritch dark rituals Exorcism RimTease Body RimWeave P2",
+          "cover": {
+            "src": "images/cover-forbidden-altars.png",
+            "width": 1248,
+            "height": 832,
+            "alt": "Kira reclining on a rune-carved obsidian altar clad in living void tendrils while a violet spectral siren leans down toward her, in inked cel-shaded style.",
+            "placeholder": false,
+            "class": "rt-cover-forbidden-altars"
+          },
+          "logo": {
+            "src": "images/brand/logo-forbidden-altars.svg",
+            "width": 1028,
+            "height": 256,
+            "flagship": false
+          },
+          "ribbon": {
+            "class": "rt-ribbon-planned",
+            "label": "Planned"
+          }
+        },
+        {
+          "id": "void-brood",
+          "category": "supernatural",
+          "kind": "Anomaly & horror",
+          "title": "Void Brood",
+          "description": "Eldritch parasites, Seedbed incubation, oviposition and Anomaly bio-horror kept separate from Forbidden Altars.",
+          "search": "Void Brood Anomaly horror parasites Seedbed incubation oviposition eggs tentacles body horror RimTease Body RimWeave P3",
+          "cover": {
+            "src": "images/cover-void-brood.png",
+            "width": 1248,
+            "height": 832,
+            "alt": "Dr. Mei observing a captive restrained by obsidian-emerald void tentacles beside a single glowing acid-green alien egg in inked cel-shaded style.",
+            "placeholder": false,
+            "class": "rt-cover-void-brood"
+          },
+          "logo": {
+            "src": "images/brand/logo-void-brood.svg",
+            "width": 1028,
+            "height": 256,
+            "flagship": false
+          },
+          "ribbon": {
+            "class": "rt-ribbon-concept",
+            "label": "Concept"
+          }
+        }
+      ]
+    },
+    {
+      "id": "wardrobe-title",
+      "title": "Wardrobe, body art & UI",
+      "subtitle": "Lingerie, footwear, glossy latex, uniforms, combat armor, cosmetic and runic tattoos, and menu backdrops.",
+      "mods": [
+        {
+          "id": "lingerie",
+          "category": "wardrobe",
+          "kind": "Appearance & wardrobe",
+          "title": "Lingerie",
+          "description": "Two-layer underwear, real stats, male & female cuts, contextual wardrobe and stepped undress.",
+          "search": "Lingerie Appearance wardrobe underwear satin lace male female unisex real stats auto-swap stepped undress sheer crotchless corset third-party adapter Body Themes RimWeave P1",
+          "cover": {
+            "src": "images/cover-lingerie.png",
+            "width": 1248,
+            "height": 832,
+            "alt": "Roxy reclining on a bed in deep-burgundy lace lingerie and garter stockings while Jack smiles from the sunlit doorway, in inked cel-shaded style.",
+            "placeholder": false,
+            "class": "rt-cover-lingerie"
+          },
+          "logo": {
+            "src": "images/brand/logo-lingerie.svg",
+            "width": 1028,
+            "height": 256,
+            "flagship": false
+          },
+          "ribbon": {
+            "class": "rt-ribbon-soon",
+            "label": "Soon"
+          }
+        },
+        {
+          "id": "boots-heels",
+          "category": "wardrobe",
+          "kind": "Appearance & wardrobe",
+          "title": "Boots & Heels",
+          "description": "Curated heels, pumps and glossy thigh-high boots rendered through Themes with clean Feet-slot patches.",
+          "search": "Boots & Heels Appearance wardrobe heels pumps stilettos thigh-high boots footwear Feet slot Body Themes RimWeave P3",
+          "cover": {
+            "src": "images/cover-boots-heels.png",
+            "width": 1248,
+            "height": 832,
+            "alt": "Roxy lounging on a deep-burgundy velvet settee wearing a laced burgundy corset and glossy thigh-high stiletto boots in a candlelit parlor, in inked cel-shaded style.",
+            "placeholder": false,
+            "class": "rt-cover-boots-heels"
+          },
+          "logo": {
+            "src": "images/brand/logo-boots-heels.svg",
+            "width": 1028,
+            "height": 256,
+            "flagship": false
+          },
+          "ribbon": {
+            "class": "rt-ribbon-concept",
+            "label": "Concept"
+          }
+        },
+        {
+          "id": "sealed-in-latex",
+          "category": "wardrobe",
+          "kind": "Materials & wardrobe",
+          "title": "Sealed in Latex",
+          "description": "Rubber trees, synthetic latex, glossy Waylith shaders, zippered catsuits, vacbeds and Latex Lover needs.",
+          "search": "Sealed in Latex Materials wardrobe rubber synthesis Waylith glossy shader catsuit hood vacbed Latex Lover Body Themes RimWeave P3",
+          "cover": {
+            "src": "images/cover-sealed-in-latex.png",
+            "width": 1248,
+            "height": 832,
+            "alt": "Kira crouching in a glossy black zippered latex catsuit and collar in front of a rubber vacbed chamber with steel hose valve in inked cel-shaded style.",
+            "placeholder": false,
+            "class": "rt-cover-sealed-in-latex"
+          },
+          "logo": {
+            "src": "images/brand/logo-sealed-in-latex.svg",
+            "width": 1028,
+            "height": 256,
+            "flagship": false
+          },
+          "ribbon": {
+            "class": "rt-ribbon-concept",
+            "label": "Concept"
+          }
+        },
+        {
+          "id": "slutty-uniforms",
+          "category": "wardrobe",
+          "kind": "Appearance & wardrobe",
+          "title": "Slutty Uniforms",
+          "description": "Civilian and themed outfits (nurse, secretary, gym, cosplay) separate from Lingerie and armor.",
+          "search": "Slutty Uniforms outfits nurse secretary gym cosplay civilian wardrobe Themes Body RimTease RimWeave P4",
+          "cover": {
+            "src": "images/placeholder-cover.svg",
+            "width": 1248,
+            "height": 832,
+            "alt": "Empty cover placeholder for Slutty Uniforms.",
+            "placeholder": true,
+            "class": "rt-cover-slutty-uniforms"
+          },
+          "logo": {
+            "src": "images/brand/logo-placeholder.svg",
+            "width": 1028,
+            "height": 256,
+            "flagship": false
+          },
+          "ribbon": {
+            "class": "rt-ribbon-concept",
+            "label": "Concept"
+          }
+        },
+        {
+          "id": "battle-sluts",
+          "category": "wardrobe",
+          "kind": "Combat wardrobe",
+          "title": "Battle Sluts",
+          "description": "Revealing combat armor with genuine defensive stats and visual battle wear-and-tear.",
+          "search": "Battle Sluts sexy armor bikini armor combat stats wear tear damaged apparel Themes Body RimTease RimWeave P4",
+          "cover": {
+            "src": "images/placeholder-cover.svg",
+            "width": 1248,
+            "height": 832,
+            "alt": "Empty cover placeholder for Battle Sluts.",
+            "placeholder": true,
+            "class": "rt-cover-battle-sluts"
+          },
+          "logo": {
+            "src": "images/brand/logo-placeholder.svg",
+            "width": 1028,
+            "height": 256,
+            "flagship": false
+          },
+          "ribbon": {
+            "class": "rt-ribbon-concept",
+            "label": "Concept"
+          }
+        },
+        {
+          "id": "inked-pierced",
+          "category": "wardrobe",
+          "kind": "Body art & appearance",
+          "title": "Inked & Pierced",
+          "description": "Six-zone piercings, multi-layer Waylith tattoos, washable bodywriting, branding and parlor sessions.",
+          "search": "Inked Pierced tattoos piercings bodywriting branding seals cosmetic Waylith multi-layer womb tattoo cover-up laser removal Styling Station Tattoo Chair Dubs Bad Hygiene Red Light parlor RimTease Body RimWeave P3",
+          "cover": {
+            "src": "images/placeholder-cover.svg",
+            "width": 1248,
+            "height": 832,
+            "alt": "Empty cover placeholder for Inked & Pierced.",
+            "placeholder": true,
+            "class": "rt-cover-inked-pierced"
+          },
+          "logo": {
+            "src": "images/brand/logo-placeholder.svg",
+            "width": 1028,
+            "height": 256,
+            "flagship": false
+          },
+          "ribbon": {
+            "class": "rt-ribbon-concept",
+            "label": "Concept"
+          }
+        },
+        {
+          "id": "runic-ink",
+          "category": "wardrobe",
+          "kind": "Body art & RPG",
+          "title": "Runic Ink",
+          "description": "Functional RPG-effect tattoos using alchemical, Bioferrite and cyber-inks with meaningful tradeoffs.",
+          "search": "Runic Ink functional tattoos RPG effects alchemical inks Bioferrite cyber-ink tradeoffs Inked Pierced Forbidden Altars RimTease Body RimWeave P4",
+          "cover": {
+            "src": "images/placeholder-cover.svg",
+            "width": 1248,
+            "height": 832,
+            "alt": "Empty cover placeholder for Runic Ink.",
+            "placeholder": true,
+            "class": "rt-cover-runic-ink"
+          },
+          "logo": {
+            "src": "images/brand/logo-placeholder.svg",
+            "width": 1028,
+            "height": 256,
+            "flagship": false
+          },
+          "ribbon": {
+            "class": "rt-ribbon-concept",
+            "label": "Concept"
+          }
+        },
+        {
+          "id": "backgrounds",
+          "category": "wardrobe",
+          "kind": "Utility & UI",
+          "title": "Backgrounds",
+          "description": "Main menu and loading-screen artwork rotation with auto-discovery, rating filters and custom folders.",
+          "search": "Backgrounds main menu loading screen rotation auto-discovery SFW Soft Explicit custom folder Vanilla Backgrounds Expanded RimWeave P4",
+          "cover": {
+            "src": "images/placeholder-cover.svg",
+            "width": 1248,
+            "height": 832,
+            "alt": "Empty cover placeholder for Backgrounds.",
+            "placeholder": true,
+            "class": "rt-cover-backgrounds"
+          },
+          "logo": {
+            "src": "images/brand/logo-placeholder.svg",
+            "width": 1028,
+            "height": 256,
+            "flagship": false
+          },
+          "ribbon": {
+            "class": "rt-ribbon-concept",
+            "label": "Concept"
+          }
+        }
+      ]
+    }
+  ]
+}

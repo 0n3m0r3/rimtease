@@ -48,7 +48,6 @@ Each mod in the RimTease collection owns a distinct signature hue—mirroring ho
 <div class="rt-swatch"><span class="rt-swatch-chip" style="background:linear-gradient(180deg,#fff2cf,#a8833e)"></span><strong>Human Dairy</strong><code>#fff2cf → #a8833e</code><span>Warm cream-brass · dairy economy</span></div>
 <div class="rt-swatch"><span class="rt-swatch-chip" style="background:linear-gradient(180deg,#d96bb8,#4a1a45)"></span><strong>Sealed in Latex</strong><code>#d96bb8 → #4a1a45</code><span>Gloss plum · rubber &amp; vacbeds</span></div>
 <div class="rt-swatch"><span class="rt-swatch-chip" style="background:linear-gradient(180deg,#f26378,#7a1228)"></span><strong>Boots &amp; Heels</strong><code>#f26378 → #7a1228</code><span>Lacquered ruby · footwear wardrobe</span></div>
-<div class="rt-swatch"><span class="rt-swatch-chip" style="background:linear-gradient(180deg,#f29b63,#8a3615)"></span><strong>Races: Kemonomimi</strong><code>#f29b63 → #8a3615</code><span>Terracotta fox · modular xenotypes</span></div>
 <div class="rt-swatch"><span class="rt-swatch-chip" style="background:linear-gradient(180deg,#f56789,#7d1532)"></span><strong>Races: Succubi</strong><code>#f56789 → #7d1532</code><span>Infernal rose · succubus xenotype</span></div>
 <div class="rt-swatch"><span class="rt-swatch-chip" style="background:linear-gradient(180deg,#ffb094,#a33a35)"></span><strong>Too Big for the Rim</strong><code>#ffb094 → #a33a35</code><span>Peach coral · anatomical extremes</span></div>
 <div class="rt-swatch"><span class="rt-swatch-chip" style="background:linear-gradient(180deg,#b7f55b,#357a14)"></span><strong>Void Brood</strong><code>#b7f55b → #357a14</code><span>Acid emerald · eldritch parasites</span></div>
@@ -154,10 +153,6 @@ RimTease treats the core mod as a flagship RimWorld DLC, and every expansion as 
 <figcaption><strong>Boots &amp; Heels</strong> — Pair of thigh-high boots (<code>logo-boots-heels.svg</code>)</figcaption>
 </figure>
 <figure class="rt-logo-card">
-<img src="../../images/brand/logo-races-kemonomimi.svg" alt="RimTease Races: Kemonomimi expansion logo with the terracotta fox ears and tail emblem.">
-<figcaption><strong>Races: Kemonomimi</strong> — Fox ears &amp; curling tail (<code>logo-races-kemonomimi.svg</code>)</figcaption>
-</figure>
-<figure class="rt-logo-card">
 <img src="../../images/brand/logo-races-succubi.svg" alt="RimTease Races: Succubi expansion logo with the winged horned crimson heart emblem.">
 <figcaption><strong>Races: Succubi</strong> — Winged horned heart &amp; eye (<code>logo-races-succubi.svg</code>)</figcaption>
 </figure>
@@ -194,7 +189,6 @@ RimTease treats the core mod as a flagship RimWorld DLC, and every expansion as 
 <figure><img src="../../images/brand/icon-human-dairy.svg" width="72" height="72" alt="Human Dairy milk bottle and bell emblem."><figcaption>Human Dairy</figcaption></figure>
 <figure><img src="../../images/brand/icon-sealed-in-latex.svg" width="72" height="72" alt="Sealed in Latex hood emblem."><figcaption>Sealed in Latex</figcaption></figure>
 <figure><img src="../../images/brand/icon-boots-heels.svg" width="72" height="72" alt="Boots &amp; Heels boots emblem."><figcaption>Boots &amp; Heels</figcaption></figure>
-<figure><img src="../../images/brand/icon-races-kemonomimi.svg" width="72" height="72" alt="Races: Kemonomimi ears and tail emblem."><figcaption>Kemonomimi</figcaption></figure>
 <figure><img src="../../images/brand/icon-races-succubi.svg" width="72" height="72" alt="Races: Succubi winged heart emblem."><figcaption>Succubi</figcaption></figure>
 <figure><img src="../../images/brand/icon-too-big-for-the-rim.svg" width="72" height="72" alt="Too Big for the Rim corset emblem."><figcaption>Too Big</figcaption></figure>
 <figure><img src="../../images/brand/icon-void-brood.svg" width="72" height="72" alt="Void Brood egg and tentacles emblem."><figcaption>Void Brood</figcaption></figure>

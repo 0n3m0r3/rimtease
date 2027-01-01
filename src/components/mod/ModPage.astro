@@ -1,0 +1,63 @@
+---
+import { resolveModPack } from "../../lib/mod-helpers.mjs";
+import SvgSprite from "./SvgSprite.astro";
+import ModMasthead from "./ModMasthead.astro";
+import ModSidebarRail from "./ModSidebarRail.astro";
+import BlockRenderer from "./BlockRenderer.astro";
+
+interface Props {
+  spec: any;
+  catalog: any;
+}
+
+const { spec, catalog } = Astro.props;
+const modById = new Map<string, any>(catalog.mods.map((m: any) => [m.id, m]));
+const modMeta = modById.get(spec.id);
+if (!modMeta) {
+  throw new Error(`ModPage: '${spec.id}' missing in src/data/packs.json`);
+}
+const resolved = resolveModPack(catalog, modMeta.id);
+const accent = spec.accent && spec.accent !== "default" ? spec.accent : undefined;
+const tabs = spec.tabs || [];
+---
+
+<div class="rt-mod-page" data-mod={spec.id} data-accent={accent}>
+  <SvgSprite spec={spec} modMeta={modMeta} catalog={catalog} />
+  <ModMasthead spec={spec} modMeta={modMeta} catalog={catalog} />
+  <div class="rt-mod-layout">
+    <div class="rt-rw-window" data-rt-mod-tabs>
+      <div class="rt-rw-tabbar" role="tablist" aria-label={spec.tabbarLabel || `${modMeta.name} sections`}>
+        {tabs.map((tab: any, idx: number) => (
+          <button
+            type="button"
+            class:list={["rt-rw-tab", { on: idx === 0 }]}
+            role="tab"
+            aria-selected={idx === 0 ? "true" : "false"}
+            tabindex={idx === 0 ? "0" : "-1"}
+            data-rt-tab={tab.id}
+          >
+            {tab.label}
+            {tab.count != null && <> <span class="rt-rw-tab-n">{tab.count}</span></>}
+          </button>
+        ))}
+      </div>
+
+      {tabs.map((tab: any, idx: number) => (
+        <section
+          class="rt-rw-panel"
+          role="tabpanel"
+          data-rt-panel={tab.id}
+          id={tab.panelId || tab.id}
+          aria-label={tab.ariaLabel || tab.label}
+          hidden={idx !== 0}
+        >
+          {(tab.blocks || []).map((blk: any) => (
+            <BlockRenderer block={blk} modMeta={modMeta} modById={modById} resolved={resolved} />
+          ))}
+        </section>
+      ))}
+    </div>
+
+    <ModSidebarRail spec={spec} modMeta={modMeta} catalog={catalog} />
+  </div>
+</div>

@@ -1,0 +1,67 @@
+---
+import "../styles/tokens.css";
+import "../styles/shell.css";
+import "../styles/docs.css";
+import "../styles/catalog.css";
+import "../styles/mod-page.css";
+import "../styles/mod-components.css";
+import Navbar from "../components/shell/Navbar.astro";
+
+interface Props {
+  title: string;
+  description?: string;
+  relRoot?: string;
+  activeNav?: "mods" | "docs";
+  pagefindIndex?: boolean;
+}
+
+const {
+  title,
+  description = "",
+  relRoot = "",
+  activeNav = "mods",
+  pagefindIndex = true,
+} = Astro.props;
+
+const fullTitle = `${title} | RimTease · Mods & documentation`;
+---
+
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>{fullTitle}</title>
+    <meta name="title" content={fullTitle} />
+    {description && <meta name="description" content={description} />}
+    <link rel="icon" href={`${relRoot}images/favicon.svg`} />
+    <script is:inline>
+      (() => {
+        try {
+          const theme = localStorage.getItem("theme") || "auto";
+          const resolved = theme === "auto"
+            ? (window.matchMedia("(prefers-color-scheme: dark)").matches ? "dark" : "light")
+            : theme;
+          document.documentElement.setAttribute("data-bs-theme", resolved);
+        } catch {
+          document.documentElement.setAttribute("data-bs-theme", "dark");
+        }
+      })();
+    </script>
+  </head>
+  <body data-rel-root={relRoot}>
+    <Navbar relRoot={relRoot} activeNav={activeNav} />
+    <main class="container-xxl" data-pagefind-body={pagefindIndex ? "" : undefined}>
+      <slot />
+    </main>
+    <div class="search-results" id="search-results" hidden></div>
+    <footer class="rt-footer">
+      <div class="container-xxl">
+        <div class="flex-fill">RimTease · 18+ · Unofficial RimWorld mods</div>
+      </div>
+    </footer>
+    <script>
+      import "../lib/site-init.ts";
+    </script>
+  </body>
+</html>

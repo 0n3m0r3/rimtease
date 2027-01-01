@@ -1,0 +1,45 @@
+---
+import { DLC_META, modLinkHref, rewriteMdLinksToHtml } from "../../lib/mod-helpers.mjs";
+
+interface Props {
+  block: any;
+  modById: Map<string, any>;
+  resolved: any;
+}
+
+const { block, modById, resolved } = Astro.props;
+---
+
+<div class="rt-compat-box">
+  {block.rows.map((row: any) => (
+    <div class="rt-compat-row">
+      <span class={`rt-compat-tag is-${row.tagTone || "mod"}`}>{row.tag}</span>
+      <div class="rt-compat-entries">
+        {row.autoRequired && (
+          <span>
+            <strong>Required:</strong>{" "}{resolved.requiredMods.map((mid: string, idx: number) => {
+              const mod = modById.get(mid);
+              const { href, isExternal } = modLinkHref(mod, "../");
+              return <>{idx > 0 ? ", " : ""}<a href={href} data-mod-link={!isExternal ? "" : undefined}>{mod.name}</a></>;
+            })}{row.requiredSuffix ? ` ${row.requiredSuffix}` : ""}
+          </span>
+        )}
+        {(row.entries || []).map((entry: any) => {
+          if (entry.dlc) {
+            const info = DLC_META[entry.dlc];
+            return (
+              <span>
+                <span class={`rt-dlc-inline ${info.cls}`}>
+                  <svg aria-hidden="true"><use href={`#${info.symbol}`} /></svg>
+                  {info.name}
+                </span>{" "}
+                {entry.html ? <Fragment set:html={rewriteMdLinksToHtml(entry.html)} /> : entry.text}
+              </span>
+            );
+          }
+          return <span>{entry.html ? <Fragment set:html={rewriteMdLinksToHtml(entry.html)} /> : entry.text}</span>;
+        })}
+      </div>
+    </div>
+  ))}
+</div>

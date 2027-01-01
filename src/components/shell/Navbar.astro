@@ -1,0 +1,116 @@
+---
+interface Props {
+  relRoot: string;
+  activeNav: "mods" | "docs";
+}
+
+const { relRoot, activeNav } = Astro.props;
+---
+
+<header>
+  <nav id="autocollapse" class="navbar" role="navigation" aria-label="Primary">
+    <div class="container-xxl">
+      <a class="navbar-brand" href={`${relRoot}index.html`}>
+        <img id="logo" class="svg" src={`${relRoot}images/mark.svg`} width="24" height="24" alt="" />
+        RimTease
+      </a>
+      <button
+        class="rt-nav-mobile-btn"
+        type="button"
+        data-nav-toggle
+        aria-controls="navpanel"
+        aria-expanded="false"
+        aria-label="Toggle navigation"
+      >
+        <svg viewBox="0 0 24 24" width="20" height="20" fill="currentColor" aria-hidden="true">
+          <circle cx="5" cy="12" r="2" />
+          <circle cx="12" cy="12" r="2" />
+          <circle cx="19" cy="12" r="2" />
+        </svg>
+      </button>
+      <div class="collapse navbar-collapse" id="navpanel">
+        <div id="navbar">
+          <ul class="navbar-nav">
+            <li class="nav-item">
+              <a
+                class:list={["nav-link", { active: activeNav === "mods" }]}
+                href={`${relRoot}index.html`}
+                aria-current={activeNav === "mods" ? "page" : undefined}
+              >
+                Mods
+              </a>
+            </li>
+            <li class="nav-item">
+              <a
+                class:list={["nav-link", { active: activeNav === "docs" }]}
+                href={`${relRoot}docs/index.html`}
+                aria-current={activeNav === "docs" ? "page" : undefined}
+              >
+                For creators
+              </a>
+            </li>
+          </ul>
+          <form class="icons" role="presentation" onsubmit="return false">
+            <div class="rt-cover-toggle" role="group" aria-label="Artwork mode">
+              <button
+                type="button"
+                class="rt-cover-toggle-btn is-active"
+                data-cover-mode="explicit"
+                aria-pressed="true"
+                title="Show 18+ cover artwork"
+              >
+                18+
+              </button>
+              <button
+                type="button"
+                class="rt-cover-toggle-btn"
+                data-cover-mode="soft"
+                aria-pressed="false"
+                title="Show Steam-safe Soft cover artwork"
+              >
+                Soft
+              </button>
+            </div>
+            <div class="dropdown">
+              <button
+                type="button"
+                class="rt-nav-icon-btn"
+                data-theme-toggle
+                aria-expanded="false"
+                aria-haspopup="menu"
+                aria-label="Change theme"
+                title="Change theme"
+              >
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                  <path d="M21 12.8A9 9 0 1 1 11.2 3a7 7 0 0 0 9.8 9.8z" />
+                </svg>
+                <svg viewBox="0 0 24 24" width="12" height="12" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" style="width:11px;height:11px">
+                  <path d="M6 9l6 6 6-6" />
+                </svg>
+              </button>
+              <ul class="dropdown-menu" data-theme-menu role="menu" hidden>
+                <li role="none"><button type="button" class="dropdown-item" data-theme-value="light" role="menuitem">Light</button></li>
+                <li role="none"><button type="button" class="dropdown-item" data-theme-value="dark" role="menuitem">Dark</button></li>
+                <li role="none"><button type="button" class="dropdown-item" data-theme-value="auto" role="menuitem">Auto</button></li>
+              </ul>
+            </div>
+          </form>
+          <form class="search" role="search" id="search" onsubmit="return false">
+            <svg class="rt-search-svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <circle cx="11" cy="11" r="7.5" />
+              <path d="M20 20l-3.8-3.8" />
+            </svg>
+            <input
+              class="form-control"
+              id="search-query"
+              type="search"
+              placeholder="Search"
+              autocomplete="off"
+              aria-label="Search"
+            />
+          </form>
+        </div>
+      </div>
+    </div>
+  </nav>
+</header>

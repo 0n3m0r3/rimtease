@@ -1,0 +1,194 @@
+---
+import { DLC_META, FX_MARK_MAP, rewriteMdLinksToHtml } from "../../lib/mod-helpers.mjs";
+import ModAddonTip from "./ModAddonTip.astro";
+
+interface Props {
+  block: any;
+  modById: Map<string, any>;
+}
+
+const { block, modById } = Astro.props;
+const items = block.items || [];
+const categories = block.categories || [];
+const defaultStyle = block.iconStyle || "sil";
+const defaultSize = block.iconSize || "sm";
+const isScroll = block.listStyle === "scroll";
+const defaultRow = Boolean(block.rowTiles);
+
+function iconBoxClass(style: string, size: string) {
+  if (style === "brackets") return `ve-brackets ${size}`;
+  if (style === "thumb") return `ve-thumb ${size}`;
+  return `ve-thumb ${size} is-sil`;
+}
+---
+
+{categories.length > 0 && (
+  <div class="rt-rw-filterbar">
+    <div class="ve-lvl-tabs" role="group" aria-label={block.categoryAriaLabel || "Filter by category"}>
+      {categories.map((cat: any, idx: number) => (
+        <button
+          type="button"
+          class:list={["ve-lvl-btn", { on: idx === 0 }]}
+          data-ve-pose-tab={cat.id}
+          aria-pressed={idx === 0 ? "true" : "false"}
+        >
+          {cat.label}
+        </button>
+      ))}
+    </div>
+  </div>
+)}
+
+<div class="rt-codex">
+  <div class:list={["rt-codex-list", { "is-scroll": isScroll }]}>
+    {items.map((item: any, idx: number) => {
+      const selected = idx === 0;
+      const iconStyle = item.iconStyle || defaultStyle;
+      const iconSize = item.iconSize || defaultSize;
+      const eraVal = item.era ? (Array.isArray(item.era) ? item.era.join(" ") : String(item.era)) : undefined;
+      const dlcB = item.dlcBadge
+        ? (typeof item.dlcBadge === "string"
+            ? { info: DLC_META[item.dlcBadge], title: `Enhanced with ${DLC_META[item.dlcBadge].name} DLC` }
+            : { info: DLC_META[item.dlcBadge.dlc], title: item.dlcBadge.title || `Enhanced with ${DLC_META[item.dlcBadge.dlc].name} DLC` })
+        : null;
+      return (
+        <button
+          type="button"
+          id={item.elementId}
+          class:list={[
+            "rt-tile",
+            { "is-featured": item.featured, "is-row": item.row ?? defaultRow, "is-selected": selected },
+          ]}
+          data-pose-cat={item.category}
+          data-rw-trigger={item.id}
+          data-rw-era={eraVal}
+          aria-pressed={selected ? "true" : "false"}
+        >
+          {(item.eraLabel || dlcB) && (
+            <span class="rt-tile-top">
+              {item.eraLabel && (
+                <span class:list={["rt-era-tag", item.eraTone ? `is-${item.eraTone}` : null]}>
+                  {item.eraLabel}
+                </span>
+              )}
+              {dlcB && (
+                <span class={`rt-dlc-mini ${dlcB.info.cls}`} title={dlcB.title}>
+                  <svg aria-hidden="true"><use href={`#${dlcB.info.symbol}`} /></svg>
+                </span>
+              )}
+            </span>
+          )}
+          <div class={iconBoxClass(iconStyle, iconSize)}>
+            <img src={item.icon} width="256" height="256" alt="" loading="lazy" />
+          </div>
+          <span class="rt-tile-body">
+            <span class="rt-tile-title">{item.tileTitle || item.title}</span>
+            <span class="rt-tile-sub">{item.subtitle || ""}</span>
+          </span>
+        </button>
+      );
+    })}
+  </div>
+
+  <div class="rt-rw-inspector">
+    {items.map((item: any, idx: number) => {
+      const iconStyle = item.iconStyle || defaultStyle;
+      const iconSize = item.iconSize || defaultSize;
+      const dn = item.dlcNote;
+      const dnInfo = dn ? DLC_META[dn.dlc] : null;
+      return (
+        <div class="rt-rw-inspect-pane" data-rw-pane={item.id} hidden={idx !== 0}>
+          <div class="rt-rw-insp-head">
+            <div class="rt-rw-insp-title-wrap">
+              <div class={iconBoxClass(iconStyle, iconSize)}>
+                <img src={item.icon} width="256" height="256" alt="" loading="lazy" />
+              </div>
+              <div>
+                <h4>{item.title}</h4>
+                <div class="rt-rw-insp-badges">
+                  {(item.badges || []).map((badge: any) => {
+                    if (typeof badge === "string") {
+                      return <span class="rt-rw-pill">{badge}</span>;
+                    }
+                    if (badge.dlc) {
+                      const info = DLC_META[badge.dlc];
+                      return (
+                        <span class={`rt-rw-pill ${info.cls}`}>
+                          <svg class="rt-dlc-ico" aria-hidden="true"><use href={`#${info.symbol}`} /></svg>
+                          {badge.label}
+                        </span>
+                      );
+                    }
+                    return <span class:list={["rt-rw-pill", badge.tone ? `is-${badge.tone}` : null]}>{badge.label}</span>;
+                  })}
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <div class="rt-rw-insp-grid">
+            {item.listItems ? (
+              <ul class="rt-rw-insp-list is-1col">
+                {item.listItems.map((li: any) => (
+                  <li>{li.html ? <Fragment set:html={rewriteMdLinksToHtml(li.html)} /> : li.text}</li>
+                ))}
+              </ul>
+            ) : (
+              <div class="rt-rw-insp-main">
+                <p>{item.descriptionHtml ? <Fragment set:html={rewriteMdLinksToHtml(item.descriptionHtml)} /> : item.description}</p>
+                {item.effects && item.effects.length > 0 && (
+                  <ul class="ve-effects">
+                    {item.effects.map((fx: any) => {
+                      const m = FX_MARK_MAP[fx.type || "neu"] || FX_MARK_MAP.neu;
+                      return (
+                        <li>
+                          <span class={`ve-fx-mark ${m.cls}`}>{m.mark}</span>
+                          <span>{fx.html ? <Fragment set:html={rewriteMdLinksToHtml(fx.html)} /> : fx.text}</span>
+                        </li>
+                      );
+                    })}
+                  </ul>
+                )}
+              </div>
+            )}
+
+            {item.meta && item.meta.length > 0 && (
+              <dl class="rt-rw-insp-meta">
+                {item.meta.map((m: any) => (
+                  <div class="rt-rw-insp-row">
+                    <dt>{m.label}</dt>
+                    <dd class:list={{ "is-none": m.none }}>
+                      {m.html ? <Fragment set:html={rewriteMdLinksToHtml(m.html)} /> : m.value}
+                    </dd>
+                  </div>
+                ))}
+              </dl>
+            )}
+          </div>
+
+          {item.lore && <blockquote class="rt-rw-insp-lore">{item.lore}</blockquote>}
+
+          {dn && dnInfo && (
+            <div class={`rt-rw-insp-note ${dnInfo.cls}`}>
+              <svg aria-hidden="true"><use href={`#${dnInfo.symbol}`} /></svg>
+              {dn.items ? (
+                <div class="rt-dlc-note-body">
+                  <strong>{dn.title}</strong>
+                  <ul class="rt-dlc-fx-list">
+                    {dn.items.map((li: any) => (
+                      <li>{li.html ? <Fragment set:html={rewriteMdLinksToHtml(li.html)} /> : li.text}</li>
+                    ))}
+                  </ul>
+                </div>
+              ) : (
+                <span>{dn.html ? <Fragment set:html={rewriteMdLinksToHtml(dn.html)} /> : dn.text}</span>
+              )}
+            </div>
+          )}
+
+          {item.addonTip && <ModAddonTip tip={item.addonTip} modById={modById} />}
+        </div>
+      );
+    })}
+  </div>
+</div>

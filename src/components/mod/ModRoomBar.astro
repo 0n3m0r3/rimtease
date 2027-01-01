@@ -1,0 +1,35 @@
+---
+import { rewriteMdLinksToHtml } from "../../lib/mod-helpers.mjs";
+import ModAddonTip from "./ModAddonTip.astro";
+
+interface Props {
+  block: any;
+  modById: Map<string, any>;
+}
+
+const { block, modById } = Astro.props;
+const icoCls = block.iconStyle === "thumb"
+  ? `ve-thumb ${block.iconSize || "sm"}`
+  : block.iconStyle === "sil"
+    ? `ve-thumb ${block.iconSize || "sm"} is-sil`
+    : `ve-brackets ${block.iconSize || "sm"}`;
+---
+
+<div class="rt-rw-room-bar" id={block.id}>
+  <div class={icoCls}><img src={block.icon} width="256" height="256" alt="" loading="lazy" /></div>
+  <div class="rt-rw-room-body">
+    <div class="rt-rw-room-top">
+      <h3>{block.title}</h3>
+      {block.note && <span class="rt-rw-head-note">{block.note}</span>}
+    </div>
+    <p>{block.html ? <Fragment set:html={rewriteMdLinksToHtml(block.html)} /> : block.text}</p>
+    {block.tiers && (
+      <div class="rt-rw-room-tiers">
+        {block.tiers.map((t: any) => (
+          <span class="rt-rw-tier">{t.label} <strong>{t.value}</strong></span>
+        ))}
+      </div>
+    )}
+    {block.addonTip && <ModAddonTip tip={block.addonTip} modById={modById} />}
+  </div>
+</div>

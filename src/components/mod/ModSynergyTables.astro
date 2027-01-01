@@ -1,0 +1,62 @@
+---
+import { rewriteMdLinksToHtml } from "../../lib/mod-helpers.mjs";
+
+interface Props {
+  block: any;
+}
+
+const { block } = Astro.props;
+---
+
+{block.traitsKicker && <span class="rt-rw-subkicker">{block.traitsKicker}</span>}
+{block.traits && (
+  <div class="rt-synergy-table" role="table" aria-label={block.traitsAriaLabel || "Vanilla trait synergies"}>
+    <div class="rt-synergy-tr is-head" role="row">
+      <span role="columnheader">{block.traitsColName || "Vanilla trait"}</span>
+      <span role="columnheader">{block.traitsColEffect || "Effect"}</span>
+      <span class="is-right" role="columnheader">{block.traitsColImpact || "Impact"}</span>
+    </div>
+    {block.traits.map((row: any) => (
+      <div class="rt-synergy-tr" role="row">
+        <strong class="rt-synergy-name" role="cell">{row.name}</strong>
+        <span class="rt-synergy-desc" role="cell">
+          {row.effectHtml ? <Fragment set:html={rewriteMdLinksToHtml(row.effectHtml)} /> : row.effect}
+        </span>
+        <span class={`rt-synergy-tag is-${row.tone || "neu"}`} role="cell">{row.tag}</span>
+      </div>
+    ))}
+  </div>
+)}
+
+{block.axesKicker && <span class="rt-rw-subkicker">{block.axesKicker}</span>}
+{block.axes && (
+  <div class="rt-synergy-axes-table" role="table" aria-label={block.axesAriaLabel || "RimTease Core personality axis synergies"}>
+    <div class="rt-synergy-axis-row is-head" role="row">
+      <span role="columnheader">Core axis</span>
+      <div class="rt-axis-pair is-head">
+        <span role="columnheader">Low pole</span>
+        <span aria-hidden="true"></span>
+        <span role="columnheader">High pole</span>
+      </div>
+    </div>
+    {block.axes.map((ax: any) => (
+      <div class="rt-synergy-axis-row" role="row">
+        <span class="rt-axis-label" role="cell">
+          <span class="ve-source-tag is-core">{ax.source || "Core"}</span>
+          <strong>{ax.label}</strong>
+        </span>
+        <div class="rt-axis-pair" role="cell">
+          <div class="rt-axis-pole">
+            <strong>{ax.low.label}</strong>
+            <span class={`rt-synergy-tag is-${ax.low.tone || "neu"}`}>{ax.low.tag}</span>
+          </div>
+          <svg class="ve-axis-vs" aria-hidden="true"><use href="#i-arrows-h" /></svg>
+          <div class="rt-axis-pole">
+            <strong>{ax.high.label}</strong>
+            <span class={`rt-synergy-tag is-${ax.high.tone || "neu"}`}>{ax.high.tag}</span>
+          </div>
+        </div>
+      </div>
+    ))}
+  </div>
+)}

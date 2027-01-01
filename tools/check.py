@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Validate generated navigation, assets, anchors and public-content boundaries."""
+"""Validate generated navigation, assets, Astro islands, Pagefind index, anchors and public boundaries."""
 from html.parser import HTMLParser
 import json
 from pathlib import Path
@@ -8,6 +8,7 @@ from urllib.parse import unquote, urlsplit
 
 ROOT = Path(__file__).resolve().parents[1]
 SITE = (ROOT / "_site").resolve()
+
 
 class Page(HTMLParser):
     def __init__(self, content):
@@ -34,21 +35,22 @@ class Page(HTMLParser):
             self.page_metrics[attrs["data-metric"]] = attrs["data-score"]
         if tag == "a" and attrs.get("name"):
             self.ids.add(attrs["name"])
-        for key in ("href", "src"):
+        for key in ("href", "src", "component-url", "renderer-url"):
             if attrs.get(key):
                 self.links.append(attrs[key])
 
+
 def check_pack_catalog(pages):
-    src_path = ROOT / "templates/rimtease/public/packs.json"
+    src_path = ROOT / "src/data/packs.json"
     out_path = SITE / "public/packs.json"
     errors = []
     if not src_path.is_file():
-        return ["Missing pack catalog source: templates/rimtease/public/packs.json"]
+        return ["Missing pack catalog source: src/data/packs.json"]
     if not out_path.is_file():
         return ["Missing generated pack catalog: _site/public/packs.json"]
-    src_text = src_path.read_text()
-    if out_path.read_text() != src_text:
-        errors.append("Generated _site/public/packs.json does not match templates/rimtease/public/packs.json")
+    src_text = src_path.read_text(encoding="utf-8")
+    if out_path.read_text(encoding="utf-8") != src_text:
+        errors.append("Generated _site/public/packs.json does not match src/data/packs.json")
     catalog = json.loads(src_text)
     if catalog.get("schemaVersion") != 1:
         errors.append(f"Unsupported pack catalog schemaVersion: {catalog.get('schemaVersion')}")
@@ -158,54 +160,64 @@ def check_pack_catalog(pages):
 
     return errors
 
+
 def check():
-    pages = {p.resolve(): Page(p.read_text()) for p in SITE.rglob("*.html")}
-    required = ("index.html", "mods/core.html", "mods/body.html", "mods/themes.html",
-                "mods/bdsm.html", "mods/positions.html", "mods/lingerie.html",
-                "mods/sins-precepts.html", "mods/genes.html", "mods/red-light.html",
-                "mods/forbidden-altars.html", "mods/lust-chemistry.html",
-                "mods/lewd-warcrimes.html", "mods/remote-sextoys.html",
-                "mods/chastity-tech.html", "mods/fucktech.html",
-                "mods/good-pets.html", "mods/human-dairy.html",
-                "mods/sealed-in-latex.html", "mods/boots-heels.html",
-                "mods/races-kemonomimi.html", "mods/races-succubi.html",
-                "mods/too-big-for-the-rim.html", "mods/void-brood.html",
-                "mods/spoils-of-war.html", "mods/kink-stations.html",
-                "mods/living-furniture.html", "mods/public-use.html",
-                "mods/inked-pierced.html", "mods/factions-amazons.html",
-                "mods/races-horseys.html", "mods/races-felines.html",
-                "mods/races-vulpes.html", "mods/races-bunnies.html",
-                "mods/races-bovines.html", "mods/races-canines.html",
-                "mods/races-seraphim.html", "mods/lovers-craft.html",
-                "mods/kinklist.html", "mods/rim-of-sin.html",
-                "mods/lustmancy.html", "mods/messy-business.html",
-                "mods/lustroot.html", "mods/sinful-games.html",
-                "mods/hot-dates.html", "mods/lewd-library.html",
-                "mods/honey-trap.html", "mods/pleasure-cruiser.html",
-                "mods/onlyrim.html", "mods/mind-melt.html",
-                "mods/dollhouse.html", "mods/bun-in-the-oven.html",
-                "mods/red-tide.html", "mods/step-on-me.html",
-                "mods/hot-springs.html", "mods/dirty-laundry.html",
-                "mods/cyberlust.html", "mods/secret-sauce.html",
-                "mods/battle-sluts.html", "mods/breedbots.html",
-                "mods/slutty-uniforms.html", "mods/naughty-pasts.html",
-                "mods/backgrounds.html", "mods/runic-ink.html",
-                "docs/index.html",
-                "docs/design-system/index.html", "docs/design-system/identity.html",
-                "docs/design-system/illustrations.html", "docs/design-system/cast.html",
-                "docs/design-system/in-game.html",
-                "docs/visuals/index.html", "docs/visuals/body.html",
-                "docs/visuals/health-display.html", "docs/visuals/themes.html")
+    pages = {p.resolve(): Page(p.read_text(encoding="utf-8")) for p in SITE.rglob("*.html")}
+    required = (
+        "index.html", "mods/core.html", "mods/body.html", "mods/themes.html",
+        "mods/bdsm.html", "mods/positions.html", "mods/lingerie.html",
+        "mods/sins-precepts.html", "mods/genes.html", "mods/red-light.html",
+        "mods/forbidden-altars.html", "mods/lust-chemistry.html",
+        "mods/lewd-warcrimes.html", "mods/remote-sextoys.html",
+        "mods/chastity-tech.html", "mods/fucktech.html",
+        "mods/good-pets.html", "mods/human-dairy.html",
+        "mods/sealed-in-latex.html", "mods/boots-heels.html",
+        "mods/races-succubi.html",
+        "mods/too-big-for-the-rim.html", "mods/void-brood.html",
+        "mods/spoils-of-war.html", "mods/kink-stations.html",
+        "mods/living-furniture.html", "mods/public-use.html",
+        "mods/inked-pierced.html", "mods/factions-amazons.html",
+        "mods/races-horseys.html", "mods/races-felines.html",
+        "mods/races-vulpes.html", "mods/races-bunnies.html",
+        "mods/races-bovines.html", "mods/races-canines.html",
+        "mods/races-seraphim.html", "mods/lovers-craft.html",
+        "mods/kinklist.html", "mods/rim-of-sin.html",
+        "mods/lustmancy.html", "mods/messy-business.html",
+        "mods/lustroot.html", "mods/sinful-games.html",
+        "mods/hot-dates.html", "mods/lewd-library.html",
+        "mods/honey-trap.html", "mods/pleasure-cruiser.html",
+        "mods/onlyrim.html", "mods/mind-melt.html",
+        "mods/dollhouse.html", "mods/bun-in-the-oven.html",
+        "mods/red-tide.html", "mods/step-on-me.html",
+        "mods/hot-springs.html", "mods/dirty-laundry.html",
+        "mods/cyberlust.html", "mods/secret-sauce.html",
+        "mods/battle-sluts.html", "mods/breedbots.html",
+        "mods/slutty-uniforms.html", "mods/naughty-pasts.html",
+        "mods/backgrounds.html", "mods/runic-ink.html",
+        "docs/index.html",
+        "docs/design-system/index.html", "docs/design-system/identity.html",
+        "docs/design-system/illustrations.html", "docs/design-system/cast.html",
+        "docs/design-system/in-game.html",
+        "docs/visuals/index.html", "docs/visuals/body.html",
+        "docs/visuals/health-display.html", "docs/visuals/themes.html",
+    )
     errors = [f"Missing page: {name}" for name in required if (SITE / name) not in pages]
+    if (SITE / "mods/races-kemonomimi.html").exists():
+        errors.append("Obsolete page should not exist: mods/races-kemonomimi.html")
     errors.extend(check_pack_catalog(pages))
-    index = SITE / "index.json"
-    if not index.is_file():
-        errors.append("Search index missing")
+
+    pf_js = SITE / "pagefind/pagefind.js"
+    pf_entry = SITE / "pagefind/pagefind-entry.json"
+    indexed_pages = 0
+    if not pf_js.is_file() or not pf_entry.is_file():
+        errors.append("Pagefind index missing (_site/pagefind/pagefind.js or pagefind-entry.json)")
     else:
-        search = json.loads(index.read_text())
-        for name in required:
-            if name not in search:
-                errors.append(f"Page missing from search: {name}")
+        entry_data = json.loads(pf_entry.read_text(encoding="utf-8"))
+        for lang_info in (entry_data.get("languages") or {}).values():
+            indexed_pages += int(lang_info.get("page_count", 0))
+        if indexed_pages <= 0:
+            errors.append("Pagefind index contains 0 indexed pages")
+
     checked = 0
     for path, page in pages.items():
         for link in page.links:
@@ -213,7 +225,7 @@ def check():
             if url.scheme or url.netloc or link in ("", "#"):
                 continue
             if url.path.startswith("/"):
-                errors.append(f"Root-relative link breaks a subdirectory preview: {link}")
+                errors.append(f"{path.relative_to(SITE)}: root-relative link breaks subdirectory hosting: {link}")
                 continue
             target = (path.parent / unquote(url.path)).resolve() if url.path else path
             if not target.is_relative_to(SITE):
@@ -226,6 +238,7 @@ def check():
                 errors.append(f"{path.relative_to(SITE)}: missing {link}")
             elif url.fragment and target in pages and unquote(url.fragment) not in pages[target].ids:
                 errors.append(f"{path.relative_to(SITE)}: missing anchor {link}")
+
     private = re.compile(
         r"https?://(?:orbit|internal)\.[^\s\"<>]+"
         r"|\b(?:RIMWE|RIMTE|RTB|RTT|DOC|RTPOS|RTBD|RTLIN|RTSIN|RTGEN|RTRED|RTALT|RTCHM)-\d+\b"
@@ -241,9 +254,14 @@ def check():
         if path.suffix.lower() in (".html", ".json", ".xml", ".md", ".yml"):
             if private.search(path.read_text(errors="replace")):
                 errors.append(f"Private reference in output: {path.relative_to(SITE)}")
+
     if errors:
         raise SystemExit("\n".join(errors[:40]))
-    print(f"Checked {len(pages)} HTML pages, {checked} local links and all {len(required)} required search entries; public-output boundaries passed.")
+    print(
+        f"Checked {len(pages)} HTML pages, {checked} local links, "
+        f"{indexed_pages} Pagefind-indexed pages and all {len(required)} required routes; public-output boundaries passed."
+    )
+
 
 if __name__ == "__main__":
     check()

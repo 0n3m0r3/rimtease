@@ -1,6 +1,8 @@
 AGENTS.md
 **/AGENTS.md
 .local/
+.astro/
+node_modules/
 _site/
 .idea/
 .vscode/

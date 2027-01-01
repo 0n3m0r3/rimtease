@@ -1,0 +1,64 @@
+---
+import { rewriteMdLinksToHtml } from "../../lib/mod-helpers.mjs";
+
+interface Props {
+  block: any;
+}
+
+const { block } = Astro.props;
+---
+
+<div class={`rt-rw-shelf ${block.cols || "c2"}`}>
+  {block.cards.map((card: any) => {
+    if (card.type === "mood") {
+      return (
+        <div class:list={["rt-rw-mood", { "is-neg": card.negative }]}>
+          <div class="rt-rw-mood-ico">
+            <img src={card.icon} width="256" height="256" alt="" loading="lazy" />
+            <span class="rt-rw-mood-val">{card.value}</span>
+          </div>
+          <div class="rt-rw-row-body">
+            <h4>{card.title}{card.meta && <> <span class="rt-rw-meta">{card.meta}</span></>}</h4>
+            <p>{card.html ? <Fragment set:html={rewriteMdLinksToHtml(card.html)} /> : card.text}</p>
+          </div>
+        </div>
+      );
+    }
+    if (card.type === "gene") {
+      return (
+        <div class="rt-rw-row-item">
+          <div class="ve-vpe-ico hex"><div><img src={card.icon} width="256" height="256" alt="" loading="lazy" /></div></div>
+          <div class="rt-rw-row-body">
+            <h4 class="ve-vpe-title">
+              {card.title}{" "}
+              <span>
+                <span class="ve-gene-cpx"><svg class="ve-mi" aria-hidden="true"><use href="#i-bolt" /></svg>{card.complexity}</span>{" "}
+                <span class="ve-gene-met"><svg class="ve-mi" aria-hidden="true"><use href="#i-food" /></svg>{card.metabolism}</span>
+              </span>
+            </h4>
+            <p>{card.html ? <Fragment set:html={rewriteMdLinksToHtml(card.html)} /> : card.text}</p>
+          </div>
+        </div>
+      );
+    }
+    const icoCls = card.iconStyle === "brackets"
+      ? `ve-brackets ${card.iconSize || "sm"}`
+      : card.iconStyle === "thumb"
+        ? `ve-thumb ${card.iconSize || "sm"}`
+        : `ve-thumb ${card.iconSize || "sm"} is-sil`;
+    return (
+      <div class="rt-rw-row-item">
+        <div class={icoCls}><img src={card.icon} width="256" height="256" alt="" loading="lazy" /></div>
+        <div class="rt-rw-row-body">
+          <h4>{card.title}</h4>
+          <p>{card.html ? <Fragment set:html={rewriteMdLinksToHtml(card.html)} /> : card.text}</p>
+          {(card.metaHtml || card.meta) && (
+            <span class="rt-rw-meta">
+              {card.metaHtml ? <Fragment set:html={rewriteMdLinksToHtml(card.metaHtml)} /> : card.meta}
+            </span>
+          )}
+        </div>
+      </div>
+    );
+  })}
+</div>

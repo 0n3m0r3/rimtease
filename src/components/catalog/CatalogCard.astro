@@ -1,0 +1,99 @@
+---
+import { DLC_META, FOCUS_SPECTRUM, resolveModPack } from "../../lib/mod-helpers.mjs";
+
+interface Props {
+  card: any;
+  catalog: any;
+}
+
+const { card, catalog } = Astro.props;
+const modMeta = catalog.mods.find((m: any) => m.id === card.id);
+if (!modMeta) {
+  throw new Error(`CatalogCard: mod '${card.id}' missing in src/data/packs.json`);
+}
+
+const resolved = resolveModPack(catalog, card.id);
+const depTokens = [
+  ...new Set([
+    ...resolved.requiredMods,
+    ...resolved.requiredDlcs.map((d: string) => `dlc-${d}`),
+  ]),
+];
+const profile = modMeta.profile;
+const focus = Number(profile.focus);
+const sp = FOCUS_SPECTRUM[focus];
+const modHref = `mods/${card.id}.html`;
+const coverClasses = ["rt-card-cover", "rt-illustrated-cover", card.cover.class];
+if (card.cover.placeholder) coverClasses.push("rt-cover-placeholder");
+---
+
+<article
+  class="rt-mod-card"
+  data-mod-card={card.id}
+  data-category={card.category}
+  data-dependencies={depTokens.join(" ")}
+  data-focus={profile.focus}
+  data-kink={profile.kink}
+  data-weight={profile.weight}
+  data-rp={profile.rp}
+  data-search={card.search}
+>
+  <a class={coverClasses.join(" ")} href={modHref} data-mod-link aria-label={`Explore ${card.title}`}>
+    <img
+      class="rt-cover-artwork"
+      src={card.cover.src}
+      width={card.cover.width}
+      height={card.cover.height}
+      alt={card.cover.alt}
+      loading="lazy"
+    />
+    <span class="rt-cover-badges" aria-hidden="true">
+      <span class="rt-cover-version">{catalog.gameVersion}</span>
+      {resolved.requiredDlcs.map((dlcId: string) => {
+        const meta = DLC_META[dlcId];
+        return <span class={`rt-cover-dlc-req ${meta.coverCls}`}>{meta.name}</span>;
+      })}
+    </span>
+    {card.ribbon && (
+      <span class={`rt-cover-ribbon ${card.ribbon.class}`} aria-hidden="true">
+        {card.ribbon.label}
+      </span>
+    )}
+    <span
+      class:list={["rt-cover-dlc", { "rt-cover-dlc-flagship": card.logo.flagship }]}
+      aria-hidden="true"
+    >
+      <img
+        class="rt-cover-dlc-logo"
+        src={card.logo.src}
+        width={card.logo.width}
+        height={card.logo.height}
+        alt=""
+      />
+    </span>
+  </a>
+  <div class="rt-card-copy">
+    <div class="rt-card-labels">
+      <span class="rt-card-kind">{card.kind}</span>
+    </div>
+    <h3><a href={modHref} data-mod-link>{card.title}</a></h3>
+    <p>{card.description}</p>
+    <div class="rt-card-spectrum" role="img" aria-label={sp.aria}>
+      <div class="rt-spectrum-head">
+        <span class:list={["rt-spectrum-pole", { "is-active": sp.active === "gooner" }]}>Gooner</span>
+        <span class="rt-spectrum-tag">{sp.tag}</span>
+        <span class:list={["rt-spectrum-pole", { "is-active": sp.active === "gamer" }]}>Gamer</span>
+      </div>
+      <div class="rt-spectrum-track">
+        <span class="rt-spectrum-mid" aria-hidden="true"></span>
+        <span
+          class={`rt-spectrum-fill ${sp.fillClass}`}
+          style={`--fill-left:${sp.fillLeft};--fill-w:${sp.fillW}`}
+          aria-hidden="true"
+        ></span>
+        <span class="rt-spectrum-pip" style={`--pos:${sp.pos}`} aria-hidden="true"></span>
+      </div>
+    </div>
+    <a class="rt-card-more" href={modHref} data-mod-link>Explore mod</a>
+  </div>
+</article>

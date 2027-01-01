@@ -1,0 +1,77 @@
+---
+import fs from "node:fs";
+import path from "node:path";
+import BaseLayout from "../../layouts/BaseLayout.astro";
+import ModPage from "../../components/mod/ModPage.astro";
+import packsData from "../../data/packs.json";
+import { rewriteMdLinksToHtml } from "../../lib/mod-helpers.mjs";
+
+export function getStaticPaths() {
+  const specsDir = path.resolve(process.cwd(), "src/data/mods");
+  const modsDir = path.resolve(process.cwd(), "mods");
+
+  return packsData.mods
+    .filter(m => m.page && m.page.startsWith("mods/") && m.page.endsWith(".html"))
+    .map(m => {
+      const slug = m.page!.slice(5, -5);
+      const specPath = path.join(specsDir, `${slug}.json`);
+      if (fs.existsSync(specPath)) {
+        const spec = JSON.parse(fs.readFileSync(specPath, "utf8"));
+        return {
+          params: { slug },
+          props: {
+            kind: "component" as const,
+            title: spec.title || m.name,
+            description: spec.description || "",
+            spec,
+            classicHtml: "",
+          },
+        };
+      }
+
+      const mdPath = path.join(modsDir, `${slug}.md`);
+      if (!fs.existsSync(mdPath)) {
+        throw new Error(`Missing mod source for '${slug}' (checked ${specPath} and ${mdPath})`);
+      }
+      const raw = fs.readFileSync(mdPath, "utf8");
+      const match = raw.match(/^---\r?\n([\s\S]*?)\r?\n---\r?\n([\s\S]*)$/);
+      const fm = match ? match[1] : "";
+      const body = match ? match[2].trim() : raw.trim();
+
+      let title = m.name;
+      let description = "";
+      for (const line of fm.split(/\r?\n/)) {
+        const idx = line.indexOf(":");
+        if (idx === -1) continue;
+        const key = line.slice(0, idx).trim();
+        let val = line.slice(idx + 1).trim();
+        if ((val.startsWith('"') && val.endsWith('"')) || (val.startsWith("'") && val.endsWith("'"))) {
+          val = val.slice(1, -1);
+        }
+        if (key === "title") title = val;
+        if (key === "description") description = val;
+      }
+
+      return {
+        params: { slug },
+        props: {
+          kind: "classic" as const,
+          title,
+          description,
+          spec: null,
+          classicHtml: rewriteMdLinksToHtml(body),
+        },
+      };
+    });
+}
+
+const { kind, title, description, spec, classicHtml } = Astro.props;
+---
+
+<BaseLayout title={title} description={description} relRoot="../" activeNav="mods">
+  {kind === "component" && spec ? (
+    <ModPage spec={spec} catalog={packsData} />
+  ) : (
+    <Fragment set:html={classicHtml} />
+  )}
+</BaseLayout>

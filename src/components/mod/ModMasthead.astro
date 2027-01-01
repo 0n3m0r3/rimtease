@@ -1,0 +1,82 @@
+---
+import { DLC_META, RIBBON_MAP, resolveModPack } from "../../lib/mod-helpers.mjs";
+
+interface Props {
+  spec: any;
+  modMeta: any;
+  catalog: any;
+}
+
+const { spec, modMeta, catalog } = Astro.props;
+const resolved = resolveModPack(catalog, modMeta.id);
+const cover = spec.cover || {};
+const masthead = spec.masthead || {};
+const gameVersion = String(catalog.gameVersion);
+const coverClass = cover.class || `rt-cover-${modMeta.id}`;
+const ribbon = cover.showRibbon ? RIBBON_MAP[modMeta.status] : null;
+const enhances: string[] = masthead.enhancesDlcs || [];
+---
+
+<header class="rt-mod-masthead">
+  <div class={`rt-page-cover rt-illustrated-cover ${coverClass}`}>
+    <img
+      class="rt-cover-artwork"
+      src={cover.src}
+      width={cover.width || 1248}
+      height={cover.height || 832}
+      alt={cover.alt || ""}
+      fetchpriority="high"
+    />
+    <span class="rt-cover-badges" aria-hidden="true">
+      <span class="rt-cover-version">{gameVersion}</span>
+      {resolved.requiredDlcs.map(dlcId => {
+        const info = DLC_META[dlcId];
+        return <span class={`rt-cover-dlc-req ${info.coverCls}`}>{info.name}</span>;
+      })}
+    </span>
+    {ribbon && <span class={`rt-cover-ribbon ${ribbon.cls}`} aria-hidden="true">{ribbon.label}</span>}
+    {cover.logoSrc && (
+      <span class:list={["rt-cover-dlc", { "rt-cover-dlc-flagship": cover.logoFlagship }]} aria-hidden="true">
+        <img
+          class="rt-cover-dlc-logo"
+          src={cover.logoSrc}
+          width={cover.logoWidth || 1028}
+          height={cover.logoHeight || 256}
+          alt=""
+        />
+      </span>
+    )}
+  </div>
+
+  <div class="rt-mod-heading" data-no-pack-summary={masthead.noPackSummary !== false ? "" : undefined}>
+    {masthead.kicker && <span class="rt-kicker">{masthead.kicker}</span>}
+    <h1>{masthead.title || spec.title || modMeta.name}</h1>
+    {masthead.tagline && <p class="rt-mod-tagline">{masthead.tagline}</p>}
+    {masthead.summary && <p>{masthead.summary}</p>}
+    <div class="rt-page-badges">
+      <span class="rt-badge-age">18+</span>
+      {resolved.requiredDlcs.length > 0 ? (
+        resolved.requiredDlcs.map(dlcId => {
+          const info = DLC_META[dlcId];
+          return (
+            <span class={`rt-dlc-inline ${info.cls}`}>
+              <svg aria-hidden="true"><use href={`#${info.symbol}`} /></svg>
+              Requires {info.name}
+            </span>
+          );
+        })
+      ) : (
+        <span class="rt-badge-ok">No DLC required</span>
+      )}
+      {enhances.map(dlcId => {
+        const info = DLC_META[dlcId];
+        return (
+          <span class={`rt-dlc-inline ${info.cls}`}>
+            <svg aria-hidden="true"><use href={`#${info.symbol}`} /></svg>
+            Enhances {info.name}
+          </span>
+        );
+      })}
+    </div>
+  </div>
+</header>

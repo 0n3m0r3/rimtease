@@ -1,0 +1,60 @@
+---
+import { rewriteMdLinksToHtml } from "../../lib/mod-helpers.mjs";
+import ModAddonTip from "./ModAddonTip.astro";
+
+interface Props {
+  block: any;
+  modById: Map<string, any>;
+}
+
+const { block, modById } = Astro.props;
+const options = block.options || [];
+---
+
+<div class="rt-rw-policy-shell">
+  <div class="rt-rw-policy-tabs" role="group" aria-label={block.ariaLabel || "Policy simulator"}>
+    {options.map((opt: any, idx: number) => (
+      <button
+        type="button"
+        class:list={["rt-rw-policy-btn", opt.tone ? `is-${opt.tone}` : null, { on: idx === 0 }]}
+        data-rw-policy-btn={opt.id}
+        aria-pressed={idx === 0 ? "true" : "false"}
+      >
+        <strong>
+          {opt.icon && <svg class="ve-mi" aria-hidden="true"><use href={`#${opt.icon}`} /></svg>}
+          {opt.label}
+        </strong>
+        <small>{opt.subtitle || ""}</small>
+      </button>
+    ))}
+  </div>
+
+  {options.map((opt: any, idx: number) => (
+    <div class="rt-rw-policy-panel" data-rw-policy-panel={opt.id} hidden={idx !== 0}>
+      {opt.matrix ? (
+        <>
+          <div class="rt-rw-outcome-row is-head">
+            {opt.matrix.headers.map((h: string) => <span>{h}</span>)}
+          </div>
+          {opt.matrix.rows.map((row: any) => (
+            <div class="rt-rw-outcome-row">
+              <strong>{row.label}</strong>
+              {row.cells.map((cell: any) => {
+                if (typeof cell === "string") return <span>{cell}</span>;
+                return (
+                  <span class={cell.tone ? `is-${cell.tone}` : undefined}>
+                    {cell.html ? <Fragment set:html={rewriteMdLinksToHtml(cell.html)} /> : cell.text}
+                  </span>
+                );
+              })}
+            </div>
+          ))}
+        </>
+      ) : (
+        <p>{opt.html ? <Fragment set:html={rewriteMdLinksToHtml(opt.html)} /> : opt.text}</p>
+      )}
+    </div>
+  ))}
+</div>
+
+{block.addonTip && <ModAddonTip tip={block.addonTip} modById={modById} />}

@@ -1,0 +1,2805 @@
+{
+  "id": "bdsm",
+  "title": "BDSM",
+  "description": "Leather, hemp, locks and lasting bonds: non-lethal D/s dynamics, dedicated dungeon rooms, dual-use infirmary furniture, 20 poses and optional Ideology & Biotech layers.",
+  "accent": "orchid",
+  "tabbarLabel": "BDSM sections",
+  "cover": {
+    "class": "rt-cover-bdsm",
+    "src": "../images/cover-bdsm.png",
+    "width": 1248,
+    "height": 832,
+    "alt": "Kira in a leather corset harness and thigh-high boots holding a riding crop beside Roxy bound in shibari on a wooden St. Andrew's cross in a stone dungeon, in inked cel-shaded style.",
+    "logoSrc": "../images/brand/logo-bdsm.svg",
+    "logoWidth": 1028,
+    "logoHeight": 256
+  },
+  "masthead": {
+    "kicker": "RimTease collection · Activities & equipment",
+    "tagline": "Leather, rope, keys and quiet trust.",
+    "summary": "Build a private Dungeon, lock collars and chastity with physical Keyholder keys, balance Denial against Aftercare, and run four secular ceremonies from camp to industrial infirmary.",
+    "enhancesDlcs": [
+      "ideology",
+      "biotech"
+    ],
+    "noPackSummary": true
+  },
+  "sidebar": {
+    "midSave": [
+      {
+        "label": "Add safe ✓",
+        "tone": "good"
+      },
+      {
+        "label": "No removal ✕",
+        "tone": "warn"
+      }
+    ]
+  },
+  "tabs": [
+    {
+      "id": "overview",
+      "label": "Overview",
+      "panelId": "details",
+      "blocks": [
+        {
+          "type": "carousel",
+          "ariaLabel": "BDSM gallery",
+          "slides": [
+            {
+              "src": "../images/bdsm-gameplay.png",
+              "width": 1536,
+              "height": 1024,
+              "alt": "Top-down colony Dungeon room with rope, leather cuffs and a riding crop on a shelf, a padded bench and a wooden support frame.",
+              "caption": "A dedicated Dungeon room with restraint stations, impact gear and a spare-key cabinet",
+              "thumbLabel": "Slide 1: Dungeon room"
+            },
+            {
+              "src": "../images/bdsm-placeholder-2.svg",
+              "width": 1536,
+              "height": 1024,
+              "alt": "Placeholder slide for Collar Ceremony and Key Handover.",
+              "caption": "Collar Ceremony & Key Handover — placeholder screenshot",
+              "thumbLabel": "Slide 2: Collar Ceremony placeholder",
+              "tag": "Placeholder"
+            },
+            {
+              "src": "../images/bdsm-placeholder-3.svg",
+              "width": 1536,
+              "height": 1024,
+              "alt": "Placeholder slide for Dual-Use Infirmary with Bondage Bed and Exam Chair.",
+              "caption": "Dual-Use Infirmary: Bondage Bed & Exam Chair — placeholder screenshot",
+              "thumbLabel": "Slide 3: Dual-Use Infirmary placeholder",
+              "tag": "Placeholder"
+            },
+            {
+              "src": "../images/bdsm-placeholder-4.svg",
+              "width": 1536,
+              "height": 1024,
+              "alt": "Placeholder slide for Aerial Shibari and Restraint Stations.",
+              "caption": "Aerial Shibari & Restraint Stations — placeholder screenshot",
+              "thumbLabel": "Slide 4: Aerial Shibari placeholder",
+              "tag": "Placeholder"
+            }
+          ]
+        },
+        {
+          "type": "section",
+          "title": "How it plays",
+          "headingLevel": 2,
+          "note": "Colony gameplay loop",
+          "blocks": [
+            {
+              "type": "loop",
+              "steps": [
+                {
+                  "icon": "../images/bdsm-icons/mech-safeword.webp",
+                  "step": "Step 01",
+                  "title": "Set a dynamic & boundaries",
+                  "copy": "Colonists with Dominant, Submissive or Switch traits lead dynamics, while loving couples (≥ +40 opinion) can join gently without changing traits. Each Dominant’s Safeword policy sets whether scenes always stop at a limit or risk pushing further.",
+                  "button": {
+                    "label": "Traits & Safeword",
+                    "jumpTab": "traits"
+                  }
+                },
+                {
+                  "icon": "../images/bdsm-icons/act-bondage.webp",
+                  "step": "Step 02",
+                  "title": "Play scenes & furnish a Dungeon",
+                  "copy": "Start on Day 1 with floor ropework and over-the-knee play, then expand into a closed Dungeon room with restraint stations and 20 poses — blocking witness mood penalties while granting up to +8 room impressiveness.",
+                  "button": {
+                    "label": "20 Poses & Dungeon",
+                    "jumpTab": "poses"
+                  }
+                },
+                {
+                  "icon": "../images/bdsm-icons/item-key-timer.webp",
+                  "step": "Step 03",
+                  "title": "Lock gear & hold keys",
+                  "copy": "Fasten collars, cuffs, cages or chastity under a physical Keyholder key or a 6 h–7 d mechanical timer to build Denial zeal. Spare keys in the Dungeon Cabinet and emergency releases keep colonists safe during raids or fires.",
+                  "button": {
+                    "label": "Dungeon & Gear",
+                    "jumpTab": "dungeon"
+                  }
+                },
+                {
+                  "icon": "../images/bdsm-icons/mood-aftercare.webp",
+                  "step": "Step 04",
+                  "title": "Deliver Aftercare & seal bonds",
+                  "copy": "Staying after a scene grounds partners into lasting Aftercare Glow or Subspace; walking away triggers Sub-drop. Formalize relationships through four secular ceremonies — from Collar pledges to Aerial Shibari showcases.",
+                  "delta": [
+                    {
+                      "tone": "pos",
+                      "text": "+10–15 glow"
+                    },
+                    {
+                      "tone": "sep",
+                      "text": "/"
+                    },
+                    {
+                      "tone": "neg",
+                      "text": "−8 drop"
+                    }
+                  ],
+                  "button": {
+                    "label": "Relations & Aftercare",
+                    "jumpTab": "traits",
+                    "jumpHash": "#relations"
+                  }
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "section",
+          "id": "progression",
+          "title": "Progression by era",
+          "headingLevel": 3,
+          "note": "2 custom techs",
+          "lead": "Play starts on Day 1 with camp rope and floor scenes; two custom research projects unlock metal locks, restraint furniture and late-game infirmary stations.",
+          "blocks": [
+            {
+              "type": "era_progression",
+              "tiers": [
+                {
+                  "tone": "neo",
+                  "icon": "../images/bdsm-icons/era-neolithic.webp",
+                  "iconAlt": "Neolithic era emblem",
+                  "kicker": "Tier 0 · Neolithic",
+                  "title": "Day 1",
+                  "subtitle": "No research required",
+                  "rows": [
+                    {
+                      "label": "Buildings",
+                      "count": "1",
+                      "text": "Tying Post (1×1)"
+                    },
+                    {
+                      "label": "Gear",
+                      "text": "Simple Collar, Shibari Ropes, Blindfold, Cloth / Ball Gag, basic impact (Rod, Paddle, Crop)"
+                    },
+                    {
+                      "label": "Play & rituals",
+                      "text": "5 Day-1 poses (OTK, Ground Shibari, Wrists Overhead, Wall Pin, 4-Point Bed) · Collar Ceremony"
+                    }
+                  ],
+                  "button": {
+                    "label": "View ›",
+                    "jumpTab": "dungeon",
+                    "jumpEra": "day1",
+                    "ariaLabel": "View Day 1 unlocks in Dungeon & Gear"
+                  }
+                },
+                {
+                  "tone": "med",
+                  "icon": "../images/bdsm-icons/era-medieval.webp",
+                  "iconAlt": "Medieval era emblem",
+                  "kicker": "Tier 1 · Medieval",
+                  "title": "Restraints & Locksmithing",
+                  "subtitle": "Locks, chastity & stations",
+                  "rows": [
+                    {
+                      "label": "Buildings",
+                      "count": "5",
+                      "text": "St. Andrew’s Cross, Spanking Bench, Pillory / Stocks, Submission Cage, Dim Sconce"
+                    },
+                    {
+                      "label": "Gear",
+                      "text": "Padlock Collar & Leash, Cuffs & Anklets, Ring Gag, Chastity Belt & Cage, Keyholder Keys, Clamps / Weights, heavy impact (Flogger, Cane, Whips)"
+                    },
+                    {
+                      "label": "Play & rituals",
+                      "text": "Station & service poses (Cross, Bench, Pillory 2P/3P, Cage, Leash) · Discipline Session & Key Handover"
+                    }
+                  ],
+                  "requires": "Smithing",
+                  "button": {
+                    "label": "View ›",
+                    "jumpTab": "dungeon",
+                    "jumpEra": "med",
+                    "ariaLabel": "View Medieval unlocks in Dungeon & Gear"
+                  }
+                },
+                {
+                  "tone": "ind",
+                  "icon": "../images/bdsm-icons/era-industrial.webp",
+                  "iconAlt": "Industrial era emblem",
+                  "kicker": "Tier 2 · Industrial",
+                  "title": "Dungeon Equipment",
+                  "subtitle": "Infirmary, timers & rigging",
+                  "rows": [
+                    {
+                      "label": "Buildings",
+                      "count": "4",
+                      "text": "Dual-use Bondage Bed, Exam / Gynecological Chair, Suspension Frame, Dungeon Cabinet"
+                    },
+                    {
+                      "label": "Gear",
+                      "text": "Mechanical Timers (6 h–7 d), Spreader Bar, Mittens / Harness, Sensory Hood, Strap-on / Harness, Thermal Kit (wax & ice)"
+                    },
+                    {
+                      "label": "Play & rituals",
+                      "text": "Aerial Shibari, Exam Stirrups & Pegging poses · Shibari Showcase"
+                    }
+                  ],
+                  "requires": "ComplexFurniture + Machining",
+                  "button": {
+                    "label": "View ›",
+                    "jumpTab": "dungeon",
+                    "jumpEra": "ind",
+                    "ariaLabel": "View Industrial unlocks in Dungeon & Gear"
+                  }
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "section",
+          "id": "compatibility",
+          "title": "Compatibility",
+          "headingLevel": 3,
+          "action": {
+            "label": "Save safety & FAQ ›",
+            "jumpTab": "faq"
+          },
+          "blocks": [
+            {
+              "type": "compat_box",
+              "rows": [
+                {
+                  "tag": "Optional DLCs",
+                  "tagTone": "dlc",
+                  "entries": [
+                    {
+                      "dlc": "ideology",
+                      "text": "D/s Dynamic meme, 2 precepts, Keyholder role & presets"
+                    },
+                    {
+                      "dlc": "biotech",
+                      "text": "2 instinct genes, Exam Chair clinical bonuses & Fertility Procedures unlock"
+                    }
+                  ]
+                },
+                {
+                  "tag": "Third-party mods",
+                  "tagTone": "mod",
+                  "entries": [
+                    {
+                      "html": "<strong>Vanilla Furniture Expanded — Production</strong> — Crafting recipes integrate into Large Benches"
+                    },
+                    {
+                      "html": "<strong>Vanilla Weapons Expanded — Non-Lethal</strong> — Non-lethal takedowns for Berserk containment"
+                    }
+                  ]
+                },
+                {
+                  "tag": "RimTease",
+                  "tagTone": "rt",
+                  "entries": [
+                    {
+                      "html": "<strong>Pairs with:</strong> <a data-mod-link=\"\" href=\"lingerie.md\">Lingerie</a>, <a data-mod-link=\"\" href=\"sins-precepts.md\">Sins &amp; Precepts</a>, <a data-mod-link=\"\" href=\"lust-chemistry.md\">Lust &amp; Chemistry</a>, <a data-mod-link=\"\" href=\"red-light.md\">Red Light</a>, <a data-mod-link=\"\" href=\"genes.md\">Genes</a> & 7 specialized add-ons"
+                    }
+                  ],
+                  "autoRequired": true
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "traits",
+      "label": "Traits & Consent",
+      "ariaLabel": "Traits and Consent",
+      "blocks": [
+        {
+          "type": "section",
+          "inspector": true,
+          "title": "New traits",
+          "headingLevel": 2,
+          "note": "3 mutually exclusive traits",
+          "lead": "BDSM adds three mutually exclusive disposition traits that shape who leads, who yields and how intensely colonists react to scenes — without overwriting vanilla or RimTease Core personalities.",
+          "blocks": [
+            {
+              "type": "codex",
+              "iconStyle": "sil",
+              "items": [
+                {
+                  "id": "dominant",
+                  "icon": "../images/bdsm-icons/trait-dominant.webp",
+                  "tileTitle": "Dominant",
+                  "title": "Dominant",
+                  "subtitle": "Leads scenes & Safeword",
+                  "badges": [
+                    "New trait",
+                    "Mutually exclusive"
+                  ],
+                  "description": "Thrives on taking command, guiding partners and upholding scene boundaries.",
+                  "effects": [
+                    {
+                      "type": "pos",
+                      "text": "Initiates D/s scenes and sets the Safeword stance."
+                    },
+                    {
+                      "type": "pos",
+                      "text": "Bigger mood highs after scenes and Collar Ceremonies."
+                    }
+                  ],
+                  "meta": [
+                    {
+                      "label": "Conflict group",
+                      "value": "Submissive, Switch"
+                    },
+                    {
+                      "label": "Biotech gene",
+                      "value": "Dominant Instinct (optional)"
+                    },
+                    {
+                      "label": "Ideology role",
+                      "value": "Eligible for Keyholder / Matriarch"
+                    }
+                  ],
+                  "lore": "Master doesn’t ask nicely. A fist wraps the leash, a thumb finds the throat, and the whole colony learns who’s on their knees tonight and exactly how loud they’ll be used."
+                },
+                {
+                  "id": "submissive",
+                  "icon": "../images/bdsm-icons/trait-submissive.webp",
+                  "tileTitle": "Submissive",
+                  "title": "Submissive",
+                  "subtitle": "Deeper Aftercare highs",
+                  "badges": [
+                    "New trait",
+                    "Mutually exclusive"
+                  ],
+                  "description": "Finds clarity and relief yielding control to a trusted partner.",
+                  "effects": [
+                    {
+                      "type": "pos",
+                      "html": "Higher willingness and deeper <em>Aftercare Glow</em> highs (+10–15 mood)."
+                    },
+                    {
+                      "type": "neg",
+                      "html": "Sharper <em>Sub-drop</em> (−8 mood) if Aftercare is skipped."
+                    }
+                  ],
+                  "meta": [
+                    {
+                      "label": "Conflict group",
+                      "value": "Dominant, Switch"
+                    },
+                    {
+                      "label": "Biotech gene",
+                      "value": "Submissive Instinct (optional)"
+                    },
+                    {
+                      "label": "Ideology slot",
+                      "value": "Eligible for Dungeon Submissive"
+                    }
+                  ],
+                  "lore": "Yielding is not disappearing. For a Submissive, trust turns someone else’s command into a rare moment of quiet—and proper aftercare into the way home."
+                },
+                {
+                  "id": "switch",
+                  "icon": "../images/bdsm-icons/trait-switch.webp",
+                  "tileTitle": "Switch",
+                  "title": "Switch",
+                  "subtitle": "Either role by partner",
+                  "badges": [
+                    "New trait",
+                    "Mutually exclusive"
+                  ],
+                  "description": "Comfortably leads or kneels depending on the partner and colony mood.",
+                  "effects": [
+                    {
+                      "type": "pos",
+                      "text": "Takes either role in duo or group scenes."
+                    },
+                    {
+                      "type": "neu",
+                      "text": "Full synergy with vanilla and RimTease Core traits."
+                    }
+                  ],
+                  "meta": [
+                    {
+                      "label": "Conflict group",
+                      "value": "Dominant, Submissive"
+                    },
+                    {
+                      "label": "Ideology role",
+                      "value": "Eligible for Keyholder / Matriarch"
+                    }
+                  ],
+                  "lore": "The Switch never argues about who leads. They simply check the colony mood, pick a side, and look suspiciously pleased with either outcome."
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "section",
+          "id": "trait-synergies",
+          "title": "Vanilla & RimTease Core synergies",
+          "headingLevel": 3,
+          "note": "Not added by BDSM · 8 vanilla traits · 3 Core axes",
+          "leadHtml": "Existing vanilla RimWorld traits and <a data-mod-link=\"\" href=\"core.md\">RimTease Core</a> personality axes react dynamically to BDSM scenes, locks and Aftercare — without adding or replacing any trait definitions.",
+          "blocks": [
+            {
+              "type": "synergy_tables",
+              "traitsKicker": "Vanilla RimWorld traits",
+              "traitsAriaLabel": "Vanilla RimWorld trait synergies",
+              "traitsColName": "Vanilla trait",
+              "traitsColEffect": "Effect in BDSM",
+              "traitsColImpact": "Impact",
+              "traits": [
+                {
+                  "name": "Kind / Empathic",
+                  "tag": "+50% Aftercare",
+                  "tone": "pos",
+                  "effect": "Stronger Aftercare Glow; never crosses Safeword limits autonomously."
+                },
+                {
+                  "name": "Masochist",
+                  "tag": "No mark penalty",
+                  "tone": "pos",
+                  "effect": "Enjoys impact play and tolerates harder scenes when grounded with Aftercare."
+                },
+                {
+                  "name": "Iron-willed",
+                  "tag": "Steady in Denial",
+                  "tone": "pos",
+                  "effect": "Resists stress during prolonged chastity locks and extended Denial streaks."
+                },
+                {
+                  "name": "Neurotic",
+                  "tag": "Break buffer",
+                  "tone": "pos",
+                  "effectHtml": "Gains <em>Reassuring Frame</em> from grounded scenes, offsetting mental break risk."
+                },
+                {
+                  "name": "Ascetic",
+                  "tag": "No luxury need",
+                  "tone": "neu",
+                  "effect": "Ignores Dungeon room luxury requirements and stays calm while locked."
+                },
+                {
+                  "name": "Wimp",
+                  "tag": "Capped at Gentle",
+                  "tone": "warn",
+                  "effect": "Requires gentler consent thresholds; scenes stay capped at Gentle intensity."
+                },
+                {
+                  "name": "Jealous / Greedy",
+                  "tag": "Partner / room checks",
+                  "tone": "warn",
+                  "effect": "Reacts poorly to outside play or nicer Dungeon rooms owned by rivals."
+                },
+                {
+                  "name": "Abrasive / Bloodlust / Psychopath",
+                  "tag": "Limit-cross risk",
+                  "tone": "neg",
+                  "effectHtml": "May push past limits under the <em>Autonomous Risk</em> Safeword stance."
+                }
+              ],
+              "axesKicker": "RimTease Core personality axes",
+              "axesAriaLabel": "RimTease Core personality axis synergies",
+              "axes": [
+                {
+                  "source": "Core",
+                  "label": "Initiation rate",
+                  "low": {
+                    "label": "Shy",
+                    "tag": "×0.5 rate",
+                    "tone": "warn"
+                  },
+                  "high": {
+                    "label": "Bold",
+                    "tag": "×1.5 rate",
+                    "tone": "pos"
+                  }
+                },
+                {
+                  "source": "Core",
+                  "label": "Seen in public",
+                  "low": {
+                    "label": "Discreet",
+                    "tag": "Lower mood",
+                    "tone": "neg"
+                  },
+                  "high": {
+                    "label": "Exhibitionist",
+                    "tag": "+4 / +6 mood",
+                    "tone": "pos"
+                  }
+                },
+                {
+                  "source": "Core",
+                  "label": "Witnessing play",
+                  "low": {
+                    "label": "Prude",
+                    "tag": "−5 mood",
+                    "tone": "neg"
+                  },
+                  "high": {
+                    "label": "Voyeur",
+                    "tag": "+5 mood",
+                    "tone": "pos"
+                  }
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "section",
+          "policyGroup": true,
+          "title": "Initiation & Safeword simulator",
+          "headingLevel": 3,
+          "note": "Per-Dom policy · Non-lethal",
+          "leadHtml": "One inclined colonist can start a dynamic, while loving partners (<span class=\"ve-mod-val is-pos\">≥ +40 opinion</span>) join gently without changing traits. Each Dominant’s Safeword policy controls whether scenes always stop at a limit or can push further — select a stance to compare outcomes:",
+          "blocks": [
+            {
+              "type": "policy_simulator",
+              "ariaLabel": "Safeword policy simulator",
+              "options": [
+                {
+                  "id": "respect",
+                  "label": "Respect",
+                  "subtitle": "Default · Always halts on limit",
+                  "tone": "safe",
+                  "icon": "i-check",
+                  "html": "<strong>Zero trauma guarantee:</strong> every scene ends immediately when a pawn signals their limit and transitions straight into Aftercare. Recommended for steady colonies and nurturing dynamics."
+                },
+                {
+                  "id": "risk",
+                  "label": "Autonomous Risk",
+                  "subtitle": "Harsh traits may push past limits",
+                  "tone": "risk",
+                  "icon": "i-alert",
+                  "html": "<strong>Trait-driven tension:</strong> Kind or Empathic Dominants still halt automatically, while Abrasive, Bloodlust or Psychopath Dominants may occasionally cross a limit when tension runs high — never lethal, zero mutilation."
+                },
+                {
+                  "id": "ignore",
+                  "label": "Ignore",
+                  "subtitle": "Player override · Compare 5 archetypes",
+                  "tone": "ignore",
+                  "icon": "i-ban",
+                  "matrix": {
+                    "headers": [
+                      "Pawn archetype",
+                      "With Aftercare",
+                      "Without Aftercare / Direct impact"
+                    ],
+                    "rows": [
+                      {
+                        "label": "Masochist",
+                        "cells": [
+                          {
+                            "tone": "pos",
+                            "text": "Loves the push · deep Subspace"
+                          },
+                          "Minor residual marks only"
+                        ]
+                      },
+                      {
+                        "label": "Submissive (non-masochist)",
+                        "cells": [
+                          "Fearful devotion",
+                          {
+                            "tone": "neg",
+                            "text": "−20 trust · heavy Sub-drop"
+                          }
+                        ]
+                      },
+                      {
+                        "label": "Wimp / Neurotic",
+                        "cells": [
+                          {
+                            "tone": "neg",
+                            "text": "Panic & −12 to −18 trauma"
+                          },
+                          {
+                            "tone": "neg",
+                            "text": "Temporary refusal · break risk"
+                          }
+                        ]
+                      },
+                      {
+                        "label": "Iron-willed / Dom / Bloodlust",
+                        "cells": [
+                          {
+                            "tone": "neg",
+                            "text": "−30 grudge · breakup risk"
+                          },
+                          {
+                            "tone": "neg",
+                            "text": "Relationship ends · brawl risk"
+                          }
+                        ]
+                      },
+                      {
+                        "label": "Kind / Empathic Dominant",
+                        "cells": [
+                          "Never crosses limits autonomously",
+                          {
+                            "tone": "neg",
+                            "text": "Heavy guilt if player-forced"
+                          }
+                        ]
+                      }
+                    ]
+                  }
+                }
+              ],
+              "addonTip": {
+                "kicker": "Recommended add-on",
+                "text": "BDSM stays consensual and non-lethal. Want captive interrogation, Breaking gauges and coercive detention?",
+                "modId": "lewd-warcrimes"
+              }
+            }
+          ]
+        },
+        {
+          "type": "section",
+          "id": "relations",
+          "title": "Relations, moods & physical keys",
+          "headingLevel": 3,
+          "note": "2 bonds · 2 thoughts · 3 lock modes",
+          "lead": "Repeated play and ceremonies forge lasting relationship bonds, while every scene resolves into either an Aftercare mood boost or a Sub-drop crash if partners walk away. Restraints and chastity rely on physical key custody or mechanical timers.",
+          "blocks": [
+            {
+              "type": "subkicker",
+              "text": "Pledged bonds"
+            },
+            {
+              "type": "shelf",
+              "cols": "c2",
+              "cards": [
+                {
+                  "type": "row",
+                  "icon": "../images/bdsm-icons/rel-master-sub.webp",
+                  "title": "Master / Mistress & Submissive",
+                  "iconStyle": "sil",
+                  "text": "Pledged bond sealed at the Collar Ceremony. Higher willingness and Aftercare highs.",
+                  "metaHtml": "<strong>+20 opinion</strong> · Collar Ceremony"
+                },
+                {
+                  "type": "row",
+                  "icon": "../images/bdsm-icons/rel-keyholder.webp",
+                  "title": "Keyholder & Lock-wearer",
+                  "iconStyle": "sil",
+                  "text": "Physical custody of locks and timers for chastity gear and caged display sessions.",
+                  "metaHtml": "<strong>+12 opinion</strong> · Key Handover"
+                }
+              ]
+            },
+            {
+              "type": "subkicker",
+              "text": "After-scene moods"
+            },
+            {
+              "type": "shelf",
+              "cols": "c2",
+              "cards": [
+                {
+                  "type": "mood",
+                  "icon": "../images/bdsm-icons/mood-aftercare.webp",
+                  "value": "+10–15",
+                  "title": "Aftercare Glow / Subspace",
+                  "meta": "· 24–48 h",
+                  "html": "<em>“My partner stayed afterward to ground me.”</em> +50% with Kind / Empathic; grants <em>Reassuring Frame</em>."
+                },
+                {
+                  "type": "mood",
+                  "icon": "../images/bdsm-icons/mood-subdrop.webp",
+                  "value": "−8",
+                  "title": "Sub-drop",
+                  "meta": "· 24 h",
+                  "negative": true,
+                  "html": "<em>“Everything stopped and nobody stayed.”</em> Triggered when Aftercare is skipped; cleared early by comfort."
+                }
+              ]
+            },
+            {
+              "type": "subkicker",
+              "text": "Keys & anti-softlock"
+            },
+            {
+              "type": "room_bar",
+              "icon": "../images/bdsm-icons/item-key-timer.webp",
+              "title": "Keyholder Keys & Mechanical Timers",
+              "note": "Crafted at Smithy · Machining · Restraints & Locksmithing",
+              "html": "Three lock modes: <strong>Keyholder custody</strong>, <strong>Mechanical Timers (6 h–7 d)</strong> and third-party rescues. <strong>Zero softlocks:</strong> spare keys sit in the Dungeon Cabinet, locks force-open anytime, and ropes auto-release on fires or raids."
+            },
+            {
+              "type": "addon_tip",
+              "kicker": "Recommended add-ons",
+              "text": "Extend physical locks and timers with biometric remote hardware or wireless Keyholder-paired toys.",
+              "links": [
+                {
+                  "modId": "chastity-tech"
+                },
+                {
+                  "modId": "remote-sextoys"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "dungeon",
+      "label": "Dungeon & Gear",
+      "count": "10+6",
+      "panelId": "structures",
+      "ariaLabel": "Dungeon and Gear",
+      "blocks": [
+        {
+          "type": "era_scope",
+          "ariaLabel": "Filter buildings and gear by era",
+          "countLabel": "10 buildings · 6 gear families",
+          "filters": [
+            {
+              "id": "all",
+              "label": "All eras",
+              "active": true
+            },
+            {
+              "id": "day1",
+              "label": "Day 1"
+            },
+            {
+              "id": "med",
+              "label": "Medieval"
+            },
+            {
+              "id": "ind",
+              "label": "Industrial"
+            }
+          ],
+          "blocks": [
+            {
+              "type": "room_bar",
+              "icon": "../images/bdsm-icons/room-dungeon.webp",
+              "title": "Dungeon Room Role",
+              "id": "room-dungeon",
+              "note": "Bed-safe · Blocks witness penalties",
+              "html": "Closed room with restraint fixtures, spare keys and dim light. Keeps scenes private so passing colonists never suffer witness penalties, while granting an impressiveness mood buff up to +8 — scores <strong>0</strong> if any normal, medical or prisoner bed is placed inside.",
+              "tiers": [
+                {
+                  "label": "Decent",
+                  "value": "+2"
+                },
+                {
+                  "label": "Impressive",
+                  "value": "+4"
+                },
+                {
+                  "label": "Very Imp.",
+                  "value": "+6"
+                },
+                {
+                  "label": "Wondrous",
+                  "value": "+8"
+                }
+              ],
+              "addonTip": {
+                "compact": true,
+                "kicker": "Recommended companion",
+                "text": "Turn private dungeon spaces into bonus BDSM VIP suites inside a colony cabaret lounge.",
+                "modId": "red-light"
+              }
+            },
+            {
+              "type": "section",
+              "inspector": true,
+              "title": "Buildings",
+              "headingLevel": 2,
+              "lead": "Ten placeable fixtures spanning early camp posts, medieval restraint stations and dual-use industrial medical furniture. Click any station below to inspect its role, unlock tier and materials.",
+              "blocks": [
+                {
+                  "type": "codex",
+                  "listStyle": "scroll",
+                  "iconStyle": "brackets",
+                  "items": [
+                    {
+                      "id": "bondage-bed",
+                      "icon": "../images/bdsm-icons/struct-bondage-bed.webp",
+                      "tileTitle": "Bondage Bed",
+                      "title": "Bondage Bed",
+                      "subtitle": "Bed · Play · Containment",
+                      "featured": true,
+                      "era": "ind",
+                      "eraLabel": "Ind",
+                      "eraTone": "ind",
+                      "badges": [
+                        "Industrial",
+                        "2 styles · 3 modes"
+                      ],
+                      "description": "Reinforced frame with recessed anchors — switchable between a private dungeon bed and a clinical ward restraint.",
+                      "effects": [
+                        {
+                          "type": "pos",
+                          "html": "<strong>Modes:</strong> Main Bed (100% / 105% Clinical rest), Play Station, or Containment (infirmary)."
+                        },
+                        {
+                          "type": "pos",
+                          "html": "<strong>Berserk flow:</strong> 1) Master’s Order → 2) Non-lethal takedown / tackle → 3) Auto-carry to Containment without prisoner status."
+                        }
+                      ],
+                      "meta": [
+                        {
+                          "label": "Architect",
+                          "value": "Furniture · 2×2 cells"
+                        },
+                        {
+                          "label": "Unlocked by",
+                          "value": "Dungeon Equipment"
+                        },
+                        {
+                          "label": "Materials",
+                          "value": "Metal / Wood + Leather + Components"
+                        }
+                      ],
+                      "lore": "A bed, dungeon station and infirmary in one 2×2 footprint. Finally, colonial healthcare that understands bedside manner begins with checking the restraints.",
+                      "addonTip": {
+                        "kicker": "Recommended add-on",
+                        "text": "Add powered Vacbed sensory-deprivation containment stations that pair natively with BDSM locks.",
+                        "modId": "sealed-in-latex"
+                      }
+                    },
+                    {
+                      "id": "exam-chair",
+                      "icon": "../images/bdsm-icons/struct-exam-chair.webp",
+                      "tileTitle": "Exam / Gynecological Chair",
+                      "title": "Exam / Gynecological Chair",
+                      "subtitle": "Infirmary · Biotech fertility",
+                      "featured": true,
+                      "elementId": "exam-chair",
+                      "era": "ind",
+                      "eraLabel": "Ind",
+                      "eraTone": "ind",
+                      "dlcBadge": {
+                        "dlc": "biotech",
+                        "title": "Enhanced with Biotech DLC"
+                      },
+                      "badges": [
+                        "Industrial",
+                        {
+                          "dlc": "biotech",
+                          "label": "Enhanced with Biotech DLC"
+                        }
+                      ],
+                      "description": "Articulated steel chair with stirrups serving both as a sterile infirmary station and a medical-roleplay fixture.",
+                      "effects": [
+                        {
+                          "type": "pos",
+                          "html": "<strong>Biotech fertility:</strong> +10% surgery success across ovum extraction, embryo implant, IUD, vasectomy, tubal ligation & termination; +15% childbirth quality."
+                        },
+                        {
+                          "type": "pos",
+                          "html": "<strong>Collection exams:</strong> supports <a data-mod-link=\"\" href=\"body.md\">Body</a>, <a data-mod-link=\"\" href=\"genes.md\">Genes</a> & <a data-mod-link=\"\" href=\"lust-chemistry.md\">Lust &amp; Chemistry</a> checkups (+8% tend)."
+                        }
+                      ],
+                      "meta": [
+                        {
+                          "label": "Architect",
+                          "value": "Medical · 1×2 cells"
+                        },
+                        {
+                          "label": "Unlocked by",
+                          "value": "Dungeon Equipment"
+                        },
+                        {
+                          "label": "Materials",
+                          "value": "Steel + Leather + Components"
+                        }
+                      ],
+                      "lore": "Clinical mode handles fertility procedures with admirable efficiency. The other mode explains why the doctor keeps scheduling follow-ups without putting anything in the medical log.",
+                      "dlcNote": {
+                        "dlc": "biotech",
+                        "html": "<strong>Biotech unlock note:</strong> With <em>Biotech</em> active, the Exam Chair’s Clinical mode also unlocks directly from vanilla <strong>Fertility Procedures</strong> — no need to research <em>Dungeon Equipment</em> first."
+                      }
+                    },
+                    {
+                      "id": "tying-post",
+                      "icon": "../images/bdsm-icons/struct-tying-post.webp",
+                      "tileTitle": "Tying Post",
+                      "title": "Tying Post",
+                      "subtitle": "1×1 · Standing tie",
+                      "era": "day1",
+                      "eraLabel": "Day 1",
+                      "badges": [
+                        "Day 1",
+                        "1×1"
+                      ],
+                      "description": "Entry-level upright anchor built straight from camp materials for standing Shibari, teasing and early Dungeon roleplay.",
+                      "meta": [
+                        {
+                          "label": "Unlocked by",
+                          "value": "Day 1 (no research)"
+                        },
+                        {
+                          "label": "Materials",
+                          "value": "Wood or stone/metal"
+                        },
+                        {
+                          "label": "Used by",
+                          "value": "Standing Tying Post pose"
+                        }
+                      ],
+                      "lore": "No blueprint, no research, no ceremony: just a spare post, a length of hemp, and the first knot a new colony bothered to tie properly."
+                    },
+                    {
+                      "id": "cross",
+                      "icon": "../images/bdsm-icons/struct-cross.webp",
+                      "tileTitle": "St. Andrew’s Cross",
+                      "title": "St. Andrew’s Cross",
+                      "subtitle": "1×2 · Front & rear",
+                      "era": "med",
+                      "eraLabel": "Med",
+                      "eraTone": "med",
+                      "badges": [
+                        "Medieval",
+                        "1×2"
+                      ],
+                      "description": "Iconic padded X-frame supporting both front-facing sensory teasing and rear-facing impact discipline sessions.",
+                      "meta": [
+                        {
+                          "label": "Unlocked by",
+                          "value": "Restraints & Locksmithing"
+                        },
+                        {
+                          "label": "Materials",
+                          "value": "Wood / Steel + Leather"
+                        },
+                        {
+                          "label": "Used by",
+                          "value": "Cross (Front & Rear) poses · Discipline Session"
+                        }
+                      ],
+                      "lore": "Front for teasing, back for discipline; the cross offers no favorite side. Only the slow certainty that someone chose exactly where each hand should rest."
+                    },
+                    {
+                      "id": "bench",
+                      "icon": "../images/bdsm-icons/struct-bench.webp",
+                      "tileTitle": "Spanking Bench",
+                      "title": "Spanking Bench / Trestle",
+                      "subtitle": "2×1 · Discipline",
+                      "era": "med",
+                      "eraLabel": "Med",
+                      "eraTone": "med",
+                      "badges": [
+                        "Medieval",
+                        "2×1"
+                      ],
+                      "description": "Cushioned bend-over trestle built for impact correction, teasing and pegging role-reversal scenes.",
+                      "meta": [
+                        {
+                          "label": "Unlocked by",
+                          "value": "Restraints & Locksmithing"
+                        },
+                        {
+                          "label": "Materials",
+                          "value": "Wood + Leather"
+                        },
+                        {
+                          "label": "Used by",
+                          "value": "Bench Bend-Over · Pegging · Discipline Session"
+                        }
+                      ],
+                      "lore": "The padding is for comfort. The straps are for posture. The trestle’s designer won several colony awards for avoiding a much more interesting explanation.",
+                      "addonTip": {
+                        "kicker": "Recommended add-on",
+                        "text": "Add motorized Sybian seats, reciprocating piston rigs and modular frames with Dom-linked speed presets.",
+                        "modId": "fucktech"
+                      }
+                    },
+                    {
+                      "id": "pillory",
+                      "icon": "../images/bdsm-icons/struct-pillory.webp",
+                      "tileTitle": "Pillory / Stocks",
+                      "title": "Pillory / Stocks",
+                      "subtitle": "2×1 · 2P & 3P ready",
+                      "era": "med",
+                      "eraLabel": "Med",
+                      "eraTone": "med",
+                      "badges": [
+                        "Medieval",
+                        "2×1 · 3P ready"
+                      ],
+                      "description": "Locking wooden stocks supporting both duo front/rear discipline and three-colonist group choreography.",
+                      "meta": [
+                        {
+                          "label": "Unlocked by",
+                          "value": "Restraints & Locksmithing"
+                        },
+                        {
+                          "label": "Materials",
+                          "value": "Wood + Steel"
+                        },
+                        {
+                          "label": "Used by",
+                          "value": "Pillory 2P & 3P Spitroast · Discipline Session"
+                        }
+                      ],
+                      "lore": "The stocks were designed for thieves. Then someone discovered they also settle disputes, host ceremonies and accommodate three colonists; the justice system never recovered.",
+                      "addonTip": {
+                        "kicker": "Recommended add-on",
+                        "text": "Turn wooden stocks into era-tiered captive detention furniture with Breaking gauges and public spectacle.",
+                        "modId": "lewd-warcrimes"
+                      }
+                    },
+                    {
+                      "id": "cage",
+                      "icon": "../images/bdsm-icons/struct-cage.webp",
+                      "tileTitle": "Submission Cage",
+                      "title": "Submission Cage",
+                      "subtitle": "1×1 / 2×1 · Lockable",
+                      "era": "med",
+                      "eraLabel": "Med",
+                      "eraTone": "med",
+                      "badges": [
+                        "Medieval",
+                        "1×1 / 2×1 · Lockable"
+                      ],
+                      "description": "Iron confinement cage with Keyholder lock support, partner feeding and timed display sessions.",
+                      "meta": [
+                        {
+                          "label": "Unlocked by",
+                          "value": "Restraints & Locksmithing"
+                        },
+                        {
+                          "label": "Materials",
+                          "value": "Steel"
+                        }
+                      ],
+                      "lore": "One cage, one bowl, one spare key. Colony management calls it a balanced meal, secure accommodation and an excellent opportunity to catch up on waiting.",
+                      "addonTip": {
+                        "kicker": "Recommended add-on",
+                        "text": "Add captive loops, coercion and dark dungeon mechanics on locked cages.",
+                        "modId": "lewd-warcrimes"
+                      }
+                    },
+                    {
+                      "id": "suspension-frame",
+                      "icon": "../images/bdsm-icons/struct-suspension-frame.webp",
+                      "tileTitle": "Suspension Frame",
+                      "title": "Shibari Suspension Frame",
+                      "subtitle": "2×2 · Aerial Shibari",
+                      "era": "ind",
+                      "eraLabel": "Ind",
+                      "eraTone": "ind",
+                      "badges": [
+                        "Industrial",
+                        "2×2"
+                      ],
+                      "description": "Overhead gantry rigged for two-point Aerial Shibari displays that train Art and Dexterity during recreation.",
+                      "meta": [
+                        {
+                          "label": "Unlocked by",
+                          "value": "Dungeon Equipment"
+                        },
+                        {
+                          "label": "Materials",
+                          "value": "Wood / Steel + Cloth"
+                        },
+                        {
+                          "label": "Used by",
+                          "value": "Aerial Shibari · Suspension Showcase"
+                        }
+                      ],
+                      "lore": "The rigger calls every knot a brushstroke. The frame merely holds the canvas still while Art, Dexterity and trust pull in the same direction."
+                    },
+                    {
+                      "id": "cabinet",
+                      "icon": "../images/bdsm-icons/struct-cabinet.webp",
+                      "tileTitle": "Dungeon Cabinet",
+                      "title": "Dungeon Cabinet / Rack",
+                      "subtitle": "2×1 · Spare keys",
+                      "era": "ind",
+                      "eraLabel": "Ind",
+                      "eraTone": "ind",
+                      "badges": [
+                        "Industrial",
+                        "2×1 · 6 gear slots"
+                      ],
+                      "description": "Dedicated storage rack keeping cuffs, collars and impact kits tidy inside the Dungeon — and holding spare master keys so no pawn can ever softlock.",
+                      "meta": [
+                        {
+                          "label": "Unlocked by",
+                          "value": "Dungeon Equipment"
+                        },
+                        {
+                          "label": "Capacity",
+                          "value": "6 gear slots + spare master key"
+                        },
+                        {
+                          "label": "Materials",
+                          "value": "Wood / Steel"
+                        }
+                      ],
+                      "lore": "Six neatly labelled slots, one emergency master key, and not a single excuse for pausing a scene because somebody left the cuffs in a raid backpack.",
+                      "addonTip": {
+                        "kicker": "Recommended companion",
+                        "text": "Auto-swap colonists into corsets, chest harnesses and stockings via Contextual Wardrobe with stepped undress.",
+                        "modId": "lingerie"
+                      }
+                    },
+                    {
+                      "id": "sconce",
+                      "icon": "../images/bdsm-icons/struct-sconce.webp",
+                      "tileTitle": "Dim Sconce",
+                      "title": "Dim Sconce / Candelabra",
+                      "subtitle": "1×1 · Warm dim glow",
+                      "era": "med",
+                      "eraLabel": "Med",
+                      "eraTone": "med",
+                      "badges": [
+                        "Medieval",
+                        "1×1"
+                      ],
+                      "description": "Low warm wall or standing lamp setting the atmosphere required for Dungeon Room Role scoring without harsh infirmary glare.",
+                      "meta": [
+                        {
+                          "label": "Unlocked by",
+                          "value": "Restraints & Locksmithing"
+                        },
+                        {
+                          "label": "Lighting",
+                          "value": "Warm dim glow (4.5-cell radius)"
+                        },
+                        {
+                          "label": "Materials",
+                          "value": "Steel + Wood / Wax"
+                        }
+                      ],
+                      "lore": "The light barely reaches the restraints. It lingers instead on two silhouettes drawing closer, one waiting for permission, the other taking their time."
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "type": "section",
+              "id": "gear",
+              "inspector": true,
+              "title": "Portable gear & impact tools",
+              "headingLevel": 3,
+              "note": "6 families · 27+ items",
+              "lead": "Equippable collars, restraints, sensory gear and non-lethal impact tools grouped into six families. Light cloth and leather items craft from Day 1, while lockable steel gear and timers unlock through research.",
+              "blocks": [
+                {
+                  "type": "codex",
+                  "iconStyle": "thumb",
+                  "rowTiles": true,
+                  "items": [
+                    {
+                      "id": "neck",
+                      "icon": "../images/bdsm-icons/gear-collar-leash.webp",
+                      "tileTitle": "Neck & Allegiance",
+                      "title": "Neck & Allegiance",
+                      "subtitle": "Collars & leash",
+                      "era": [
+                        "day1",
+                        "med"
+                      ],
+                      "badges": [
+                        "Day 1 – Medieval",
+                        "3 items"
+                      ],
+                      "listItems": [
+                        {
+                          "html": "<strong>Simple Collar</strong> — Leather/Cloth · Day 1 · Quality Normal–Legendary"
+                        },
+                        {
+                          "html": "<strong>Ring &amp; Padlock Collar</strong> — Leather + Steel · Lockable via Keyholder / timer"
+                        },
+                        {
+                          "html": "<strong>Leash</strong> — Leather / Rope · Enables guided walks & kneeling service"
+                        }
+                      ],
+                      "meta": [
+                        {
+                          "label": "Crafted at",
+                          "value": "Crafting Spot / Smithy"
+                        },
+                        {
+                          "label": "Unlocked by",
+                          "value": "Day 1 / Restraints & Locksmithing"
+                        }
+                      ],
+                      "lore": "A collar weighs almost nothing until a familiar hand lifts the leash. Then every step becomes an answer, and every pause feels like being asked to stay.",
+                      "addonTip": {
+                        "kicker": "Recommended add-on",
+                        "text": "Expand collars and leashes into 6 petplay paths (Puppy, Kitty, Cow, Pony, Pig & Doll) with kennels and bowls.",
+                        "modId": "good-pets"
+                      }
+                    },
+                    {
+                      "id": "restraints",
+                      "icon": "../images/bdsm-icons/gear-restraints.webp",
+                      "tileTitle": "Restraints & Limbs",
+                      "title": "Restraints & Limbs",
+                      "subtitle": "Ropes, cuffs & mittens",
+                      "era": [
+                        "day1",
+                        "med",
+                        "ind"
+                      ],
+                      "badges": [
+                        "Day 1 – Industrial",
+                        "4 items"
+                      ],
+                      "listItems": [
+                        {
+                          "html": "<strong>Shibari Ropes</strong> — Cloth / Leather · Day 1 · Instant cut-free on fires/raids"
+                        },
+                        {
+                          "html": "<strong>Cuffs &amp; Anklets</strong> — Steel · Lockable wrist & ankle restraints"
+                        },
+                        {
+                          "html": "<strong>Spreader Bar</strong> — Steel / Wood · Fixed limb posture"
+                        },
+                        {
+                          "html": "<strong>Mittens / Harness</strong> — Leather · Reduces Manipulation (−15% to −85%)"
+                        }
+                      ],
+                      "meta": [
+                        {
+                          "label": "Crafted at",
+                          "value": "Tailor Bench / Smithy"
+                        },
+                        {
+                          "label": "Unlocked by",
+                          "value": "Day 1 → Dungeon Equipment"
+                        }
+                      ],
+                      "lore": "The ropes release instantly during fires and raids. Nothing ruins a perfectly good hostage situation like colonial fire regulations written by a very cautious ropemaker."
+                    },
+                    {
+                      "id": "sensory",
+                      "icon": "../images/bdsm-icons/gear-sensory.webp",
+                      "tileTitle": "Face & Sensory",
+                      "title": "Face & Sensory",
+                      "subtitle": "Blindfold, gags & hoods",
+                      "era": [
+                        "day1",
+                        "med",
+                        "ind"
+                      ],
+                      "badges": [
+                        "Day 1 – Industrial",
+                        "4 items"
+                      ],
+                      "listItems": [
+                        {
+                          "html": "<strong>Blindfold</strong> — Fabric · Sight 0% for sensory heightening"
+                        },
+                        {
+                          "html": "<strong>Cloth / Ball Gag</strong> — Fabric / Rubber · Mutes speech during play"
+                        },
+                        {
+                          "html": "<strong>Ring Gag</strong> — Leather + Steel · Holds mouth open, allows oral play"
+                        },
+                        {
+                          "html": "<strong>Sensory Hood</strong> — Leather · 3 variants (open, blind, gagged)"
+                        }
+                      ],
+                      "meta": [
+                        {
+                          "label": "Crafted at",
+                          "value": "Tailor Bench"
+                        }
+                      ],
+                      "lore": "With sight gone and speech softened, the smallest touch becomes a whole conversation. Someone answers with a breath; someone else decides to listen more closely.",
+                      "addonTip": {
+                        "kicker": "Recommended add-on",
+                        "text": "Pair sensory gear with wireless vibrating toys and remote Dom control consoles.",
+                        "modId": "remote-sextoys"
+                      }
+                    },
+                    {
+                      "id": "chastity",
+                      "icon": "../images/bdsm-icons/gear-chastity.webp",
+                      "tileTitle": "Mechanical Chastity",
+                      "title": "Mechanical Chastity",
+                      "subtitle": "Locked belt & cage",
+                      "era": "med",
+                      "badges": [
+                        "Medieval",
+                        "2 items"
+                      ],
+                      "listItems": [
+                        {
+                          "html": "<strong>Chastity Belt</strong> — Steel · Keyholder or timer lock · Builds Denial zeal"
+                        },
+                        {
+                          "html": "<strong>Chastity Cage</strong> — Steel · Keyholder or timer lock · Compatible with Ideology rules"
+                        }
+                      ],
+                      "meta": [
+                        {
+                          "label": "Crafted at",
+                          "value": "Smithy"
+                        },
+                        {
+                          "label": "Unlocked by",
+                          "value": "Restraints & Locksmithing"
+                        }
+                      ],
+                      "lore": "The lock has a timer, a keyholder and an Ideology-approved purpose. Fortunately, ‘but the raid is over’ still works as an emergency release code.",
+                      "addonTip": {
+                        "kicker": "Recommended add-on",
+                        "text": "Want biometric remote locks, OrgasmLock enforcement and automated release schedules?",
+                        "modId": "chastity-tech"
+                      }
+                    },
+                    {
+                      "id": "accessories",
+                      "icon": "../images/bdsm-icons/gear-accessories.webp",
+                      "tileTitle": "Body Accessories",
+                      "title": "Body Accessories",
+                      "subtitle": "Clamps, rings & harness",
+                      "era": [
+                        "med",
+                        "ind"
+                      ],
+                      "badges": [
+                        "Medieval – Industrial",
+                        "2+ sets"
+                      ],
+                      "listItems": [
+                        {
+                          "html": "<strong>Clamps / Weights / Rings</strong> — Steel / Gold · Sensation hardware"
+                        },
+                        {
+                          "html": "<strong>Strap-on / Harness</strong> — Leather + Wood · Enables pegging & role-reversal poses"
+                        }
+                      ],
+                      "meta": [
+                        {
+                          "label": "Crafted at",
+                          "value": "Smithy / Tailor Bench"
+                        }
+                      ],
+                      "lore": "The smith makes the rings, the tailor makes the harness, and neither asks why the measurements changed after last night’s promotion.",
+                      "addonTip": {
+                        "kicker": "Recommended add-on",
+                        "text": "Layer accessories over glossy full-body suits and shiny enclosure gear.",
+                        "modId": "sealed-in-latex"
+                      }
+                    },
+                    {
+                      "id": "impact",
+                      "icon": "../images/bdsm-icons/gear-impact-thermal.webp",
+                      "tileTitle": "Impact & Thermal Kit",
+                      "title": "Impact & Thermal Kit",
+                      "subtitle": "Paddle, crop & wax",
+                      "era": [
+                        "day1",
+                        "med",
+                        "ind"
+                      ],
+                      "badges": [
+                        "Day 1 – Industrial",
+                        "Non-lethal marks"
+                      ],
+                      "listItems": [
+                        {
+                          "html": "<strong>Rod / Paddle / Crop</strong> — Wood / Leather · Light-to-firm non-lethal impact"
+                        },
+                        {
+                          "html": "<strong>Flogger / Cane / Whips</strong> — Leather · Builds Subspace; marks fade in 12–24 h"
+                        },
+                        {
+                          "html": "<strong>Thermal Kit</strong> — Wax / Cloth · Warm candle wax & cold ice sensory play"
+                        }
+                      ],
+                      "meta": [
+                        {
+                          "label": "Crafted at",
+                          "value": "Crafting Spot / Tailor Bench"
+                        },
+                        {
+                          "label": "Safety",
+                          "value": "Zero permanent scars or mutilation"
+                        }
+                      ],
+                      "lore": "The marks will fade within a day. Until then, warm hands, cold water and a quiet inventory of every place that still remembers the night.",
+                      "addonTip": {
+                        "kicker": "Recommended companion",
+                        "text": "Pair physical play and Denial streaks with Denial Serum (OrgasmLock), Stamina Tonics and temporary Docility Calm.",
+                        "modId": "lust-chemistry"
+                      }
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "poses",
+      "label": "Poses",
+      "count": "20",
+      "ariaLabel": "20 BDSM Poses",
+      "blocks": [
+        {
+          "type": "section",
+          "inspector": true,
+          "poseSection": true,
+          "title": "20 BDSM poses",
+          "headingLevel": 2,
+          "noteHtml": "Extends <a data-mod-link=\"\" href=\"positions.md\">Positions</a>",
+          "leadHtml": "Extends <a data-mod-link=\"\" href=\"positions.md\">RimTease Positions</a> with twenty dedicated animations — five playable on any floor or bed from Day 1, plus fifteen unlocked by Dungeon stations, ropes, leashes and accessories.",
+          "blocks": [
+            {
+              "type": "codex",
+              "categories": [
+                {
+                  "id": "all",
+                  "label": "All (20)"
+                },
+                {
+                  "id": "bondage",
+                  "label": "Bondage & Rope (5)"
+                },
+                {
+                  "id": "stations",
+                  "label": "Dungeon Stations (6)"
+                },
+                {
+                  "id": "sensory",
+                  "label": "Impact & Sensory (4)"
+                },
+                {
+                  "id": "dominance",
+                  "label": "Domination & Service (5)"
+                }
+              ],
+              "categoryAriaLabel": "Filter poses by category",
+              "listStyle": "scroll",
+              "iconStyle": "sil",
+              "compactPanes": true,
+              "items": [
+                {
+                  "id": "ground-shibari",
+                  "icon": "../images/bdsm-icons/pose-ground-shibari.webp",
+                  "tileTitle": "Ground Shibari",
+                  "title": "Ground Shibari",
+                  "subtitle": "2P · Rope · Day 1",
+                  "category": "bondage",
+                  "badges": [
+                    "Bondage & Rope",
+                    "2P · Day 1"
+                  ],
+                  "description": "Kneeling rope restraint with zero furniture required. Trains Art & Dexterity while keeping simple ropes instant to release during fires or raids.",
+                  "meta": [
+                    {
+                      "label": "Anchor",
+                      "value": "Floor / Bed"
+                    },
+                    {
+                      "label": "Required gear",
+                      "value": "Shibari Ropes"
+                    },
+                    {
+                      "label": "Unlocked by",
+                      "value": "Day 1"
+                    },
+                    {
+                      "label": "Focus",
+                      "value": "Art & Dexterity · Auto-release"
+                    }
+                  ],
+                  "lore": "No frame, no furniture: just floor, rope and two pairs of hands learning geometry. If a raid interrupts the lesson, the ropes release automatically."
+                },
+                {
+                  "id": "wrists-overhead",
+                  "icon": "../images/bdsm-icons/pose-wrists-overhead.webp",
+                  "tileTitle": "Wrists Overhead",
+                  "title": "Wrists Tied Overhead",
+                  "subtitle": "2P · Restraint · Day 1",
+                  "category": "bondage",
+                  "badges": [
+                    "Bondage & Rope",
+                    "2P · Day 1"
+                  ],
+                  "description": "Arms bound together overhead for teasing, edging and close power-exchange control right from early camp.",
+                  "meta": [
+                    {
+                      "label": "Anchor",
+                      "value": "Bed / Post"
+                    },
+                    {
+                      "label": "Required gear",
+                      "value": "Shibari Ropes or Cuffs"
+                    },
+                    {
+                      "label": "Unlocked by",
+                      "value": "Day 1"
+                    },
+                    {
+                      "label": "Focus",
+                      "value": "Restraint & teasing"
+                    }
+                  ],
+                  "lore": "Arms lifted, wrists secured, the next touch arrives only after a deliberate pause. In a camp with almost nothing, anticipation becomes the first luxury."
+                },
+                {
+                  "id": "bed-four-point",
+                  "icon": "../images/bdsm-icons/pose-bed-four-point.webp",
+                  "tileTitle": "4-Point Bed Tie",
+                  "title": "Four-Point Bed Restraint",
+                  "subtitle": "2P · Bed · Day 1",
+                  "category": "bondage",
+                  "badges": [
+                    "Bondage & Rope",
+                    "2P · Spread"
+                  ],
+                  "description": "Wrists and ankles secured to bedposts in a classic spread hold; supports edging, sensory gear and gentle Aftercare without unbinding early.",
+                  "meta": [
+                    {
+                      "label": "Anchor",
+                      "value": "Bed / Bondage Bed"
+                    },
+                    {
+                      "label": "Required gear",
+                      "value": "Shibari Ropes or Cuffs"
+                    },
+                    {
+                      "label": "Unlocked by",
+                      "value": "Day 1"
+                    },
+                    {
+                      "label": "Focus",
+                      "value": "Spread hold · Aftercare-ready"
+                    }
+                  ],
+                  "lore": "Four knots hold the pose; none of them prevents a blanket, a drink of water or a whispered reassurance. Good restraint leaves room for aftercare."
+                },
+                {
+                  "id": "tying-post",
+                  "icon": "../images/bdsm-icons/pose-tying-post.webp",
+                  "tileTitle": "Tying Post",
+                  "title": "Standing Tying Post",
+                  "subtitle": "2P · Post · Day 1",
+                  "category": "bondage",
+                  "badges": [
+                    "Bondage & Rope",
+                    "2P · Restraint"
+                  ],
+                  "description": "Upright restraint anchored around a single 1×1 post for ropework, teasing and early Dungeon displays.",
+                  "meta": [
+                    {
+                      "label": "Anchor",
+                      "value": "Tying Post (1×1)"
+                    },
+                    {
+                      "label": "Required gear",
+                      "value": "Shibari Ropes"
+                    },
+                    {
+                      "label": "Unlocked by",
+                      "value": "Day 1"
+                    },
+                    {
+                      "label": "Focus",
+                      "value": "Upright ropework & display"
+                    }
+                  ],
+                  "lore": "Wrists bound behind the post, they can only arch into each teasing touch and pretend the display was not exactly what they wanted."
+                },
+                {
+                  "id": "aerial-shibari",
+                  "icon": "../images/bdsm-icons/pose-aerial-shibari.webp",
+                  "tileTitle": "Aerial Shibari",
+                  "title": "Aerial Shibari Suspension",
+                  "subtitle": "2P · Suspension · Ind",
+                  "category": "bondage",
+                  "badges": [
+                    "Bondage & Rope",
+                    "2P · Art / Dexterity"
+                  ],
+                  "description": "Two-point Kinbaku rigging training Art & Dexterity while hosting high-prestige colony display showcases.",
+                  "meta": [
+                    {
+                      "label": "Anchor",
+                      "value": "Suspension Frame (2×2)"
+                    },
+                    {
+                      "label": "Required gear",
+                      "value": "Shibari Ropes"
+                    },
+                    {
+                      "label": "Unlocked by",
+                      "value": "Dungeon Equipment"
+                    },
+                    {
+                      "label": "Focus",
+                      "value": "Art & Dexterity · Showcase"
+                    }
+                  ],
+                  "lore": "Two suspension points take their weight; with the floor gone, every small adjustment travels through rope and skin before the rigger steadies them again."
+                },
+                {
+                  "id": "cross-front",
+                  "icon": "../images/bdsm-icons/pose-cross-front.webp",
+                  "tileTitle": "Cross (Front)",
+                  "title": "St. Andrew’s Cross (Front)",
+                  "subtitle": "2P · X-Frame · Med",
+                  "category": "stations",
+                  "badges": [
+                    "Dungeon Stations",
+                    "2P · Spread"
+                  ],
+                  "description": "Front-facing X-frame tie tailored for close teasing, sensory play, clamps and wax/ice sessions.",
+                  "meta": [
+                    {
+                      "label": "Anchor",
+                      "value": "St. Andrew’s Cross"
+                    },
+                    {
+                      "label": "Required gear",
+                      "none": true,
+                      "value": "None"
+                    },
+                    {
+                      "label": "Unlocked by",
+                      "value": "Restraints & Locksmithing"
+                    },
+                    {
+                      "label": "Focus",
+                      "value": "Spread teasing & sensory play"
+                    }
+                  ],
+                  "lore": "Face to face with the person holding the wax, there is nowhere to hide a reaction. The cross keeps every answer beautifully, deliberately visible."
+                },
+                {
+                  "id": "cross-rear",
+                  "icon": "../images/bdsm-icons/pose-cross-rear.webp",
+                  "tileTitle": "Cross (Rear)",
+                  "title": "St. Andrew’s Cross (Rear)",
+                  "subtitle": "2P · X-Frame · Med",
+                  "category": "stations",
+                  "badges": [
+                    "Dungeon Stations",
+                    "2P · Impact"
+                  ],
+                  "description": "Rear-facing X-frame tie pairing firm impact discipline with full limb restraint and visual symmetry.",
+                  "meta": [
+                    {
+                      "label": "Anchor",
+                      "value": "St. Andrew’s Cross"
+                    },
+                    {
+                      "label": "Required gear",
+                      "none": true,
+                      "value": "None"
+                    },
+                    {
+                      "label": "Unlocked by",
+                      "value": "Restraints & Locksmithing"
+                    },
+                    {
+                      "label": "Focus",
+                      "value": "Firm impact & discipline"
+                    }
+                  ],
+                  "lore": "The paddle cracks across their bare ass while the cross holds them wide; each fresh stripe makes them arch back for more."
+                },
+                {
+                  "id": "pillory-duo",
+                  "icon": "../images/bdsm-icons/pose-pillory-duo.webp",
+                  "tileTitle": "Pillory (2P)",
+                  "title": "Pillory / Stocks (2P)",
+                  "subtitle": "2P · Stocks · Med",
+                  "category": "stations",
+                  "badges": [
+                    "Dungeon Stations",
+                    "2P · Front & Rear"
+                  ],
+                  "description": "Neck and wrists locked in oak stocks for front service or rear correction during play and ceremonies.",
+                  "meta": [
+                    {
+                      "label": "Anchor",
+                      "value": "Pillory / Stocks (2×1)"
+                    },
+                    {
+                      "label": "Required gear",
+                      "none": true,
+                      "value": "None"
+                    },
+                    {
+                      "label": "Unlocked by",
+                      "value": "Restraints & Locksmithing"
+                    },
+                    {
+                      "label": "Focus",
+                      "value": "Front service or rear correction"
+                    }
+                  ],
+                  "lore": "Locked in the stocks, they get their mouth fucked until the oak stops rattling—or their ass paddled until it starts again."
+                },
+                {
+                  "id": "pillory-group",
+                  "icon": "../images/bdsm-icons/pose-pillory-group.webp",
+                  "tileTitle": "3P Pillory",
+                  "title": "3P Pillory Spitroast",
+                  "subtitle": "3P · Stocks · Med",
+                  "category": "stations",
+                  "badges": [
+                    "Dungeon Stations",
+                    "3P · Group"
+                  ],
+                  "description": "Three-colonist choreography anchored on wooden stocks, supporting Switch role flexibility and group dynamics.",
+                  "meta": [
+                    {
+                      "label": "Anchor",
+                      "value": "Pillory / Stocks (2×1)"
+                    },
+                    {
+                      "label": "Required gear",
+                      "none": true,
+                      "value": "None"
+                    },
+                    {
+                      "label": "Unlocked by",
+                      "value": "Restraints & Locksmithing"
+                    },
+                    {
+                      "label": "Focus",
+                      "value": "3P group · Switch-ready"
+                    }
+                  ],
+                  "lore": "One partner fucks their mouth, another pounds their ass, and the stocks keep all three perfectly aligned through every thrust."
+                },
+                {
+                  "id": "cage-submission",
+                  "icon": "../images/bdsm-icons/pose-cage-submission.webp",
+                  "tileTitle": "Cage Play",
+                  "title": "Submission Cage Play",
+                  "subtitle": "2P · Cage · Med",
+                  "category": "stations",
+                  "badges": [
+                    "Dungeon Stations",
+                    "2P · Confined"
+                  ],
+                  "description": "Kneeling confinement behind locked iron bars for Denial teasing, Keyholder checks and oath renewals.",
+                  "meta": [
+                    {
+                      "label": "Anchor",
+                      "value": "Submission Cage"
+                    },
+                    {
+                      "label": "Required gear",
+                      "none": true,
+                      "value": "None"
+                    },
+                    {
+                      "label": "Unlocked by",
+                      "value": "Restraints & Locksmithing"
+                    },
+                    {
+                      "label": "Focus",
+                      "value": "Confined Denial & oath checks"
+                    }
+                  ],
+                  "lore": "Hours pass between keyholder visits. The bars leave just enough room to hope, and far too much time to rehearse the oath that earns release.",
+                  "addonTip": {
+                    "kicker": "Recommended add-on",
+                    "text": "Extend cage confinement with captive roles, coercion and harsher dungeon loops.",
+                    "modId": "lewd-warcrimes"
+                  }
+                },
+                {
+                  "id": "exam-chair",
+                  "icon": "../images/bdsm-icons/pose-exam-chair.webp",
+                  "tileTitle": "Exam Stirrups",
+                  "title": "Exam Chair Stirrups",
+                  "subtitle": "2P · Chair · Ind",
+                  "category": "stations",
+                  "badges": [
+                    "Dungeon Stations",
+                    "2P · Exposed"
+                  ],
+                  "description": "Reclined stirrup pose for playful medical roleplay, sensory teasing and clinical-themed Dungeon scenes.",
+                  "meta": [
+                    {
+                      "label": "Anchor",
+                      "value": "Exam / Gynecological Chair"
+                    },
+                    {
+                      "label": "Required gear",
+                      "none": true,
+                      "value": "None"
+                    },
+                    {
+                      "label": "Unlocked by",
+                      "value": "Dungeon Equipment"
+                    },
+                    {
+                      "label": "Focus",
+                      "value": "Medical & clinical roleplay"
+                    }
+                  ],
+                  "lore": "Legs resting in the stirrups, they struggle to answer the doctor’s questions while a slow, gloved examination makes concentration increasingly difficult.",
+                  "addonTip": {
+                    "kicker": "Recommended companion",
+                    "text": "Add conditional clinical pharmacy — Denial Serum, Fertility Stimulants, Stamina Tonics and temporary body serums.",
+                    "modId": "lust-chemistry"
+                  }
+                },
+                {
+                  "id": "otk-spanking",
+                  "icon": "../images/bdsm-icons/pose-otk-spanking.webp",
+                  "tileTitle": "Over-the-Knee",
+                  "title": "Over-the-Knee Spanking",
+                  "subtitle": "2P · Impact · Day 1",
+                  "category": "sensory",
+                  "badges": [
+                    "Impact & Sensory",
+                    "2P · Day 1"
+                  ],
+                  "description": "Day-1 discipline over a chair, bed edge or floor using open hand or light impact tools. Temporary non-lethal marks fade cleanly in 12–24 h.",
+                  "meta": [
+                    {
+                      "label": "Anchor",
+                      "value": "Chair / Bed / Floor"
+                    },
+                    {
+                      "label": "Required gear",
+                      "none": true,
+                      "value": "None"
+                    },
+                    {
+                      "label": "Unlocked by",
+                      "value": "Day 1"
+                    },
+                    {
+                      "label": "Focus",
+                      "value": "Impact discipline · Marks fade 12–24 h"
+                    }
+                  ],
+                  "lore": "Across a knee with their bare ass raised, they count each slap by the heat it leaves behind and still squirm closer for the next."
+                },
+                {
+                  "id": "bench-bent",
+                  "icon": "../images/bdsm-icons/pose-bench-bent.webp",
+                  "tileTitle": "Bench Bend-Over",
+                  "title": "Bench / Table Bend-Over",
+                  "subtitle": "2P · Bench · Med",
+                  "category": "sensory",
+                  "badges": [
+                    "Impact & Sensory",
+                    "2P · Impact"
+                  ],
+                  "description": "Bent across a padded bench, trestle or table edge for impact play, discipline rituals and firm restraint.",
+                  "meta": [
+                    {
+                      "label": "Anchor",
+                      "value": "Spanking Bench / Table"
+                    },
+                    {
+                      "label": "Required gear",
+                      "none": true,
+                      "value": "None"
+                    },
+                    {
+                      "label": "Unlocked by",
+                      "value": "Restraints & Locksmithing"
+                    },
+                    {
+                      "label": "Focus",
+                      "value": "Impact discipline & ritual anchor"
+                    }
+                  ],
+                  "lore": "Bent over padded leather, they feel the first stripe bloom before hearing anyone move. The bench holds their hips steady for the next."
+                },
+                {
+                  "id": "sensory-play",
+                  "icon": "../images/bdsm-icons/pose-sensory-play.webp",
+                  "tileTitle": "Sensory Play",
+                  "title": "Pure Sensory Play",
+                  "subtitle": "2P · Wax / Ice",
+                  "category": "sensory",
+                  "badges": [
+                    "Impact & Sensory",
+                    "2P · Wax / Ice"
+                  ],
+                  "description": "Focused blindfold, gag, warm wax, cold ice or feather teasing designed to build anticipation and Subspace.",
+                  "meta": [
+                    {
+                      "label": "Anchor",
+                      "value": "Bed / Bench"
+                    },
+                    {
+                      "label": "Required gear",
+                      "value": "Blindfold, Gag or Thermal Kit"
+                    },
+                    {
+                      "label": "Unlocked by",
+                      "value": "Day 1 (Thermal: Dungeon Equipment)"
+                    },
+                    {
+                      "label": "Focus",
+                      "value": "Sensory heightening & Subspace"
+                    }
+                  ],
+                  "lore": "A feather becomes thunder, a drop of wax becomes a held breath. Blindfolded and quiet, they discover how slowly anticipation can travel across skin.",
+                  "addonTip": {
+                    "kicker": "Recommended add-on",
+                    "text": "Amplify blindfolded and restrained play with wireless vibrating toys and Dom consoles.",
+                    "modId": "remote-sextoys"
+                  }
+                },
+                {
+                  "id": "breath-control",
+                  "icon": "../images/bdsm-icons/pose-breath-control.webp",
+                  "tileTitle": "Breath Control",
+                  "title": "Breath-Control Hold",
+                  "subtitle": "2P · Edge · Safeword",
+                  "category": "sensory",
+                  "badges": [
+                    "Impact & Sensory",
+                    "2P · Hard + Safeword"
+                  ],
+                  "description": "Hard-intensity edge play strictly gated by the active Safeword policy — always non-lethal with zero lasting damage.",
+                  "meta": [
+                    {
+                      "label": "Anchor",
+                      "value": "Bed / Floor"
+                    },
+                    {
+                      "label": "Required gear",
+                      "none": true,
+                      "value": "None"
+                    },
+                    {
+                      "label": "Unlocked by",
+                      "value": "Day 1"
+                    },
+                    {
+                      "label": "Focus",
+                      "value": "Hard edge · Safeword-gated · Non-lethal"
+                    }
+                  ],
+                  "lore": "One hand controls the next breath; one agreed word stops everything. Between those two certainties, trust becomes sharper than fear."
+                },
+                {
+                  "id": "wall-pin",
+                  "icon": "../images/bdsm-icons/pose-wall-pin.webp",
+                  "tileTitle": "Pinned on Wall",
+                  "title": "Pinned Against Wall",
+                  "subtitle": "2P · Dominance · Day 1",
+                  "category": "dominance",
+                  "badges": [
+                    "Domination & Service",
+                    "2P · Day 1"
+                  ],
+                  "description": "Standing dominance scene pressed flat against any solid wall tile — quick to trigger anywhere without dedicated furniture.",
+                  "meta": [
+                    {
+                      "label": "Anchor",
+                      "value": "Any Wall"
+                    },
+                    {
+                      "label": "Required gear",
+                      "none": true,
+                      "value": "None"
+                    },
+                    {
+                      "label": "Unlocked by",
+                      "value": "Day 1"
+                    },
+                    {
+                      "label": "Focus",
+                      "value": "Standing dominance · No furniture"
+                    }
+                  ],
+                  "lore": "A forearm at their collarbone, a thigh forcing their legs apart, and rough stone scraping skin as they get fucked against the wall."
+                },
+                {
+                  "id": "leash-kneel",
+                  "icon": "../images/bdsm-icons/pose-leash-kneel.webp",
+                  "tileTitle": "Kneeling Leash",
+                  "title": "Kneeling on Leash",
+                  "subtitle": "2P · Service · Med",
+                  "category": "dominance",
+                  "badges": [
+                    "Domination & Service",
+                    "2P · Oral & Service"
+                  ],
+                  "description": "Collared wait, oral devotion and taut-leash guidance paired with partner chores and obedience oaths.",
+                  "meta": [
+                    {
+                      "label": "Anchor",
+                      "value": "Floor / Dungeon"
+                    },
+                    {
+                      "label": "Required gear",
+                      "value": "Collar + Leash"
+                    },
+                    {
+                      "label": "Unlocked by",
+                      "value": "Restraints & Locksmithing"
+                    },
+                    {
+                      "label": "Focus",
+                      "value": "Oral service & obedience"
+                    }
+                  ],
+                  "lore": "The leash draws their mouth onto their partner’s cock and holds it there; kneeling obedience has never sounded so wet or looked so proud.",
+                  "addonTip": {
+                    "kicker": "Recommended add-on",
+                    "text": "Add dedicated petplay rules, bowls, beds and obedience training routines.",
+                    "modId": "good-pets"
+                  }
+                },
+                {
+                  "id": "foot-worship",
+                  "icon": "../images/bdsm-icons/pose-foot-worship.webp",
+                  "tileTitle": "Foot Worship",
+                  "title": "Foot & Boot Worship",
+                  "subtitle": "2P · Devotion · Day 1",
+                  "category": "dominance",
+                  "badges": [
+                    "Domination & Service",
+                    "2P · Devotion"
+                  ],
+                  "description": "Kneeling devotion focused on polished boots, heels and posture control inside the Dungeon or private quarters.",
+                  "meta": [
+                    {
+                      "label": "Anchor",
+                      "value": "Chair / Floor"
+                    },
+                    {
+                      "label": "Required gear",
+                      "none": true,
+                      "value": "None"
+                    },
+                    {
+                      "label": "Unlocked by",
+                      "value": "Day 1"
+                    },
+                    {
+                      "label": "Focus",
+                      "value": "Devotion & status play"
+                    }
+                  ],
+                  "lore": "The boots must shine, the posture must hold, and the person wearing them need not say a word. Devotion is easiest to read at floor level.",
+                  "addonTip": {
+                    "kicker": "Recommended add-on",
+                    "text": "Equip thigh-high boots, stilettos and status footwear crafted for worship scenes.",
+                    "modId": "boots-heels"
+                  }
+                },
+                {
+                  "id": "facesitting",
+                  "icon": "../images/bdsm-icons/pose-facesitting.webp",
+                  "tileTitle": "Facesitting",
+                  "title": "Facesitting / Human Furniture",
+                  "subtitle": "2P · Dominance · Day 1",
+                  "category": "dominance",
+                  "badges": [
+                    "Domination & Service",
+                    "2P · Domination"
+                  ],
+                  "description": "Seat dominance pairing oral service with close control — gender-agnostic and playable from any bedroom or Dungeon.",
+                  "meta": [
+                    {
+                      "label": "Anchor",
+                      "value": "Floor / Bed"
+                    },
+                    {
+                      "label": "Required gear",
+                      "none": true,
+                      "value": "None"
+                    },
+                    {
+                      "label": "Unlocked by",
+                      "value": "Day 1"
+                    },
+                    {
+                      "label": "Focus",
+                      "value": "Seat dominance & oral service"
+                    }
+                  ],
+                  "lore": "Settled over a willing mouth, they ride every obedient tongue stroke while their human chair learns that breathing is another privilege."
+                },
+                {
+                  "id": "pegging",
+                  "icon": "../images/bdsm-icons/pose-pegging.webp",
+                  "tileTitle": "Strap-On / Pegging",
+                  "title": "Strap-On / Pegging",
+                  "subtitle": "2P · Role swap · Ind",
+                  "category": "dominance",
+                  "badges": [
+                    "Domination & Service",
+                    "2P · Role Reversal"
+                  ],
+                  "description": "Role-reversal pairing giving any partner full command using the Strap-on / Harness accessory.",
+                  "meta": [
+                    {
+                      "label": "Anchor",
+                      "value": "Bed / Bench"
+                    },
+                    {
+                      "label": "Required gear",
+                      "value": "Strap-on / Harness"
+                    },
+                    {
+                      "label": "Unlocked by",
+                      "value": "Dungeon Equipment"
+                    },
+                    {
+                      "label": "Focus",
+                      "value": "Dominant role reversal"
+                    }
+                  ],
+                  "lore": "They once gave the orders; now they can’t get enough of their former underling fucking their eager ass.",
+                  "addonTip": {
+                    "kicker": "Recommended add-on",
+                    "text": "Expand harness play with powered Sybian seats, piston rigs and Dom-controlled attachment stations.",
+                    "modId": "fucktech"
+                  }
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "rituals",
+      "label": "Rituals & DLC",
+      "ariaLabel": "Rituals and DLC",
+      "blocks": [
+        {
+          "type": "section",
+          "inspector": true,
+          "title": "Secular colony ceremonies",
+          "headingLevel": 2,
+          "note": "4 rituals · No DLC required",
+          "lead": "Organized colony gatherings that work in base RimWorld without the Ideology DLC. Schedule them from a Dungeon spot, altar or station to seal bonds, run structured sessions and boost mood; when Ideology is active, all four automatically upgrade into full Ideoligion rituals.",
+          "blocks": [
+            {
+              "type": "codex",
+              "iconStyle": "sil",
+              "items": [
+                {
+                  "id": "collar",
+                  "icon": "../images/bdsm-icons/ritual-collar.webp",
+                  "tileTitle": "Collar Ceremony",
+                  "title": "Collar Ceremony",
+                  "subtitle": "2 h · 15 d · Day 1",
+                  "dlcBadge": {
+                    "dlc": "ideology",
+                    "title": "Enhanced with Ideology DLC"
+                  },
+                  "badges": [
+                    "Day 1",
+                    "2 h · 15 d cooldown",
+                    {
+                      "dlc": "ideology",
+                      "label": "Upgrades with Ideology"
+                    }
+                  ],
+                  "descriptionHtml": "Kneeling pledge fastening a lasting collar before invited witnesses, sealing the <strong>Master / Mistress &amp; Submissive</strong> bond (+20 opinion).",
+                  "effects": [
+                    {
+                      "type": "pos",
+                      "html": "<strong>Quality boosts:</strong> Dungeon impressiveness (up to +40%), invited spectators (+20%)."
+                    },
+                    {
+                      "type": "neg",
+                      "html": "<strong>Penalty:</strong> normal bed inside the Dungeon (−30%, breaks room role)."
+                    }
+                  ],
+                  "meta": [
+                    {
+                      "label": "Location",
+                      "value": "Dungeon spot"
+                    },
+                    {
+                      "label": "Bond",
+                      "value": "Master / Mistress & Submissive (+20 opinion)"
+                    }
+                  ],
+                  "lore": "Before invited witnesses, a collar becomes a promise rather than an ornament. The clasp closes; two colonists leave the circle with a bond the whole settlement remembers.",
+                  "dlcNote": {
+                    "dlc": "ideology",
+                    "title": "Activated with Ideology DLC",
+                    "items": [
+                      {
+                        "html": "Upgrades into a full <em>D/s Dynamic</em> Ideoligion ritual (altar-eligible; grants certainty & development points)."
+                      },
+                      {
+                        "html": "<strong>+20% ritual quality</strong> when a <strong>Keyholder / Matriarch</strong> presides."
+                      }
+                    ]
+                  },
+                  "addonTip": {
+                    "kicker": "Recommended add-on",
+                    "text": "Turn collared pledges into dedicated Puppy, Kitty, Cow, Pony, Pig or Doll training routines with kennels and bowls.",
+                    "modId": "good-pets"
+                  }
+                },
+                {
+                  "id": "discipline",
+                  "icon": "../images/bdsm-icons/ritual-discipline.webp",
+                  "tileTitle": "Discipline Session",
+                  "title": "Discipline / Correction Session",
+                  "subtitle": "1.5 h · 10 d · Med",
+                  "dlcBadge": {
+                    "dlc": "ideology",
+                    "title": "Enhanced with Ideology DLC"
+                  },
+                  "badges": [
+                    "Medieval",
+                    "1.5 h · 10 d cooldown",
+                    {
+                      "dlc": "ideology",
+                      "label": "Upgrades with Ideology"
+                    }
+                  ],
+                  "description": "Structured corrective session on a Bench, Cross or Pillory building Denial zeal and trait-driven mood outcomes — non-lethal and Safeword-aware.",
+                  "meta": [
+                    {
+                      "label": "Location",
+                      "value": "Bench / Cross / Pillory"
+                    },
+                    {
+                      "label": "Base effect",
+                      "value": "Denial zeal & trait mood outcomes"
+                    }
+                  ],
+                  "lore": "The appointed hour turns correction into ceremony: chosen implement, agreed limits, no lasting wounds. Even discipline has rules worth keeping.",
+                  "dlcNote": {
+                    "dlc": "ideology",
+                    "title": "Activated with Ideology DLC",
+                    "items": [
+                      {
+                        "html": "Upgrades into a full <em>D/s Dynamic</em> Ideoligion ritual (grants certainty & development points)."
+                      },
+                      {
+                        "html": "Unlocks clean <strong>slave Suppression</strong> loops tied to colony Ideoligion rules."
+                      },
+                      {
+                        "html": "<strong>+20% ritual quality</strong> when a <strong>Keyholder / Matriarch</strong> presides."
+                      }
+                    ]
+                  },
+                  "addonTip": {
+                    "kicker": "Recommended add-on",
+                    "text": "Extend corrective sessions into captive discipline and coercive dungeon routines.",
+                    "modId": "lewd-warcrimes"
+                  }
+                },
+                {
+                  "id": "shibari",
+                  "icon": "../images/bdsm-icons/ritual-shibari.webp",
+                  "tileTitle": "Shibari Showcase",
+                  "title": "Shibari / Suspension Showcase",
+                  "subtitle": "2 h · 20 d · Ind",
+                  "dlcBadge": {
+                    "dlc": "ideology",
+                    "title": "Enhanced with Ideology DLC"
+                  },
+                  "badges": [
+                    "Industrial",
+                    "2 h · 20 d cooldown",
+                    {
+                      "dlc": "ideology",
+                      "label": "Upgrades with Ideology"
+                    }
+                  ],
+                  "description": "Aerial ropework exhibition celebrating craftsmanship and trust; scales strongly with the rigger’s Art and Dexterity for colony mood and recreation.",
+                  "meta": [
+                    {
+                      "label": "Location",
+                      "value": "Suspension Frame (2×2)"
+                    },
+                    {
+                      "label": "Scales with",
+                      "value": "Art & Dexterity"
+                    }
+                  ],
+                  "lore": "The audience sees suspended sculpture. The rigger sees hundreds of practiced decisions; the model knows each one by heart. Applause is almost an afterthought.",
+                  "dlcNote": {
+                    "dlc": "ideology",
+                    "title": "Activated with Ideology DLC",
+                    "items": [
+                      {
+                        "html": "Upgrades into a full <em>D/s Dynamic</em> Ideoligion ritual (grants certainty & development points)."
+                      },
+                      {
+                        "html": "<strong>+20% ritual quality</strong> when a <strong>Keyholder / Matriarch</strong> presides."
+                      }
+                    ]
+                  },
+                  "addonTip": {
+                    "kicker": "Recommended companion",
+                    "text": "Pair colony showcases with cabaret lounges, velvet booths and bonus BDSM private suites.",
+                    "modId": "red-light"
+                  }
+                },
+                {
+                  "id": "key-handover",
+                  "icon": "../images/bdsm-icons/ritual-key-handover.webp",
+                  "tileTitle": "Key Handover",
+                  "title": "Caging & Key Handover Ceremony",
+                  "subtitle": "1.5 h · 15 d · Med",
+                  "dlcBadge": {
+                    "dlc": "ideology",
+                    "title": "Enhanced with Ideology DLC"
+                  },
+                  "badges": [
+                    "Medieval",
+                    "1.5 h · 15 d cooldown",
+                    {
+                      "dlc": "ideology",
+                      "label": "Upgrades with Ideology"
+                    }
+                  ],
+                  "descriptionHtml": "Locks restraints or chastity publicly and formally transfers physical key custody, creating the <strong>Keyholder &amp; Lock-wearer</strong> bond (+12 opinion).",
+                  "meta": [
+                    {
+                      "label": "Location",
+                      "value": "Submission Cage / Dungeon spot"
+                    },
+                    {
+                      "label": "Bond",
+                      "value": "Keyholder & Lock-wearer (+12 opinion)"
+                    }
+                  ],
+                  "lore": "A key changes palms, a lock changes meaning, and responsibility acquires a name. The ceremony lasts moments; the new bond endures long after the crowd disperses.",
+                  "dlcNote": {
+                    "dlc": "ideology",
+                    "title": "Activated with Ideology DLC",
+                    "items": [
+                      {
+                        "html": "Upgrades into a full <em>D/s Dynamic</em> Ideoligion ritual (altar-eligible; grants certainty & development points)."
+                      },
+                      {
+                        "html": "Directly fulfills <strong>Mechanical Chastity</strong> precept expectations (<em>Respected</em> / <em>Required</em>)."
+                      },
+                      {
+                        "html": "<strong>+20% ritual quality</strong> when a <strong>Keyholder / Matriarch</strong> presides."
+                      }
+                    ]
+                  },
+                  "addonTip": {
+                    "kicker": "Recommended add-on",
+                    "text": "Extend formal key custody with biometric remote locks and programmable release schedules.",
+                    "modId": "chastity-tech"
+                  }
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "dlc_block",
+          "dlc": "ideology",
+          "kicker": "Optional RimWorld DLC · Active when installed",
+          "title": "Added with Ideology DLC",
+          "id": "ideology",
+          "pillHtml": "Pairs with <a data-mod-link=\"\" href=\"sins-precepts.md\">Sins &amp; Precepts</a> & <a data-mod-link=\"\" href=\"chastity-tech.md\">Chastity Tech</a>",
+          "leadHtml": "With RimWorld’s <strong>Ideology</strong> expansion enabled, BDSM unlocks a colony-wide cultural layer: the D/s Dynamic meme, two configurable precepts, a dedicated Keyholder specialist role with active abilities, and two ready-to-play Ideoligion presets.",
+          "blocks": [
+            {
+              "type": "spotlight",
+              "icon": "../images/bdsm-icons/ideo-meme-ds.webp",
+              "title": "Meme: D/s Dynamic",
+              "impact": 2,
+              "text": "Order brings peace: those who command carry the weight of care, and those who yield find clarity in devotion.",
+              "effects": [
+                {
+                  "type": "pos",
+                  "text": "Upgrades all 4 ceremonies into full Ideology rituals and unlocks clean slave Suppression loops."
+                },
+                {
+                  "type": "neg",
+                  "text": "Believers expect an active Keyholder / Matriarch and react poorly when Aftercare is neglected."
+                }
+              ],
+              "specs": [
+                {
+                  "text": "Unlocks 2 Precepts, Role & 2 Presets"
+                },
+                {
+                  "html": "Conflicts: <strong>Guilty</strong>"
+                }
+              ]
+            },
+            {
+              "type": "section",
+              "id": "ideo-precepts",
+              "title": "Precepts",
+              "headingLevel": 3,
+              "note": "Click a level to inspect",
+              "lead": "Two colony rules unlocked by the D/s Dynamic meme — click any level below to inspect its mood and social effects.",
+              "blocks": [
+                {
+                  "type": "precepts",
+                  "cols": "c2",
+                  "items": [
+                    {
+                      "id": "submissive-class",
+                      "icon": "../images/bdsm-icons/ideo-precept-class.webp",
+                      "title": "Submissive Class",
+                      "description": "Sets whether authority follows disposition or colony-wide gender roles.",
+                      "levels": [
+                        {
+                          "id": "disposition",
+                          "label": "Disposition",
+                          "effects": [
+                            {
+                              "type": "pos",
+                              "html": "<strong>Gender-agnostic:</strong> every pawn takes the role matching their traits."
+                            },
+                            {
+                              "type": "neu",
+                              "html": "Zero gender mismatch penalty; default for <em>Order of the Collar</em>."
+                            }
+                          ]
+                        },
+                        {
+                          "id": "matriarchy",
+                          "label": "Matriarchy",
+                          "effects": [
+                            {
+                              "type": "pos",
+                              "html": "Women hold formal authority and key custody in the <strong>Matriarchy / Femdom</strong> preset."
+                            },
+                            {
+                              "type": "neg",
+                              "text": "Believers dislike male pawns acting as dominant leaders (−4 mood)."
+                            }
+                          ]
+                        },
+                        {
+                          "id": "patriarchy",
+                          "label": "Patriarchy",
+                          "effects": [
+                            {
+                              "type": "pos",
+                              "text": "Male-led hierarchy with formal authority and key custody over designated submissives."
+                            },
+                            {
+                              "type": "neg",
+                              "text": "Believers dislike female pawns acting as primary masters (−4 mood)."
+                            }
+                          ]
+                        }
+                      ],
+                      "addonTip": {
+                        "compact": true,
+                        "kicker": "Recommended companion",
+                        "text": "Layer D/s hierarchy with 4 quantified memes, modesty laws, Burden of Sin and court rituals.",
+                        "modId": "sins-precepts"
+                      }
+                    },
+                    {
+                      "id": "chastity",
+                      "icon": "../images/bdsm-icons/ideo-precept-chastity.webp",
+                      "title": "Mechanical Chastity",
+                      "description": "Sets how strongly the colony expects locked belts or cages.",
+                      "levels": [
+                        {
+                          "id": "optional",
+                          "label": "Optional",
+                          "effects": [
+                            {
+                              "type": "pos",
+                              "text": "Neutral social view; used purely for private D/s play and Denial loops."
+                            },
+                            {
+                              "type": "neu",
+                              "text": "Zero mood penalty for unlocked colonists."
+                            }
+                          ]
+                        },
+                        {
+                          "id": "respected",
+                          "label": "Respected",
+                          "effects": [
+                            {
+                              "type": "pos",
+                              "text": "Bonus opinion and pride for locked submissives (+3 mood / +6 opinion)."
+                            },
+                            {
+                              "type": "neu",
+                              "text": "No penalty for colonists who opt out."
+                            }
+                          ]
+                        },
+                        {
+                          "id": "required",
+                          "label": "Required",
+                          "effects": [
+                            {
+                              "type": "pos",
+                              "text": "Strong cohesion when locked submissives wear their assigned belt or cage (+5 mood)."
+                            },
+                            {
+                              "type": "neg",
+                              "text": "Designated submissives left unlocked suffer −5 mood."
+                            }
+                          ]
+                        }
+                      ],
+                      "addonTip": {
+                        "compact": true,
+                        "kicker": "Recommended add-on",
+                        "text": "Upgrade colony chastity rules with Industrial & Spacer smart locks.",
+                        "modId": "chastity-tech"
+                      }
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "type": "spotlight",
+              "icon": "../images/bdsm-icons/ideo-role-keyholder.webp",
+              "title": "Role: Keyholder / Matriarch",
+              "id": "ideo-role",
+              "note": "+ Dungeon Submissive slave slot",
+              "text": "Keeper of the colony’s keys and presiding arbiter of collars and Dungeon discipline (+20% ritual quality). Expects collar or sash (−4 mood if missing).",
+              "gizmos": [
+                {
+                  "icon": "i-key",
+                  "title": "Custody Decree",
+                  "detail": "CD 3d · Remote lock control"
+                },
+                {
+                  "icon": "i-heart",
+                  "title": "Soothe Sub-drop",
+                  "detail": "CD 2d · Clears drop, +8 mood"
+                },
+                {
+                  "icon": "i-crown",
+                  "title": "Rally Devotion",
+                  "detail": "CD 6d · +15% work speed (24h)"
+                }
+              ],
+              "specs": [
+                {
+                  "text": "D/s Dynamic Meme"
+                },
+                {
+                  "html": "<strong>Social 6+ · Dom / Switch</strong>"
+                },
+                {
+                  "text": "No disabled work"
+                }
+              ]
+            },
+            {
+              "type": "section",
+              "id": "ideo-presets",
+              "title": "Ideoligion presets",
+              "headingLevel": 3,
+              "note": "Colony creation",
+              "lead": "Two ready-made cultural templates available directly on the colony creation screen.",
+              "blocks": [
+                {
+                  "type": "presets",
+                  "icon": "../images/bdsm-icons/ideo-presets.webp",
+                  "items": [
+                    {
+                      "title": "Order of the Collar",
+                      "summary": "Gender-agnostic · Disposition · Chastity Optional"
+                    },
+                    {
+                      "title": "Matriarchy / Femdom",
+                      "summary": "Female-led hierarchy · Matriarchy · Chastity Respected"
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "dlc_block",
+          "dlc": "biotech",
+          "kicker": "Optional RimWorld DLC · Active when installed",
+          "title": "Added with Biotech DLC",
+          "id": "biotech",
+          "pillHtml": "0% random spawn · Standalone from <a data-mod-link=\"\" href=\"genes.md\">Genes</a>",
+          "leadHtml": "With RimWorld’s <strong>Biotech</strong> expansion enabled, BDSM adds two genetic instinct genes for custom xenotypes (zero random worldgen spawns, fully standalone from <a data-mod-link=\"\" href=\"genes.md\">RimTease Genes</a>) and enables fertility surgery and childbirth bonuses on the Exam Chair.",
+          "blocks": [
+            {
+              "type": "shelf",
+              "cols": "c2",
+              "cards": [
+                {
+                  "type": "gene",
+                  "icon": "../images/bdsm-icons/gene-dominant.webp",
+                  "title": "Dominant Instinct",
+                  "complexity": "1",
+                  "metabolism": "0",
+                  "html": "Grants the <em>Dominant</em> trait genetically. Never spawns on random factions."
+                },
+                {
+                  "type": "gene",
+                  "icon": "../images/bdsm-icons/gene-submissive.webp",
+                  "title": "Submissive Instinct",
+                  "complexity": "1",
+                  "metabolism": "0",
+                  "html": "Grants the <em>Submissive</em> trait genetically. Never spawns on random factions."
+                }
+              ]
+            },
+            {
+              "type": "addon_tip",
+              "kicker": "Recommended companion",
+              "text": "Combine BDSM’s two instinct genes with ~39 modular genes for pheromones, sensitivity, endurance and morphology.",
+              "modId": "genes"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "faq",
+      "label": "Compat & FAQ",
+      "ariaLabel": "Compatibility and FAQ",
+      "blocks": [
+        {
+          "type": "section",
+          "title": "Compatibility & FAQ",
+          "headingLevel": 2,
+          "note": "Save safety · Load order · Q&A",
+          "blocks": [
+            {
+              "type": "compat_warn",
+              "html": "<strong>Save warning:</strong> Safe to add mid-save, but <strong>do not remove mid-save</strong> once custom structures, locks, relations or hediffs exist on a map."
+            },
+            {
+              "type": "compat_box",
+              "rows": [
+                {
+                  "tag": "Optional DLCs",
+                  "tagTone": "dlc",
+                  "entries": [
+                    {
+                      "dlc": "ideology",
+                      "text": "D/s Dynamic meme, 2 precepts, Keyholder role & presets"
+                    },
+                    {
+                      "dlc": "biotech",
+                      "text": "2 instinct genes, Exam Chair clinical bonuses & Fertility Procedures unlock"
+                    }
+                  ]
+                },
+                {
+                  "tag": "Third-party mods",
+                  "tagTone": "mod",
+                  "entries": [
+                    {
+                      "html": "<strong>Vanilla Furniture Expanded — Production</strong> — Crafting recipes integrate into Large Benches"
+                    },
+                    {
+                      "html": "<strong>Vanilla Weapons Expanded — Non-Lethal</strong> — Non-lethal takedowns for Berserk containment"
+                    }
+                  ]
+                },
+                {
+                  "tag": "RimTease",
+                  "tagTone": "rt",
+                  "entries": [
+                    {
+                      "html": "<strong>Pairs with:</strong> <a data-mod-link=\"\" href=\"lingerie.md\">Lingerie</a>, <a data-mod-link=\"\" href=\"sins-precepts.md\">Sins &amp; Precepts</a>, <a data-mod-link=\"\" href=\"lust-chemistry.md\">Lust &amp; Chemistry</a>, <a data-mod-link=\"\" href=\"red-light.md\">Red Light</a>, <a data-mod-link=\"\" href=\"genes.md\">Genes</a> & 7 specialized add-ons"
+                    }
+                  ],
+                  "autoRequired": true
+                }
+              ]
+            },
+            {
+              "type": "faq_list",
+              "items": [
+                {
+                  "question": "Do I need Ideology or Biotech?",
+                  "answerHtml": "No — core content runs on RimWorld 1.7 with <strong>RimWeave</strong>, <strong>Body</strong>, <strong>RimTease</strong> and <strong>Positions</strong>; both DLCs only add bonus layers."
+                },
+                {
+                  "question": "Can a colonist get permanently stuck in restraints or chastity?",
+                  "answer": "No. Spare keys sit in the Dungeon Cabinet, locks/ties can be forced anytime, and simple ropes auto-release on fires or raids."
+                },
+                {
+                  "question": "Why keep torture, smart toys, petplay and latex outside this mod?",
+                  "answer": "To stay focused and bloat-free: classic non-lethal D/s lives here, while coercion, wireless toys, petplay and latex have dedicated add-ons below."
+                },
+                {
+                  "question": "Is there a separate Femdom mod?",
+                  "answer": "No — BDSM is gender-agnostic (pegging, chastity, facesitting, boot worship, leashes, OTK); matriarchy rules live in the Ideology layer."
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "section",
+          "title": "Companion mods & add-ons",
+          "headingLevel": 3,
+          "note": "9 optional modules",
+          "lead": "Optional companion modules that extend specific niches — smart locks, petplay, coercion, wireless toys, powered rigs, chemistry, Ideology depth, latex or footwear — while keeping core BDSM focused and bloat-free.",
+          "blocks": [
+            {
+              "type": "companion_grid",
+              "cards": [
+                {
+                  "summary": "Smart locks, remote release & spacer cages",
+                  "modId": "chastity-tech"
+                },
+                {
+                  "summary": "Dedicated petplay roles, beds & leashes",
+                  "modId": "good-pets"
+                },
+                {
+                  "summary": "Captives, coercion & dark dungeon loops",
+                  "modId": "lewd-warcrimes"
+                },
+                {
+                  "summary": "Wireless toys & Dom control consoles",
+                  "modId": "remote-sextoys"
+                },
+                {
+                  "summary": "Motorized Sybian seats, piston rigs & Dom presets",
+                  "modId": "fucktech"
+                },
+                {
+                  "summary": "Full-body suits & shiny enclosure gear",
+                  "modId": "sealed-in-latex"
+                },
+                {
+                  "summary": "Footwear fetish gear & status apparel",
+                  "modId": "boots-heels"
+                },
+                {
+                  "summary": "Denial Serum, Docility Calm & body serums",
+                  "modId": "lust-chemistry"
+                },
+                {
+                  "summary": "4 Ideology memes, Burden of Sin & court rituals",
+                  "modId": "sins-precepts"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

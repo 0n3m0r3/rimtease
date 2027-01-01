@@ -2,12 +2,12 @@ import assert from "node:assert/strict";
 import { existsSync } from "node:fs";
 import { readFile } from "node:fs/promises";
 import test from "node:test";
-import { matchesMod } from "../templates/rimtease/public/catalog.js";
+import { matchesMod } from "../src/lib/catalog-filter.mjs";
 import {
   SOFT_COVER_SLUGS,
   normalizeCoverMode,
   resolveCoverSrc
-} from "../templates/rimtease/public/cover-mode.js";
+} from "../src/lib/cover-mode.mjs";
 import {
   applyPreset,
   buildPackRecipe,
@@ -17,10 +17,10 @@ import {
   formatRimSortXml,
   resolvePack,
   toggleSelectedMod
-} from "../templates/rimtease/public/pack-core.js";
+} from "../src/lib/pack-core.mjs";
 
 const catalog = JSON.parse(
-  await readFile(new URL("../templates/rimtease/public/packs.json", import.meta.url), "utf8")
+  await readFile(new URL("../src/data/packs.json", import.meta.url), "utf8")
 );
 
 test("transitive dependency resolution orders BDSM cleanly", () => {
@@ -238,7 +238,9 @@ test("cover-mode defaults to explicit 18+, rewrites hashed and nested soft paths
   assert.equal(resolveCoverSrc("images/placeholder-cover.svg", "soft"), "images/placeholder-cover.svg");
   assert.equal(resolveCoverSrc("../images/placeholder-cover.svg", "soft"), "../images/placeholder-cover.svg");
 
-  // All 21 declared soft slugs have matching PNG files in images/soft/
+  // All 21 declared soft slugs have matching PNG files in images/soft/ (races-felines replaced races-kemonomimi)
+  assert.equal(SOFT_COVER_SLUGS.has("races-felines"), true);
+  assert.equal(SOFT_COVER_SLUGS.has("races-kemonomimi"), false);
   assert.equal(SOFT_COVER_SLUGS.size, 21);
   for (const slug of SOFT_COVER_SLUGS) {
     const fileUrl = new URL(`../images/soft/cover-${slug}-soft.png`, import.meta.url);

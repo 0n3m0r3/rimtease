@@ -1,0 +1,105 @@
+---
+import BaseLayout from "./BaseLayout.astro";
+import { DOCS_NAV, findDocTrail, type DocNavItem } from "../data/docs-nav";
+
+interface Heading {
+  depth: number;
+  slug: string;
+  text: string;
+}
+
+interface Props {
+  title: string;
+  description?: string;
+  currentHref: string; // e.g. "docs/design-system/identity.html"
+  headings: Heading[];
+  relRoot: string;
+}
+
+const { title, description = "", currentHref, headings, relRoot } = Astro.props;
+const trail = findDocTrail(currentHref);
+const tocHeadings = headings.filter(h => h.depth === 2 || h.depth === 3);
+
+function renderNavItems(items: DocNavItem[], current: string, root: string): any[] {
+  return items.map(item => ({ ...item, active: item.href === current, url: `${root}${item.href}` }));
+}
+void renderNavItems;
+---
+
+<BaseLayout title={title} description={description} relRoot={relRoot} activeNav="docs">
+  <div class:list={["rt-docs-shell", { "no-affix": tocHeadings.length === 0 }]}>
+    <aside class="rt-docs-sidebar" data-docs-sidebar aria-label="Documentation navigation">
+      <div class="rt-docs-sidebar-head">
+        <strong>Documentation</strong>
+        <button type="button" class="rt-search-close" data-docs-drawer-close aria-label="Close navigation">×</button>
+      </div>
+      <input type="search" class="rt-docs-filter" data-docs-filter placeholder="Filter by title" aria-label="Filter documentation pages" />
+      <nav class="rt-docs-nav" id="toc">
+        <ul>
+          {DOCS_NAV.map(section => (
+            <li>
+              <a class:list={{ "is-active": section.href === currentHref }} href={`${relRoot}${section.href}`}>{section.label}</a>
+              {section.children && (
+                <ul>
+                  {section.children.map(child => (
+                    <li>
+                      <a class:list={{ "is-active": child.href === currentHref }} href={`${relRoot}${child.href}`}>{child.label}</a>
+                      {child.children && (
+                        <ul>
+                          {child.children.map(leaf => (
+                            <li>
+                              <a class:list={{ "is-active": leaf.href === currentHref }} href={`${relRoot}${leaf.href}`}>{leaf.label}</a>
+                            </li>
+                          ))}
+                        </ul>
+                      )}
+                    </li>
+                  ))}
+                </ul>
+              )}
+            </li>
+          ))}
+        </ul>
+      </nav>
+    </aside>
+
+    <div class="rt-docs-content">
+      <div class="rt-docs-actionbar">
+        <button type="button" class="rt-docs-drawer-btn" data-docs-drawer-toggle aria-expanded="false">
+          <svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" aria-hidden="true">
+            <path d="M4 7h16M4 12h16M4 17h16" />
+          </svg>
+          Contents
+        </button>
+        <nav class="rt-docs-breadcrumb" id="breadcrumb" aria-label="Breadcrumb">
+          {trail.map((item, idx) => (
+            <>
+              {idx > 0 && <span aria-hidden="true">/</span>}
+              {idx === trail.length - 1 ? (
+                <span>{item.label}</span>
+              ) : (
+                <a href={`${relRoot}${item.href}`}>{item.label}</a>
+              )}
+            </>
+          ))}
+        </nav>
+      </div>
+      <article class="rt-docs-article">
+        <slot />
+      </article>
+    </div>
+
+    {tocHeadings.length > 0 && (
+      <aside class="rt-docs-affix" id="affix" aria-label="In this article">
+        <h5>In this article</h5>
+        <ul>
+          {tocHeadings.map(h => (
+            <li class={`is-depth-${h.depth}`}>
+              <a href={`#${h.slug}`}>{h.text}</a>
+            </li>
+          ))}
+        </ul>
+      </aside>
+    )}
+  </div>
+</BaseLayout>

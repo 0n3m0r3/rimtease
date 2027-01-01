@@ -10,8 +10,8 @@ _disableBreadcrumb: true
 <div class="rt-mod-page" data-mod="races-felines">
 <nav class="rt-mod-breadcrumb" aria-label="Breadcrumb"><a href="../index.md#the-mods" data-catalog-back>← All mods</a><span aria-hidden="true">/</span><span>Races: Felines</span></nav>
 <header class="rt-mod-masthead">
-<div class="rt-page-cover rt-illustrated-cover rt-cover-placeholder rt-cover-races-felines">
-<img class="rt-cover-artwork" src="../images/placeholder-cover.svg" width="1248" height="832" alt="Empty cover placeholder for Races: Felines." fetchpriority="high">
+<div class="rt-page-cover rt-illustrated-cover rt-cover-races-felines">
+<img class="rt-cover-artwork" src="../images/cover-races-felines.png" width="1248" height="832" alt="Two feline women — a black panther feline and a ginger calico feline — relaxing together at golden hour in a warm frontier canyon in inked cel-shaded style." fetchpriority="high">
 <span class="rt-cover-badges" aria-hidden="true"><span class="rt-cover-version">1.7</span><span class="rt-cover-dlc-req is-biotech">Biotech</span></span>
 <span class="rt-cover-ribbon rt-ribbon-concept" aria-hidden="true">Concept</span>
 <span class="rt-cover-dlc" aria-hidden="true"><img class="rt-cover-dlc-logo" src="../images/brand/logo-placeholder.svg" width="1028" height="256" alt=""></span>

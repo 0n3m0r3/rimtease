@@ -1,0 +1,167 @@
+---
+import { FOCUS_SPECTRUM, PROFILE_PILLS, modLinkHref, resolveModPack } from "../../lib/mod-helpers.mjs";
+
+interface Props {
+  spec: any;
+  modMeta: any;
+  catalog: any;
+}
+
+const { spec, modMeta, catalog } = Astro.props;
+const modById = new Map<string, any>(catalog.mods.map((m: any) => [m.id, m]));
+const dlcById = new Map<string, any>(catalog.dlcs.map((d: any) => [d.id, d]));
+const gameVersion = String(catalog.gameVersion);
+const resolved = resolveModPack(catalog, modMeta.id);
+const profile = modMeta.profile;
+const sp = FOCUS_SPECTRUM[Number(profile.focus)];
+const midSave = spec.sidebar?.midSave || [
+  { label: "Add safe ✓", tone: "good" },
+  { label: "No removal ✕", tone: "warn" },
+];
+const dlcText = resolved.requiredDlcs.length
+  ? resolved.requiredDlcs.map(d => dlcById.get(d)?.name || d).join(", ")
+  : "None required";
+const copyNames = [
+  `RimWorld ${gameVersion}`,
+  ...resolved.loadOrder.map(id => modById.get(id)?.name || id),
+];
+const totalCount = resolved.loadOrder.length + 1;
+---
+
+<aside class="rt-requirements rt-mod-sidebar rt-mod-rail is-steam" aria-label={`${modMeta.name} mod details`}>
+  <div class="rt-sidebar-head">
+    <span>Mod details</span>
+    <span class="rt-version-tag" title={`RimWorld ${gameVersion}`}>{gameVersion}</span>
+  </div>
+  <div class="rt-sidebar-body">
+    <div class="rt-sidebar-block">
+      <div class="rt-side-pack" data-sidebar-pack-slot>
+        <a class="rt-side-pack-link" href="../index.html#the-mods" data-catalog-back>Open Pack Builder →</a>
+      </div>
+    </div>
+
+    <div class="rt-sidebar-block">
+      <div class="rt-spec-grid">
+        <div class="rt-spec-row is-stack">
+          <span class="rt-spec-k">Playstyle</span>
+          <div class="rt-card-spectrum rt-spec-spectrum" role="img" aria-label={sp.aria}>
+            <div class="rt-spectrum-head">
+              <span class:list={["rt-spectrum-pole", { "is-active": sp.active === "gooner" }]}>Gooner</span>
+              <span class="rt-spectrum-tag">{sp.tag}</span>
+              <span class:list={["rt-spectrum-pole", { "is-active": sp.active === "gamer" }]}>Gamer</span>
+            </div>
+            <div class="rt-spectrum-track">
+              <span class="rt-spectrum-mid" aria-hidden="true"></span>
+              <span class={`rt-spectrum-fill ${sp.fillClass}`} style={`--fill-left:${sp.fillLeft};--fill-w:${sp.fillW}`} aria-hidden="true"></span>
+              <span class="rt-spectrum-pip" style={`--pos:${sp.pos}`} aria-hidden="true"></span>
+            </div>
+          </div>
+        </div>
+        <div class="rt-spec-row is-stack">
+          <span class="rt-spec-k">Profile</span>
+          <span class="rt-spec-pills is-left">
+            {PROFILE_PILLS.map(([key, label]) => (
+              <span class="rt-spec-pill" data-metric={key} data-score={profile[key]}>
+                {label} {profile[key]}/5
+              </span>
+            ))}
+          </span>
+        </div>
+      </div>
+    </div>
+
+    <div class="rt-sidebar-block">
+      <h3>Details</h3>
+      <dl class="rt-steam-dl">
+        <div class="rt-steam-row"><dt>Game version</dt><dd>RimWorld {gameVersion}</dd></div>
+        <div class="rt-steam-row">
+          <dt>Package ID</dt>
+          <dd>
+            <span class="rt-pkg-id-wrap">
+              <code class="rt-pkg-code">{modMeta.packageId}</code>
+              <button
+                type="button"
+                class="rt-pkg-copy-btn"
+                data-copy-text={modMeta.packageId}
+                aria-label={`Copy package ID ${modMeta.packageId}`}
+              >
+                <svg viewBox="0 0 24 24" aria-hidden="true"><use href="#i-copy" /></svg>
+                <span data-copy-label>Copy</span>
+              </button>
+            </span>
+          </dd>
+        </div>
+        <div class="rt-steam-row"><dt>DLC</dt><dd>{dlcText}</dd></div>
+        <div class="rt-steam-row">
+          <dt>Mid-save</dt>
+          <dd>
+            <span class="rt-spec-pills">
+              {midSave.map((item: any) => (
+                <span class={`rt-spec-pill is-${item.tone || "good"}`}>{item.label}</span>
+              ))}
+            </span>
+          </dd>
+        </div>
+      </dl>
+    </div>
+
+    <div class="rt-sidebar-block">
+      <h3>Required items</h3>
+      <ul class="rt-steam-reqs">
+        {resolved.requiredMods.map(reqId => {
+          const reqMod = modById.get(reqId);
+          const { href, isExternal } = modLinkHref(reqMod, "../");
+          return (
+            <li>
+              <a href={href} data-mod-link={!isExternal ? "" : undefined}>
+                <span>{reqMod.name}</span>
+                {isExternal && <svg viewBox="0 0 24 24" aria-hidden="true"><use href="#i-ext" /></svg>}
+              </a>
+            </li>
+          );
+        })}
+      </ul>
+    </div>
+
+    <div class="rt-sidebar-block" id="load-order">
+      <details class="rt-rail-details">
+        <summary class="rt-rail-summary">
+          <span>Load order</span>
+          <span class="rt-rail-summary-meta">{totalCount} mods</span>
+          <svg class="rt-rail-chev" viewBox="0 0 24 24" aria-hidden="true"><use href="#i-chevron" /></svg>
+        </summary>
+        <div class="rt-rail-details-body">
+          <ol class="rt-load-list" data-load-order-list>
+            <li><span class="rt-load-name">RimWorld {gameVersion}</span><span class="rt-load-role">Base</span></li>
+            {resolved.loadOrder.map(mid => {
+              const item = modById.get(mid);
+              if (mid === modMeta.id) {
+                return <li class="is-self"><span class="rt-load-name">{item.name}</span><span class="rt-load-role">This mod</span></li>;
+              }
+              const { href, isExternal } = modLinkHref(item, "../");
+              const role = item.tier === "framework" ? "Framework" : "Required";
+              return (
+                <li>
+                  <span class="rt-load-name">
+                    <a href={href} data-mod-link={!isExternal ? "" : undefined}>
+                      {item.name}
+                      {isExternal && <> <svg width="10" height="10" style="vertical-align:-1px" aria-hidden="true"><use href="#i-ext" /></svg></>}
+                    </a>
+                  </span>
+                  <span class="rt-load-role">{role}</span>
+                </li>
+              );
+            })}
+          </ol>
+          <button type="button" class="rt-copy-order-btn" data-copy-load-order={copyNames.join("\n")}>
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <rect x="9" y="9" width="12" height="12" rx="2" />
+              <path d="M5 15H4a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2h9a2 2 0 0 1 2 2v1" />
+            </svg>
+            <span data-copy-label>Copy load order</span>
+          </button>
+        </div>
+      </details>
+    </div>
+  </div>
+</aside>

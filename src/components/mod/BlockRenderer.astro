@@ -1,0 +1,179 @@
+---
+import { DLC_META, modLinkHref, rewriteMdLinksToHtml } from "../../lib/mod-helpers.mjs";
+import ModCarousel from "./ModCarousel.astro";
+import ModLoopGrid from "./ModLoopGrid.astro";
+import ModEraTree from "./ModEraTree.astro";
+import ModCompatBox from "./ModCompatBox.astro";
+import ModCodex from "./ModCodex.astro";
+import ModSynergyTables from "./ModSynergyTables.astro";
+import ModPolicySimulator from "./ModPolicySimulator.astro";
+import ModShelf from "./ModShelf.astro";
+import ModRoomBar from "./ModRoomBar.astro";
+import ModSpotlight from "./ModSpotlight.astro";
+import ModPrecepts from "./ModPrecepts.astro";
+import ModAddonTip from "./ModAddonTip.astro";
+
+interface Props {
+  block: any;
+  modMeta: any;
+  modById: Map<string, any>;
+  resolved: any;
+}
+
+const { block, modMeta, modById, resolved } = Astro.props;
+const t = block.type;
+const HeadingTag = `h${block.headingLevel || 3}` as any;
+const dlcInfo = t === "dlc_block" ? DLC_META[block.dlc] : null;
+---
+
+{t === "carousel" && <ModCarousel block={block} modName={modMeta.name} />}
+{t === "loop" && <ModLoopGrid block={block} />}
+{t === "era_progression" && <ModEraTree block={block} />}
+{t === "compat_box" && <ModCompatBox block={block} modById={modById} resolved={resolved} />}
+{t === "codex" && <ModCodex block={block} modById={modById} />}
+{t === "synergy_tables" && <ModSynergyTables block={block} />}
+{t === "policy_simulator" && <ModPolicySimulator block={block} modById={modById} />}
+{t === "shelf" && <ModShelf block={block} />}
+{t === "room_bar" && <ModRoomBar block={block} modById={modById} />}
+{t === "spotlight" && <ModSpotlight block={block} />}
+{t === "precepts" && <ModPrecepts block={block} modById={modById} />}
+{t === "addon_tip" && <ModAddonTip tip={block} modById={modById} />}
+{t === "subkicker" && <span class="rt-rw-subkicker">{block.text}</span>}
+
+{t === "presets" && (
+  <div class="rt-rw-spot-row">
+    <div class="ve-ideo-crest sm"><img src={block.icon} width="256" height="256" alt="" loading="lazy" /></div>
+    <div class="rt-rw-spot-body">
+      <div class="rt-rw-preset-grid">
+        {block.items.map((p: any) => (
+          <div class="rt-rw-preset"><strong>{p.title}</strong><span>{p.summary}</span></div>
+        ))}
+      </div>
+    </div>
+  </div>
+)}
+
+{t === "compat_warn" && (
+  <div class="rt-rw-compat-warn">
+    <svg aria-hidden="true"><use href="#i-alert" /></svg>
+    <span>{block.html ? <Fragment set:html={rewriteMdLinksToHtml(block.html)} /> : block.text}</span>
+  </div>
+)}
+
+{t === "faq_list" && (
+  <div class="rt-rw-list">
+    {block.items.map((qa: any) => (
+      <div class="rt-rw-qa">
+        <strong>{qa.question}</strong>
+        <p>{qa.answerHtml ? <Fragment set:html={rewriteMdLinksToHtml(qa.answerHtml)} /> : qa.answer}</p>
+      </div>
+    ))}
+  </div>
+)}
+
+{t === "companion_grid" && (
+  <div class="rt-rw-series-grid">
+    {block.cards.map((card: any) => {
+      const mod = card.modId && modById.has(card.modId) ? modById.get(card.modId) : null;
+      const link = mod ? modLinkHref(mod, "../") : { href: card.href || "#", isExternal: Boolean(card.external) };
+      const title = card.title || (mod ? mod.name : "");
+      return (
+        <a class="rt-rw-series-card" href={link.href} data-mod-link={!link.isExternal ? "" : undefined}>
+          <strong>{title}</strong>
+          <span>{card.summary}</span>
+        </a>
+      );
+    })}
+  </div>
+)}
+
+{t === "era_scope" && (
+  <div data-rw-era-scope style="display:flex;flex-direction:column;gap:24px;min-width:0">
+    <div class="rt-rw-filterbar">
+      <div class="ve-lvl-tabs" role="group" aria-label={block.ariaLabel || "Filter by era"}>
+        {(block.filters || []).map((flt: any, idx: number) => (
+          <button
+            type="button"
+            class:list={["ve-lvl-btn", { on: Boolean(flt.active ?? idx === 0) }]}
+            data-rw-era-btn={flt.id}
+            aria-pressed={Boolean(flt.active ?? idx === 0) ? "true" : "false"}
+          >
+            {flt.label}
+          </button>
+        ))}
+      </div>
+      {block.countLabel && <span class="rt-rw-head-note" data-rw-era-count>{block.countLabel}</span>}
+    </div>
+    {(block.blocks || []).map((child: any) => (
+      <Astro.self block={child} modMeta={modMeta} modById={modById} resolved={resolved} />
+    ))}
+  </div>
+)}
+
+{t === "dlc_block" && dlcInfo && (
+  <div class={`rt-rw-dlc-block ${dlcInfo.cls}`} id={block.id}>
+    <div class={`rt-dlc-banner ${dlcInfo.cls}`}>
+      <div class="rt-dlc-banner-id">
+        <span class="rt-dlc-emblem"><svg aria-hidden="true"><use href={`#${dlcInfo.symbol}`} /></svg></span>
+        <div class="rt-dlc-banner-text">
+          <span class="rt-dlc-kicker">{block.kicker || "Optional RimWorld DLC · Active when installed"}</span>
+          <h3>{block.title || `Added with ${dlcInfo.name} DLC`}</h3>
+        </div>
+      </div>
+      {(block.pillHtml || block.pill) && (
+        <span class={`rt-rw-pill ${dlcInfo.cls}`}>
+          {block.pillHtml ? <Fragment set:html={rewriteMdLinksToHtml(block.pillHtml)} /> : block.pill}
+        </span>
+      )}
+    </div>
+    <div class="rt-dlc-body">
+      {(block.leadHtml || block.lead) && (
+        <p class="rt-rw-lead">
+          {block.leadHtml ? <Fragment set:html={rewriteMdLinksToHtml(block.leadHtml)} /> : block.lead}
+        </p>
+      )}
+      {(block.blocks || []).map((child: any) => (
+        <Astro.self block={child} modMeta={modMeta} modById={modById} resolved={resolved} />
+      ))}
+    </div>
+  </div>
+)}
+
+{t === "section" && (
+  <div
+    class="rt-rw-section"
+    id={block.id}
+    data-rw-inspector={block.inspector ? "" : undefined}
+    data-ve-pose-section={block.poseSection ? "" : undefined}
+    data-rw-policy-group={block.policyGroup ? "" : undefined}
+  >
+    {block.title && (
+      <div class="rt-rw-head">
+        <HeadingTag>{block.title}</HeadingTag>
+        {block.action ? (
+          <button
+            type="button"
+            class="rt-rw-inline-link"
+            data-rt-jump-tab={block.action.jumpTab}
+            data-rt-jump-era={block.action.jumpEra}
+            data-rt-jump-hash={block.action.jumpHash}
+          >
+            {block.action.label}
+          </button>
+        ) : (block.noteHtml || block.note) ? (
+          <span class="rt-rw-head-note">
+            {block.noteHtml ? <Fragment set:html={rewriteMdLinksToHtml(block.noteHtml)} /> : block.note}
+          </span>
+        ) : null}
+      </div>
+    )}
+    {(block.leadHtml || block.lead) && (
+      <p class="rt-rw-lead">
+        {block.leadHtml ? <Fragment set:html={rewriteMdLinksToHtml(block.leadHtml)} /> : block.lead}
+      </p>
+    )}
+    {(block.blocks || []).map((child: any) => (
+      <Astro.self block={child} modMeta={modMeta} modById={modById} resolved={resolved} />
+    ))}
+  </div>
+)}

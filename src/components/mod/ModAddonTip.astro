@@ -1,0 +1,39 @@
+---
+import { modLinkHref, rewriteMdLinksToHtml } from "../../lib/mod-helpers.mjs";
+
+interface Props {
+  tip: any;
+  modById: Map<string, any>;
+}
+
+const { tip, modById } = Astro.props;
+const linksData = tip.links || (tip.modId ? [{ modId: tip.modId, label: tip.label }] : []);
+const links = linksData.map((l: any) => {
+  if (l.modId && modById.has(l.modId)) {
+    const mod = modById.get(l.modId);
+    const { href, isExternal } = modLinkHref(mod, "../");
+    return { href, isExternal, label: l.label || mod.name };
+  }
+  return { href: l.href || "#", isExternal: Boolean(l.external), label: l.label || "" };
+});
+---
+
+<div class:list={["rt-rw-addon-tip", { "is-compact": tip.compact }]}>
+  <div class="rt-rw-addon-tip-text">
+    <span class="rt-rw-addon-kicker">{tip.kicker || "Recommended add-on"}</span>
+    {tip.textHtml ? <Fragment set:html={rewriteMdLinksToHtml(tip.textHtml)} /> : tip.text}
+  </div>
+  {links.length === 1 ? (
+    <a class="rt-rw-addon-link" href={links[0].href} data-mod-link={!links[0].isExternal ? "" : undefined}>
+      {links[0].label} <span aria-hidden="true">›</span>
+    </a>
+  ) : (
+    <div class="rt-rw-addon-links">
+      {links.map((l: any) => (
+        <a class="rt-rw-addon-link" href={l.href} data-mod-link={!l.isExternal ? "" : undefined}>
+          {l.label} <span aria-hidden="true">›</span>
+        </a>
+      ))}
+    </div>
+  )}
+</div>

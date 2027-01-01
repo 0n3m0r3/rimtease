@@ -1,0 +1,60 @@
+---
+import { FX_MARK_MAP, rewriteMdLinksToHtml } from "../../lib/mod-helpers.mjs";
+
+interface Props {
+  block: any;
+}
+
+const { block } = Astro.props;
+const impact = block.impact != null ? Number(block.impact) : null;
+---
+
+<div class="rt-rw-spotlight" id={block.id}>
+  <div class="rt-rw-spot-row">
+    <div class="ve-ideo-crest"><img src={block.icon} width="256" height="256" alt="" loading="lazy" /></div>
+    <div class="rt-rw-spot-body">
+      <div class="rt-rw-spot-top">
+        <h3>{block.title}</h3>
+        {impact != null ? (
+          <span class="ve-impact-pips" aria-label={`Impact ${impact} out of 3`}>
+            Impact {impact} / 3{" "}
+            {[0, 1, 2].map(i => <i class:list={["ve-pip", { on: i < impact }]} />)}
+          </span>
+        ) : block.note ? (
+          <span class="rt-rw-head-note">{block.note}</span>
+        ) : null}
+      </div>
+      <p>{block.html ? <Fragment set:html={rewriteMdLinksToHtml(block.html)} /> : block.text}</p>
+      {block.effects && (
+        <ul class="ve-effects">
+          {block.effects.map((fx: any) => {
+            const m = FX_MARK_MAP[fx.type || "neu"] || FX_MARK_MAP.neu;
+            return (
+              <li>
+                <span class={`ve-fx-mark ${m.cls}`}>{m.mark}</span>
+                <span>{fx.html ? <Fragment set:html={rewriteMdLinksToHtml(fx.html)} /> : fx.text}</span>
+              </li>
+            );
+          })}
+        </ul>
+      )}
+      {block.gizmos && (
+        <div class="rt-rw-gizmos">
+          {block.gizmos.map((gz: any) => (
+            <div class="rt-rw-gizmo">
+              <svg viewBox="0 0 24 24" aria-hidden="true"><use href={`#${gz.icon}`} /></svg>
+              <div><strong>{gz.title}</strong><small>{gz.detail}</small></div>
+            </div>
+          ))}
+        </div>
+      )}
+      {block.specs && (
+        <div class="rt-rw-spec-line">
+          {block.specs.map((s: any) => (
+            <span>{s.html ? <Fragment set:html={rewriteMdLinksToHtml(s.html)} /> : s.text}</span>
+          ))}
+        </div>
+      )}
+    </div>
+  </div>
+</div>

@@ -1,0 +1,50 @@
+---
+import { FX_MARK_MAP, rewriteMdLinksToHtml } from "../../lib/mod-helpers.mjs";
+import ModAddonTip from "./ModAddonTip.astro";
+
+interface Props {
+  block: any;
+  modById: Map<string, any>;
+}
+
+const { block, modById } = Astro.props;
+---
+
+<div class={`rt-rw-shelf ${block.cols || "c2"}`}>
+  {block.items.map((prec: any) => (
+    <div class="rt-rw-precept" data-ve-precept={prec.id}>
+      <div class="rt-rw-precept-head">
+        <div class="ve-ideo-crest sm"><img src={prec.icon} width="256" height="256" alt="" loading="lazy" /></div>
+        <div><h4>{prec.title}</h4><p>{prec.description}</p></div>
+      </div>
+      <div class="ve-lvl-tabs" role="group" aria-label={`${prec.title} levels`}>
+        {prec.levels.map((lvl: any, idx: number) => (
+          <button
+            type="button"
+            class:list={["ve-lvl-btn", { on: idx === 0 }]}
+            data-ve-lvl={lvl.id}
+            aria-pressed={idx === 0 ? "true" : "false"}
+          >
+            {lvl.label}
+          </button>
+        ))}
+      </div>
+      {prec.levels.map((lvl: any, idx: number) => (
+        <div class="ve-lvl-readout" data-ve-panel={lvl.id} hidden={idx !== 0}>
+          <ul class="ve-effects">
+            {(lvl.effects || []).map((fx: any) => {
+              const m = FX_MARK_MAP[fx.type || "neu"] || FX_MARK_MAP.neu;
+              return (
+                <li>
+                  <span class={`ve-fx-mark ${m.cls}`}>{m.mark}</span>
+                  <span>{fx.html ? <Fragment set:html={rewriteMdLinksToHtml(fx.html)} /> : fx.text}</span>
+                </li>
+              );
+            })}
+          </ul>
+        </div>
+      ))}
+      {prec.addonTip && <ModAddonTip tip={prec.addonTip} modById={modById} />}
+    </div>
+  ))}
+</div>

@@ -1,0 +1,134 @@
+---
+import BaseLayout from "../layouts/BaseLayout.astro";
+import CatalogCard from "../components/catalog/CatalogCard.astro";
+import PackBuilderRail from "../components/pack/PackBuilderRail.tsx";
+import packsData from "../data/packs.json";
+import catalogData from "../data/catalog.json";
+
+const totalMods = catalogData.groups.reduce((sum, grp) => sum + grp.mods.length, 0);
+---
+
+<BaseLayout
+  title="RimTease mods"
+  description={`Browse all ${totalMods} RimTease mods for RimWorld ${packsData.gameVersion} organized by theme — foundations, social life, BDSM, economy, biology, races, faith & void, and wardrobe.`}
+  relRoot=""
+  activeNav="mods"
+>
+  <div class="rt-catalog">
+    <section class="rt-catalog-hero" aria-labelledby="catalog-title">
+      <img
+        src="images/colony-evening.png"
+        width="1774"
+        height="887"
+        alt="Two adult frontier colonists illustrated against a planet and a starfield."
+        fetchpriority="high"
+      />
+      <div class="rt-catalog-brand">
+        <span class="rt-kicker">Mods for RimWorld <span class="rt-age">18+</span></span>
+        <h1 id="catalog-title">
+          <img class="rt-hero-wordmark" src="images/brand/logo-rimtease.svg" width="930" height="160" alt="RimTease" />
+        </h1>
+        <p>Intimacy comes to the rim.</p>
+      </div>
+    </section>
+
+    <div class="rt-demo-banner">
+      <strong>Demo catalogue</strong>
+      <span>Concept mods, illustrative images and example dependencies. No downloads yet.</span>
+    </div>
+
+    <div class="rt-catalog-shell">
+      <section id="the-mods" class="rt-catalog-list" aria-labelledby="mods-title">
+        <div class="rt-catalog-heading">
+          <div>
+            <span class="rt-kicker">The RimTease collection</span>
+            <h2 id="mods-title">Find your next story.</h2>
+          </div>
+          <span id="mod-count" role="status" aria-live="polite">{totalMods} mods</span>
+        </div>
+
+        <form class="rt-catalog-filters" role="search" aria-label="Find mods">
+          <label class="rt-mod-search">
+            <span>Search</span>
+            <input type="search" id="mod-search" placeholder="What would you like to add?" autocomplete="off" />
+          </label>
+          <label>
+            <span>Category</span>
+            <select id="mod-category">
+              <option value="">All categories</option>
+              <option value="foundations">Foundations</option>
+              <option value="social">Intimacy &amp; social life</option>
+              <option value="bdsm">BDSM, restraint &amp; captives</option>
+              <option value="economy">Economy, hospitality &amp; factions</option>
+              <option value="biology">Anatomy, genetics &amp; biology</option>
+              <option value="races">RimTease Races</option>
+              <option value="supernatural">Faith, psycasts &amp; the Void</option>
+              <option value="wardrobe">Wardrobe, body art &amp; UI</option>
+            </select>
+          </label>
+          <label>
+            <span>Dependencies</span>
+            <select id="mod-dependency">
+              <option value="">Any dependency</option>
+              <option value="core">Requires RimTease</option>
+              <option value="body">Requires Body</option>
+              <option value="themes">Requires Themes</option>
+              <option value="positions">Requires Positions</option>
+              <option value="bdsm">Requires BDSM</option>
+              <option value="genes">Requires Genes</option>
+              <option value="rimweave">Requires RimWeave</option>
+              <option value="dlc-ideology">Requires Ideology DLC</option>
+              <option value="dlc-royalty">Requires Royalty DLC</option>
+              <option value="dlc-biotech">Requires Biotech DLC</option>
+              <option value="dlc-anomaly">Requires Anomaly DLC</option>
+              <option value="dlc-odyssey">Requires Odyssey DLC</option>
+            </select>
+          </label>
+        </form>
+
+        <div class="rt-quick-filters" role="group" aria-label="Quick profile filters">
+          <div class="rt-qf-group" role="group" aria-label="Playstyle">
+            <span class="rt-qf-label">Playstyle</span>
+            <button type="button" class="rt-qf-pill" data-filter-focus="gooner" aria-pressed="false">Gooner</button>
+            <button type="button" class="rt-qf-pill" data-filter-focus="balanced" aria-pressed="false">Balanced</button>
+            <button type="button" class="rt-qf-pill" data-filter-focus="gamer" aria-pressed="false">Gamer</button>
+          </div>
+          <div class="rt-qf-group" role="group" aria-label="Tone">
+            <span class="rt-qf-label">Tone</span>
+            <button type="button" class="rt-qf-pill" data-filter-tone="vanilla" aria-pressed="false">Vanilla+</button>
+            <button type="button" class="rt-qf-pill" data-filter-tone="spicy" aria-pressed="false">Spicy</button>
+            <button type="button" class="rt-qf-pill" data-filter-tone="kink" aria-pressed="false">Kink</button>
+          </div>
+          <div class="rt-qf-group" role="group" aria-label="Scope">
+            <span class="rt-qf-label">Scope</span>
+            <button type="button" class="rt-qf-pill" data-filter-weight="light" aria-pressed="false">Light</button>
+            <button type="button" class="rt-qf-pill" data-filter-weight="heavy" aria-pressed="false">Heavy</button>
+            <button type="button" class="rt-qf-pill" data-filter-rp="1" aria-pressed="false">Story &amp; RP</button>
+          </div>
+          <button type="button" class="rt-qf-clear" data-reset-pills hidden>Clear pills</button>
+        </div>
+
+        {catalogData.groups.map(group => (
+          <section class="rt-mod-group" data-mod-group aria-labelledby={group.id}>
+            <div class="rt-group-heading">
+              <h3 id={group.id}>{group.title}</h3>
+              <p>{group.subtitle}</p>
+            </div>
+            <div class="rt-catalog-grid">
+              {group.mods.map(card => (
+                <CatalogCard card={card} catalog={packsData} />
+              ))}
+            </div>
+          </section>
+        ))}
+
+        <div class="rt-catalog-empty" hidden>
+          <p>No mods match those filters.</p>
+          <button type="button" data-reset-filters>Reset filters</button>
+        </div>
+      </section>
+
+      <PackBuilderRail client:load />
+    </div>
+  </div>
+</BaseLayout>

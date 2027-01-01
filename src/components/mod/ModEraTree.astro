@@ -1,0 +1,57 @@
+---
+import { rewriteMdLinksToHtml } from "../../lib/mod-helpers.mjs";
+
+interface Props {
+  block: any;
+}
+
+const { block } = Astro.props;
+---
+
+<div class="rt-era-tree">
+  {block.tiers.map((tier: any, idx: number) => (
+    <>
+      {idx > 0 && (tier.requires || tier.requiresHtml) && (
+        <div class="rt-era-req-link" aria-hidden="true">
+          <span class="rt-era-req-line"></span>
+          <span class="rt-era-req-tag">
+            ↓ Requires: <strong>{tier.requiresHtml ? <Fragment set:html={rewriteMdLinksToHtml(tier.requiresHtml)} /> : tier.requires}</strong>
+          </span>
+          <span class="rt-era-req-line"></span>
+        </div>
+      )}
+      <article class={`rt-era-tier is-${tier.tone || "neo"}`}>
+        <div class="rt-era-tier-id">
+          <div class="rt-era-well">
+            <img class="rt-era-plaque" src={tier.icon} width="256" height="256" alt={tier.iconAlt || ""} loading="lazy" />
+          </div>
+          <div class="rt-era-tier-text">
+            <span class="rt-era-tier-k">{tier.kicker}</span>
+            <h4>{tier.title}</h4>
+            <small>{tier.subtitle || ""}</small>
+          </div>
+        </div>
+        <dl class="rt-era-synth">
+          {(tier.rows || []).map((row: any) => (
+            <div class="rt-era-synth-row">
+              <dt>{row.label}{row.count != null && <> <span class="rt-era-synth-n">{row.count}</span></>}</dt>
+              <dd>{row.html ? <Fragment set:html={rewriteMdLinksToHtml(row.html)} /> : row.text}</dd>
+            </div>
+          ))}
+        </dl>
+        {tier.button && (
+          <button
+            type="button"
+            class="rt-era-filter-btn"
+            data-rt-jump-tab={tier.button.jumpTab}
+            data-rt-jump-era={tier.button.jumpEra}
+            data-rt-jump-hash={tier.button.jumpHash}
+            aria-label={tier.button.ariaLabel}
+          >
+            {tier.button.label || "View ›"}
+          </button>
+        )}
+      </article>
+    </>
+  ))}
+</div>
