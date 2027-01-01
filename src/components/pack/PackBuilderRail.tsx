@@ -316,7 +316,21 @@ export default function PackBuilderRail() {
                   }
                   onClick={() => handleToggleDlc(dlc.id)}
                 >
-                  <span class="rt-pack-dlc-chip-dot" aria-hidden="true" />
+                  {isMissing ? (
+                    <SvgIcon
+                      className="rt-pack-dlc-chip-icon is-missing"
+                      d="M8 2.2L14.2 13.4H1.8Z M8 6.4v3.4 M8 11.7h.01"
+                      strokeWidth={1.9}
+                    />
+                  ) : isOwned ? (
+                    <SvgIcon
+                      className="rt-pack-dlc-chip-icon is-owned"
+                      d="M3 8.5L6.4 11.8L13 4.5"
+                      strokeWidth={2.4}
+                    />
+                  ) : (
+                    <span class="rt-pack-dlc-chip-dot" aria-hidden="true" />
+                  )}
                   <span>{dlc.name}</span>
                 </button>
               );
@@ -429,7 +443,14 @@ export default function PackBuilderRail() {
                                 class={`rt-pack-dlc-tag is-${d}${isMissing ? " is-missing" : ""}`}
                                 title={isMissing ? `${dlcName} is missing` : `Requires ${dlcName} DLC`}
                               >
-                                {dlcName}
+                                {isMissing && (
+                                  <SvgIcon
+                                    className="rt-pack-dlc-tag-icon"
+                                    d="M8 2.2L14.2 13.4H1.8Z M8 6.4v3.4 M8 11.7h.01"
+                                    strokeWidth={2}
+                                  />
+                                )}
+                                <span>{dlcName}</span>
                               </span>
                             );
                           })}

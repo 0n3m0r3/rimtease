@@ -48,7 +48,7 @@ button, input, select, textarea {
   align-items: stretch;
   justify-content: space-between;
   flex-wrap: nowrap;
-  gap: 8px;
+  gap: 0;
 }
 
 .navbar-brand {
@@ -94,6 +94,7 @@ button, input, select, textarea {
   position: relative;
   display: flex;
   align-items: center;
+  flex-shrink: 0;
 }
 
 .dropdown-menu {
@@ -131,13 +132,24 @@ button, input, select, textarea {
   border: 0;
   color: #dce3e8;
   cursor: pointer;
-  height: 100%;
+  flex-shrink: 0;
+  min-width: 38px;
+  height: 34px;
+  padding: 0 7px;
+  border-radius: 2px;
+  transition: background 0.12s ease, color 0.12s ease;
+}
+
+.rt-nav-icon-btn:hover {
+  background: rgba(255, 255, 255, 0.09);
+  color: #ffffff;
 }
 
 .rt-nav-icon-btn svg {
   width: 16px;
   height: 16px;
   display: block;
+  flex-shrink: 0;
 }
 
 .rt-search-svg {
@@ -162,7 +174,7 @@ button, input, select, textarea {
   .navbar-collapse {
     display: none;
     position: absolute;
-    top: 54px;
+    top: 100%;
     left: 0;
     right: 0;
     z-index: 1100;
@@ -637,6 +649,27 @@ body > header .btn:hover {
   }
   .navbar #navbar form.search > input.form-control {
     width: 220px;
+  }
+}
+
+@media (min-width: 768px) and (max-width: 960px) {
+  .navbar .navbar-brand {
+    padding: 0 14px 0 12px;
+  }
+  .navbar #navbar .navbar-nav .nav-link {
+    padding: 0 13px !important;
+  }
+  .navbar #navbar form.icons {
+    padding: 0 6px;
+  }
+  .navbar #navbar form.search {
+    padding: 0 0 0 10px;
+  }
+  .navbar #navbar form.search > .rt-search-svg {
+    left: calc(10px + 10px);
+  }
+  .navbar #navbar form.search > input.form-control {
+    width: clamp(130px, 19vw, 180px);
   }
 }
 

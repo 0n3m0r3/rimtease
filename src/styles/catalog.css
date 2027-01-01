@@ -281,7 +281,8 @@ body:has(.rt-catalog) #search {
 /* Bipolar Gooner ↔ Gamer spectrum bar on catalogue cards */
 .rt-card-spectrum {
   width: 100%;
-  margin: 2px 0 8px;
+  margin: auto 0 6px;
+  padding-top: 8px;
 }
 
 .rt-spectrum-head {
@@ -883,6 +884,10 @@ body:has(.rt-catalog) #search {
   padding-top: 12px;
 }
 
+.rt-card-spectrum + .rt-card-actions {
+  margin-top: 0;
+}
+
 /* Classic RimWorld beveled tan action button */
 .rt-card-more {
   flex: 1 1 102px;
@@ -1309,17 +1314,17 @@ body:has(.rt-catalog) #search {
   align-items: center;
   padding: 1px 7px;
   border-radius: 2px;
-  background: rgba(196, 56, 62, 0.22);
-  border: 1px solid rgba(224, 92, 98, 0.56);
-  color: #ffd0d2;
+  background: rgba(255, 133, 51, 0.16);
+  border: 1px solid rgba(255, 133, 51, 0.56);
+  color: #ffe2c6;
   font-weight: 600;
   white-space: nowrap;
 }
 
 [data-bs-theme="light"] .rt-pack-stat-alert {
-  background: #fcebec;
-  border-color: #e4aeb1;
-  color: #8c1e24;
+  background: #fff4eb;
+  border-color: #e69c68;
+  color: #7c2d12;
 }
 
 /* Pinned Owned DLCs bar directly under header */
@@ -1369,7 +1374,7 @@ body:has(.rt-catalog) #search {
   line-height: 1.25;
   background: var(--pc-bg);
   border: 1px solid var(--pc-border);
-  color: var(--pc-ink);
+  color: var(--rw-muted);
   cursor: pointer;
   white-space: nowrap;
   transition: border-color 0.12s ease, background 0.12s ease, color 0.12s ease, opacity 0.12s ease;
@@ -1405,9 +1410,29 @@ body:has(.rt-catalog) #search {
   border-color: var(--pc-accent);
 }
 
+.rt-pack-dlc-chip-icon {
+  width: 11px;
+  height: 11px;
+  flex: 0 0 11px;
+  display: block;
+}
+
+.rt-pack-dlc-chip-icon.is-owned {
+  color: var(--pc-accent);
+}
+
+.rt-pack-dlc-chip-icon.is-missing {
+  color: #ff9c4a;
+}
+
+[data-bs-theme="light"] .rt-pack-dlc-chip-icon.is-missing {
+  color: #c2410c;
+}
+
 .rt-pack-dlc-chip.is-owned {
   border-color: var(--pc-accent);
   background: color-mix(in srgb, var(--pc-accent) 16%, transparent);
+  color: var(--pc-ink);
 }
 
 .rt-pack-dlc-chip.is-owned .rt-pack-dlc-chip-dot {
@@ -1422,21 +1447,22 @@ body:has(.rt-catalog) #search {
 .rt-pack-dlc-chip.is-missing,
 .rt-pack-dlc-chip.is-needed.is-missing {
   opacity: 1;
-  border-style: solid;
-  border-color: #e05c62;
-  background: rgba(196, 56, 62, 0.20);
-  color: #ffd6d8;
+  border-style: dashed;
+  border-color: #ff8533;
+  background: rgba(255, 133, 51, 0.16);
+  color: #ffffff;
 }
 
 .rt-pack-dlc-chip.is-missing .rt-pack-dlc-chip-dot {
-  border-color: #e05c62;
-  background: #e05c62;
+  border-color: #ff8533;
+  background: #ff8533;
 }
 
 [data-bs-theme="light"] .rt-pack-dlc-chip.is-missing {
-  background: #fef2f2;
-  border-color: #c93b42;
-  color: #7a181e;
+  background: #fff4eb;
+  border-style: dashed;
+  border-color: #c2410c;
+  color: #7c2d12;
 }
 
 .rt-pack-dlc-chip:hover {
@@ -1551,26 +1577,26 @@ body:has(.rt-catalog) #search {
   color: var(--rw-muted);
 }
 
-/* Missing DLC alert banner (softer tinted callout) */
+/* Missing DLC alert banner (safety-orange callout distinct from Ideology/Anomaly) */
 .rt-pack-warning {
   display: flex;
   align-items: flex-start;
   gap: 9px;
-  background: rgba(196, 56, 62, 0.16);
-  border: 1px solid rgba(224, 92, 98, 0.48);
-  border-left: 3px solid #e05c62;
+  background: rgba(255, 133, 51, 0.16);
+  border: 1px solid rgba(255, 133, 51, 0.56);
+  border-left: 3px solid #ff8533;
   border-radius: 3px;
-  color: #ffd4d6;
+  color: #ffe2c6;
   padding: 8px 10px;
   font-size: 12px;
   line-height: 1.35;
 }
 
 [data-bs-theme="light"] .rt-pack-warning {
-  background: #fef2f2;
-  border-color: #e8b4b7;
-  border-left-color: #c93b42;
-  color: #7a181e;
+  background: #fff4eb;
+  border-color: #e69c68;
+  border-left-color: #c2410c;
+  color: #7c2d12;
 }
 
 .rt-pack-warning-icon {
@@ -1578,11 +1604,11 @@ body:has(.rt-catalog) #search {
   height: 15px;
   flex: 0 0 15px;
   margin-top: 1px;
-  color: #e87277;
+  color: #ff9c4a;
 }
 
 [data-bs-theme="light"] .rt-pack-warning-icon {
-  color: #c93b42;
+  color: #c2410c;
 }
 
 .rt-pack-warning-copy {
@@ -1723,6 +1749,9 @@ a.rt-pack-item-name:hover {
 }
 
 .rt-pack-dlc-tag {
+  display: inline-flex;
+  align-items: center;
+  gap: 3px;
   flex: 0 0 auto;
   font-size: 9.5px;
   font-weight: 700;
@@ -1734,6 +1763,13 @@ a.rt-pack-item-name:hover {
   border: 1px solid var(--rw-card-border);
   color: var(--rw-muted);
   white-space: nowrap;
+}
+
+.rt-pack-dlc-tag-icon {
+  width: 10px;
+  height: 10px;
+  flex: 0 0 10px;
+  display: block;
 }
 
 .rt-pack-dlc-tag.is-royalty { background: rgba(228, 182, 73, 0.14); border-color: rgba(228, 182, 73, 0.45); color: #fce4a1; }
@@ -1749,15 +1785,17 @@ a.rt-pack-item-name:hover {
 [data-bs-theme="light"] .rt-pack-dlc-tag.is-odyssey { background: rgba(66, 86, 189, 0.11); border-color: rgba(66, 86, 189, 0.40); color: #27398a; }
 
 .rt-pack-dlc-tag.is-missing {
-  background: rgba(196, 56, 62, 0.24);
-  border-color: #e05c62;
-  color: #ffd6d8;
+  background: rgba(255, 133, 51, 0.18);
+  border-style: dashed;
+  border-color: #ff8533;
+  color: #ffe2c6;
 }
 
 [data-bs-theme="light"] .rt-pack-dlc-tag.is-missing {
-  background: #fef2f2;
-  border-color: #c93b42;
-  color: #7a181e;
+  background: #fff4eb;
+  border-style: dashed;
+  border-color: #c2410c;
+  color: #7c2d12;
 }
 
 .rt-pack-item-end {
@@ -2007,18 +2045,18 @@ a.rt-pack-item-name:hover {
 }
 
 .rt-pack-dlc-status.is-missing {
-  color: #ffd0d2;
-  background: rgba(196, 56, 62, 0.22);
-  border: 1px solid rgba(224, 92, 98, 0.56);
+  color: #ffe2c6;
+  background: rgba(255, 133, 51, 0.16);
+  border: 1px solid rgba(255, 133, 51, 0.56);
   border-radius: 2px;
   padding: 0 6px;
   line-height: 1.4;
 }
 
 [data-bs-theme="light"] .rt-pack-dlc-status.is-missing {
-  background: #fcebec;
-  border-color: #e4aeb1;
-  color: #8c1e24;
+  background: #fff4eb;
+  border-color: #e69c68;
+  color: #7c2d12;
 }
 
 .rt-pack-dlc-chevron {
