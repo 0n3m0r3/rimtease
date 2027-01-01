@@ -62,15 +62,16 @@ test("DLC requirements stay unflagged when ownedDlcs is unspecified and flag mis
   assert.deepEqual(none.missingDlcs, ["anomaly"]);
 });
 
-test("no-dlc preset includes all 45 mods without DLC requirements", () => {
+test("no-dlc preset includes all 46 mods without DLC requirements", () => {
   const ids = applyPreset(catalog, "no-dlc");
   const res = resolvePack(catalog, ids, []);
-  assert.equal(res.selected.length, 45);
+  assert.equal(res.selected.length, 46);
   assert.deepEqual(res.requiredDlcs, []);
   assert.deepEqual(res.missingDlcs, []);
   assert.ok(res.loadOrder.includes("rimweave"));
   assert.ok(res.loadOrder.includes("lust-chemistry"));
   assert.ok(res.loadOrder.includes("spoils-of-war"));
+  assert.ok(res.loadOrder.includes("torment"));
   assert.ok(!res.loadOrder.includes("sins-precepts"));
   assert.ok(!res.loadOrder.includes("genes"));
   assert.ok(!res.loadOrder.includes("forbidden-altars"));
@@ -88,6 +89,7 @@ test("starter, bdsm, races and full presets resolve cleanly", () => {
   assert.deepEqual(bdsm.requiredDlcs, []);
   assert.ok(bdsm.loadOrder.includes("kink-stations"));
   assert.ok(bdsm.loadOrder.includes("spoils-of-war"));
+  assert.ok(bdsm.loadOrder.includes("torment"));
 
   const races = resolvePack(catalog, applyPreset(catalog, "races"), []);
   assert.deepEqual(races.requiredDlcs, ["biotech"]);
@@ -96,7 +98,7 @@ test("starter, bdsm, races and full presets resolve cleanly", () => {
   assert.ok(races.loadOrder.includes("races-seraphim"));
 
   const full = resolvePack(catalog, applyPreset(catalog, "full"), ["royalty", "ideology", "biotech", "anomaly", "odyssey"]);
-  assert.equal(full.loadOrder.length, 63);
+  assert.equal(full.loadOrder.length, 64);
   assert.deepEqual(full.requiredDlcs, ["royalty", "ideology", "biotech", "anomaly", "odyssey"]);
   assert.deepEqual(full.missingDlcs, []);
 });
@@ -229,6 +231,14 @@ test("cover-mode defaults to explicit 18+, rewrites hashed and nested soft paths
     resolveCoverSrc("../images-0123456789abcdef/cover-themes.png", "soft"),
     "../images-0123456789abcdef/soft/cover-themes-soft.png"
   );
+  assert.equal(
+    resolveCoverSrc("images/cover-bdsm.webp", "soft"),
+    "images/soft/cover-bdsm-soft.webp"
+  );
+  assert.equal(
+    resolveCoverSrc("../images-0123456789abcdef/cover-themes.webp", "soft"),
+    "../images-0123456789abcdef/soft/cover-themes-soft.webp"
+  );
 
   // Already Steam-safe Tier B covers stay untouched in soft mode
   assert.equal(resolveCoverSrc("images/colony-evening.png", "soft"), "images/colony-evening.png");
@@ -261,4 +271,8 @@ test("new P3, Races and P4 mods resolve transitive dependencies and DLCs cleanly
 
   const stations = resolvePack(catalog, ["kink-stations"]);
   assert.deepEqual(stations.loadOrder, ["rimweave", "body", "core", "positions", "bdsm", "kink-stations"]);
+
+  const torment = resolvePack(catalog, ["torment"]);
+  assert.deepEqual(torment.loadOrder, ["rimweave", "body", "core", "positions", "bdsm", "lewd-warcrimes", "torment"]);
+  assert.deepEqual(torment.requiredDlcs, []);
 });

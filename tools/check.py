@@ -168,7 +168,7 @@ def check():
         "mods/bdsm.html", "mods/positions.html", "mods/lingerie.html",
         "mods/sins-precepts.html", "mods/genes.html", "mods/red-light.html",
         "mods/forbidden-altars.html", "mods/lust-chemistry.html",
-        "mods/lewd-warcrimes.html", "mods/remote-sextoys.html",
+        "mods/lewd-warcrimes.html", "mods/torment.html", "mods/remote-sextoys.html",
         "mods/chastity-tech.html", "mods/fucktech.html",
         "mods/good-pets.html", "mods/human-dairy.html",
         "mods/sealed-in-latex.html", "mods/boots-heels.html",

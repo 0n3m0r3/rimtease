@@ -618,6 +618,32 @@
           }
         },
         {
+          "id": "torment",
+          "category": "bdsm",
+          "kind": "Extreme captives & execution",
+          "title": "Torment",
+          "description": "Opt-in extreme module: RimWeave.Torture contract, lethal punitive tools, executions, Executioner & Murderer traits and Night of Sack.",
+          "search": "Torment extreme opt-in torture RimWeave.Torture lethal punitive tools executions captives Executioner Murderer traits Night of Sack Bastion Ideology Lewd Warcrimes Spoils of War BDSM Positions RimTease Body RimWeave P3",
+          "cover": {
+            "src": "images/placeholder-cover.svg",
+            "width": 1248,
+            "height": 832,
+            "alt": "Empty cover placeholder for Torment.",
+            "placeholder": true,
+            "class": "rt-cover-torment"
+          },
+          "logo": {
+            "src": "images/brand/logo-placeholder.svg",
+            "width": 1028,
+            "height": 256,
+            "flagship": false
+          },
+          "ribbon": {
+            "class": "rt-ribbon-concept",
+            "label": "Concept"
+          }
+        },
+        {
           "id": "spoils-of-war",
           "category": "bdsm",
           "kind": "Captives & economy",

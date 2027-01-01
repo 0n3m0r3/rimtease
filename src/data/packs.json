@@ -460,7 +460,8 @@
       "optional": [
         "sins-precepts",
         "lust-chemistry",
-        "chastity-tech"
+        "chastity-tech",
+        "torment"
       ],
       "conflicts": [],
       "loadAfter": [
@@ -836,7 +837,8 @@
         "bdsm",
         "lewd-warcrimes",
         "red-light",
-        "sins-precepts"
+        "sins-precepts",
+        "torment"
       ],
       "conflicts": [],
       "loadAfter": [
@@ -852,6 +854,45 @@
         "kink": 4,
         "weight": 4,
         "rp": 5
+      }
+    },
+    {
+      "order": 255,
+      "id": "torment",
+      "name": "Torment",
+      "packageId": "rimtease.torment",
+      "folder": "RimTease-Torment",
+      "tier": "p3",
+      "status": "concept",
+      "page": "mods/torment.html",
+      "externalUrl": null,
+      "requires": [
+        "lewd-warcrimes"
+      ],
+      "requiresDlc": [],
+      "optional": [
+        "spoils-of-war",
+        "sins-precepts",
+        "lust-chemistry",
+        "inked-pierced"
+      ],
+      "conflicts": [],
+      "loadAfter": [
+        "lewd-warcrimes",
+        "spoils-of-war",
+        "bdsm",
+        "positions",
+        "core",
+        "body"
+      ],
+      "release": null,
+      "profile": {
+        "focus": 4,
+        "gameplay": 5,
+        "spice": 4,
+        "kink": 5,
+        "weight": 4,
+        "rp": 4
       }
     },
     {
@@ -2451,6 +2492,7 @@
         "mind-melt",
         "dollhouse",
         "lewd-warcrimes",
+        "torment",
         "spoils-of-war"
       ]
     },
@@ -2494,6 +2536,7 @@
         "boots-heels",
         "too-big-for-the-rim",
         "spoils-of-war",
+        "torment",
         "kink-stations",
         "living-furniture",
         "public-use",
@@ -2551,6 +2594,7 @@
         "too-big-for-the-rim",
         "void-brood",
         "spoils-of-war",
+        "torment",
         "kink-stations",
         "living-furniture",
         "public-use",
