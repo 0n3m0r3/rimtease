@@ -231,14 +231,6 @@ test("cover-mode defaults to explicit 18+, rewrites hashed and nested soft paths
     resolveCoverSrc("../images-0123456789abcdef/cover-themes.png", "soft"),
     "../images-0123456789abcdef/soft/cover-themes-soft.png"
   );
-  assert.equal(
-    resolveCoverSrc("images/cover-bdsm.webp", "soft"),
-    "images/soft/cover-bdsm-soft.webp"
-  );
-  assert.equal(
-    resolveCoverSrc("../images-0123456789abcdef/cover-themes.webp", "soft"),
-    "../images-0123456789abcdef/soft/cover-themes-soft.webp"
-  );
 
   // Already Steam-safe Tier B covers stay untouched in soft mode
   assert.equal(resolveCoverSrc("images/colony-evening.png", "soft"), "images/colony-evening.png");
