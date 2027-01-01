@@ -268,6 +268,36 @@ export function formatLoadOrderText(resolved, catalog) {
     : `${header.join("\n")}\n\n${lines.join("\n")}`;
 }
 
+export function formatRimSortXml(resolved, catalog) {
+  const { modById, dlcById } = indexCatalog(catalog);
+  const esc = value => String(value ?? "")
+    .replace(/&/g, "&amp;")
+    .replace(/</g, "&lt;")
+    .replace(/>/g, "&gt;")
+    .replace(/"/g, "&quot;")
+    .replace(/'/g, "&apos;");
+  const activeIds = ["ludeon.rimworld"];
+  for (const dlcId of resolved.requiredDlcs) {
+    const pkg = dlcById.get(dlcId)?.packageId;
+    if (pkg && !activeIds.includes(pkg)) activeIds.push(pkg);
+  }
+  for (const modId of resolved.loadOrder) {
+    const pkg = modById.get(modId)?.packageId;
+    if (pkg && !activeIds.includes(pkg)) activeIds.push(pkg);
+  }
+  const items = activeIds.map(pkg => `    <li>${esc(pkg)}</li>`).join("\n");
+  return [
+    '<?xml version="1.0" encoding="utf-8"?>',
+    `<!-- RimTease pack (${esc(catalog.mode)} — RimWorld ${esc(catalog.gameVersion)}) -->`,
+    "<ModsConfigData>",
+    `  <version>${esc(catalog.gameVersion)}</version>`,
+    "  <activeMods>",
+    items,
+    "  </activeMods>",
+    "</ModsConfigData>"
+  ].join("\n");
+}
+
 export function buildPackRecipe(resolved, catalog, shareUrl = null) {
   const { modById } = indexCatalog(catalog);
   const selectedSet = new Set(resolved.selected);

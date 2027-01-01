@@ -14,6 +14,7 @@ import {
   decodePackQuery,
   encodePackQuery,
   formatLoadOrderText,
+  formatRimSortXml,
   resolvePack,
   toggleSelectedMod
 } from "../templates/rimtease/public/pack-core.js";
@@ -61,23 +62,58 @@ test("DLC requirements stay unflagged when ownedDlcs is unspecified and flag mis
   assert.deepEqual(none.missingDlcs, ["anomaly"]);
 });
 
-test("no-dlc preset requires zero DLCs", () => {
+test("no-dlc preset includes all 45 mods without DLC requirements", () => {
   const ids = applyPreset(catalog, "no-dlc");
   const res = resolvePack(catalog, ids, []);
+  assert.equal(res.selected.length, 45);
   assert.deepEqual(res.requiredDlcs, []);
   assert.deepEqual(res.missingDlcs, []);
   assert.ok(res.loadOrder.includes("rimweave"));
   assert.ok(res.loadOrder.includes("lust-chemistry"));
+  assert.ok(res.loadOrder.includes("spoils-of-war"));
   assert.ok(!res.loadOrder.includes("sins-precepts"));
   assert.ok(!res.loadOrder.includes("genes"));
   assert.ok(!res.loadOrder.includes("forbidden-altars"));
+  assert.ok(!res.loadOrder.includes("lustmancy"));
+  assert.ok(!res.loadOrder.includes("pleasure-cruiser"));
 });
 
-test("priority1 preset resolves Ideology and Biotech DLC requirements", () => {
-  const ids = applyPreset(catalog, "priority1");
-  const res = resolvePack(catalog, ids, ["ideology"]);
-  assert.deepEqual(res.requiredDlcs, ["ideology", "biotech"]);
-  assert.deepEqual(res.missingDlcs, ["biotech"]);
+test("starter, bdsm, races and full presets resolve cleanly", () => {
+  const starter = resolvePack(catalog, applyPreset(catalog, "starter"), []);
+  assert.deepEqual(starter.requiredDlcs, []);
+  assert.ok(starter.loadOrder.includes("hot-dates"));
+  assert.ok(starter.loadOrder.includes("backgrounds"));
+
+  const bdsm = resolvePack(catalog, applyPreset(catalog, "bdsm"), []);
+  assert.deepEqual(bdsm.requiredDlcs, []);
+  assert.ok(bdsm.loadOrder.includes("kink-stations"));
+  assert.ok(bdsm.loadOrder.includes("spoils-of-war"));
+
+  const races = resolvePack(catalog, applyPreset(catalog, "races"), []);
+  assert.deepEqual(races.requiredDlcs, ["biotech"]);
+  assert.deepEqual(races.missingDlcs, ["biotech"]);
+  assert.ok(races.loadOrder.includes("races-horseys"));
+  assert.ok(races.loadOrder.includes("races-seraphim"));
+
+  const full = resolvePack(catalog, applyPreset(catalog, "full"), ["royalty", "ideology", "biotech", "anomaly", "odyssey"]);
+  assert.equal(full.loadOrder.length, 63);
+  assert.deepEqual(full.requiredDlcs, ["royalty", "ideology", "biotech", "anomaly", "odyssey"]);
+  assert.deepEqual(full.missingDlcs, []);
+});
+
+test("formatRimSortXml outputs valid ModsConfigData XML in load order", () => {
+  const resolved = resolvePack(catalog, ["races-horseys", "pleasure-cruiser"]);
+  const xml = formatRimSortXml(resolved, catalog);
+  assert.match(xml, /^<\?xml version="1\.0" encoding="utf-8"\?>/);
+  assert.match(xml, /<ModsConfigData>/);
+  assert.match(xml, /<version>1\.7<\/version>/);
+  assert.match(xml, /<li>ludeon\.rimworld<\/li>/);
+  assert.match(xml, /<li>ludeon\.rimworld\.biotech<\/li>/);
+  assert.match(xml, /<li>ludeon\.rimworld\.odyssey<\/li>/);
+  assert.match(xml, /<li>0n3m0r3\.rimweave<\/li>/);
+  assert.match(xml, /<li>rimtease\.races\.horseys<\/li>/);
+  assert.match(xml, /<li>rimtease\.pleasurecruiser<\/li>/);
+  assert.ok(xml.indexOf("rimtease.genes") < xml.indexOf("rimtease.races.horseys"));
 });
 
 test("optional pairings suggest missing optional mods", () => {
