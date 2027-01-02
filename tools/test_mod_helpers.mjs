@@ -5,6 +5,7 @@ import {
   DLC_META,
   FOCUS_SPECTRUM,
   SVG_SYMBOLS,
+  VALID_ACCENTS,
   collectUsedSymbols,
   modLinkHref,
   resolveModPack,
@@ -14,6 +15,7 @@ import {
 const packs = JSON.parse(await readFile(new URL("../src/data/packs.json", import.meta.url), "utf8"));
 const catalog = JSON.parse(await readFile(new URL("../src/data/catalog.json", import.meta.url), "utf8"));
 const bdsmSpec = JSON.parse(await readFile(new URL("../src/data/mods/bdsm.json", import.meta.url), "utf8"));
+const coreSpec = JSON.parse(await readFile(new URL("../src/data/mods/core.json", import.meta.url), "utf8"));
 
 test("FOCUS_SPECTRUM covers all 5 values and DLC_META covers all 5 DLCs", () => {
   assert.deepEqual(Object.keys(FOCUS_SPECTRUM).sort(), ["1", "2", "3", "4", "5"]);
@@ -50,6 +52,21 @@ test("collectUsedSymbols gathers BDSM icons, DLC emblems and gizmos", () => {
   const used = collectUsedSymbols(bdsmSpec, bdsmMod, packs);
   for (const sym of ["i-dlc-ideology", "i-dlc-biotech", "i-key", "i-heart", "i-crown", "i-copy", "i-ext"]) {
     assert.ok(used.includes(sym), `Expected symbol ${sym}`);
+  }
+});
+
+test("core spec uses valid burgundy accent, clean dependency order and required symbols", () => {
+  assert.equal(VALID_ACCENTS.has(coreSpec.accent), true);
+  assert.equal(coreSpec.accent, "burgundy");
+  const core = resolveModPack(packs, "core");
+  assert.deepEqual(core.requiredMods, ["rimweave"]);
+  assert.deepEqual(core.loadOrder, ["rimweave", "core"]);
+  assert.deepEqual(core.requiredDlcs, []);
+
+  const coreMod = packs.mods.find(m => m.id === "core");
+  const used = collectUsedSymbols(coreSpec, coreMod, packs);
+  for (const sym of ["i-check", "i-shield", "i-ban", "i-dlc-biotech", "i-alert", "i-copy", "i-ext"]) {
+    assert.ok(used.includes(sym), `Expected Core symbol ${sym}`);
   }
 });
 

@@ -1,0 +1,1313 @@
+{
+  "id": "core",
+  "title": "RimTease",
+  "description": "Start with four policy profiles, customize activity rules, supplemental policies and closed groups, and inspect composed policies or pair previews. No DLC required.",
+  "accent": "burgundy",
+  "tabbarLabel": "RimTease Core sections",
+  "cover": {
+    "class": "rt-cover-core",
+    "src": "../images/colony-evening.png",
+    "width": 1774,
+    "height": 887,
+    "alt": "Two adult frontier colonists against a planet and a starfield.",
+    "showRibbon": true,
+    "logoSrc": "../images/brand/logo-rimtease.svg",
+    "logoWidth": 930,
+    "logoHeight": 160,
+    "logoFlagship": true
+  },
+  "masthead": {
+    "kicker": "RimTease collection · Relationships & rules",
+    "tagline": "Intimacy comes to the rim.",
+    "summary": "Set timetable, privacy, place and partner rules for paired intimacy across your colony — with four starter profiles, supplemental policies, closed groups and a live Pair preview inspector.",
+    "enhancesDlcs": [],
+    "noPackSummary": true
+  },
+  "sidebar": {
+    "midSave": [
+      {
+        "label": "Add safe ✓",
+        "tone": "good"
+      },
+      {
+        "label": "No removal ✕",
+        "tone": "warn"
+      }
+    ]
+  },
+  "tabs": [
+    {
+      "id": "overview",
+      "label": "Overview",
+      "panelId": "details",
+      "blocks": [
+        {
+          "type": "carousel",
+          "ariaLabel": "RimTease Core gallery",
+          "slides": [
+            {
+              "src": "../images/core-gameplay.png",
+              "width": 1536,
+              "height": 1024,
+              "alt": "Simulated colony scene with adult colonists chatting, walking and sharing a private moment.",
+              "caption": "Gameplay mock-up — adult colonists chatting, walking and sharing a private moment",
+              "thumbLabel": "Slide 1: Colony gameplay mock-up"
+            },
+            {
+              "src": "../images/core-placeholder-2.svg",
+              "width": 1536,
+              "height": 1024,
+              "alt": "Placeholder slide for the RimTease Policies roster table.",
+              "caption": "RimTease → Policies roster & filters — placeholder screenshot",
+              "thumbLabel": "Slide 2: Policies roster placeholder",
+              "tag": "Placeholder"
+            },
+            {
+              "src": "../images/core-placeholder-3.svg",
+              "width": 1536,
+              "height": 1024,
+              "alt": "Placeholder slide for Manage policies and Closed groups tabs.",
+              "caption": "Manage policies (Base profiles, Supplemental policies & Closed groups) — placeholder screenshot",
+              "thumbLabel": "Slide 3: Manage policies placeholder",
+              "tag": "Placeholder"
+            },
+            {
+              "src": "../images/core-placeholder-4.svg",
+              "width": 1536,
+              "height": 1024,
+              "alt": "Placeholder slide for the read-only Policy sheet and Pair preview inspector.",
+              "caption": "Policy sheet & Pair preview inspector — placeholder screenshot",
+              "thumbLabel": "Slide 4: Inspector placeholder",
+              "tag": "Placeholder"
+            }
+          ]
+        },
+        {
+          "type": "section",
+          "title": "How it plays",
+          "headingLevel": 2,
+          "note": "Colony gameplay loop",
+          "blocks": [
+            {
+              "type": "loop",
+              "steps": [
+                {
+                  "icon": "../images/core-icons/loop-profiles.svg",
+                  "step": "Step 01",
+                  "title": "Assign a base profile",
+                  "copy": "New games start with four presets — Private Life (default), Reserved, Open Colony and Adventurous — controlling timetable slots, privacy and optional place preferences per activity family.",
+                  "button": {
+                    "label": "4 Starter Profiles",
+                    "jumpTab": "profiles"
+                  }
+                },
+                {
+                  "icon": "../images/core-icons/loop-rules.svg",
+                  "step": "Step 02",
+                  "title": "Layer supplemental rules & groups",
+                  "copy": "Attach unordered Allow, Only, Forbid or Prefer rule sets with six place dimensions and participant filters — including per-save Closed groups, native partners and active agreements.",
+                  "button": {
+                    "label": "Policies & Groups",
+                    "jumpTab": "rules"
+                  }
+                },
+                {
+                  "icon": "../images/core-icons/loop-inspector.svg",
+                  "step": "Step 03",
+                  "title": "Audit with Policy inspector",
+                  "copy": "Open the read-only inspector from any row to review static configured rules (Policy sheet) or diagnose a specific pair and chosen spot on the live map (Pair preview).",
+                  "button": {
+                    "label": "Policy Inspector",
+                    "jumpTab": "inspector"
+                  }
+                },
+                {
+                  "icon": "../images/core-icons/loop-order.svg",
+                  "step": "Step 04",
+                  "title": "Order or cancel paired intimacy",
+                  "copy": "Right-click another eligible adult on the same map to choose Spend intimate time together, confirm a manual policy override when allowed, or cancel while the pair is on their way.",
+                  "button": {
+                    "label": "Overrides & Safety",
+                    "jumpTab": "inspector",
+                    "jumpHash": "#manual-override"
+                  }
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "section",
+          "title": "Eligibility & spot resolution",
+          "headingLevel": 3,
+          "note": "Core rules",
+          "blocks": [
+            {
+              "type": "shelf",
+              "cols": "c2",
+              "cards": [
+                {
+                  "type": "row",
+                  "icon": "../images/core-icons/mech-eligibility.svg",
+                  "iconStyle": "sil",
+                  "title": "Adult humanlike eligibility",
+                  "html": "Both colonists must be humanlike and in a life stage RimWorld marks as both adult and reproductive. The qualifying age varies by race, and sterile adults remain eligible. Temporary quest lodgers are excluded from both the right-click order and the policy roster."
+                },
+                {
+                  "type": "row",
+                  "icon": "../images/core-icons/mech-reservation.svg",
+                  "iconStyle": "sil",
+                  "title": "Non-locking spot reservations & fallback",
+                  "html": "Starting an order reserves only the two participant positions and any used furniture — never locking an entire room or area — and ignores the pair’s own activity reservations. If the previewed spot becomes contested or an add-on fails to verify a support, Core falls back to another suitable bed, adjacent ground or another add-on; losing access mid-way stops both pawns cleanly with no completion effects."
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "section",
+          "id": "compatibility",
+          "title": "Compatibility",
+          "headingLevel": 3,
+          "action": {
+            "label": "Compat, DBH & FAQ ›",
+            "jumpTab": "faq"
+          },
+          "blocks": [
+            {
+              "type": "compat_box",
+              "rows": [
+                {
+                  "tag": "RimWorld DLCs",
+                  "tagTone": "dlc",
+                  "entries": [
+                    {
+                      "text": "No DLC required — automated Windows tests passed with no DLC and with Royalty, Ideology, Biotech and Odyssey."
+                    },
+                    {
+                      "dlc": "biotech",
+                      "text": "Controlled test verified pregnancy starting on completion (still present 90 game ticks later)."
+                    }
+                  ]
+                },
+                {
+                  "tag": "Third-party mods",
+                  "tagTone": "mod",
+                  "entries": [
+                    {
+                      "html": "<strong>Dubs Bad Hygiene / Lite</strong> — Optional built-in support (no separate patch) for 3 place types and 2-seat Hot tub supports."
+                    }
+                  ]
+                },
+                {
+                  "tag": "RimTease",
+                  "tagTone": "rt",
+                  "autoRequired": true,
+                  "entries": [
+                    {
+                      "html": "<strong>Optional companions:</strong> <a data-mod-link=\"\" href=\"body.md\">Body</a> (anatomy &amp; medical changes), <a data-mod-link=\"\" href=\"themes.md\">Themes</a> (visual choices) and <a data-mod-link=\"\" href=\"positions.md\">Positions</a> (extended paired repertoire)."
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "profiles",
+      "label": "Profiles & Places",
+      "count": "4+6",
+      "ariaLabel": "Profiles and Place Conditions",
+      "blocks": [
+        {
+          "type": "section",
+          "inspector": true,
+          "title": "Four starter policy profiles",
+          "headingLevel": 2,
+          "note": "Editable per save · Keep at least 1",
+          "lead": "New games ship with four ready-to-use base profiles. You can assign, duplicate, rename, edit, set as default or delete any preset (keeping at least one). Custom names persist across saves, reloads and language changes, and existing saves keep their saved profiles without adding missing presets.",
+          "blocks": [
+            {
+              "type": "codex",
+              "iconStyle": "sil",
+              "items": [
+                {
+                  "id": "private-life",
+                  "featured": true,
+                  "icon": "../images/core-icons/profile-private-life.svg",
+                  "tileTitle": "Private Life",
+                  "title": "Private Life",
+                  "subtitle": "Default · Private Intimacy",
+                  "badges": [
+                    "Colony default",
+                    "Starter preset"
+                  ],
+                  "description": "Balanced default for everyday colonies: keeps paired intimacy behind closed doors while leaving Affection open across the colony.",
+                  "effects": [
+                    {
+                      "type": "pos",
+                      "text": "Allows Recreation, Anything and Sleep timetable slots."
+                    },
+                    {
+                      "type": "neg",
+                      "text": "Disallows Work timetable slots."
+                    },
+                    {
+                      "type": "neu",
+                      "text": "Intimacy requires a private spot; Affection permits private or public places."
+                    }
+                  ],
+                  "meta": [
+                    {
+                      "label": "Intimacy privacy",
+                      "value": "Private required"
+                    },
+                    {
+                      "label": "Affection privacy",
+                      "value": "Private or public"
+                    },
+                    {
+                      "label": "Place preference",
+                      "value": "No place preference"
+                    }
+                  ]
+                },
+                {
+                  "id": "reserved",
+                  "icon": "../images/core-icons/profile-reserved.svg",
+                  "tileTitle": "Reserved",
+                  "title": "Reserved",
+                  "subtitle": "Private for both families",
+                  "badges": [
+                    "Starter preset",
+                    "Strict privacy"
+                  ],
+                  "description": "Strict privacy profile for modest colonists who prefer both intimacy and lighter affection away from bystanders.",
+                  "effects": [
+                    {
+                      "type": "pos",
+                      "text": "Allows Recreation, Anything and Sleep timetable slots."
+                    },
+                    {
+                      "type": "neg",
+                      "text": "Disallows Work timetable slots."
+                    },
+                    {
+                      "type": "neu",
+                      "text": "Requires a private place for both Intimacy and Affection."
+                    }
+                  ],
+                  "meta": [
+                    {
+                      "label": "Intimacy privacy",
+                      "value": "Private required"
+                    },
+                    {
+                      "label": "Affection privacy",
+                      "value": "Private required"
+                    },
+                    {
+                      "label": "Place preference",
+                      "value": "No place preference"
+                    }
+                  ]
+                },
+                {
+                  "id": "open-colony",
+                  "icon": "../images/core-icons/profile-open-colony.svg",
+                  "tileTitle": "Open Colony",
+                  "title": "Open Colony",
+                  "subtitle": "Private or public spots",
+                  "badges": [
+                    "Starter preset",
+                    "Permissive"
+                  ],
+                  "description": "Relaxed colony profile lifting privacy restrictions across both families while preserving timetable boundaries.",
+                  "effects": [
+                    {
+                      "type": "pos",
+                      "text": "Allows Recreation, Anything and Sleep timetable slots."
+                    },
+                    {
+                      "type": "neg",
+                      "text": "Disallows Work timetable slots."
+                    },
+                    {
+                      "type": "pos",
+                      "text": "Permits private or public places for both Intimacy and Affection."
+                    }
+                  ],
+                  "meta": [
+                    {
+                      "label": "Intimacy privacy",
+                      "value": "Private or public"
+                    },
+                    {
+                      "label": "Affection privacy",
+                      "value": "Private or public"
+                    },
+                    {
+                      "label": "Place preference",
+                      "value": "No place preference"
+                    }
+                  ],
+                  "addonTip": {
+                    "compact": true,
+                    "kicker": "Recommended add-on",
+                    "text": "Take open-door rules further with contextual daily availability, role access policies and visual badges.",
+                    "modId": "public-use"
+                  }
+                },
+                {
+                  "id": "adventurous",
+                  "icon": "../images/core-icons/profile-adventurous.svg",
+                  "tileTitle": "Adventurous",
+                  "title": "Adventurous",
+                  "subtitle": "Prefers non-bedroom spots",
+                  "badges": [
+                    "Starter preset",
+                    "Place preference"
+                  ],
+                  "description": "Seeks secluded outdoor spots or closed non-bedroom rooms first while still enforcing privacy and falling back cleanly to a bedroom when needed.",
+                  "effects": [
+                    {
+                      "type": "pos",
+                      "text": "Allows Recreation, Anything and Sleep timetable slots (disallows Work)."
+                    },
+                    {
+                      "type": "pos",
+                      "text": "Prefers an isolated outdoor spot or a closed room without a humanlike bed over a closer bedroom."
+                    },
+                    {
+                      "type": "neu",
+                      "text": "Still requires a private spot for Intimacy and falls back to a bedroom if needed; Affection permits private or public places."
+                    }
+                  ],
+                  "meta": [
+                    {
+                      "label": "Intimacy privacy",
+                      "value": "Private required"
+                    },
+                    {
+                      "label": "Affection privacy",
+                      "value": "Private or public"
+                    },
+                    {
+                      "label": "Place preference",
+                      "value": "Isolated outdoors & non-bedroom rooms"
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "section",
+          "inspector": true,
+          "id": "place-conditions",
+          "title": "Six place & support condition dimensions",
+          "headingLevel": 3,
+          "note": "Shared across base & supplemental rules",
+          "lead": "Optional Place and support conditions let you filter where activities are allowed, required, forbidden or preferred without altering RimWorld’s native access rules (individual allowed areas, forbidden doors or objects, and reachability always still apply).",
+          "blocks": [
+            {
+              "type": "codex",
+              "iconStyle": "sil",
+              "items": [
+                {
+                  "id": "place-types",
+                  "icon": "../images/core-icons/dim-place-type.svg",
+                  "tileTitle": "Place types",
+                  "title": "Place types",
+                  "subtitle": "Core & add-on room / space types",
+                  "badges": [
+                    "Dimension 1 / 6",
+                    "Core & add-ons"
+                  ],
+                  "description": "Select room or space types exposed by Core or active add-ons — available independently of whether matching spots are currently free or occupied on the map.",
+                  "effects": [
+                    {
+                      "type": "pos",
+                      "text": "Missing, duplicate or unreadable add-on place types are flagged [!] without widening permissions."
+                    },
+                    {
+                      "type": "neu",
+                      "text": "When Dubs Bad Hygiene (or Lite) is active, Core adds Public bathroom, Private bathroom and Sauna room automatically."
+                    }
+                  ],
+                  "meta": [
+                    {
+                      "label": "Applies to",
+                      "value": "Base profiles & Supplemental policies"
+                    },
+                    {
+                      "label": "DBH integration",
+                      "value": "3 room types (optional, no patch)"
+                    },
+                    {
+                      "label": "Native access",
+                      "value": "Always enforced"
+                    }
+                  ]
+                },
+                {
+                  "id": "support-types",
+                  "icon": "../images/core-icons/dim-support-type.svg",
+                  "tileTitle": "Support types",
+                  "title": "Support types",
+                  "subtitle": "Beds, ground & add-on fixtures",
+                  "badges": [
+                    "Dimension 2 / 6",
+                    "Core & add-ons"
+                  ],
+                  "description": "Filter by furniture or ground support independent of room type — selectable regardless of whether matching fixtures are presently occupied on the map.",
+                  "effects": [
+                    {
+                      "type": "pos",
+                      "text": "Supports remain decoupled from room rules (e.g. Hot tub (Dubs) works in other rooms or outdoors without picking the room)."
+                    },
+                    {
+                      "type": "neg",
+                      "text": "Unverifiable support capabilities or missing add-on providers appear as [!] or physical blocks."
+                    }
+                  ],
+                  "meta": [
+                    {
+                      "label": "Applies to",
+                      "value": "Base profiles & Supplemental policies"
+                    },
+                    {
+                      "label": "DBH integration",
+                      "value": "Two-seat Hot tub (Dubs)"
+                    },
+                    {
+                      "label": "Fallback",
+                      "value": "Beds, ground or other add-on"
+                    }
+                  ],
+                  "addonTip": {
+                    "compact": true,
+                    "kicker": "Recommended add-on",
+                    "text": "Expand colony fixtures with era-tiered 2×2 modular rigs and plug-in modules.",
+                    "modId": "kink-stations"
+                  }
+                },
+                {
+                  "id": "zones",
+                  "icon": "../images/core-icons/dim-zones.svg",
+                  "tileTitle": "Home area & Allowed zones",
+                  "title": "Home area & Allowed zones",
+                  "subtitle": "Multi-map disambiguated",
+                  "badges": [
+                    "Dimension 3 / 6",
+                    "Map zones"
+                  ],
+                  "description": "Restrict or prefer Home area or named Allowed zones across loaded maps, keeping multi-map zones cleanly disambiguated.",
+                  "effects": [
+                    {
+                      "type": "neg",
+                      "text": "Excludes technical areas: stockpiles, growing, roofing, snow/pollution clearing, fishing and technical hygiene areas."
+                    },
+                    {
+                      "type": "neu",
+                      "text": "Deleted zones, removed maps or recreated zones under the same name invalidate stale confirmations and flag [!] without widening rules."
+                    }
+                  ],
+                  "meta": [
+                    {
+                      "label": "Available zones",
+                      "value": "Home area + named Allowed zones"
+                    },
+                    {
+                      "label": "Multi-map",
+                      "value": "Disambiguated per map"
+                    },
+                    {
+                      "label": "Recovery",
+                      "value": "Replace or Remove [!] refs"
+                    }
+                  ]
+                },
+                {
+                  "id": "room-ownership",
+                  "icon": "../images/core-icons/dim-room-ownership.svg",
+                  "tileTitle": "Room ownership",
+                  "title": "Room ownership",
+                  "subtitle": "5 bed-based ownership modes",
+                  "badges": [
+                    "Dimension 4 / 6",
+                    "Humanlike beds"
+                  ],
+                  "description": "Evaluated strictly from humanlike beds inside the room across five options: My room, Partner’s room, Shared room, Vacant other’s room and Unowned room.",
+                  "effects": [
+                    {
+                      "type": "neg",
+                      "text": "With Forbid, Vacant other’s room blocks other people’s rooms whether a bystander is inside or not."
+                    },
+                    {
+                      "type": "neu",
+                      "text": "With Dubs Bad Hygiene active, room ownership remains solely based on humanlike beds."
+                    }
+                  ],
+                  "meta": [
+                    {
+                      "label": "Modes",
+                      "value": "My · Partner’s · Shared · Vacant other’s · Unowned"
+                    },
+                    {
+                      "label": "Basis",
+                      "value": "Humanlike beds inside room"
+                    },
+                    {
+                      "label": "Forbid edge case",
+                      "value": "Vacant other’s blocks occupied rooms too"
+                    }
+                  ]
+                },
+                {
+                  "id": "bystanders",
+                  "icon": "../images/core-icons/dim-bystanders.svg",
+                  "tileTitle": "Bystander presence",
+                  "title": "Bystander presence in room",
+                  "subtitle": "Present vs none in room",
+                  "badges": [
+                    "Dimension 5 / 6",
+                    "Privacy rule"
+                  ],
+                  "description": "Choose between No bystander in the room and Bystander present in the room — treated strictly as a privacy rule rather than a physical spot obstacle.",
+                  "effects": [
+                    {
+                      "type": "neu",
+                      "text": "Diagnostics distinguish sleeping versus awake bystanders without assuming they noticed."
+                    },
+                    {
+                      "type": "neu",
+                      "text": "Bathroom modesty or toilet stall doors from add-ons never replace Core’s own privacy checks."
+                    }
+                  ],
+                  "meta": [
+                    {
+                      "label": "Options",
+                      "value": "No bystander · Bystander present"
+                    },
+                    {
+                      "label": "Override status",
+                      "value": "Policy rule (confirmable)"
+                    },
+                    {
+                      "label": "Diagnostics",
+                      "value": "Reports sleeping vs awake"
+                    }
+                  ]
+                },
+                {
+                  "id": "line-of-sight",
+                  "icon": "../images/core-icons/dim-line-of-sight.svg",
+                  "tileTitle": "Line of sight",
+                  "title": "Line of sight",
+                  "subtitle": "Out of sight vs in sight",
+                  "badges": [
+                    "Dimension 6 / 6",
+                    "Open doors & spaces"
+                  ],
+                  "description": "Filter spots by Out of sight or In sight of a bystander across indoor rooms, doorways and outdoor tiles.",
+                  "effects": [
+                    {
+                      "type": "neu",
+                      "text": "Checks open doors, open indoor spaces, doorways and bystander sightlines without assuming anyone noticed."
+                    },
+                    {
+                      "type": "pos",
+                      "text": "Reported clearly inside both Pair preview and manual override confirmation dialogs."
+                    }
+                  ],
+                  "meta": [
+                    {
+                      "label": "Options",
+                      "value": "Out of sight · In sight of a bystander"
+                    },
+                    {
+                      "label": "Geometry",
+                      "value": "Open doors · doorways · indoor spaces"
+                    },
+                    {
+                      "label": "Override status",
+                      "value": "Policy rule (confirmable)"
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "section",
+          "title": "Activity families & profile management",
+          "headingLevel": 3,
+          "note": "Diff preview & automatic recovery",
+          "blocks": [
+            {
+              "type": "shelf",
+              "cols": "c2",
+              "cards": [
+                {
+                  "type": "row",
+                  "icon": "../images/core-icons/mech-families.svg",
+                  "iconStyle": "sil",
+                  "title": "Multi-family rules (Intimacy & Affection)",
+                  "html": "Each base profile stores timetable slots, privacy and optional place and support conditions separately for <strong>Intimacy</strong> and <strong>Affection</strong>. <strong>Affection</strong> is marked rules-ready with no playable activity yet, while <strong>Intimacy</strong> adds a <strong>Place preference</strong> toggle (<em>No place preference</em> or <em>Prefer isolated outdoors and non-bedroom rooms</em>)."
+                },
+                {
+                  "type": "row",
+                  "icon": "../images/core-icons/mech-save-recovery.svg",
+                  "iconStyle": "sil",
+                  "title": "Safe Apply, Set as default & Save recovery",
+                  "html": "<strong>Apply</strong> previews only changed families, rules, place dimensions and renames (showing <em>No effective changes</em> when identical) and counts direct vs inherited colonists separately. <strong>Set as default</strong> compares old and proposed defaults while keeping explicit assignments intact. If a save’s default profile is missing, Core recovers the first usable saved profile — or restores <strong>Private Life</strong> if none load."
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "rules",
+      "label": "Policies & Groups",
+      "ariaLabel": "Policies and Closed Groups",
+      "blocks": [
+        {
+          "type": "section",
+          "title": "RimTease → Policies roster",
+          "headingLevel": 2,
+          "note": "Search, filter, assign & inspect",
+          "blocks": [
+            {
+              "type": "room_bar",
+              "icon": "../images/core-icons/ui-policy-table.svg",
+              "iconStyle": "sil",
+              "title": "Colony policy table & bulk controls",
+              "note": "Static configured view · Distinct from live map state",
+              "html": "Shows every eligible adult free colonist’s base profile, origin (<strong>Explicit</strong> or <strong>Inherited</strong>), multi-family base rules with <code>[!]</code> warnings and hover tooltips (listing full family details, place preferences and non-playable notices), and assigned supplemental policies. Combine <strong>Search by name</strong> with base profile, origin and supplemental policy filters (<em>All</em>, <em>No supplemental policy</em>, or a specific policy), or hit <strong>Reset filters</strong> for the full roster.",
+              "tiers": [
+                {
+                  "label": "Row click",
+                  "value": "Assign / Follow default"
+                },
+                {
+                  "label": "Add / remove",
+                  "value": "Supplemental policies"
+                },
+                {
+                  "label": "Header checkbox",
+                  "value": "Bulk assign visible"
+                },
+                {
+                  "label": "Inspect",
+                  "value": "Read-only inspector"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "section",
+          "inspector": true,
+          "title": "Supplemental policy rule effects",
+          "headingLevel": 3,
+          "note": "4 rule effects · Unordered set",
+          "lead": "Create, duplicate, rename, edit and delete reusable rule sets in Manage policies → Supplemental policies. Supplemental policies form an unordered set where display or assignment order establishes no priority.",
+          "blocks": [
+            {
+              "type": "codex",
+              "iconStyle": "sil",
+              "items": [
+                {
+                  "id": "allow",
+                  "icon": "../images/core-icons/rule-allow.svg",
+                  "tileTitle": "Allow",
+                  "title": "Allow",
+                  "subtitle": "Replaces base profile on match",
+                  "badges": [
+                    "Rule effect",
+                    "Permissive"
+                  ],
+                  "description": "Explicitly grants permission for an activity family or practice under the rule’s optional timetable, privacy, place and participant filters.",
+                  "effects": [
+                    {
+                      "type": "pos",
+                      "text": "Policy sheet notes explicitly whenever an Allow rule replaces the colonist’s base profile."
+                    },
+                    {
+                      "type": "neu",
+                      "text": "Partner- or place-filtered Allow slots remain marked conditional without claiming a live spot exists."
+                    }
+                  ],
+                  "meta": [
+                    {
+                      "label": "Scope",
+                      "value": "Activity family or practice"
+                    },
+                    {
+                      "label": "Optional filters",
+                      "value": "Timetable · Privacy · 6 place dims · Participants"
+                    },
+                    {
+                      "label": "Order priority",
+                      "value": "None (unordered set)"
+                    }
+                  ]
+                },
+                {
+                  "id": "only",
+                  "icon": "../images/core-icons/rule-only.svg",
+                  "tileTitle": "Only",
+                  "title": "Only",
+                  "subtitle": "Restricts to matching conditions",
+                  "badges": [
+                    "Rule effect",
+                    "Restrictive"
+                  ],
+                  "description": "Limits the targeted family or practice so it is permitted only when matching the rule’s configured timetable, privacy, place or participant conditions.",
+                  "effects": [
+                    {
+                      "type": "neu",
+                      "text": "Incompatible privacy or place rules across both colonists report that no common place satisfies current policies."
+                    },
+                    {
+                      "type": "pos",
+                      "text": "Can be scoped precisely to a closed group, native romantic partners, any active agreement or a specific agreement."
+                    }
+                  ],
+                  "meta": [
+                    {
+                      "label": "Scope",
+                      "value": "Activity family or practice"
+                    },
+                    {
+                      "label": "Optional filters",
+                      "value": "Timetable · Privacy · 6 place dims · Participants"
+                    },
+                    {
+                      "label": "Conflict handling",
+                      "value": "Attributes both sides"
+                    }
+                  ]
+                },
+                {
+                  "id": "forbid",
+                  "icon": "../images/core-icons/rule-forbid.svg",
+                  "tileTitle": "Forbid",
+                  "title": "Forbid",
+                  "subtitle": "Blocks matching family or practice",
+                  "badges": [
+                    "Rule effect",
+                    "Blocking"
+                  ],
+                  "description": "Blocks an activity family or practice unconditionally or whenever the rule’s timetable, privacy, place or participant filters match.",
+                  "effects": [
+                    {
+                      "type": "neg",
+                      "text": "With Forbid, Vacant other’s room blocks other people’s rooms whether a bystander is inside or not."
+                    },
+                    {
+                      "type": "neu",
+                      "text": "When Manual override is enabled, the policy block can be overridden with confirmation — never bypassing physical or safety checks."
+                    }
+                  ],
+                  "meta": [
+                    {
+                      "label": "Scope",
+                      "value": "Activity family or practice"
+                    },
+                    {
+                      "label": "Edge case",
+                      "value": "Vacant other’s blocks occupied rooms too"
+                    },
+                    {
+                      "label": "Unconditional",
+                      "value": "Supported"
+                    }
+                  ]
+                },
+                {
+                  "id": "prefer",
+                  "icon": "../images/core-icons/rule-prefer.svg",
+                  "tileTitle": "Prefer",
+                  "title": "Prefer",
+                  "subtitle": "Ranks compliant spots first",
+                  "badges": [
+                    "Rule effect",
+                    "Spot ranking"
+                  ],
+                  "description": "Guides spot selection toward matching places, supports, zones or conditions without turning non-matching compliant spots into blocks.",
+                  "effects": [
+                    {
+                      "type": "pos",
+                      "text": "Policy sheet displays active versus inactive preferences alongside configured place and support conditions."
+                    },
+                    {
+                      "type": "neu",
+                      "text": "Pair preview reports the decisive ranking preference or nearest-distance tie-break."
+                    }
+                  ],
+                  "meta": [
+                    {
+                      "label": "Scope",
+                      "value": "Activity family or practice"
+                    },
+                    {
+                      "label": "Tie-break",
+                      "value": "Nearest distance"
+                    },
+                    {
+                      "label": "Blocks non-match?",
+                      "value": "No"
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "section",
+          "title": "Participant filters, Closed groups & guards",
+          "headingLevel": 3,
+          "note": "Manage policies · 3 tabs",
+          "blocks": [
+            {
+              "type": "shelf",
+              "cols": "c2",
+              "cards": [
+                {
+                  "type": "row",
+                  "icon": "../images/core-icons/mech-participants.svg",
+                  "iconStyle": "sil",
+                  "title": "Participant filters",
+                  "html": "Scope any supplemental rule by <strong>population status</strong>, <strong>closed colonist groups</strong> and <strong>partnerships or agreements</strong> — matching native romantic partners, any active agreement, or a specific active agreement when available."
+                },
+                {
+                  "type": "row",
+                  "icon": "../images/core-icons/mech-closed-groups.svg",
+                  "iconStyle": "sil",
+                  "title": "Closed groups (per save)",
+                  "html": "Create, rename, edit members (eligible adult free colonists) and delete custom lists stored separately from native relationships and agreements. Unavailable members can be removed explicitly; deleting a group needs no replacement and reports every referencing rule, switching them to <code>[!]</code> without widening permissions."
+                },
+                {
+                  "type": "row",
+                  "icon": "../images/core-icons/mech-unavailable-ref.svg",
+                  "iconStyle": "sil",
+                  "title": "Unavailable references ([!]) & clean deletion",
+                  "html": "Deleted zones, removed maps and missing, ambiguous or unreadable add-on place or support providers are flagged <code>[!]</code> (kept distinct from merely occupied spots) and never appear as new menu choices or widen permissions. Place, support and zone references can be <strong>Replaced</strong> or <strong>Removed</strong>; deleting a supplemental policy requires no replacement."
+                },
+                {
+                  "type": "row",
+                  "icon": "../images/core-icons/mech-stale-guard.svg",
+                  "iconStyle": "sil",
+                  "title": "Unsaved drafts & stale-change guards",
+                  "html": "Switching tabs or selections inside <strong>Manage policies</strong> with unsaved edits prompts before discarding your draft. Bulk dialogs, rule edits, default switches and manual overrides count only colonists whose assignment will change and reject stale confirmations if tables, policies, zones (including deleted or recreated names), maps or colonists changed while open."
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "inspector",
+      "label": "Inspector & Overrides",
+      "ariaLabel": "Inspector and Manual Overrides",
+      "blocks": [
+        {
+          "type": "section",
+          "inspector": true,
+          "title": "Read-only Policy inspector",
+          "headingLevel": 2,
+          "note": "2 tabs · Zero save edits · Zero spot locks",
+          "lead": "Open Inspect on any colonist row to audit rules without modifying saves, reserving spots or disturbing pawns. Each open immediately reflects live map changes such as freed reservations or reassigned beds.",
+          "blocks": [
+            {
+              "type": "codex",
+              "iconStyle": "sil",
+              "items": [
+                {
+                  "id": "policy-sheet",
+                  "featured": true,
+                  "icon": "../images/core-icons/insp-policy-sheet.svg",
+                  "tileTitle": "Policy sheet",
+                  "title": "Policy sheet (static rules)",
+                  "subtitle": "Configured policy composition",
+                  "badges": [
+                    "Tab 1 / 2",
+                    "Read-only"
+                  ],
+                  "description": "Presents the colonist’s static configured rules — kept strictly distinct from live map state evaluated in Pair preview.",
+                  "effects": [
+                    {
+                      "type": "pos",
+                      "text": "Displays base profile, origin (Colony default / Inherited or Explicit choice / Explicit), current timetable slot and unordered supplemental policies."
+                    },
+                    {
+                      "type": "neu",
+                      "text": "Keeps family and practice rules distinct, flags when Allow rules replace the base profile, and marks partner- or place-filtered slots conditional without claiming a live spot."
+                    },
+                    {
+                      "type": "neg",
+                      "text": "Surfaces [!] unavailable references (deleted zones, missing/duplicate/unreadable add-on providers) and names the exact base or supplemental rule to edit or remove to lift a block."
+                    }
+                  ],
+                  "meta": [
+                    {
+                      "label": "Modifies save?",
+                      "value": "Never"
+                    },
+                    {
+                      "label": "Reserves spots?",
+                      "value": "Never"
+                    },
+                    {
+                      "label": "Shows preferences",
+                      "value": "Active & inactive"
+                    }
+                  ]
+                },
+                {
+                  "id": "pair-preview",
+                  "icon": "../images/core-icons/insp-pair-preview.svg",
+                  "tileTitle": "Pair preview",
+                  "title": "Pair preview (live 4-stage check)",
+                  "subtitle": "Pick partner & playable activity",
+                  "badges": [
+                    "Tab 2 / 2",
+                    "Live map state"
+                  ],
+                  "description": "Pick any eligible adult on the same map — including adults outside the table who follow the colony default — and a playable activity without inventing reasons for checks that did not run.",
+                  "effects": [
+                    {
+                      "type": "neu",
+                      "html": "<strong>1. Capability and adult eligibility</strong> &amp; <strong>2. Availability and response</strong> (including attributed physical spot obstacles with on-map fixes when spot search ran)."
+                    },
+                    {
+                      "type": "neu",
+                      "html": "<strong>3. Permissions (composed policies)</strong> — separates ordinary permissions from manual override eligibility and names specialized or no-common-place blocks with rule-edit or on-map remedies."
+                    },
+                    {
+                      "type": "pos",
+                      "html": "<strong>4. Preferred choice and location</strong> — reports observed support label, space/place types, room ownership, zones, open doors, sleeping vs awake bystanders (without assuming they noticed), decisive ranking preference or nearest-distance tie-break."
+                    }
+                  ],
+                  "meta": [
+                    {
+                      "label": "Partner pool",
+                      "value": "Eligible adults on same map"
+                    },
+                    {
+                      "label": "Outside table?",
+                      "value": "Follows colony default"
+                    },
+                    {
+                      "label": "Skipped stages",
+                      "value": "Never fabricates reasons"
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "section",
+          "policyGroup": true,
+          "id": "manual-override",
+          "title": "Manual policy override & block simulator",
+          "headingLevel": 3,
+          "note": "On by default · Never bypasses safety blocks",
+          "blocks": [
+            {
+              "type": "policy_simulator",
+              "ariaLabel": "Manual policy override modes",
+              "options": [
+                {
+                  "id": "override-on",
+                  "label": "Override ON (default)",
+                  "subtitle": "Confirm policy exceptions per order",
+                  "tone": "safe",
+                  "icon": "i-check",
+                  "html": "<strong>Confirmable exceptions:</strong> shows the affected colonist, policy name, rule effect, family/practice scope and exact reason — timetable slot, private/public place (open doors, doorways, sleeping vs awake bystanders), room ownership, zones, place/support types, line of sight, partner population, closed groups, partnerships/agreements, unavailable references or unconditional disallow. Confirms every overridden rule without modifying policies, groups or agreements, and rejects stale confirmations."
+                },
+                {
+                  "id": "override-off",
+                  "label": "Override OFF",
+                  "subtitle": "Strict policy menu filtering",
+                  "tone": "risk",
+                  "icon": "i-shield",
+                  "html": "<strong>Strict policy respect:</strong> hides right-click orders that would require a policy exception. Verified on Windows across all DLC combinations (no DLC, Royalty, Ideology, Biotech and Odyssey) with clean resume after restart."
+                },
+                {
+                  "id": "physical-blocks",
+                  "label": "Never bypassed",
+                  "subtitle": "Safety, refusals & physical spot rules",
+                  "tone": "ignore",
+                  "icon": "i-ban",
+                  "matrix": {
+                    "headers": [
+                      "Block category",
+                      "Manual override?",
+                      "Menu & diagnostic behavior"
+                    ],
+                    "rows": [
+                      {
+                        "label": "Timetable / Privacy / Place / Partner policies",
+                        "cells": [
+                          {
+                            "tone": "pos",
+                            "text": "Yes (with confirmation)"
+                          },
+                          "Lists every overridden rule; leaves saved policies untouched"
+                        ]
+                      },
+                      {
+                        "label": "Allowed areas, forbidden doors & unreachable paths",
+                        "cells": [
+                          {
+                            "tone": "neg",
+                            "text": "Never bypassed"
+                          },
+                          "Disabled order with reason, even in the colonist’s own room"
+                        ]
+                      },
+                      {
+                        "label": "Fire, real/attachment occupancy & reservations",
+                        "cells": [
+                          {
+                            "tone": "neg",
+                            "text": "Never bypassed"
+                          },
+                          "Physical block naming occupant or reservation holder when available"
+                        ]
+                      },
+                      {
+                        "label": "Unverifiable support or add-on material blocks",
+                        "cells": [
+                          {
+                            "tone": "neg",
+                            "text": "Never bypassed"
+                          },
+                          "Refused cleanly; falls back to valid bed, ground or other add-on"
+                        ]
+                      },
+                      {
+                        "label": "DBH fixture & sauna-heater access rules",
+                        "cells": [
+                          {
+                            "tone": "neg",
+                            "text": "Never bypassed"
+                          },
+                          "Colonist/slave/guest, prison, linked-bed, gender & bather checks enforced"
+                        ]
+                      }
+                    ]
+                  }
+                }
+              ],
+              "addonTip": {
+                "kicker": "Recommended next mod",
+                "text": "Pair Core’s rules, profiles and inspector with an expanded repertoire of paired intimate positions.",
+                "modId": "positions"
+              }
+            }
+          ]
+        },
+        {
+          "type": "section",
+          "title": "Disabled-order tooltips & live safety",
+          "headingLevel": 3,
+          "note": "Clear attribution on every block",
+          "blocks": [
+            {
+              "type": "shelf",
+              "cols": "c2",
+              "cards": [
+                {
+                  "type": "row",
+                  "icon": "../images/core-icons/mech-tooltip.svg",
+                  "iconStyle": "sil",
+                  "title": "Grouped diagnostic tooltips",
+                  "html": "When <strong>Paired intimacy unavailable</strong> appears, hovering groups findings by <strong>Initiator</strong>, <strong>Recipient</strong> and <strong>Activity spot</strong>. Spot checks distinguish occupied, attachment occupancy, in physical use, reserved, unreachable, on fire, forbidden, outside allowed area, material restriction and missing verifiable support capability — treating bystanders strictly as a privacy rule and attributing both sides when no common place satisfies current policies."
+                },
+                {
+                  "type": "row",
+                  "icon": "../images/core-icons/mech-cancel-safe.svg",
+                  "iconStyle": "sil",
+                  "title": "Mid-way cancellation & add-on save safety",
+                  "html": "Select either colonist, right-click the other and choose <strong>Cancel paired intimacy</strong> while they are on their way. On save load, if an active activity sits on an add-on spot whose original provider or exact layout can no longer be verified (including older saves), both colonists stop cleanly and release reservations without receiving completion effects."
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "faq",
+      "label": "Compat & FAQ",
+      "ariaLabel": "Compatibility and FAQ",
+      "blocks": [
+        {
+          "type": "section",
+          "title": "Compatibility & Dubs Bad Hygiene",
+          "headingLevel": 2,
+          "note": "Save safety · Built-in DBH support · Q&A",
+          "blocks": [
+            {
+              "type": "compat_warn",
+              "html": "<strong>Development build:</strong> RimWorld 1.7 development build — public downloads are unavailable. Safe to add, but removing mid-save while activities, policies or add-on spots are active is unsupported."
+            },
+            {
+              "type": "compat_box",
+              "rows": [
+                {
+                  "tag": "RimWorld DLCs",
+                  "tagTone": "dlc",
+                  "entries": [
+                    {
+                      "text": "No DLC required. Automated resume verified with no DLC and with Royalty, Ideology, Biotech and Odyssey."
+                    },
+                    {
+                      "dlc": "biotech",
+                      "text": "Pregnancy verified starting on completion (90 ticks later) in a controlled test."
+                    }
+                  ]
+                },
+                {
+                  "tag": "Third-party mods",
+                  "tagTone": "mod",
+                  "entries": [
+                    {
+                      "html": "<strong>Dubs Bad Hygiene / Lite</strong> — Native integration with zero separate compatibility patch."
+                    }
+                  ]
+                },
+                {
+                  "tag": "RimTease",
+                  "tagTone": "rt",
+                  "autoRequired": true,
+                  "entries": [
+                    {
+                      "html": "<strong>Optional:</strong> <a data-mod-link=\"\" href=\"body.md\">Body</a>, <a data-mod-link=\"\" href=\"themes.md\">Themes</a> and <a data-mod-link=\"\" href=\"positions.md\">Positions</a>."
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "type": "room_bar",
+              "icon": "../images/core-icons/compat-dbh.svg",
+              "iconStyle": "sil",
+              "id": "dbh-compat",
+              "title": "Dubs Bad Hygiene & Lite (built-in)",
+              "note": "No separate patch required",
+              "html": "Automatically adds <strong>Public bathroom (Dubs)</strong>, <strong>Private bathroom (Dubs)</strong> and <strong>Sauna room (Dubs)</strong> as place types and two-seat <strong>Hot tub (Dubs)</strong> (two walkable positions) as a support type — independent of plumbing, water level or power, without filling/draining water or affecting hygiene, bathing jobs, thoughts or health conditions. Single-person fixtures (bathtubs, showers, toilets, basins, sauna benches, swimming pools) are never paired supports. <strong>Room ownership</strong> stays based solely on humanlike beds, and technical hygiene areas are excluded from zones. Every indoor candidate spot enforces human fixture and sauna-heater access rules (colonist/slave/quest-guest toggles, prison-cell limits, linked-bed ownership overriding gender restrictions even when unowned, gender restrictions and third-party room occupancy/reservations — ignoring animal-only fixtures and the partner). Hot tubs also enforce their own access rules outdoors and name active bathers, footprint occupants or competing reservations. Bathroom modesty or toilet stalls never replace Core’s privacy checks, and removing DBH flags saved refs <code>[!]</code> without widening permissions (stopping saved hot-tub activities cleanly) while reactivating DBH restores them automatically.",
+              "tiers": [
+                {
+                  "label": "Place types",
+                  "value": "3 rooms"
+                },
+                {
+                  "label": "Support type",
+                  "value": "2-seat Hot tub"
+                },
+                {
+                  "label": "Water / hygiene",
+                  "value": "Untouched"
+                },
+                {
+                  "label": "Override bypass?",
+                  "value": "Never"
+                }
+              ]
+            },
+            {
+              "type": "faq_list",
+              "items": [
+                {
+                  "question": "Do I need any RimWorld DLC?",
+                  "answer": "No. RimTease Core runs without DLC on RimWorld 1.7 and requires only RimWeave."
+                },
+                {
+                  "question": "How is Core separated from Body, Themes and Positions?",
+                  "answerHtml": "Core owns policies, eligibility, spots, inspector diagnostics and paired-intimacy scheduling. <a data-mod-link=\"\" href=\"body.md\">Body</a> handles anatomy and medical changes, <a data-mod-link=\"\" href=\"themes.md\">Themes</a> handles visual styles, and <a data-mod-link=\"\" href=\"positions.md\">Positions</a> expands the paired repertoire."
+                },
+                {
+                  "question": "Can Manual policy override bypass physical obstacles or Dubs fixture rules?",
+                  "answer": "No. Manual override only confirms policy exceptions from base profiles or supplemental policies. Allowed areas, forbidden doors, unreachable paths, fire, occupancy, reservations, unverifiable supports, add-on material blocks and DBH fixture/sauna-heater access checks are never bypassed."
+                },
+                {
+                  "question": "What happens if I delete a referenced zone, closed group or remove an add-on?",
+                  "answer": "Referenced rules switch to [!] unavailable without widening permissions and never turn missing items into open menu choices. Place, support and zone references can be Replaced or Removed; active saved activities on unverified add-on spots or removed DBH hot tubs stop cleanly and release their reservations."
+                },
+                {
+                  "question": "What has been tested on the current development build?",
+                  "answer": "Automated Windows tests on RimWorld 1.7.5028 rev893 verified activity resume after restart (no DLC, Royalty, Ideology, Biotech and Odyssey; manual override on and off), policy table/editor round-trip rendering (no DLC), pregnancy onset lasting 90 game ticks (Biotech) and startup policy recovery with RimWeave. Mouse input, screenshots, restarting with a confirmed pregnancy and caravan reload checks remain pending."
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "section",
+          "title": "Foundation & companion modules",
+          "headingLevel": 3,
+          "note": "9 highlighted modules",
+          "lead": "RimTease Core powers 35+ collection modules. Start with the foundation companions or explore key expansions built on top of its policy, spot and participant APIs.",
+          "blocks": [
+            {
+              "type": "companion_grid",
+              "cards": [
+                {
+                  "modId": "body",
+                  "summary": "Anatomy, traits, implants and medical integration"
+                },
+                {
+                  "modId": "themes",
+                  "summary": "Visual appearance layers and style presets"
+                },
+                {
+                  "modId": "positions",
+                  "summary": "Expanded paired intimacy repertoire"
+                },
+                {
+                  "modId": "bdsm",
+                  "summary": "Dungeon rooms, locks, ceremonies and 20 poses"
+                },
+                {
+                  "modId": "public-use",
+                  "summary": "Daily free-use routines and contextual role policies"
+                },
+                {
+                  "modId": "sins-precepts",
+                  "summary": "4 Ideology memes, modesty laws and court rituals"
+                },
+                {
+                  "modId": "hot-dates",
+                  "summary": "Planned dinners, walks and romance outings"
+                },
+                {
+                  "modId": "hot-springs",
+                  "summary": "Onsen pools, saunas and thermal bath synergies"
+                },
+                {
+                  "modId": "kink-stations",
+                  "summary": "Era-tiered 2×2 modular frames and plug-in rigs"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

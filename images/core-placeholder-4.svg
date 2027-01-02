@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1536 1024" width="1536" height="1024" role="img" aria-label="Placeholder: Policy Sheet &amp; Pair Preview">
+  <defs>
+    <radialGradient id="g4" cx="50%" cy="46%" r="58%">
+      <stop offset="0%" stop-color="#3a1e28"/>
+      <stop offset="55%" stop-color="#1d1418"/>
+      <stop offset="100%" stop-color="#101318"/>
+    </radialGradient>
+    <pattern id="grid4" width="64" height="64" patternUnits="userSpaceOnUse">
+      <path d="M64 0H0v64" fill="none" stroke="#e0768c" stroke-opacity="0.06" stroke-width="1"/>
+    </pattern>
+  </defs>
+  <rect width="1536" height="1024" fill="url(#g4)"/>
+  <rect width="1536" height="1024" fill="url(#grid4)"/>
+  <rect x="64" y="64" width="1408" height="896" fill="none" stroke="#e0768c" stroke-opacity="0.34" stroke-width="3" stroke-dasharray="14 10"/>
+  <path d="M64 118V64h54M1418 64h54v54M1472 906v54h-54M118 960H64v-54" fill="none" stroke="#e0768c" stroke-width="5"/>
+  <g transform="translate(768 380) scale(1.38)">
+    <circle r="118" fill="#181316" stroke="#e0768c" stroke-width="4" stroke-opacity="0.65"/>
+    <circle cx="-14" cy="-12" r="46" fill="none" stroke="#e0768c" stroke-width="11"/>
+    <line x1="20" y1="22" x2="62" y2="64" stroke="#e0768c" stroke-width="14" stroke-linecap="round"/>
+    <circle cx="-30" cy="-12" r="10" fill="#eef3f8"/>
+    <circle cx="2" cy="-12" r="10" fill="#5fb6e5"/>
+    <line x1="-20" y1="-12" x2="-8" y2="-12" stroke="#e2b659" stroke-width="5"/>
+  </g>
+  <g text-anchor="middle" font-family="Arial, Helvetica, sans-serif">
+    <text x="768" y="665" fill="#f5f1f3" font-size="58" font-weight="700">Policy Sheet &amp; Pair Preview</text>
+    <text x="768" y="730" fill="#e0768c" font-size="28" font-weight="700" letter-spacing="5">SLIDE 04 / 04 · PLACEHOLDER</text>
+  </g>
+</svg>

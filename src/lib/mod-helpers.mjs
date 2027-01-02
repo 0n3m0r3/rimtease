@@ -84,7 +84,7 @@ export const PROFILE_PILLS = [
 ];
 
 export const VALID_ACCENTS = new Set([
-  "default", "orchid", "crimson", "amber", "teal", "cobalt", "emerald", "rose", "violet",
+  "default", "orchid", "burgundy", "crimson", "amber", "teal", "cobalt", "emerald", "rose", "violet",
 ]);
 
 export const RIBBON_MAP = {

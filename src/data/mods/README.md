@@ -16,7 +16,7 @@ Editing any `.astro` component, any CSS module in `src/styles/`, or shared metad
 
 ## Available `accent` palettes
 
-Configured in `src/styles/tokens.css` (dark and light modes): `default`, `orchid` (`bdsm`), `crimson`, `amber`, `teal`, `cobalt`, `emerald`, `rose`, `violet`.
+Configured in `src/styles/tokens.css` (dark and light modes): `default`, `burgundy` (`core`), `orchid` (`bdsm`), `crimson`, `amber`, `teal`, `cobalt`, `emerald`, `rose`, `violet`.
 
 ## Adding a new mod page
 

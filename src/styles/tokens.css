@@ -356,6 +356,21 @@
   --mod-accent-rim: rgba(76, 54, 163, 0.45);
 }
 
+.rt-mod-page[data-accent="burgundy"] {
+  --mod-accent: #e0768c;
+  --mod-accent-strong: #b0445c;
+  --mod-accent-bg: rgba(224, 118, 140, 0.11);
+  --mod-accent-rim: rgba(224, 118, 140, 0.56);
+  --mod-loop-bar: linear-gradient(90deg, #9e3f55 0%, #e0768c 45%, #d4b25c 76%, #47a855 100%);
+}
+
+[data-bs-theme="light"] .rt-mod-page[data-accent="burgundy"] {
+  --mod-accent: #9e3f55;
+  --mod-accent-strong: #7a2d40;
+  --mod-accent-bg: rgba(158, 63, 85, 0.09);
+  --mod-accent-rim: rgba(158, 63, 85, 0.46);
+}
+
 /* Shared 5-DLC color mapping for reusable component modifiers */
 .rt-mod-page :is(.rt-rw-pill, .rt-dlc-inline, .rt-dlc-mini, .rt-rw-insp-note, .rt-rw-dlc-block, .rt-dlc-banner).is-roy {
   --dlc-accent: var(--dlc-roy-accent);
