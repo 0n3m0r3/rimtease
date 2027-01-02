@@ -10,11 +10,11 @@ _disableBreadcrumb: true
 <div class="rt-mod-page" data-mod="kink-stations">
 <nav class="rt-mod-breadcrumb" aria-label="Breadcrumb"><a href="../index.md#the-mods" data-catalog-back>← All mods</a><span aria-hidden="true">/</span><span>Kink Stations</span></nav>
 <header class="rt-mod-masthead">
-<div class="rt-page-cover rt-illustrated-cover rt-cover-placeholder rt-cover-kink-stations">
-<img class="rt-cover-artwork" src="../images/placeholder-cover.svg" width="1248" height="832" alt="Empty cover placeholder for Kink Stations." fetchpriority="high">
+<div class="rt-page-cover rt-illustrated-cover rt-cover-kink-stations">
+<img class="rt-cover-artwork" src="../images/cover-kink-stations.png" width="1248" height="832" alt="Kira operating a glowing cyan glass touchscreen console between Dr. Mei and Roxy seated on an industrial steel seesaw restraint station in a sci-fi colony workshop, in inked cel-shaded style." fetchpriority="high">
 <span class="rt-cover-badges" aria-hidden="true"><span class="rt-cover-version">1.7</span></span>
 <span class="rt-cover-ribbon rt-ribbon-concept" aria-hidden="true">Concept</span>
-<span class="rt-cover-dlc" aria-hidden="true"><img class="rt-cover-dlc-logo" src="../images/brand/logo-placeholder.svg" width="1028" height="256" alt=""></span>
+<span class="rt-cover-dlc" aria-hidden="true"><img class="rt-cover-dlc-logo" src="../images/brand/logo-kink-stations.svg" width="1028" height="256" alt=""></span>
 </div>
 <div class="rt-mod-heading"><span class="rt-kicker">RimTease collection · Modular stations</span><h1>Kink Stations</h1><p class="rt-mod-tagline">One frame, twenty rigs.</p><p>Four era-tiered 2×2 modular frames with a side slot inspector, 100% recoverable modules, dynamic room vocations and XML mini-slot retrofits for BDSM furniture.</p><div class="rt-page-badges"><span>RimWorld 1.7</span><span>18+</span><span>Concept · Priority 3</span><span>No release yet</span></div><a class="rt-download-button" href="#installation">Installation preview <span aria-hidden="true">↓</span></a></div>
 </header>

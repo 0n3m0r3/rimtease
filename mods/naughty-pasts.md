@@ -10,11 +10,11 @@ _disableBreadcrumb: true
 <div class="rt-mod-page" data-mod="naughty-pasts">
 <nav class="rt-mod-breadcrumb" aria-label="Breadcrumb"><a href="../index.md#the-mods" data-catalog-back>← All mods</a><span aria-hidden="true">/</span><span>Naughty Pasts</span></nav>
 <header class="rt-mod-masthead">
-<div class="rt-page-cover rt-illustrated-cover rt-cover-placeholder rt-cover-naughty-pasts">
-<img class="rt-cover-artwork" src="../images/placeholder-cover.svg" width="1248" height="832" alt="Empty cover placeholder for Naughty Pasts." fetchpriority="high">
+<div class="rt-page-cover rt-illustrated-cover rt-cover-naughty-pasts">
+<img class="rt-cover-artwork" src="../images/cover-naughty-pasts.png" width="1248" height="832" alt="Roxy standing in a dimly lit wooden doorway holding her travel satchel as a dramatic spotlight casts a mysterious cloaked silhouette holding a riding crop on the wall behind her, in inked cel-shaded style." fetchpriority="high">
 <span class="rt-cover-badges" aria-hidden="true"><span class="rt-cover-version">1.7</span></span>
 <span class="rt-cover-ribbon rt-ribbon-concept" aria-hidden="true">Concept</span>
-<span class="rt-cover-dlc" aria-hidden="true"><img class="rt-cover-dlc-logo" src="../images/brand/logo-placeholder.svg" width="1028" height="256" alt=""></span>
+<span class="rt-cover-dlc" aria-hidden="true"><img class="rt-cover-dlc-logo" src="../images/brand/logo-naughty-pasts.svg" width="1028" height="256" alt=""></span>
 </div>
 <div class="rt-mod-heading"><span class="rt-kicker">RimTease collection · Narrative &amp; backstories</span><h1>Naughty Pasts</h1><p class="rt-mod-tagline">Nobody arrives innocent.</p><p>Cross-collection pack of 18+ adulthood backstories expanding the narrative backgrounds shipped individually by each RimTease module.</p><div class="rt-page-badges"><span>RimWorld 1.7</span><span>18+</span><span>Concept · Priority 4</span><span>No release yet</span></div><a class="rt-download-button" href="#installation">Installation preview <span aria-hidden="true">↓</span></a></div>
 </header>

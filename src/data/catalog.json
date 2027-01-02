@@ -254,15 +254,15 @@
           "description": "Consensual daily free-use routines with contextual availability, role policies and optional Ideology rules.",
           "search": "Public Use free use consensual daily routines Ideology contextual availability role policies visual badges Positions RimTease Body RimWeave P3",
           "cover": {
-            "src": "images/placeholder-cover.svg",
+            "src": "images/cover-public-use.png",
             "width": 1248,
             "height": 832,
-            "alt": "Empty cover placeholder for Public Use.",
-            "placeholder": true,
+            "alt": "Jack leaning affectionately behind Roxy as she cooks at a warm colony kitchen stove while Dr. Mei works nearby in the background, in inked cel-shaded style.",
+            "placeholder": false,
             "class": "rt-cover-public-use"
           },
           "logo": {
-            "src": "images/brand/logo-placeholder.svg",
+            "src": "images/brand/logo-public-use.svg",
             "width": 1028,
             "height": 256,
             "flagship": false
@@ -280,15 +280,15 @@
           "description": "Barefoot worship, foot massages, tickling play and devotion routines separate from Boots & Heels.",
           "search": "Step On Me barefoot worship foot massage tickling devotion Positions BDSM Boots Heels RimTease RimWeave P4",
           "cover": {
-            "src": "images/placeholder-cover.svg",
+            "src": "images/cover-step-on-me.png",
             "width": 1248,
             "height": 832,
-            "alt": "Empty cover placeholder for Step On Me.",
-            "placeholder": true,
+            "alt": "Kira reclining smugly in a tufted dark-brown leather armchair in a warm lamp-lit room while resting her bare feet dominantly on Jack below, in inked cel-shaded style.",
+            "placeholder": false,
             "class": "rt-cover-step-on-me"
           },
           "logo": {
-            "src": "images/brand/logo-placeholder.svg",
+            "src": "images/brand/logo-step-on-me.svg",
             "width": 1028,
             "height": 256,
             "flagship": false
@@ -306,15 +306,15 @@
           "description": "Colony gossip networks, rumors, social blackmail and shifting reputations.",
           "search": "Dirty Laundry gossip rumors blackmail reputation secrets scandal social intrigue RimTease RimWeave P4",
           "cover": {
-            "src": "images/placeholder-cover.svg",
+            "src": "images/cover-dirty-laundry.png",
             "width": 1248,
             "height": 832,
-            "alt": "Empty cover placeholder for Dirty Laundry.",
-            "placeholder": true,
+            "alt": "Dr. Mei, Soren and Kira gathered around a wooden colony tavern table inspecting an intimate Polaroid while Roxy walks past carrying a meal tray, in inked cel-shaded style.",
+            "placeholder": false,
             "class": "rt-cover-dirty-laundry"
           },
           "logo": {
-            "src": "images/brand/logo-placeholder.svg",
+            "src": "images/brand/logo-dirty-laundry.svg",
             "width": 1028,
             "height": 256,
             "flagship": false
@@ -332,15 +332,15 @@
           "description": "Cross-collection pack of 18+ adulthood backstories expanding every RimTease extension.",
           "search": "Naughty Pasts adulthood backstories narrative lore RimTease RimWeave P4",
           "cover": {
-            "src": "images/placeholder-cover.svg",
+            "src": "images/cover-naughty-pasts.png",
             "width": 1248,
             "height": 832,
-            "alt": "Empty cover placeholder for Naughty Pasts.",
-            "placeholder": true,
+            "alt": "Roxy standing in a dimly lit wooden doorway holding her travel satchel as a dramatic spotlight casts a mysterious cloaked silhouette holding a riding crop on the wall behind her, in inked cel-shaded style.",
+            "placeholder": false,
             "class": "rt-cover-naughty-pasts"
           },
           "logo": {
-            "src": "images/brand/logo-placeholder.svg",
+            "src": "images/brand/logo-naughty-pasts.svg",
             "width": 1028,
             "height": 256,
             "flagship": false
@@ -391,15 +391,15 @@
           "description": "Era-tiered 2×2 modular frames, 20 plug-in modules, dynamic room vocations and BDSM furniture retrofits.",
           "search": "Kink Stations modular chassis Neolithic Medieval Industrial Spacer 2x2 slot inspector retrofit BDSM furniture 20 modules dungeon lounge clinic VNE FuckTech Remote Sextoys Human Dairy Lust Chemistry BDSM Positions RimTease Body RimWeave P3",
           "cover": {
-            "src": "images/placeholder-cover.svg",
+            "src": "images/cover-kink-stations.png",
             "width": 1248,
             "height": 832,
-            "alt": "Empty cover placeholder for Kink Stations.",
-            "placeholder": true,
+            "alt": "Kira operating a glowing cyan glass touchscreen console between Dr. Mei and Roxy seated on an industrial steel seesaw restraint station in a sci-fi colony workshop, in inked cel-shaded style.",
+            "placeholder": false,
             "class": "rt-cover-kink-stations"
           },
           "logo": {
-            "src": "images/brand/logo-placeholder.svg",
+            "src": "images/brand/logo-kink-stations.svg",
             "width": 1028,
             "height": 256,
             "flagship": false
@@ -840,11 +840,11 @@
           "description": "Carnal espionage, diplomatic seduction missions and faction sabotage driven by charismatic agents.",
           "search": "Honey Trap espionage seduction diplomacy sabotage covert agents factions RimTease RimWeave P4",
           "cover": {
-            "src": "images/placeholder-cover.svg",
+            "src": "images/cover-honey-trap.png",
             "width": 1248,
             "height": 832,
-            "alt": "Empty cover placeholder for Honey Trap.",
-            "placeholder": true,
+            "alt": "Roxy leaning close to Soren in a dimly lit riveted steel-and-stone colony room with a warm brass lantern, discreetly concealing a gleaming brass skeleton key behind her back, in inked cel-shaded style.",
+            "placeholder": false,
             "class": "rt-cover-honey-trap"
           },
           "logo": {

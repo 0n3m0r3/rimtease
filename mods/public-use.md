@@ -10,11 +10,11 @@ _disableBreadcrumb: true
 <div class="rt-mod-page" data-mod="public-use">
 <nav class="rt-mod-breadcrumb" aria-label="Breadcrumb"><a href="../index.md#the-mods" data-catalog-back>← All mods</a><span aria-hidden="true">/</span><span>Public Use</span></nav>
 <header class="rt-mod-masthead">
-<div class="rt-page-cover rt-illustrated-cover rt-cover-placeholder rt-cover-public-use">
-<img class="rt-cover-artwork" src="../images/placeholder-cover.svg" width="1248" height="832" alt="Empty cover placeholder for Public Use." fetchpriority="high">
+<div class="rt-page-cover rt-illustrated-cover rt-cover-public-use">
+<img class="rt-cover-artwork" src="../images/cover-public-use.png" width="1248" height="832" alt="Jack leaning affectionately behind Roxy as she cooks at a warm colony kitchen stove while Dr. Mei works nearby in the background, in inked cel-shaded style." fetchpriority="high">
 <span class="rt-cover-badges" aria-hidden="true"><span class="rt-cover-version">1.7</span></span>
 <span class="rt-cover-ribbon rt-ribbon-concept" aria-hidden="true">Concept</span>
-<span class="rt-cover-dlc" aria-hidden="true"><img class="rt-cover-dlc-logo" src="../images/brand/logo-placeholder.svg" width="1028" height="256" alt=""></span>
+<span class="rt-cover-dlc" aria-hidden="true"><img class="rt-cover-dlc-logo" src="../images/brand/logo-public-use.svg" width="1028" height="256" alt=""></span>
 </div>
 <div class="rt-mod-heading"><span class="rt-kicker">RimTease collection · Colony policies</span><h1>Public Use</h1><p class="rt-mod-tagline">No closed doors required.</p><p>Consensual daily free-use colony routines and optional Ideology layer featuring contextual availability, role-based access policies and crisp visual badges.</p><div class="rt-page-badges"><span>RimWorld 1.7</span><span>18+</span><span>Concept · Priority 3</span><span>No release yet</span></div><a class="rt-download-button" href="#installation">Installation preview <span aria-hidden="true">↓</span></a></div>
 </header>

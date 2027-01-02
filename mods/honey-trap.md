@@ -10,11 +10,11 @@ _disableBreadcrumb: true
 <div class="rt-mod-page" data-mod="honey-trap">
 <nav class="rt-mod-breadcrumb" aria-label="Breadcrumb"><a href="../index.md#the-mods" data-catalog-back>← All mods</a><span aria-hidden="true">/</span><span>Honey Trap</span></nav>
 <header class="rt-mod-masthead">
-<div class="rt-page-cover rt-illustrated-cover rt-cover-placeholder rt-cover-honey-trap">
-<img class="rt-cover-artwork" src="../images/placeholder-cover.svg" width="1248" height="832" alt="Empty cover placeholder for Honey Trap." fetchpriority="high">
+<div class="rt-page-cover rt-illustrated-cover rt-cover-honey-trap">
+<img class="rt-cover-artwork rt-cover-explicit" src="../images/cover-honey-trap.png" width="1248" height="832" alt="Roxy leaning close to Soren in a dimly lit riveted steel-and-stone colony room with a warm brass lantern, discreetly concealing a gleaming brass skeleton key behind her back, in inked cel-shaded style." loading="lazy" decoding="async">
+<img class="rt-cover-artwork rt-cover-soft" src="../images/soft/cover-honey-trap-soft.png" width="1248" height="832" alt="Roxy leaning close to Soren in a dimly lit riveted steel-and-stone colony room with a warm brass lantern, discreetly concealing a gleaming brass skeleton key behind her back, in inked cel-shaded style." loading="lazy" decoding="async">
 <span class="rt-cover-badges" aria-hidden="true"><span class="rt-cover-version">1.7</span></span>
 <span class="rt-cover-ribbon rt-ribbon-concept" aria-hidden="true">Concept</span>
-<span class="rt-cover-dlc" aria-hidden="true"><img class="rt-cover-dlc-logo" src="../images/brand/logo-placeholder.svg" width="1028" height="256" alt=""></span>
 </div>
 <div class="rt-mod-heading"><span class="rt-kicker">RimTease collection · Espionage &amp; diplomacy</span><h1>Honey Trap</h1><p class="rt-mod-tagline">Secrets slip faster in silk.</p><p>Carnal espionage, diplomatic seduction missions and faction sabotage operations driven by charismatic colony agents.</p><div class="rt-page-badges"><span>RimWorld 1.7</span><span>18+</span><span>Concept · Priority 4</span><span>No release yet</span></div><a class="rt-download-button" href="#installation">Installation preview <span aria-hidden="true">↓</span></a></div>
 </header>

@@ -1,4 +1,5 @@
 ---
+import { resolveCoverSrc } from "../../lib/cover-mode.mjs";
 import { DLC_META, RIBBON_MAP, resolveModPack } from "../../lib/mod-helpers.mjs";
 
 interface Props {
@@ -15,18 +16,44 @@ const gameVersion = String(catalog.gameVersion);
 const coverClass = cover.class || `rt-cover-${modMeta.id}`;
 const ribbon = cover.showRibbon ? RIBBON_MAP[modMeta.status] : null;
 const enhances: string[] = masthead.enhancesDlcs || [];
+const softCoverSrc = resolveCoverSrc(cover.src, "soft");
+const hasSoftCover = Boolean(cover.src) && softCoverSrc !== cover.src;
 ---
 
 <header class="rt-mod-masthead">
   <div class={`rt-page-cover rt-illustrated-cover ${coverClass}`}>
-    <img
-      class="rt-cover-artwork"
-      src={cover.src}
-      width={cover.width || 1248}
-      height={cover.height || 832}
-      alt={cover.alt || ""}
-      fetchpriority="high"
-    />
+    {hasSoftCover ? (
+      <>
+        <img
+          class="rt-cover-artwork rt-cover-explicit"
+          src={cover.src}
+          width={cover.width || 1248}
+          height={cover.height || 832}
+          alt={cover.alt || ""}
+          loading="lazy"
+          decoding="async"
+        />
+        <img
+          class="rt-cover-artwork rt-cover-soft"
+          src={softCoverSrc}
+          width={cover.width || 1248}
+          height={cover.height || 832}
+          alt={cover.alt || ""}
+          loading="lazy"
+          decoding="async"
+        />
+      </>
+    ) : (
+      <img
+        class="rt-cover-artwork"
+        src={cover.src}
+        width={cover.width || 1248}
+        height={cover.height || 832}
+        alt={cover.alt || ""}
+        fetchpriority="high"
+        decoding="async"
+      />
+    )}
     <span class="rt-cover-badges" aria-hidden="true">
       <span class="rt-cover-version">{gameVersion}</span>
       {resolved.requiredDlcs.map(dlcId => {

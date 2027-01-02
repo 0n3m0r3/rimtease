@@ -21,10 +21,16 @@ export const SOFT_COVER_SLUGS = new Set([
   "races-felines",
   "races-succubi",
   "too-big-for-the-rim",
-  "void-brood"
+  "void-brood",
+  "public-use",
+  "step-on-me",
+  "dirty-laundry",
+  "naughty-pasts",
+  "kink-stations",
+  "honey-trap"
 ]);
 
-const COVER_SRC_RE = /(^|\/)(images(?:-[0-9a-f]+)?)\/cover-([a-z0-9-]+)\.png($|[?#])/i;
+const COVER_SRC_RE = /(^|\/)(images(?:-[0-9a-f]+)?)\/cover-([a-z0-9-]+)\.(png|webp)($|[?#])/i;
 
 export function normalizeCoverMode(value) {
   const normalized = String(value ?? "").trim().toLowerCase();
@@ -34,10 +40,10 @@ export function normalizeCoverMode(value) {
 export function resolveCoverSrc(explicitSrc, mode) {
   if (typeof explicitSrc !== "string" || !explicitSrc) return explicitSrc;
   if (normalizeCoverMode(mode) !== "soft") return explicitSrc;
-  return explicitSrc.replace(COVER_SRC_RE, (full, prefix, imagesDir, slug, suffix) => {
+  return explicitSrc.replace(COVER_SRC_RE, (full, prefix, imagesDir, slug, ext, suffix) => {
     const key = slug.toLowerCase();
     if (!SOFT_COVER_SLUGS.has(key)) return full;
-    return `${prefix}${imagesDir}/soft/cover-${key}-soft.png${suffix}`;
+    return `${prefix}${imagesDir}/soft/cover-${key}-soft.${ext}${suffix}`;
   });
 }
 
@@ -83,6 +89,9 @@ export function initCoverMode() {
     currentMode = normalizeCoverMode(mode);
     document.documentElement.dataset.coverMode = currentMode;
     document.querySelectorAll("img.rt-cover-artwork").forEach(img => {
+      if (img.classList.contains("rt-cover-explicit") || img.classList.contains("rt-cover-soft")) {
+        return;
+      }
       if (!img.dataset.explicitSrc) {
         const attrSrc = img.getAttribute("src");
         if (attrSrc) img.dataset.explicitSrc = attrSrc;

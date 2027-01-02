@@ -568,6 +568,14 @@ body:has(.rt-catalog) #search {
   transition: transform 0.2s ease;
 }
 
+html[data-cover-mode="soft"] .rt-illustrated-cover .rt-cover-explicit {
+  display: none;
+}
+
+html:not([data-cover-mode="soft"]) .rt-illustrated-cover .rt-cover-soft {
+  display: none;
+}
+
 .rt-cover-core .rt-cover-artwork {
   object-position: 65% center;
 }

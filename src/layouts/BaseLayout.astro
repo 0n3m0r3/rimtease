@@ -46,6 +46,27 @@ const fullTitle = `${title} | RimTease · Mods & documentation`;
         } catch {
           document.documentElement.setAttribute("data-bs-theme", "dark");
         }
+        try {
+          const normalize = v => {
+            const s = String(v ?? "").trim().toLowerCase();
+            return s === "soft" || s === "sfw" ? "soft" : "explicit";
+          };
+          let mode = "explicit";
+          const params = new URLSearchParams(location.search);
+          if (params.has("covers")) {
+            mode = normalize(params.get("covers"));
+          } else {
+            let saved = null;
+            try { saved = localStorage.getItem("rt-cover-mode-v1"); } catch {}
+            if (!saved) {
+              try { saved = sessionStorage.getItem("rt-cover-mode-v1"); } catch {}
+            }
+            if (saved) mode = normalize(saved);
+          }
+          document.documentElement.dataset.coverMode = mode;
+        } catch {
+          document.documentElement.dataset.coverMode = "explicit";
+        }
       })();
     </script>
   </head>

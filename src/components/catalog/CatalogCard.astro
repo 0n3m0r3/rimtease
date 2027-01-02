@@ -1,4 +1,5 @@
 ---
+import { resolveCoverSrc } from "../../lib/cover-mode.mjs";
 import { DLC_META, FOCUS_SPECTRUM, resolveModPack } from "../../lib/mod-helpers.mjs";
 
 interface Props {
@@ -25,6 +26,8 @@ const sp = FOCUS_SPECTRUM[focus];
 const modHref = `mods/${card.id}.html`;
 const coverClasses = ["rt-card-cover", "rt-illustrated-cover", card.cover.class];
 if (card.cover.placeholder) coverClasses.push("rt-cover-placeholder");
+const softCoverSrc = resolveCoverSrc(card.cover.src, "soft");
+const hasSoftCover = softCoverSrc !== card.cover.src;
 ---
 
 <article
@@ -39,14 +42,38 @@ if (card.cover.placeholder) coverClasses.push("rt-cover-placeholder");
   data-search={card.search}
 >
   <a class={coverClasses.join(" ")} href={modHref} data-mod-link aria-label={`Explore ${card.title}`}>
-    <img
-      class="rt-cover-artwork"
-      src={card.cover.src}
-      width={card.cover.width}
-      height={card.cover.height}
-      alt={card.cover.alt}
-      loading="lazy"
-    />
+    {hasSoftCover ? (
+      <>
+        <img
+          class="rt-cover-artwork rt-cover-explicit"
+          src={card.cover.src}
+          width={card.cover.width}
+          height={card.cover.height}
+          alt={card.cover.alt}
+          loading="lazy"
+          decoding="async"
+        />
+        <img
+          class="rt-cover-artwork rt-cover-soft"
+          src={softCoverSrc}
+          width={card.cover.width}
+          height={card.cover.height}
+          alt={card.cover.alt}
+          loading="lazy"
+          decoding="async"
+        />
+      </>
+    ) : (
+      <img
+        class="rt-cover-artwork"
+        src={card.cover.src}
+        width={card.cover.width}
+        height={card.cover.height}
+        alt={card.cover.alt}
+        loading="lazy"
+        decoding="async"
+      />
+    )}
     <span class="rt-cover-badges" aria-hidden="true">
       <span class="rt-cover-version">{catalog.gameVersion}</span>
       {resolved.requiredDlcs.map((dlcId: string) => {
@@ -70,6 +97,8 @@ if (card.cover.placeholder) coverClasses.push("rt-cover-placeholder");
           width={card.logo.width}
           height={card.logo.height}
           alt=""
+          loading="lazy"
+          decoding="async"
         />
       </span>
     )}
