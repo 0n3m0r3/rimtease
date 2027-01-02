@@ -10,11 +10,11 @@ _disableBreadcrumb: true
 <div class="rt-mod-page" data-mod="hot-dates">
 <nav class="rt-mod-breadcrumb" aria-label="Breadcrumb"><a href="../index.md#the-mods" data-catalog-back>← All mods</a><span aria-hidden="true">/</span><span>Hot Dates</span></nav>
 <header class="rt-mod-masthead">
-<div class="rt-page-cover rt-illustrated-cover rt-cover-placeholder rt-cover-hot-dates">
-<img class="rt-cover-artwork" src="../images/placeholder-cover.svg" width="1248" height="832" alt="Empty cover placeholder for Hot Dates." fetchpriority="high">
+<div class="rt-page-cover rt-illustrated-cover rt-cover-hot-dates">
+<img class="rt-cover-artwork" src="../images/cover-hot-dates.png" width="1248" height="832" alt="Jack and Roxy sharing a candlelit romantic dinner with wine glasses at a wooden colony balcony table at dusk, in inked cel-shaded style." fetchpriority="high">
 <span class="rt-cover-badges" aria-hidden="true"><span class="rt-cover-version">1.7</span></span>
 <span class="rt-cover-ribbon rt-ribbon-concept" aria-hidden="true">Concept</span>
-<span class="rt-cover-dlc" aria-hidden="true"><img class="rt-cover-dlc-logo" src="../images/brand/logo-placeholder.svg" width="1028" height="256" alt=""></span>
+<span class="rt-cover-dlc" aria-hidden="true"><img class="rt-cover-dlc-logo" src="../images/brand/logo-hot-dates.svg" width="1028" height="256" alt=""></span>
 </div>
 <div class="rt-mod-heading"><span class="rt-kicker">RimTease collection · Romance &amp; social</span><h1>Hot Dates</h1><p class="rt-mod-tagline">Keep the spark alive.</p><p>Planned romantic and spicy colonist dates covering shared dinners, scenic walks, evening outings and active relationship-spark maintenance.</p><div class="rt-page-badges"><span>RimWorld 1.7</span><span>18+</span><span>Concept · Priority 4</span><span>No release yet</span></div><a class="rt-download-button" href="#installation">Installation preview <span aria-hidden="true">↓</span></a></div>
 </header>

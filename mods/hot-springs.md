@@ -10,11 +10,11 @@ _disableBreadcrumb: true
 <div class="rt-mod-page" data-mod="hot-springs">
 <nav class="rt-mod-breadcrumb" aria-label="Breadcrumb"><a href="../index.md#the-mods" data-catalog-back>← All mods</a><span aria-hidden="true">/</span><span>Hot Springs</span></nav>
 <header class="rt-mod-masthead">
-<div class="rt-page-cover rt-illustrated-cover rt-cover-placeholder rt-cover-hot-springs">
-<img class="rt-cover-artwork" src="../images/placeholder-cover.svg" width="1248" height="832" alt="Empty cover placeholder for Hot Springs." fetchpriority="high">
+<div class="rt-page-cover rt-illustrated-cover rt-cover-hot-springs">
+<img class="rt-cover-artwork" src="../images/cover-hot-springs.png" width="1248" height="832" alt="Roxy, Dr. Mei and Jack relaxing together in a steaming snowy outdoor thermal hot spring at twilight with raid gear resting nearby, in inked cel-shaded style." fetchpriority="high">
 <span class="rt-cover-badges" aria-hidden="true"><span class="rt-cover-version">1.7</span></span>
 <span class="rt-cover-ribbon rt-ribbon-concept" aria-hidden="true">Concept</span>
-<span class="rt-cover-dlc" aria-hidden="true"><img class="rt-cover-dlc-logo" src="../images/brand/logo-placeholder.svg" width="1028" height="256" alt=""></span>
+<span class="rt-cover-dlc" aria-hidden="true"><img class="rt-cover-dlc-logo" src="../images/brand/logo-hot-springs.svg" width="1028" height="256" alt=""></span>
 </div>
 <div class="rt-mod-heading"><span class="rt-kicker">RimTease collection · Recreation &amp; wellness</span><h1>Hot Springs</h1><p class="rt-mod-tagline">Steam away the blood and soot.</p><p>Colony onsen pools, steam saunas, thermal baths and restorative massages built for cozy relaxation with Dubs Bad Hygiene and Red Light synergies.</p><div class="rt-page-badges"><span>RimWorld 1.7</span><span>18+</span><span>Concept · Priority 4</span><span>No release yet</span></div><a class="rt-download-button" href="#installation">Installation preview <span aria-hidden="true">↓</span></a></div>
 </header>

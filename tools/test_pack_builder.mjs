@@ -249,13 +249,14 @@ test("cover-mode defaults to explicit 18+, rewrites hashed and nested soft paths
   assert.equal(resolveCoverSrc("../images/placeholder-cover.svg", "soft"), "../images/placeholder-cover.svg");
 
   assert.equal(resolveCoverSrc("images/cover-step-on-me.png", "soft"), "images/soft/cover-step-on-me-soft.png");
+  assert.equal(resolveCoverSrc("../images/cover-lovers-craft.png", "soft"), "../images/soft/cover-lovers-craft-soft.png");
   assert.equal(resolveCoverSrc("images/cover-honey-trap.png", "soft"), "images/soft/cover-honey-trap-soft.png");
 
-  // All 27 declared soft slugs have matching PNG files in images/soft/ (races-felines replaced races-kemonomimi)
+  // All 31 declared soft slugs have matching PNG files in images/soft/ (races-felines replaced races-kemonomimi)
   assert.equal(SOFT_COVER_SLUGS.has("races-felines"), true);
   assert.equal(SOFT_COVER_SLUGS.has("races-kemonomimi"), false);
   assert.equal(SOFT_COVER_SLUGS.has("honey-trap"), true);
-  assert.equal(SOFT_COVER_SLUGS.size, 27);
+  assert.equal(SOFT_COVER_SLUGS.size, 31);
   for (const slug of SOFT_COVER_SLUGS) {
     const fileUrl = new URL(`../images/soft/cover-${slug}-soft.png`, import.meta.url);
     assert.equal(existsSync(fileUrl), true, `Missing soft cover for ${slug}`);

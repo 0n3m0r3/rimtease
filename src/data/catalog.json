@@ -124,15 +124,15 @@
           "description": "Intimacy mastery, learned partner preferences and persistent act histories across colony couples.",
           "search": "Lovers Craft mastery intimacy skills learned preferences act history progression RimTease RimWeave P4",
           "cover": {
-            "src": "images/placeholder-cover.svg",
+            "src": "images/cover-lovers-craft.png",
             "width": 1248,
             "height": 832,
-            "alt": "Empty cover placeholder for Lover's Craft.",
-            "placeholder": true,
+            "alt": "Roxy playfully guiding Jack's hands beside an open notebook on a warmly lit RimWorld bedroom bed, in inked cel-shaded style.",
+            "placeholder": false,
             "class": "rt-cover-lovers-craft"
           },
           "logo": {
-            "src": "images/brand/logo-placeholder.svg",
+            "src": "images/brand/logo-lovers-craft.svg",
             "width": 1028,
             "height": 256,
             "flagship": false
@@ -176,15 +176,15 @@
           "description": "Romantic and spicy dates, shared dinners and relationship-spark maintenance for colony couples.",
           "search": "Hot Dates romance dinners courtship relationship spark RimTease RimWeave P4",
           "cover": {
-            "src": "images/placeholder-cover.svg",
+            "src": "images/cover-hot-dates.png",
             "width": 1248,
             "height": 832,
-            "alt": "Empty cover placeholder for Hot Dates.",
-            "placeholder": true,
+            "alt": "Jack and Roxy sharing a candlelit romantic dinner with wine glasses at a wooden colony balcony table at dusk, in inked cel-shaded style.",
+            "placeholder": false,
             "class": "rt-cover-hot-dates"
           },
           "logo": {
-            "src": "images/brand/logo-placeholder.svg",
+            "src": "images/brand/logo-hot-dates.svg",
             "width": 1028,
             "height": 256,
             "flagship": false
@@ -202,15 +202,15 @@
           "description": "18+ tabletop and dare games including Strip Poker and Truth or Dare for colony rec rooms.",
           "search": "Sinful Games Strip Poker Truth or Dare tabletop recreation social party RimTease RimWeave P4",
           "cover": {
-            "src": "images/placeholder-cover.svg",
+            "src": "images/cover-sinful-games.png",
             "width": 1248,
             "height": 832,
-            "alt": "Empty cover placeholder for Sinful Games.",
-            "placeholder": true,
+            "alt": "Roxy, Kira and Soren playing a late-night strip poker match around a card table piled with wagered clothes in a cozy colony rec room, in inked cel-shaded style.",
+            "placeholder": false,
             "class": "rt-cover-sinful-games"
           },
           "logo": {
-            "src": "images/brand/logo-placeholder.svg",
+            "src": "images/brand/logo-sinful-games.svg",
             "width": 1028,
             "height": 256,
             "flagship": false
@@ -228,15 +228,15 @@
           "description": "Colony onsen pools, steam saunas, thermal baths and restorative massages.",
           "search": "Hot Springs onsen sauna thermal baths massage Dubs Bad Hygiene Red Light relaxation wellness RimTease RimWeave P4",
           "cover": {
-            "src": "images/placeholder-cover.svg",
+            "src": "images/cover-hot-springs.png",
             "width": 1248,
             "height": 832,
-            "alt": "Empty cover placeholder for Hot Springs.",
-            "placeholder": true,
+            "alt": "Roxy, Dr. Mei and Jack relaxing together in a steaming snowy outdoor thermal hot spring at twilight with raid gear resting nearby, in inked cel-shaded style.",
+            "placeholder": false,
             "class": "rt-cover-hot-springs"
           },
           "logo": {
-            "src": "images/brand/logo-placeholder.svg",
+            "src": "images/brand/logo-hot-springs.svg",
             "width": 1028,
             "height": 256,
             "flagship": false
